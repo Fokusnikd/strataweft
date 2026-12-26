@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "initial": [],
+  "language": "en",
+  "title": "The Orchard at Two Noons",
+  "premise": "Teach a lost song to the orchard before the last frost.",
+  "myth": "Each seed remembers the hour its tree will die.",
+  "laws": "A reflected noon admits one voice. Only knowledge crosses the mirror.",
+  "movement": "Walk along trellises. Change eras only in the round pool.",
+  "start": "ice",
+  "goal": "bud",
+  "required": [
+    "nursery"
+  ],
+  "decisions": [
+    "The old pool has the same chipped rim.",
+    "Planting in the past closes the dry culvert."
+  ],
+  "open": [
+    "Can a player hear the missing note on the first visit?"
+  ],
+  "next": "Test the pool twice, before and after learning the song.",
+  "eras": {
+    "gold": {
+      "name": "First noon",
+      "start": 1,
+      "end": 20
+    },
+    "white": {
+      "name": "White noon",
+      "start": 80,
+      "end": 100
+    }
+  },
+  "cultures": {
+    "singers": {
+      "name": "Seed choir",
+      "start": 1,
+      "end": 20,
+      "motive": "Store memories in fruit."
+    }
+  },
+  "places": {
+    "basin": {
+      "name": "Round pool",
+      "x": 0,
+      "y": 0,
+      "terrain": "A sink in chalk"
+    },
+    "grove": {
+      "name": "Pear terrace",
+      "x": 1,
+      "y": -1,
+      "terrain": "Slope above pool"
+    }
+  },
+  "events": {
+    "vow": {
+      "name": "Last rehearsal",
+      "year": 10,
+      "cause": "The choir foresaw winter.",
+      "effects": "Children learned one note each.",
+      "actors": [
+        "singers"
+      ]
+    },
+    "winter": {
+      "name": "White frost",
+      "year": 82,
+      "cause": "The unpicked fruit split.",
+      "effects": "A film of ice reflected the rehearsal.",
+      "actors": [],
+      "after": [
+        "vow"
+      ]
+    }
+  },
+  "sites": {
+    "pool": {
+      "name": "Tuning bath",
+      "place": "basin",
+      "era": "gold",
+      "year": 11,
+      "use": "Keep time",
+      "trace": "Chip in rim",
+      "events": [
+        "vow"
+      ],
+      "builder": "singers"
+    },
+    "frozen": {
+      "name": "Mirror",
+      "place": "basin",
+      "era": "white",
+      "year": 90,
+      "use": "Reflect noon",
+      "trace": "Chip under ice",
+      "events": [
+        "winter"
+      ]
+    },
+    "garden": {
+      "name": "Nursery",
+      "place": "grove",
+      "era": "gold",
+      "year": 12,
+      "use": "Train singers",
+      "trace": "Notched rails",
+      "events": [
+        "vow"
+      ],
+      "builder": "singers"
+    },
+    "tree": {
+      "name": "Last pear",
+      "place": "grove",
+      "era": "white",
+      "year": 92,
+      "use": "Germinate",
+      "trace": "Rails under roots",
+      "events": [
+        "winter"
+      ]
+    }
+  },
+  "flags": {
+    "note": {
+      "name": "Lost interval",
+      "kind": "knowledge"
+    },
+    "planted": {
+      "name": "Branch took root",
+      "kind": "event"
+    }
+  },
+  "zones": {
+    "ice": {
+      "name": "Ice ring",
+      "site": "frozen",
+      "state": "Now",
+      "z": 0,
+      "purpose": "Spot a dry pipe",
+      "layout": "Pool rim and two exits",
+      "landmark": "Red chip",
+      "rest": "Bench",
+      "secret": "Reflection mouths a word",
+      "return_reason": "Check pipe"
+    },
+    "water": {
+      "name": "Water ring",
+      "site": "pool",
+      "state": "Memory",
+      "z": 0,
+      "purpose": "Compare water level",
+      "layout": "Rim and path",
+      "landmark": "Red chip",
+      "rest": "Ledge",
+      "secret": "Mark at noon",
+      "return_reason": "Plant at the rim"
+    },
+    "nursery": {
+      "name": "Choir seats",
+      "site": "garden",
+      "state": "Memory",
+      "z": 1,
+      "purpose": "Learn interval",
+      "layout": "Tiered benches",
+      "landmark": "Brass fork",
+      "rest": "Back row",
+      "secret": "Echo under seats",
+      "return_reason": "Rehearse",
+      "gives": [
+        "note"
+      ]
+    },
+    "root": {
+      "name": "Root bridge",
+      "site": "frozen",
+      "state": "Altered now",
+      "z": 1,
+      "purpose": "Read consequences",
+      "layout": "Arch over plugged pipe",
+      "landmark": "White flowers",
+      "rest": "Arch foot",
+      "secret": "Fruit pit",
+      "return_reason": "Listen again"
+    },
+    "bud": {
+      "name": "First bud",
+      "site": "tree",
+      "state": "Altered now",
+      "z": 2,
+      "purpose": "Sing",
+      "layout": "Circular terrace",
+      "landmark": "Fruit",
+      "rest": "Turf",
+      "secret": "Bees",
+      "return_reason": "End"
+    }
+  },
+  "routes": {
+    "mirror": {
+      "name": "Cross at noon",
+      "src": "ice",
+      "dst": "water",
+      "kind": "time",
+      "why": "Reflection connects rims",
+      "cue": "Chip glows",
+      "both": true
+    },
+    "path": {
+      "name": "Practice path",
+      "src": "water",
+      "dst": "nursery",
+      "kind": "walk",
+      "why": "Daily procession",
+      "cue": "Petals",
+      "both": true
+    },
+    "sow": {
+      "name": "Sing and plant",
+      "src": "water",
+      "dst": "ice",
+      "kind": "time",
+      "why": "Song anchors seed",
+      "cue": "Ripple",
+      "needs": [
+        "note"
+      ],
+      "sets": [
+        "planted"
+      ]
+    },
+    "pipe": {
+      "name": "Dry pipe",
+      "src": "ice",
+      "dst": "ice",
+      "kind": "secret",
+      "why": "Hear the echo",
+      "cue": "Hollow knock",
+      "blocks": [
+        "planted"
+      ]
+    },
+    "bridge": {
+      "name": "Climb roots",
+      "src": "ice",
+      "dst": "root",
+      "kind": "growth",
+      "why": "Roots now span gap",
+      "cue": "White bloom",
+      "needs": [
+        "planted"
+      ],
+      "both": true
+    },
+    "final": {
+      "name": "Finish song",
+      "src": "root",
+      "dst": "bud",
+      "kind": "voice",
+      "why": "Bud opens to note",
+      "cue": "Hum",
+      "needs": [
+        "note"
+      ]
+    }
+  },
+  "links": {
+    "chip": {
+      "name": "Chipped rim",
+      "src": "pool",
+      "dst": "frozen",
+      "kind": "time",
+      "evidence": "The missing wedge points north in both eras."
+    },
+    "wood": {
+      "name": "Rail scar",
+      "src": "garden",
+      "dst": "tree",
+      "kind": "heritage",
+      "evidence": "Bark encloses the tuning marks."
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strataweft"
+  short_description: "Design game worlds from mythology to playable routes"
+  default_prompt: "Use $strataweft to guide me through creating a game world, its history, zones and routes."

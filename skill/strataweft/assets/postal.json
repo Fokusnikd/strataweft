@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "initial": [],
+  "language": "en",
+  "title": "Quiet Post",
+  "premise": "Deliver an unsigned letter by tracing a retired ferry route.",
+  "myth": "The islanders say an address belongs to a tide.",
+  "laws": "A dock changes its name each tide. Ink is permanent.",
+  "movement": "Walk or board a scheduled boat. No jumping or combat.",
+  "start": "office",
+  "goal": "recipient",
+  "required": [
+    "archive"
+  ],
+  "decisions": [
+    "A name is learned, never spent."
+  ],
+  "open": [],
+  "next": "Try a playtest without a compass.",
+  "eras": {
+    "present": {
+      "name": "New timetable",
+      "start": 0,
+      "end": 20
+    }
+  },
+  "cultures": {
+    "clerks": {
+      "name": "Night clerks",
+      "start": 0,
+      "end": 20,
+      "motive": "Keep old addresses legible."
+    }
+  },
+  "places": {
+    "shore": {
+      "name": "Sorting pier",
+      "x": 0,
+      "y": 1,
+      "terrain": "Canal shore"
+    },
+    "isle": {
+      "name": "Tin island",
+      "x": 2,
+      "y": 0,
+      "terrain": "Low sand bar"
+    }
+  },
+  "events": {
+    "rename": {
+      "name": "Postal reform",
+      "year": 3,
+      "cause": "Two islands shared a name.",
+      "effects": "The old chart was moved upstairs.",
+      "actors": [
+        "clerks"
+      ]
+    }
+  },
+  "sites": {
+    "post": {
+      "name": "Sorting room",
+      "place": "shore",
+      "era": "present",
+      "year": 4,
+      "use": "Redirect letters",
+      "trace": "Painted-out numbers",
+      "events": [
+        "rename"
+      ],
+      "builder": "clerks"
+    },
+    "house": {
+      "name": "Blue kiosk",
+      "place": "isle",
+      "era": "present",
+      "year": 6,
+      "use": "Issue tickets",
+      "trace": "Faded name",
+      "events": [
+        "rename"
+      ]
+    }
+  },
+  "flags": {
+    "address": {
+      "name": "Old address",
+      "kind": "knowledge"
+    },
+    "tide": {
+      "name": "High tide",
+      "kind": "state"
+    }
+  },
+  "zones": {
+    "office": {
+      "name": "Counter",
+      "site": "post",
+      "state": "Open",
+      "z": 0,
+      "purpose": "Read the letter",
+      "layout": "Counter between stairs and pier",
+      "landmark": "Clock",
+      "rest": "Chair",
+      "secret": "Old stamp",
+      "return_reason": "Watch tide"
+    },
+    "archive": {
+      "name": "Chart loft",
+      "site": "post",
+      "state": "Open",
+      "z": 1,
+      "purpose": "Learn the name",
+      "layout": "Window onto island",
+      "landmark": "Brass globe",
+      "rest": "Rug",
+      "secret": "Matching stamp",
+      "return_reason": "Reread chart",
+      "gives": [
+        "address"
+      ]
+    },
+    "recipient": {
+      "name": "Kiosk",
+      "site": "house",
+      "state": "High tide",
+      "z": 0,
+      "purpose": "Deliver letter",
+      "layout": "Pier ends at blue door",
+      "landmark": "Blue roof",
+      "rest": "Stool",
+      "secret": "Two signatures",
+      "return_reason": "End"
+    }
+  },
+  "routes": {
+    "stairs": {
+      "name": "Stairs",
+      "src": "office",
+      "dst": "archive",
+      "kind": "walk",
+      "why": "File storage",
+      "cue": "Index card",
+      "both": true
+    },
+    "wait": {
+      "name": "Wait",
+      "src": "office",
+      "dst": "office",
+      "kind": "time",
+      "why": "Ferry floats",
+      "cue": "Bell",
+      "blocks": [
+        "tide"
+      ],
+      "sets": [
+        "tide"
+      ]
+    },
+    "ebb": {
+      "name": "Let tide fall",
+      "src": "office",
+      "dst": "office",
+      "kind": "time",
+      "why": "Clock advances",
+      "cue": "Sand",
+      "needs": [
+        "tide"
+      ],
+      "clears": [
+        "tide"
+      ]
+    },
+    "boat": {
+      "name": "Request stop",
+      "src": "office",
+      "dst": "recipient",
+      "kind": "ferry",
+      "why": "Pilot needs address",
+      "cue": "Blue pennant",
+      "needs": [
+        "address",
+        "tide"
+      ]
+    }
+  },
+  "links": {
+    "stamp": {
+      "name": "Old stamp",
+      "src": "post",
+      "dst": "house",
+      "kind": "culture",
+      "evidence": "Blue ink matches the roof."
+    }
+  }
+}

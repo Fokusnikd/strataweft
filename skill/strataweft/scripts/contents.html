@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="__LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strataweft</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f1e6;color:#1b3636;font:15px/1.52 system-ui,sans-serif}
+header{background:#143535;color:#fff5d8;border-bottom:3px solid #cbae70}
+main,header>div{max-width:1450px;margin:auto;padding:22px 4%}header>div{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+h1,h2,h3{margin:0 0 12px;font:normal 32px/1.2 Georgia,serif}h1{font-size:26px;margin:0 auto 0 0}h3{font-size:23px}
+b{font-weight:600}a{color:#225954;text-underline-offset:3px}header a{color:#ffe3ac}
+small,.muted{color:#586e67;font-size:13px;display:block}p{margin:8px 0 15px}
+button,select,input{font:inherit;border-radius:5px;padding:9px 11px;color:inherit;background:#fffcf4;border:1px solid #cabfa1;max-width:100%}
+button,select{cursor:pointer}button:hover,button:focus-visible{border-color:#8e5e27;background:#fcf0d0}button[aria-current=true]{color:white;background:#285653}
+.toolbar{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:20px}.toolbar label{flex:1;min-width:210px}
+.toolbar label span{color:#745426;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.toolbar select,.toolbar input{display:block;width:100%;margin-top:5px}
+.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(300px,1fr);gap:30px}
+#plan{height:clamp(305px,47vh,570px);background-color:#183436;position:relative;border:1px solid #2d5051;border-radius:6px;background-image:radial-gradient(#57706c85 .8px,transparent .8px);background-size:18px 18px;isolation:isolate}
+#plan button{position:absolute;transform:translate(-50%,-50%);border:2px solid #f0cb86;background:#234747;color:#fff2d0;min-width:32px;height:32px;padding:0 5px;border-radius:18px;font-size:13px;box-shadow:0 1px 5px #0007}
+#plan button:hover,#plan button[aria-current=true]{background:#954624;outline:3px solid #eabd70;outline-offset:2px;z-index:3}
+#plan .none{padding:30px;color:#eadbb9}#plan .axes{position:absolute;right:8px;bottom:4px;font:12px monospace;color:#dbd8b9}
+#index{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:6px;margin:13px 0 24px}
+#entries{max-height:60vh;overflow:auto;margin:10px 0}.row,#index button{display:flex;align-items:center;text-align:left;gap:12px;width:100%;padding:9px 10px}
+.row{margin-bottom:5px}.row b,#index button b{border-radius:5px;padding:2px 6px;background:#eee4cd;color:#244443;font-size:13px}
+#index button b{margin-left:auto}#index button small{font-size:11px}
+aside{min-width:0}article{background:#fffcf2;border:1px solid #ddd3b9;border-top:3px solid #bf8e45;padding:19px;border-radius:4px}
+dl{margin:6px 0}dt{font-size:12px;letter-spacing:.05em;text-transform:uppercase;font-weight:650;color:#775628}dd{margin:2px 0 13px;overflow-wrap:anywhere}
+details{border-block:1px solid #d3c8ae;padding:8px 0;margin-top:14px}summary{cursor:pointer;font-weight:600}pre{max-height:52vh;overflow:auto;white-space:pre-wrap;word-break:break-word;font:13px/1.5 monospace;background:#213839;color:#e9e5c9;padding:13px}ol{padding-left:23px}li{margin:8px 0}
+#note{padding:12px;background:#e6e9d9;border-left:3px solid #588276;margin:10px 0}
+@media(max-width:800px){.grid{display:flex;flex-direction:column;gap:17px}main{padding:15px}header>div{gap:12px}h1{width:100%}#entries{max-height:220px}.toolbar label{min-width:140px}#index{grid-template-columns:1fr 1fr}#index button{font-size:13px;overflow-wrap:anywhere}h2{font-size:27px}}
+@media(max-width:540px){.toolbar label{flex:1 1 100%}#plan{height:300px}#index{grid-template-columns:1fr}}
+</style></head><body>
+<header><div><h1 id="title"></h1><a id="world" href="world.md"></a><a href="snapshot.json">JSON</a><a href="report.json">QA</a></div></header>
+<main><div class="toolbar">
+<label><span id="zTitle"></span><select id="zone"></select></label>
+<label><span id="kTitle"></span><select id="kind"></select></label>
+<label><span id="sTitle"></span><input type="search" id="search"></label>
+</div><div class="grid"><section>
+<h2 id="heading"></h2><div id="plan"></div><p class="muted" id="legend"></p>
+<h3 id="total"></h3><div id="entries"></div>
+</section><aside><article id="card"></article><div id="note"></div><div id="source"></div></aside></div>
+<h2 id="slots"></h2><div id="index"></div><div id="raw"></div>
+</main>
+<script type="application/json" id="db">__CONTENTS__</script>
+<script>
+'use strict'
+const {world:w,labels}=JSON.parse(document.querySelector('#db').textContent)
+const $=id=>document.getElementById(id), esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const t=(ru,en)=>w.language==='ru'?ru:en, keys=Object.keys, objects=w.objects, quests=w.quests
+const label=k=>t(labels[k],k.replaceAll('_',' ')), xyz=p=>p.join(' / '), opt=(k,name)=>'<option value="'+k+'">'+esc(name)+'</option>'
+const stat=(field,value)=>'<dt>'+field+'</dt><dd>'+esc(value||'—')+'</dd>', raw=(title,obj)=>'<details><summary>'+esc(title)+'</summary><pre>'+esc(JSON.stringify(obj,null,2))+'</pre></details>'
+const choose=(id,name)=>'<a href="#'+id+'" data-select="'+id+'">'+esc(name)+'</a>'
+let current='',visible=[]
+$('title').textContent=document.title=w.title
+$('world').textContent=t('Атлас','Atlas')
+$('zTitle').textContent=t('Зона','Zone')
+$('kTitle').textContent=t('Категория','Category')
+$('sTitle').textContent=t('Поиск в зоне','Search this zone')
+$('zone').innerHTML=keys(w.zones).map(k=>opt(k,k.toUpperCase()+' · '+w.zones[k].name)).join('')
+$('zone').value=w.start
+$('kind').innerHTML=opt('',t('Все метки','All markers'))+keys(labels).map(k=>opt(k,k==='quests'?t('Все этапы заданий','All quest stages'):label(k))).join('')
+$('slots').textContent=t('Все разделы зоны','All zone fields')
+const linked=id=>keys(quests).filter(q=>quests[q].stages.some(a=>a.object===id))
+function details(id){
+ const o=objects[id],z=w.zones[$('zone').value]
+ if(!o){
+  $('card').innerHTML='<h3>'+esc(z.name)+'</h3><p>'+esc(z.purpose)+'</p>'+esc(z.review.empty[$('kind').value]||t('Для выбранного фильтра нет меток.','No markers for this filter.'))
+  return
+ }
+ const conditions=[...o.needs.map(f=>w.flags[f].name),...o.blocks.map(f=>t('Пока нет ','Before ')+w.flags[f].name),...o.after.map(f=>t('После ','After ')+objects[f].name)]
+ const bindings=[o.trigger,o.passage].filter(Boolean).map(k=>w.routes[k].name)
+ const events=o.event?w.events[o.event].name:''
+ $('card').innerHTML='<small>'+esc(label(o.kind))+' · '+esc(o.source)+' · '+esc(id)+'</small><h3>'+esc(o.name)+'</h3><dl>'+
+ stat(t('Где','Where'),o.spot+' · '+o.anchor)+stat('XYZ · '+o.accuracy,xyz(o.xyz))+stat(t('Подход','Stand'),xyz(o.stand))+
+ stat(t('Подсказка','Cue'),o.hint)+stat(t('Условия','Conditions'),conditions.join(' + ')||t('Вход в зону','Enter the zone'))+
+ stat(t('Действие','Action'),o.action)+stat(t('Награда','Reward'),o.reward)+stat(t('Итог','Effect'),o.effect)+
+ stat(t('Маршрут','Route'),bindings.join(', '))+stat(t('Разрешает','Enables'),o.opens.map(k=>w.routes[k].name).join(', '))+
+ stat(t('Закрывает','Closes'),o.closes.map(k=>w.routes[k].name).join(', '))+stat(t('История','History'),events)+stat(t('Почему здесь','Why here'),o.why)+stat(t('Что улучшить','Refine'),o.improve)+'</dl>'+
+ (o.after.length?'<p>'+o.after.map(k=>choose(k,objects[k].name)).join(' · ')+'</p>':'')+
+ linked(id).map(q=>{const task=quests[q];return '<h3>'+esc(task.name)+'</h3>'+esc(task.why)+'<ol>'+task.stages.map(s=>'<li>'+choose(s.object,s.task)+'<small>'+esc(objects[s.object].zone)+' · '+esc(s.result)+'</small></li>').join('')+'</ol><b>'+esc(task.reward)+'</b><p>'+esc(task.effect)+'</p>'+raw(q,task)}).join('')+raw(t('Поля объекта','Object fields'),o)
+}
+function points(){
+ const plan=$('plan'),width=plan.clientWidth,height=plan.clientHeight
+ const all=keys(objects).filter(i=>objects[i].zone===$('zone').value)
+ const axis=d=>all.map(i=>objects[i].xyz[d]),x=axis(0),y=axis(1)
+ const loX=Math.min(...x),loY=Math.min(...y),dx=Math.max(...x)-loX,dy=Math.max(...y)-loY
+ const scale=Math.min((width-66)/(dx||1),(height-78)/(dy||1))
+ const groups=[]
+ for(const k of visible){
+  const pos=objects[k].xyz,a=width/2+(pos[0]-loX-dx/2)*scale,b=height/2+(pos[1]-loY-dy/2)*scale
+  let cell=groups.find(g=>Math.hypot(g.a-a,g.b-b)<36)
+  if(!cell){cell={a,b,ids:[]};groups.push(cell)}
+  cell.ids.push(k)
+ }
+ plan.innerHTML=groups.map(g=>{
+   const n=g.ids.indexOf(current),id=g.ids[(n+1)%g.ids.length]
+   return '<button data-select="'+id+'" aria-current="'+(n>=0)+'" style="left:'+g.a+'px;top:'+g.b+'px" title="'+esc(g.ids.map(i=>objects[i].name).join(' / '))+'">'+(g.ids.length===1?visible.indexOf(id)+1:'×'+g.ids.length)+'</button>'
+ }).join('')+'<div class="axes">X → &nbsp; Y ↓</div>'+(visible.length?'':'<p class="none">∅</p>')
+}
+function draw(){
+ const zone=$('zone').value,k=$('kind').value,q=$('search').value.toLowerCase().trim(),z=w.zones[zone]
+ const all=keys(objects).filter(i=>objects[i].zone===zone)
+ visible=all.filter(i=>(!k||(k==='quests'?linked(i).length:objects[i].kind===k))&&(!q||[i,objects[i].name,objects[i].hint,objects[i].reward,...linked(i).map(k=>quests[k].name)].join(' ').toLowerCase().includes(q)))
+ if(!visible.includes(current))current=visible[0]||''
+ $('heading').textContent=z.name
+ $('legend').textContent=(all.some(i=>objects[i].accuracy==='sketch')?t('Есть предварительные точки. ','Includes provisional points. '):'')+t('Проекция XY без границ пола. × означает группу. Повторное нажатие перебирает соседние записи.','XY projection without floor outlines. × groups nearby items. Click again to cycle through them.')
+ $('total').textContent=t('Метки','Markers')+' · '+visible.length+' / '+all.length
+ $('entries').innerHTML=visible.map((id,n)=>'<button data-select="'+id+'" class="row" aria-current="'+(current===id)+'"><b>'+(n+1)+'</b>'+esc(objects[id].name)+'</button>').join('')
+ $('index').innerHTML=keys(labels).map(key=>{
+  const count=z.contents[key].length,rev=z.review
+  const status=rev.empty[key]||(rev.open.includes(key)?t('Без предложения','Open'):rev.approved.includes(key)?t('Согласовано','Approved'):t('Черновик','Draft'))
+  return '<button data-kind="'+key+'" title="'+esc(status)+'"><span>'+esc(label(key))+'<small>'+esc(status)+'</small></span><b>'+(count||'[]')+'</b></button>'
+ }).join('')
+ $('note').textContent=t('Зона · что улучшить. ','Zone refinement. ')+z.review.improve
+ $('source').innerHTML=raw(t('Зона · все поля','Zone · all fields'),z)+raw(t('Место и эпоха','Site and era'),{site:w.sites[z.site],era:w.eras[w.sites[z.site].era]})+raw(t('Пути','Routes'),Object.fromEntries(Object.entries(w.routes).filter(([,r])=>r.src===zone||r.dst===zone)))
+ $('raw').innerHTML=raw(t('Мир · исходная структура','World · full structure'),w)
+ points();details(current)
+}
+document.addEventListener('click',e=>{
+ const node=e.target.closest('[data-select],[data-kind]')
+ if(!node)return
+ e.preventDefault()
+ if(node.dataset.select){
+   current=node.dataset.select
+   if(!visible.includes(current)){$('kind').value='';$('search').value=''}
+   $('zone').value=objects[current].zone
+ }else{$('kind').value=node.dataset.kind;$('search').value='';current=''}
+ draw()
+ if(node.dataset.kind)$('heading').scrollIntoView()
+ else if(window.innerWidth<=800)$('card').scrollIntoView()
+})
+$('zone').onchange=()=>{$('search').value='';$('kind').value='';draw()}
+$('kind').onchange=draw;$('search').oninput=draw
+window.addEventListener('resize',points)
+draw()
+</script></body></html>

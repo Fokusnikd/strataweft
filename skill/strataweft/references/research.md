@@ -65,3 +65,13 @@ Spoilers / Спойлеры. Sources document public routes or developer account
 Give an event a before, an interruption and a residue. Ask a fresh reader what happened using only the residue and route. Trace the first approach, a routine return and a return after disruption. Mark where someone stops to look, decides or recovers. A graph can establish connectivity, while readability, scale, timing and emotion need blockout tests.
 
 Для события определите прежнюю норму, нарушение и остаточный след. Предложите восстановить событие по следу и пути. Пройдите первое знакомство, привычный возврат и возврат после перемены. Отметьте, где игрок осматривается, решает и отдыхает. Связность проверяется графом. Читаемость, масштаб, темп и эмоции проверяются на макете.
+
+## Markers and placement / Метки и расположение
+
+The developers of Queen’s Domain explain how a deliberately conspicuous clue introduces hidden walls, with other detection aids available later. The [development interview](https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/) explains intent. The [map index](https://queensdomainmap.wiki/ru/maps/) and [temple map](https://queensdomainmap.wiki/ru/maps/obmuer-temple/?floor=upper-caves) demonstrate floor and category filters in a fan reference. Distinguish the author’s display from player discovery.
+
+В [интервью создателей Queen’s Domain](https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/) описана заметная ранняя подсказка у тайной стены и более поздние средства обнаружения. [Сводка карт](https://queensdomainmap.wiki/ru/maps/) и [план храма](https://queensdomainmap.wiki/ru/maps/obmuer-temple/?floor=upper-caves) показывают, как читателю помогают этажи и категории меток. Подсказки игроку и полный набор данных автора служат разным целям.
+
+[Action Adventure Level Design](https://www.gamedeveloper.com/design/action-adventure-level-design-part-1) describes hard gating. [Boss Keys analysis](https://www.gamedeveloper.com/design/take-a-close-look-at-the-level-design-of-some-exceptional-i-zelda-i-games) illustrates tracking dependency order and water state separately from the floor plan. These observations inform the [placement recommendations](placement.md). No measured spacing or universal drop rate follows from them.
+
+В первом разборе обсуждаются обязательные условия доступа. Второй показывает, как отдельно от геометрии учитывать порядок получения ключей и уровень воды. [Рекомендации размещения](placement.md) используют этот принцип. Расстояния, частота наград и темп остаются решениями автора с проверкой на макете.

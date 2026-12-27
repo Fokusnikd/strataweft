@@ -8,8 +8,11 @@ Start at [skill/strataweft](skill/strataweft). Both clients use the same directo
 | Patterns / Приёмы | references/catalog.md | find in both languages / Поиск на двух языках |
 | Evidence / Обоснование | references/research.md | Link a source, distinguish inference / Ссылка и отдельный вывод |
 | Data / Данные | references/format.md → scripts/model.py → scripts/render.py | assets/*.json, tests/test_world.py |
-| CLI / Команды | scripts/world.py | init, demo, resume, impact, validate, build, find |
-| Install / Установка | install.py | both --verify |
+| Content / Наполнение | references/placement.md → scripts/stock.py → scripts/contents.py → scripts/contents.html | tests/test_contents.py |
+| Interiors and exteriors / Облик мест | references/heritage.md → scripts/motifs.py → scripts/setting.py | tests/test_settings.py, assets/heritage/{ru,en}/world.json |
+| Places and layouts / Планировки | references/planning.md → scripts/patterns.py, wings.py, planning.py, layouts.py → layout.html | tests/test_planning.py, assets/planning/{ru,en}.json |
+| CLI / Команды | scripts/world.py | init, demo, resume, impact, dress, stock, plan, validate, build, find |
+| Install / Установка | install.py | both --update, both --verify |
 
 Each original catalog entry is a single bullet. Use a stable group.slug and both languages. Include a precondition, a player-facing effect and a tradeoff or check. A new tag needs no code. Link new references from an existing entry point. Keep third-party materials external. Use your own examples and license contributions under MIT.
 

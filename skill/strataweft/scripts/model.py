@@ -1,6 +1,10 @@
 """Strataweft v1. No file operations or third party dependencies."""
 from collections import defaultdict, deque
 import re
+import contents
+import setting
+import planning
+import layouts
 
 GROUPS = {
     "eras": "name start end",
@@ -47,7 +51,7 @@ def structure(w):
     if not isinstance(w, dict):
         return ["world: expected object"]
     issues = []
-    for key in sorted(set(w) - set(ROOT) - set(GROUPS)):
+    for key in sorted(set(w) - set(ROOT) - set(GROUPS) - set(contents.GROUPS) - {"heritage","planning"}):
         issues.append(f"unknown field {key}")
     for k in ROOT:
         v = w.get(k)
@@ -69,9 +73,12 @@ def structure(w):
                     or not isinstance(obj, dict)):
                 issues.append(f"{at}: invalid id or record")
                 continue
-            for k in sorted(set(obj) - required - set(EXTRA.get(g, "").split())):
+            extended = {"contents","review","infrastructure"} if g=="zones" else set()
+            if g in ("sites", "zones"):
+                extended.add("setting")
+            for k in sorted(set(obj) - required - set(EXTRA.get(g, "").split()) - extended):
                 issues.append(f"{at}: unknown field {k}")
-            for k in sorted(required | set(obj)):
+            for k in sorted((required | set(obj)) - extended):
                 v = obj.get(k)
                 ok = isinstance(v, str) and v.strip()
                 if k in PLURAL:
@@ -82,11 +89,12 @@ def structure(w):
                     ok = type(v) is bool
                 if not ok:
                     issues.append(f"{at}.{k}: missing or invalid")
-    return issues
+    return issues or contents.shape(w,ID)
 
 
 def references(w):
     """Yield every typed dependency as (owner, target, field)."""
+    yield from contents.references(w)
     for g, roles in ROLES.items():
         for i, obj in w[g].items():
             for key, target in roles.items():
@@ -133,6 +141,10 @@ def check(w):
         for a, b in (("needs","blocks"), ("sets","clears")):
             if set(r.get(a, [])) & set(r.get(b, [])):
                 issues.append(f"routes.{i}: conflicting {a}/{b}")
+    issues.extend(contents.consistency(w))
+    issues.extend(setting.check(w))
+    if not issues:
+        issues.extend(planning.check(w))
     return issues
 
 
@@ -145,6 +157,8 @@ def analyze(w, limit=100000):
     out = dict(errors=errors, warnings=[], states=0, path=[], traps=0, witness=[], unused=[])
     if errors:
         return out
+    if setting.enabled(w):
+        out["settings"] = setting.statistics(w)
     adj = defaultdict(list)
     for i, r in w["routes"].items():
         for src, dst in [(r["src"], r["dst"])] + ([(r["dst"], r["src"])] if r.get("both") else []):
@@ -157,6 +171,7 @@ def analyze(w, limit=100000):
     first = enter(w["start"], frozenset(w["initial"]), frozenset())
     queue, prev, parents = deque([first]), {first:None}, defaultdict(list)
     wins, used, seen = [], set(), set()
+    stocked,edges = contents.enabled(w),defaultdict(list)
 
     def trace(state):
         result = []
@@ -177,6 +192,8 @@ def analyze(w, limit=100000):
                 nxt = enter(dst, (flags - clears) | sets, visited)
                 used.add(i)
                 parents[nxt].append(cur)
+                if stocked or "planning" in w:
+                    edges[cur].append((i,nxt))
                 if nxt not in prev:
                     if len(prev) >= limit:
                         errors.append(f"INCOMPLETE: state limit {limit}")
@@ -208,6 +225,12 @@ def analyze(w, limit=100000):
         out["traps"] = len(prev) - len(good)
         out["witness"] = trace(bad)
         errors.append(f"TRAP: {bad[0]} flags={sorted(bad[1])} cannot finish")
+    if stocked and wins:
+        issues,out["contents"] = contents.audit(w,first,edges,good,limit)
+        errors.extend(issues)
+    if "planning" in w and not errors:
+        issues,out["planning"] = layouts.audit(w,first,edges,limit)
+        errors.extend(issues)
     return out
 
 
@@ -216,6 +239,10 @@ def impact(w, changed, previous=None):
     for data in (w, previous):
         if data:
             for owner, ref, _ in references(data):
+                back[ref].add(owner)
+            for owner, ref in setting.dependencies(data):
+                back[ref].add(owner)
+            for owner, ref in planning.dependencies(data):
                 back[ref].add(owner)
     found, queue = set(changed), deque(changed)
     while queue:
@@ -226,5 +253,5 @@ def impact(w, changed, previous=None):
 
 
 def records(w):
-    return {**{k:w[k] for k in ROOT},
-            **{f"{g}.{i}":obj for g in GROUPS for i,obj in w[g].items()}}
+    return {**{k:w[k] for k in ROOT}, **setting.records(w), **planning.records(w),
+            **{f"{g}.{i}":obj for g in (*GROUPS,*contents.GROUPS) for i,obj in w.get(g,{}).items()}}

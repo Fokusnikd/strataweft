@@ -1,7 +1,12 @@
 """Offline SVG projections and Markdown. No network resources."""
 from html import escape
+import json
+from pathlib import Path
 from collections import defaultdict
 from model import GROUPS, ROLES
+from contents import LABELS as BUCKETS
+import setting
+import planning
 
 LABELS = dict(zip(
     "premise myth laws movement eras cultures places events sites flags zones routes links decisions open next name start end motive terrain year cause effects actors after place era use trace builder kind site state purpose layout landmark rest secret return_reason gives src dst why cue needs blocks sets clears both evidence goal initial required".split(),
@@ -148,6 +153,19 @@ def render(w, report):
     for k in ("decisions","open","next"):
         index.extend(["## "+tr(k), w[k] if k=="next" else "\n".join("- "+v for v in w[k]) or "—"])
     index.append("[JSON](snapshot.json) · [QA](report.json)")
+    if "planning" in w:
+        files["layout.html"]=planning.viewer(w)
+        files["places.md"]=planning.summary(w)
+        index.insert(1,"[Планировки · 2D и 3D](layout.html) · [Места](places.md)" if ru else
+                     "[Layouts · 2D and 3D](layout.html) · [Places](places.md)")
+    if setting.enabled(w):
+        files["settings.md"]=setting.summary(w)
+        index.insert(1,"[Облик мест](settings.md)" if ru else "[Place settings](settings.md)")
+    if "objects" in w:
+        data=json.dumps({"world":w,"labels":BUCKETS},ensure_ascii=False,separators=(",",":"))
+        view=Path(__file__).with_name("contents.html").read_text(encoding="utf8")
+        files["contents.html"]=view.replace("__LANG__",w["language"]).replace("__CONTENTS__",data.replace("<",r"\u003c"))
+        index.insert(1,"[Метки, задания и все поля](contents.html)" if ru else "[Markers, quests and all fields](contents.html)")
     index.extend(["## Место × эпоха" if ru else "## Place × era",layers(w,ru)])
     index.append(("### Путь к цели" if ru else "### Winning route") + "\n\n" +
                  " → ".join(w["zones"][step.split(" -> ")[-1]]["name"] for step in report["path"]))
@@ -157,9 +175,16 @@ def render(w, report):
         index.append(f"## {tr(g)}")
         for i,v in w[g].items():
             card = [f'# {v["name"]}',f'[{w["title"]}](../world.md) · {g}.{i}',
-                    fields(v,[k for k in v if k!="name"],g)]
+                    fields(v,[k for k in v if k not in ("name","contents","review","setting","infrastructure")],g)]
+            if "infrastructure" in v:
+                card.append(("[Места и планировка]" if ru else "[Places and layout]")+f"(../layout.html#{i})")
+            if "setting" in v:
+                card.append("[Интерьер и экстерьер](../settings.md)" if ru else
+                            "[Interior and exterior](../settings.md)")
             index.append(f'- [{v["name"]}]({g}/{i}.md) · {i}')
             if g == "zones":
+                if "contents" in v:
+                    card.extend(content_card(w,v,ru))
                 for rel in ("sites","places"):
                     obj = w["sites"][v["site"]]
                     if rel=="places":
@@ -171,5 +196,55 @@ def render(w, report):
                         if (i if rel=="routes" else v["site"]) in (r["src"],r["dst"]):
                             card.extend([f'### [{r["name"]}](../{rel}/{key}.md)', fields(r,r,rel)])
             files[f"{g}/{i}.md"] = "\n\n".join(card)+"\n"
+    for g,title in (("objects","Объекты"),("quests","Задания")):
+        if g in w:
+            index.append("## "+(title if ru else g.capitalize()))
+        for i,o in w.get(g,{}).items():
+            index.append(f'- [{o["name"]}]({g}/{i}.md) · {i}')
+            files[f"{g}/{i}.md"] = record_card(w,g,i,o,ru)
     files["world.md"] = "\n\n".join(index)+"\n"
     return files
+
+
+def content_card(w,z,ru):
+    r=z["review"]
+    lines=["## Наполнение" if ru else "## Contents", r["improve"]]
+    for k,label in BUCKETS.items():
+        g="quests" if k=="quests" else "objects"
+        ids=z["contents"][k]
+        state=("Утверждено" if ru else "Approved") if k in r["approved"] else ("Черновик" if ru else "Draft")
+        if not ids:
+            state=r["empty"].get(k,"К рассмотрению" if ru else "Open")
+        refs=", ".join(f'[{w[g][i]["name"]}](../{g}/{i}.md)' for i in ids) or "[]"
+        lines.append(f'- **{label if ru else k.replace("_"," ")}** · {refs} · {state}')
+    return lines
+
+
+def record_card(w,g,i,o,ru):
+    def ref(group,key):
+        return f'[{w[group][key]["name"]}](../{group}/{key}.md)'
+    names={"zone":"Зона","kind":"Тип","event":"История","anchor":"Узел","spot":"Место","xyz":"XYZ",
+           "stand":"Подход","mount":"Крепление","accuracy":"Точность","hint":"Подсказка","action":"Действие",
+           "needs":"Нужны","blocks":"Блокируют","after":"После объектов","trigger":"Действие графа",
+           "opens":"Разрешает","closes":"Закрывает","passage":"Переход","reward":"Награда","effect":"Последствие",
+           "repeat":"Повтор","why":"Обоснование","source":"Источник","improve":"Что улучшить","stages":"Этапы"}
+    groups={"zone":"zones","event":"events","needs":"flags","blocks":"flags","after":"objects",
+            "trigger":"routes","opens":"routes","closes":"routes","passage":"routes"}
+    lines=[f'# {o["name"]}',f'[{w["title"]}](../world.md) · {g}.{i}']
+    for k,v in o.items():
+        if k=="name":
+            continue
+        label=names[k] if ru else k.capitalize()
+        if k=="stages":
+            lines.append("## "+label)
+            for n,s in enumerate(v,1):
+                lines.append(f'{n}. {ref("objects",s["object"])} · {s["task"]} → {s["result"]}')
+            continue
+        if k in groups and v:
+            v=", ".join(ref(groups[k],key) for key in (v if isinstance(v,list) else [v]))
+        elif k=="kind" and ru:
+            v=BUCKETS[v]
+        elif v is None:
+            v="—"
+        lines.append(f"- **{label}** · {v}")
+    return "\n\n".join(lines)+"\n"

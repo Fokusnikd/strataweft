@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "profiles": {
+    "office": {
+      "types": [
+        "station"
+      ],
+      "tags": [
+        "mail"
+      ],
+      "edits": {
+        "post": {
+          "name": "The renumbered counter",
+          "survival": "The tide reached the lower shelves. The sorting frame was raised and used again.",
+          "reading": "Painted-out numbers show that letters once followed a different route."
+        }
+      },
+      "techniques": [
+        "compare"
+      ]
+    },
+    "archive": {
+      "tags": [
+        "chart"
+      ]
+    }
+  },
+  "plans": {}
+}

@@ -1,5 +1,9 @@
 # Strataweft 1 · Data contract / Формат данных
 
+**1.3 · Places and room diagrams / Инфраструктура и планировка.** [Planning contract, recipes and examples / Структура, приёмы и примеры](planning.md). Optional `planning.profiles` → `zones.ID.infrastructure`. The editable `planning.plans.ID` is shared by traversal checks and layout.html. Для мира без этого блока миграция не требуется. Внешние стыки можно фиксировать отдельно от приблизительных размеров помещений.
+
+**1.2 · Optional material culture / Облик мест.** [Heritage input, interior, exterior, examples and validation / Формат, примеры и проверки](heritage.md). Author editable profiles in `heritage`. Derive `zones.ID.setting` or an unzoned `sites.ID.setting` with `dress DIR`. A v1 world without these fields remains valid. Для отдельной работы до карт достаточно названия места и языка. Полный формат ниже относится к проверке игрового мира.
+
 Python 3.10+, standard library. Run from the skill root, replace DIR with the chosen world directory. / Python 3.10+, стандартная библиотека. Запускайте из папки навыка, заменив DIR на каталог мира.
 
 ```text
@@ -36,6 +40,66 @@ Each group below is a JSON object keyed by stable ASCII IDs matching `[a-z][a-z0
 | zones | site, state, z, purpose, layout, landmark, rest, secret, return_reason, gives?[] | site ID, state description, elevation, design notes, automatic flags / версия места, описание состояния, высота, заметки и автоматические флаги |
 | routes | src, dst, kind, why, cue, both?, needs?[], blocks?[], sets?[], clears?[] | zone IDs, mode, rationale, hint, optional Boolean return and flag lists / зоны, тип, причина, подсказка, признак двусторонности и флаги |
 | links | src, dst, kind, evidence | site IDs and non-traversable relation such as sight, culture or time / связь состояний по виду, культуре или времени, без прохода |
+
+## Contents extension 1.1 / Наполнение 1.1
+
+Version remains 1. Existing worlds without the extension validate as before. A populated world needs both registries and complete zone indexes. Coordinates in this extension allow finite decimals. Generated proposals remain draft until explicitly accepted. / Версия данных остаётся 1. Старые миры читаются без изменений. Для наполненного мира нужны оба словаря и полные индексы всех зон. Координаты здесь могут быть дробными. Предложения помечены draft до согласования.
+
+```text
+python scripts/world.py stock DIR
+python scripts/world.py stock DIR --apply
+python scripts/world.py stock DIR --slots slots.json --apply
+python scripts/world.py impact DIR objects.beacon_trace
+python scripts/world.py validate DIR
+python scripts/world.py build DIR
+```
+
+**Source / Источник.** Use one stock command with --apply for the first write. Without --apply the command previews new records without writing. It validates a candidate before replacement and writes a content-addressed backup next to world.json. Existing objects and reviewed categories are never rewritten. If a proposed category is rejected, remove its objects and dependent references, move its name from review.open to review.empty with a reason and revalidate. A fully populated group is already closed to automatic additions. Use the source builder for compiled projects. / Для первой записи выберите один вариант --apply. Без него команда показывает новые записи в чате. Перед заменой проверяется кандидат и сохраняется резервная копия world.before-stock.*.json. Существующие объекты и принятые решения не перезаписываются. При отказе от целой категории удалите её объекты и ссылки на них, исключите категорию из review.open и запишите причину в review.empty. В непустую группу автоматика ничего не добавляет. Если мир собирается отдельно, изменяйте исходник проекта.
+
+**Zone / Зона.** Each zones.ID.contents must have all 18 keys, even when the value is []. All but quests point to objects. A quest is indexed by every zone involved in its steps. / Все 18 ключей обязательны, даже при значении []. Кроме quests, все списки ссылаются на objects. Задание указывается во всех зонах его этапов.
+
+```json
+{
+  "chests": [], "crates": [], "charms": [], "collectibles": [],
+  "secret_walls": [], "secret_passages": [], "keys": [], "switches": [],
+  "doors": [], "abilities": [], "encounters": [], "rest_points": [],
+  "lore": [], "devices": [], "quest_points": [], "characters": [],
+  "hazards": [], "quests": []
+}
+```
+
+For every empty list choose one status. review.open is a list of unassigned category names. review.empty maps deliberately vacant categories to reasons. review.approved lists accepted populated categories. review.improve holds a concrete local test. An empty list is useful design information. / Каждый пустой список получает один статус. В review.open лежат имена пока свободных категорий. В review.empty — причины осознанного отсутствия. В review.approved — принятые заполненные категории. В review.improve — проверка на макете.
+
+**objects.ID** · All listed fields required. / Все поля обязательны.
+
+| Fields / Поля | Semantics / Значение |
+|---|---|
+| name, kind, zone | Label, category key, zone ID / название, ключ категории, ID зоны |
+| anchor, spot, xyz, stand | Node ID, local description, object and approach XYZ triples / ID узла, место, две тройки координат объекта и героя |
+| accuracy, mount | sketch or plan. floor, wall, anchor or port / предложение либо точка плана. На полу, в стене, на опорном узле или на входе |
+| event, why, hint | Historical event ID or null, designer rationale, player-facing cue / событие либо null, обоснование, подсказка |
+| action, needs, blocks, after | Interaction, required flags, forbidden flags, prior object IDs / действие, необходимые и запрещающие флаги, ID объектов, с которыми герой уже взаимодействовал |
+| trigger, opens, closes | Self-loop route ID or null, routes helped or hindered by its effects / ID действия-петли либо null и зависимые пути. Оставшиеся условия пути сохраняются |
+| passage | Actual route ID taken from this side or null / ID перехода с этой стороны либо null |
+| reward, effect, repeat | Payoff, consequence, repeatable Boolean / результат для игрока, изменение, возможность повтора |
+| source, improve | draft or author, a specific improvement / предложение либо запись автора, конкретное улучшение |
+
+**quests.ID** · name, stages, why, reward, effect, source, improve. Each of at least two ordered stages has object (distinct object ID), task and result. A stage may use any object category. Quest points are a kind of mark, not the whole list of objectives. / Не менее двух последовательных этапов. Каждый хранит object (уникальный в задании ID точки), task и result. Этапом может быть объект любого типа.
+
+**Positions / Координаты.** Without input slots, stock uses provisional offsets on the place grid and the zone's z. Project units may differ across axes. Never infer clearance from a sketch. Optional --slots accepts a JSON dictionary of ordered positions by zone, each used once. Match by mount, kinds and optional object ID. Unmatched points stay sketches. Supply slots on the first pass. A planned coordinate is a declaration, the generic CLI cannot inspect floor geometry. / Без файла мест stock даёт предварительное смещение в сетке места и высоту z зоны. Единицы осей могут различаться. Зазоры по эскизу не оценивают. Для --slots укажите доступные места в порядке предпочтения по зонам. Сопоставление идёт по способу размещения, типам и необязательному ID object. Точка используется один раз. Передавайте места при первом заполнении. Привязку к реальному полу проверяет проектный инструмент.
+
+```json
+{
+  "beacon": [
+    {"object":"beacon_trace","kinds":["lore"],"mount":"floor",
+     "anchor":"lens","spot":"У линзы","xyz":[23.1,14,3],"stand":[23.9,14,3]}
+  ]
+}
+```
+
+**Checks / Проверка.** Validation checks required fields and reverse membership, references, marker conditions, direction, cyclic dependencies, trigger effects, reachability and a separate ordered witness for each chain leading to a winnable state. Dependencies are persistent observations. A trigger can bundle same-state local observations. Encode global or compulsory gates as flags on actual routes. A passage step must traverse that edge. Repeated visits are allowed. No inference of geometry, consumable counts, NPC schedules or 100% completion in one run. / Проверяются обязательные поля и обратные ссылки, направления, условия, циклы, последствия, достижимость и отдельное прохождение каждой цепочки с возможностью завершить игру. Зависимости означают сохранённые наблюдения. В одно действие можно включить местные проверки при тех же флагах. Общие и обязательные условия задавайте флагами маршрутов. Этап на проходе требует пройти по нему. Допустимы повторные визиты. Геометрия, количество расходуемых ключей, расписания персонажей и сбор всего за одно прохождение не доказываются.
+
+After stock and build, open contents.html beside world.md to inspect the points locally. See [placement.md](placement.md) for the co-authoring pass. / После stock и build откройте contents.html рядом с world.md для просмотра точек. См. [правила доработки](placement.md).
 
 **Route contract / Правила пути**
 

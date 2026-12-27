@@ -1,0 +1,93 @@
+{
+  "title": "City of copper names",
+  "language": "en",
+  "myth": "Water is believed to restore forgotten names. Portraying the dead is taboo.",
+  "eras": {
+    "bells": {
+      "name": "Age of tallies",
+      "start": 100,
+      "end": 399
+    }
+  },
+  "cultures": {
+    "keepers": {
+      "name": "Keepers of the spring"
+    }
+  },
+  "sites": {
+    "vault": {
+      "name": "Family crypt",
+      "use": "Return urns to families on remembrance day.",
+      "era": "bells",
+      "builder": "keepers",
+      "year": 258
+    },
+    "temple": {
+      "name": "Temple at the spring",
+      "use": "Read names over the spring.",
+      "era": "bells",
+      "builder": "keepers",
+      "year": 261
+    }
+  },
+  "heritage": {
+    "version": 1,
+    "eras": {
+      "bells": {
+        "authority": "Council of wells",
+        "technology": "Independent drives and local power",
+        "craft": "Casting numbered plaques",
+        "materials": [
+          "stone",
+          "copper",
+          "glass"
+        ],
+        "tags": [
+          "automation"
+        ]
+      }
+    },
+    "cultures": {
+      "keepers": {
+        "faith": "Water restores names.",
+        "rite": "Families read names over the spring.",
+        "memory": "Each family keeps a sequence of marks.",
+        "silence": "Faces of the dead are absent.",
+        "motif": "two diverging waves",
+        "forbid": [
+          "figure"
+        ],
+        "taboos": [
+          "Faces of the dead"
+        ]
+      }
+    },
+    "sites": {
+      "vault": {
+        "tags": [
+          "cremation",
+          "power",
+          "underground"
+        ],
+        "users": "Families and keeper",
+        "condition": "Dry. One drive still works.",
+        "overrides": {
+          "urn_index": {
+            "name": "Family-number retrieval tray",
+            "status": "authored"
+          }
+        }
+      },
+      "temple": {
+        "resources": "lavish",
+        "tags": [
+          "public",
+          "spring",
+          "figures"
+        ],
+        "patron": "Council of wells",
+        "condition": "A thin coat of lime covers the surface."
+      }
+    }
+  }
+}

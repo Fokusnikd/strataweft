@@ -25,7 +25,31 @@ Use `codex` or `claude` instead of `both` for a single client. Targets are [Code
 - **Claude Code** — `/strataweft I want to create a game world. Help me design its first region.`
 - Natural prompts such as “I want to create a game world” can activate the skill. Explicit invocation selects it directly.
 - For persistence, specify a world directory. Keep creative projects outside the installation. Resume with “Continue the world in PATH, show the last decision and its consequences.”
-- Upgrades refuse conflicting files. Preserve local edits and move the old skill directory aside before reinstalling. To uninstall remove only the installed strataweft directory for the chosen client.
+- For an unchanged 1.0.0, 1.1.0 or 1.2.0 install run `python install.py both --update`, then verify. The previous directory is preserved under strataweft-backups outside skills. A modified install stops the update before either client is changed. Preserve your local edits and reconcile them separately.
+
+## 1.3 · Story-bearing places, room plans and 3D views
+
+[Planning guide](skill/strataweft/references/planning.md) · [Postal example](skill/strataweft/assets/planning/en.json). Choose the few surviving structures that explain a place. The local catalog offers 74 structures and traces, 39 space types, 20 connection types and six reusable exploration techniques. A full world can keep room plans for only the zones that need them.
+
+```sh
+python skill/strataweft/scripts/world.py demo post postal
+python skill/strataweft/scripts/world.py stock post --apply
+python skill/strataweft/scripts/world.py plan post --profile skill/strataweft/assets/planning/en.json --zone office --apply
+python skill/strataweft/scripts/world.py build post
+```
+
+Open `layout.html` beside the reported world.md. The floor view and the rotating model share one diagram. Select rooms, inspect clues and isolate a level. Room dimensions are estimates in hero heights. A verified graph still needs camera and movement tests in the target engine.
+
+## 1.2 · Interiors and exteriors before maps
+
+Start with [the story and its patrons](skill/strataweft/references/heritage.md). Let Strataweft propose a compact set of functional and cultural details for each place. A reusable library covers 14 types, mixed uses, local overrides and explicit absences. Compare a temple and a family crypt in the same society.
+
+```text
+python skill/strataweft/scripts/world.py dress skill/strataweft/assets/heritage/en --summary
+python skill/strataweft/scripts/world.py find detail.
+```
+
+For your own editable world, preview with `dress DIR`, set constraints in `heritage`, then run `dress DIR --apply`. Backups protect the original. Use `dress DIR --summary` for a readable brief. This pass can run before the route graph exists.
 
 ## Try an atlas
 
@@ -34,6 +58,8 @@ Run the following from the repository root, choosing a fresh folder. The command
 ```sh
 python skill/strataweft/scripts/world.py demo my-world echo
 python skill/strataweft/scripts/world.py resume my-world
+python skill/strataweft/scripts/world.py stock my-world
+python skill/strataweft/scripts/world.py stock my-world --apply
 python skill/strataweft/scripts/world.py validate my-world
 python skill/strataweft/scripts/world.py build my-world
 python skill/strataweft/scripts/world.py impact my-world events.vow
@@ -42,7 +68,15 @@ python skill/strataweft/scripts/world.py find forge
 
 Other samples are `tide` (Russian, stacked loops) and `postal` (English, social exploration). For an empty draft run `python skill/strataweft/scripts/world.py init another-world --title "My world" --lang en`.
 
-Edit **world.json**. Build prints the latest atlas path. Open world.md there to browse the place-by-era matrix, linked cards, SVG views and a winning path. Snapshots preserve earlier results. Authoring needs a human or AI, the CLI only processes explicit data.
+Edit **world.json**. Build prints the latest atlas path. Open world.md there to browse the place-by-era matrix, linked cards, SVG views and a winning path. Snapshots preserve earlier results.
+
+## 1.1 · Objects and quests
+
+After stock and build, open **contents.html** beside world.md. The list, filters and XY projection work offline. Click a × group repeatedly to cycle through nearby points. This read-only view leaves flags unchanged.
+
+Ask the skill to populate a connected map. It uses original site functions, historical evidence, gates and return routes, then offers improvements for each zone. The [placement guide](skill/strataweft/references/placement.md) covers 18 categories. All zone cards preserve empty lists. Each object records its XYZ location, approach, cue, condition, action, reward, effect and origin. Quest stages reuse object IDs.
+
+The stock command previews the first pass. Use --apply to save it with a backup. Supply --slots on the first pass to use known positions. Unmeasured points stay provisional. See the [field contract](skill/strataweft/references/format.md) for the JSON example and verification boundaries. Previously reviewed content is preserved. A project with its own compiler must edit its source and regenerate world.json.
 
 The checker tracks a single run at a time, counts required visits, and detects irreversible traps even when a winning route exists. Costs are Boolean. Large combinations may hit the search limit. Direction, visibility, pacing, implicit history and movement tolerances deserve manual review and blockout tests. No engine or geometry is bundled.
 

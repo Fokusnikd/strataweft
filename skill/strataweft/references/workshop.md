@@ -4,6 +4,10 @@ Read one stage as needed. Treat the examples as prompts. / Выберите те
 
 ## 1 · Foundation / Основа
 
+At the first mention of a people or place, start [material culture](heritage.md). Distinguish the history a patron advertises from the evidence a visitor can see. Offer a concrete draft even without a floor plan.
+
+С первым упоминанием народа или места начните заполнять [облик мира](heritage.md). Различайте историю, которую распространяет заказчик, и видимые следы. Предлагайте конкретный вариант ещё до появления плана здания.
+
 Start from a sensation, contradiction or image. An ordinary world can use a civic belief instead of a supernatural myth. Name a binding rule, exception, price and person benefiting. Separate historical truth, local belief and a clue that can disprove it. Choose player verbs and the intended scale before promising paths.
 Начните с ощущения, противоречия или образа. В реалистичном мире роль мифа может выполнять городское предание. Назовите правило, исключение, цену и выгодополучателя. Разведите факт, местную веру и улику, которая может её опровергнуть. Уточните действия игрока и масштаб до выбора путей.
 
@@ -43,6 +47,10 @@ For every zone record approach, threshold, internal beats, dominant silhouette, 
 
 ## 6 · Routes / Пути
 
+For floor-by-floor work use [planning.md](planning.md). Select surviving testimony before rooms. Bind the public way to the ports, then locate a return and prove no upgrade is required for the promised first exit. Preserve deliberate omissions.
+
+Для работы по ярусам используйте [планировку](planning.md). Сначала выберите существенные следы истории, затем помещения. Совместите основной путь с внешними входами. Проверьте, что обещанный быстрый выход не требует улучшений, а осознанно пропущенные элементы остались пустыми.
+
 Trace arrival → reveal → choice → commitment → payoff → recovery. Give a landmark at regional, street and door scales. Check line of sight before the decision. Record movement, height delta, direction, clue, condition, effect and failure recovery. Compare first and repeat journeys in decisions and exposure. A shortcut can change interpretation as well as duration. Avoid universal quotas.
 Проследите прибытие → открытие → выбор → риск → результат → отдых. Дайте ориентиры масштаба региона, улицы и двери. Проверьте видимость до выбора. Запишите движение, перепад, направление, подсказку, условие, эффект и способ восстановления. Сравните решения и риски первого и повторного пути. Короткий путь может менять понимание места.
 
@@ -53,7 +61,13 @@ Trace arrival → reveal → choice → commitment → payoff → recovery. Give
 - Platforming · Separate safe training, required execution and optional mastery. Ask for measured reach before specifying gaps. / Разведите обучение, обязательное действие и необязательное мастерство. До задания пролётов узнайте реальные возможности.
 - Social or strategy · Substitute permits, logistics, seasons or alliances for movement locks. Trace a supply line both ways. / Используйте пропуска, логистику, сезоны или союзы. Проверьте снабжение в обе стороны.
 
-## 7 · Audit / Ревизия
+## 7 · Contents / Наполнение
+
+Follow [placement rules](placement.md) before handoff. Preserve an empty typed slot for each unused category, explain intentional absences, and mark proposed points as drafts. Show a clue, the approach to the item, any prerequisite and the result on return. Include at least one concrete recommendation for each zone. If the source is compiled, rebuild from the real authoring records.
+
+До передачи примените [правила размещения](placement.md). Сохраняйте пустые списки всех типов, причины осознанных пропусков и пометку о черновике. Покажите подсказку, подход, условие и результат при возвращении. Оставьте конкретную рекомендацию для каждой зоны. Если мир собирается автоматически, изменяйте его исходники.
+
+## 8 · Audit / Ревизия
 
 Review the earliest plausible entry, one-way commitment, missed item, fast travel disabled, world changed, and low-information arrival. Flag unfair secrets, empty spectacle, implausible supply, forced backtracking and repeated silhouettes. For each risk show a location, consequence, repair and tradeoff. Distinguish structural errors, intentional loss and hypotheses for playtesting. End with a testable handoff such as “From the lower stair can a new player identify the lift destination before boarding?”
 Проверьте ранний вход, необратимый переход, пропущенный предмет, отключение быстрого пути, смену мира и приход без подсказок. Выделите нечестные секреты, пустые виды, невозможное снабжение, повторный путь без нового смысла и похожие силуэты. Назовите место, следствие, исправление и цену. Различайте ошибку структуры, намеренную потерю и гипотезу для теста. Завершите проверяемым вопросом, например «Виден ли с нижней лестницы выход из лифта до посадки?»

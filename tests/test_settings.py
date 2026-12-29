@@ -41,7 +41,7 @@ def cli(*args):
 
 class Choices(unittest.TestCase):
     def test_every_type_and_each_catalog_rule(self):
-        self.assertEqual(len(motifs.TYPES),14)
+        self.assertEqual(len(motifs.TYPES),24)
         for key in motifs.TYPES:
             result=hall(small(types=[key]))
             for side in setting.SIDES:

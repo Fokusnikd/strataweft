@@ -1,0 +1,2430 @@
+{
+  "families": {
+    "academy": {
+      "cues": [
+        "institute",
+        "academy",
+        "laboratory",
+        "институт",
+        "академи",
+        "лаборатор",
+        "research"
+      ],
+      "label": "Research and teaching / Исследование и обучение",
+      "object": "orrery",
+      "sources": [
+        "ri",
+        "orrery"
+      ]
+    },
+    "assembly": {
+      "cues": [
+        "assembly",
+        "council",
+        "forum",
+        "court",
+        "собрание",
+        "ратуш",
+        "форум",
+        "вече",
+        "собрани"
+      ],
+      "label": "Civic gatherings / Гражданские собрания",
+      "object": "ballot",
+      "sources": [
+        "square",
+        "tablet"
+      ]
+    },
+    "coast": {
+      "cues": [
+        "quay",
+        "harbour",
+        "shore",
+        "coast",
+        "port",
+        "маяк",
+        "причал",
+        "берег",
+        "прибреж",
+        "портов"
+      ],
+      "label": "Coastal works / Прибрежные сооружения",
+      "object": "buoy",
+      "sources": [
+        "road",
+        "ag0"
+      ]
+    },
+    "marsh": {
+      "cues": [
+        "swamp",
+        "reedbed",
+        "marsh",
+        "fen",
+        "болот",
+        "трясин",
+        "топи",
+        "камыш"
+      ],
+      "label": "Wetland works / Болотные угодья",
+      "object": "reedmat",
+      "sources": [
+        "multi0"
+      ]
+    },
+    "ruin": {
+      "cues": [
+        "salvage",
+        "rubble",
+        "ruined",
+        "ruin",
+        "руин",
+        "развалин",
+        "обломк"
+      ],
+      "label": "Reclaimed remains / Использованные повторно руины",
+      "object": "salvage_bin",
+      "sources": [
+        "ban3",
+        "firelink"
+      ]
+    },
+    "cave": {
+      "cues": [
+        "cave",
+        "cavern",
+        "grotto",
+        "hollow",
+        "пещер",
+        "грот",
+        "карст"
+      ],
+      "label": "Caves / Пещеры",
+      "object": "pitlamp",
+      "sources": [
+        "area_rotting-cavern"
+      ]
+    },
+    "forest": {
+      "cues": [
+        "woodland",
+        "forest",
+        "clearing",
+        "лесн",
+        "лес",
+        "полян",
+        "чащ"
+      ],
+      "label": "Woodlands / Лесные угодья",
+      "object": "seedbox",
+      "sources": [
+        "grove"
+      ]
+    },
+    "cliff": {
+      "cues": [
+        "ravine",
+        "crag",
+        "precipice",
+        "cliff",
+        "обрыв",
+        "утёс",
+        "утес",
+        "овраг",
+        "ущель"
+      ],
+      "label": "Cliffs / Обрывы",
+      "object": "tackle",
+      "sources": [
+        "aqueduct",
+        "sk0"
+      ]
+    },
+    "trail": {
+      "cues": [
+        "track",
+        "trail",
+        "pass",
+        "mountain",
+        "ridge",
+        "троп",
+        "перевал",
+        "хребет"
+      ],
+      "label": "Roadside shelter / Приюты у дорог",
+      "object": "packstand",
+      "sources": [
+        "road",
+        "grove"
+      ]
+    },
+    "utility": {
+      "cues": [
+        "turbine",
+        "generator",
+        "substation",
+        "battery",
+        "reactor",
+        "подстанц",
+        "реактор",
+        "генератор",
+        "энергет",
+        "электрич"
+      ],
+      "label": "Power network / Энергетика",
+      "object": "breaker",
+      "sources": [
+        "dat0"
+      ]
+    }
+  },
+  "places": {
+    "institute": {
+      "families": [
+        "academy"
+      ],
+      "form": "institute",
+      "depth": "full",
+      "tags": [
+        "public",
+        "layered"
+      ],
+      "name": "Research institute / Исследовательский институт",
+      "reading": "Observe the same experiment from opposite sides of a screen / Один опыт виден с разных сторон перегородки",
+      "survival": "A fixed instrument pier outlasts partitions / Опора точного прибора пережила перегородки",
+      "subjects": [
+        "институт",
+        "institute"
+      ]
+    },
+    "airlock": {
+      "families": [
+        "utility",
+        "station"
+      ],
+      "form": "relay",
+      "depth": "full",
+      "tags": [
+        "+power",
+        "!machine"
+      ],
+      "name": "Pressure lock / Герметичный шлюз",
+      "reading": "Paired seals mark the limit of safe air / Два уплотнения указывают границу пригодного воздуха",
+      "survival": "An independent reserve powers the inner hatch / У внутреннего люка осталось отдельное питание",
+      "subjects": [
+        "airlock",
+        "гермошлюз",
+        "шлюзов"
+      ]
+    },
+    "audience_hall": {
+      "families": [
+        "assembly",
+        "castle"
+      ],
+      "form": "civic",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Audience hall / Палата приёмов",
+      "reading": "Guests cross a lower floor before the raised seat / Гости пересекают низкий зал перед высоким креслом",
+      "survival": "The public stair is cut in the ridge / Парадная лестница высечена в гребне",
+      "subjects": [
+        "audience",
+        "тронн",
+        "аудиенц"
+      ]
+    },
+    "clock_hall": {
+      "families": [
+        "observatory",
+        "academy"
+      ],
+      "form": "relay",
+      "depth": "full",
+      "tags": [
+        "layered"
+      ],
+      "name": "Clock gallery / Галерея часов",
+      "reading": "A shaft keeps two dials on different tiers in time / Вал синхронизирует циферблаты на разных ярусах",
+      "survival": "A narrow tower shelters the weight from wind / Узкая башня защищает гирю от ветра",
+      "subjects": [
+        "clock",
+        "часовщ",
+        "часовог",
+        "часовы"
+      ]
+    },
+    "cloister_house": {
+      "families": [
+        "shrine",
+        "assembly"
+      ],
+      "form": "sanctuary",
+      "depth": "full",
+      "tags": [
+        "layered"
+      ],
+      "name": "Cloister house / Монастырский корпус",
+      "reading": "Novices and visitors share a view across the garden / Послушники и гости видят друг друга через сад",
+      "survival": "The ambulatory braces the adjoining dormitory / Обход держит соседнее общежитие",
+      "subjects": [
+        "cloister",
+        "обител",
+        "монастыр"
+      ]
+    },
+    "design_school": {
+      "families": [
+        "academy",
+        "forge"
+      ],
+      "form": "institute",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "School workshop / Учебная мастерская",
+      "reading": "An exhibition bay opens on the making floor / Выставочный пролёт выходит в рабочий зал",
+      "survival": "The glazed skin was fitted to an older frame / Стекло поставили в старый каркас",
+      "subjects": [
+        "workshop",
+        "дизайн",
+        "студи",
+        "учебн"
+      ]
+    },
+    "ferry_house": {
+      "families": [
+        "coast",
+        "station"
+      ],
+      "form": "exchange",
+      "depth": "full",
+      "tags": [
+        "coast"
+      ],
+      "name": "Ferry house / Дом перевозчика",
+      "reading": "Two ticket heights record a raised quay / Две кассы на разных высотах выдают поднятый причал",
+      "survival": "The winch foundation anchors the roof / Основание лебёдки держит крышу",
+      "subjects": [
+        "ferry",
+        "паром",
+        "перевозчик"
+      ]
+    },
+    "forester": {
+      "families": [
+        "forest",
+        "garden"
+      ],
+      "form": "courtyard",
+      "depth": "partial",
+      "tags": [],
+      "name": "Woodland keeper’s lodge / Лесная сторожка",
+      "reading": "A register lists trees spared from cutting / В книге отмечены деревья, избежавшие вырубки",
+      "survival": "Each keeper repairs a single span / Каждый сторож чинит один пролёт",
+      "subjects": [
+        "forester",
+        "lodge",
+        "сторожк",
+        "лесник"
+      ]
+    },
+    "forum": {
+      "families": [
+        "assembly",
+        "market"
+      ],
+      "form": "civic",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Civic forum / Городской форум",
+      "reading": "Election marks ring an unroofed court / Зарубки выборов идут по краю открытого двора",
+      "survival": "A public water right kept the court in use / Право на воду сохранило двор общим",
+      "subjects": [
+        "forum",
+        "ратуш",
+        "форум"
+      ]
+    },
+    "graveyard": {
+      "families": [
+        "tombs",
+        "shrine"
+      ],
+      "form": "courtyard",
+      "depth": "full",
+      "tags": [
+        "layered"
+      ],
+      "name": "Churchyard / Погост",
+      "reading": "A bell path separates public gathering from the grave enclosure / Путь к колоколу разделяет место схода и ограду могил",
+      "survival": "The boundary stones still settle land disputes / По межевым камням до сих пор решают споры",
+      "subjects": [
+        "churchyard",
+        "погост"
+      ]
+    },
+    "greenhouse": {
+      "families": [
+        "garden",
+        "utility"
+      ],
+      "form": "gallery",
+      "depth": "full",
+      "tags": [
+        "power"
+      ],
+      "name": "Winter nursery / Оранжерея",
+      "reading": "Warm pipes feed beds in a visible order / Тёплые трубы подают воду грядкам по порядку",
+      "survival": "Recovered panes fit modular bays / Уцелевшие стёкла подходят к сменным секциям",
+      "subjects": [
+        "greenhouse",
+        "оранжере",
+        "теплиц"
+      ]
+    },
+    "herbal_room": {
+      "families": [
+        "hospital",
+        "garden"
+      ],
+      "form": "care",
+      "depth": "full",
+      "tags": [
+        "spring"
+      ],
+      "name": "Dispensary / Травная аптека",
+      "reading": "The window gives out counted doses / В окошке выдают мерные порции",
+      "survival": "The hillside keeps storage cool / Склон сохраняет прохладу склада",
+      "subjects": [
+        "dispensary",
+        "apothec",
+        "аптек",
+        "травнич"
+      ]
+    },
+    "lookout_post": {
+      "families": [
+        "cliff",
+        "trail"
+      ],
+      "form": "tower",
+      "depth": "partial",
+      "tags": [
+        "ridge"
+      ],
+      "name": "Pass watch / Дозор перевала",
+      "reading": "Two worn notches frame earlier shelters / Два затёртых выреза обрамляют старые укрытия",
+      "survival": "An outcrop acts as the rear wall / Скала служит задней стеной",
+      "subjects": [
+        "lookout",
+        "дозор",
+        "перевал"
+      ]
+    },
+    "market_hall": {
+      "families": [
+        "market",
+        "assembly"
+      ],
+      "form": "exchange",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Covered market / Крытый рынок",
+      "reading": "A path crosses public scales before the stalls / Дорожка пересекает площадку весов перед рядами",
+      "survival": "The roof protects standard measures / Кровля укрывает эталонные меры",
+      "subjects": [
+        "market",
+        "рынок",
+        "торг"
+      ]
+    },
+    "oath_hall": {
+      "families": [
+        "assembly",
+        "archive"
+      ],
+      "form": "civic",
+      "depth": "full",
+      "tags": [
+        "layered"
+      ],
+      "name": "Hall of oaths / Зал клятв",
+      "reading": "A second desk gives witnesses equal sight / Второй стол даёт свидетелям равный обзор",
+      "survival": "The minute book is built into a dry wall / Книга протоколов встроена в сухую стену",
+      "subjects": [
+        "oath",
+        "клятв",
+        "присяг"
+      ]
+    },
+    "pass_office": {
+      "families": [
+        "castle",
+        "station"
+      ],
+      "form": "civic",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Permit office / Палата пропусков",
+      "reading": "Rejected tokens line a narrow side desk / Забракованные жетоны лежат на боковой стойке",
+      "survival": "The vault also braces the city gate / Свод поддерживает городские ворота",
+      "subjects": [
+        "passoffice",
+        "пропуск",
+        "проходн"
+      ]
+    },
+    "peat_dock": {
+      "families": [
+        "marsh",
+        "coast"
+      ],
+      "form": "exchange",
+      "depth": "partial",
+      "tags": [
+        "flood"
+      ],
+      "name": "Peat landing / Торфяная пристань",
+      "reading": "Repeated cuts show the depth of each load / Повторные надрезы выдают осадку с грузом",
+      "survival": "Renewed decking rests on buried piles / Новый настил лежит на старых сваях",
+      "subjects": [
+        "peat",
+        "торфян",
+        "торф"
+      ]
+    },
+    "prayer_hall": {
+      "families": [
+        "shrine",
+        "assembly"
+      ],
+      "form": "sanctuary",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Prayer hall / Молитвенный дом",
+      "reading": "The floor pattern converges on an empty niche / Узор пола сходится у пустой ниши",
+      "survival": "The outer retaining wall also holds the terrace / Наружная стена удерживает террасу",
+      "subjects": [
+        "prayer",
+        "молитвен"
+      ]
+    },
+    "public_bath": {
+      "families": [
+        "reservoir",
+        "hospital"
+      ],
+      "form": "care",
+      "depth": "full",
+      "tags": [
+        "spring"
+      ],
+      "name": "Public baths / Общественные бани",
+      "reading": "The sequence of basins reveals reuse of warmth / Порядок купелей показывает повторное использование тепла",
+      "survival": "Massive tanks hold the terrace / Тяжёлые резервуары держат террасу",
+      "subjects": [
+        "bath",
+        "терм",
+        "баня",
+        "бани"
+      ]
+    },
+    "reliquary": {
+      "families": [
+        "shrine",
+        "tombs"
+      ],
+      "form": "sanctuary",
+      "depth": "full",
+      "tags": [
+        "votive"
+      ],
+      "name": "Reliquary chamber / Палата реликвий",
+      "reading": "A viewing slit lines up with a vacant mount / Смотровая щель нацелена на пустую оправу",
+      "survival": "New patrons preserved the guarded chamber / Новые покровители сохранили охраняемую палату",
+      "subjects": [
+        "reliquary",
+        "реликв"
+      ]
+    },
+    "repair_hall": {
+      "families": [
+        "forge",
+        "utility"
+      ],
+      "form": "works",
+      "depth": "full",
+      "tags": [
+        "layered"
+      ],
+      "name": "Repair hall / Ремонтный двор",
+      "reading": "A worn return loop diverts broken items / Изношенный обход отделяет сломанные изделия",
+      "survival": "Jigs remain bolted into the foundations / Стапели прикручены к фундаменту",
+      "subjects": [
+        "repair",
+        "ремонт",
+        "мастерск"
+      ]
+    },
+    "roofhouse": {
+      "families": [
+        "colony",
+        "trail"
+      ],
+      "form": "tower",
+      "depth": "full",
+      "tags": [
+        "layered",
+        "roof_entry"
+      ],
+      "name": "Roof-entry house / Дом с верхним входом",
+      "reading": "Roof wear points to an entry ladder / Затёртая кровля указывает путь к спуску",
+      "survival": "Party walls support several households / Общие стены держат несколько домов",
+      "subjects": [
+        "roofhouse",
+        "крышн",
+        "кровел"
+      ]
+    },
+    "rope_cross": {
+      "families": [
+        "cliff",
+        "trail"
+      ],
+      "form": "gallery",
+      "depth": "partial",
+      "tags": [
+        "ridge"
+      ],
+      "name": "Rope crossing / Канатная переправа",
+      "reading": "Abraded anchors trace a lost span / Потёртые крепления обозначают старый пролёт",
+      "survival": "The anchors sit deep in opposing rocks / Опоры врезаны в противоположные скалы",
+      "subjects": [
+        "rope",
+        "канат",
+        "переправ"
+      ]
+    },
+    "salvage": {
+      "families": [
+        "ruin",
+        "forge"
+      ],
+      "form": "yard",
+      "depth": "full",
+      "tags": [
+        "layered"
+      ],
+      "name": "Reclamation yard / Двор разбора",
+      "reading": "A marked pile separates salvage from relics / Особая метка отделяет лом от реликвий",
+      "survival": "Recovered beams support the sorting shed / Найденными балками подперли навес",
+      "subjects": [
+        "salvage",
+        "утиль",
+        "разбор"
+      ]
+    },
+    "sanctuary_gate": {
+      "families": [
+        "shrine",
+        "trail"
+      ],
+      "form": "gallery",
+      "depth": "partial",
+      "tags": [
+        "votive"
+      ],
+      "name": "Pilgrim gate / Ворота паломников",
+      "reading": "Side aisles leave the central lane free / Боковые проходы оставляют середину свободной",
+      "survival": "The canopy is renewed by visitors / Навес обновляют пришедшие",
+      "subjects": [
+        "pilgrimage",
+        "паломнич"
+      ]
+    },
+    "shelter_gate": {
+      "families": [
+        "trail",
+        "castle"
+      ],
+      "form": "courtyard",
+      "depth": "partial",
+      "tags": [
+        "snow"
+      ],
+      "name": "Pass shelter / Приют перевала",
+      "reading": "A sheltered bench sits outside the inspection line / Скамья под навесом стоит до проверки",
+      "survival": "The gate roof spans the waiting area / Кровля ворот укрывает ожидающих",
+      "subjects": [
+        "shelter",
+        "приют",
+        "укрыти"
+      ]
+    },
+    "solar_court": {
+      "families": [
+        "observatory",
+        "academy"
+      ],
+      "form": "courtyard",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Meridian court / Двор меридиана",
+      "reading": "A single shadow crosses the pavement at noon / В полдень тень пересекает мостовую",
+      "survival": "The measuring edge is also a supporting wall / Мерная грань служит опорной стеной",
+      "subjects": [
+        "solar",
+        "meridian",
+        "солн",
+        "полуд",
+        "меридиан"
+      ]
+    },
+    "spinner": {
+      "families": [
+        "forge",
+        "reservoir"
+      ],
+      "form": "works",
+      "depth": "full",
+      "tags": [
+        "layered"
+      ],
+      "name": "Spinning mill / Прядильная фабрика",
+      "reading": "A line of sockets follows the drive shaft / Гнёзда идут вдоль приводного вала",
+      "survival": "The old race powers the next tenant / Старый канал приводит в движение новую мастерскую",
+      "subjects": [
+        "mill",
+        "spinner",
+        "фабрик",
+        "прядиль"
+      ]
+    },
+    "spring_house": {
+      "families": [
+        "reservoir",
+        "shrine"
+      ],
+      "form": "hydraulic",
+      "depth": "full",
+      "tags": [
+        "spring"
+      ],
+      "name": "Spring pavilion / Павильон источника",
+      "reading": "An overflow channel separates clean water from offerings / Отвод разделяет чистую воду и подношения",
+      "survival": "A masonry cap protects the spring / Каменный колпак защищает ключ",
+      "subjects": [
+        "spring",
+        "источник",
+        "родник"
+      ]
+    },
+    "stilt_hut": {
+      "families": [
+        "marsh",
+        "colony"
+      ],
+      "form": "open",
+      "depth": "partial",
+      "tags": [
+        "flood"
+      ],
+      "name": "Stilt store / Амбар на сваях",
+      "reading": "High boards trace the last dry approach / Высокие доски отмечают последний сухой путь",
+      "survival": "Footings sit below the shifting waterline / Основания опор ниже переменного уровня воды",
+      "subjects": [
+        "stilt",
+        "свай",
+        "болот"
+      ]
+    },
+    "substation": {
+      "families": [
+        "utility",
+        "station"
+      ],
+      "form": "relay",
+      "depth": "full",
+      "tags": [
+        "+power",
+        "!machine"
+      ],
+      "name": "Substation / Подстанция",
+      "reading": "Isolators divide live and dormant bays / Изоляторы отделяют рабочие секции от отключённых",
+      "survival": "An independent feeder still reaches this bay / Сохранилась отдельная линия питания",
+      "subjects": [
+        "substation",
+        "подстанц",
+        "распред"
+      ]
+    },
+    "tablet_house": {
+      "families": [
+        "archive",
+        "assembly"
+      ],
+      "form": "archive",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Tablet house / Дом табличек",
+      "reading": "Index marks correspond to bays in the wall / Индексы совпадают с ячейками в стене",
+      "survival": "A masonry core protects clay records / Каменная кладовая защищает глиняные записи",
+      "subjects": [
+        "tablet",
+        "таблич",
+        "клинопис"
+      ]
+    },
+    "terminal": {
+      "families": [
+        "station",
+        "utility"
+      ],
+      "form": "exchange",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Passenger hall / Пассажирский зал",
+      "reading": "Opposing ramps separate arrivals and departures / Раздельные пандусы для входящих и выходящих",
+      "survival": "A shared canopy covers both platforms / Общий навес остался над двумя платформами",
+      "subjects": [
+        "terminal",
+        "вокзал",
+        "терминал"
+      ]
+    },
+    "treasury": {
+      "families": [
+        "castle",
+        "market"
+      ],
+      "form": "archive",
+      "depth": "full",
+      "tags": [
+        "layered"
+      ],
+      "name": "Treasury / Казначейство",
+      "reading": "Witness windows reveal the counting room / Из окон свидетелей видна счётная палата",
+      "survival": "The vault sits inside a buttress / Хранилище встроено в контрфорс",
+      "subjects": [
+        "treasury",
+        "казнач",
+        "банк"
+      ]
+    },
+    "water_house": {
+      "families": [
+        "reservoir",
+        "assembly"
+      ],
+      "form": "hydraulic",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Water allotment house / Палата раздела воды",
+      "reading": "Every channel begins at a numbered opening / Каждый канал начинается с нумерованного отверстия",
+      "survival": "The distribution stone is the working foundation / Распределительный камень служит фундаментом",
+      "subjects": [
+        "distribution",
+        "водозабор",
+        "распредел"
+      ]
+    },
+    "cemetery": {
+      "families": [
+        "tombs"
+      ],
+      "form": "courtyard",
+      "depth": "full",
+      "tags": [],
+      "name": "Cemetery / Кладбище",
+      "reading": "The enclosure separates the path of visitors from memorial plots / Ограда отделяет путь посетителей от участков памяти",
+      "survival": "A boundary register keeps the perimeter legible / По списку границ читается периметр",
+      "subjects": [
+        "graveyard",
+        "cemetery",
+        "кладбищ"
+      ]
+    },
+    "rift_vault": {
+      "families": [
+        "cave",
+        "ruin"
+      ],
+      "form": "archive",
+      "depth": "full",
+      "tags": [
+        "underground"
+      ],
+      "name": "Crevice store / Склад в расселине",
+      "reading": "A dry ledge carries the old lifting marks / На сухом уступе заметны следы подъёмника",
+      "survival": "A natural roof sheds the runoff / Природный свод отводит сток",
+      "subjects": [
+        "crevice",
+        "расселин"
+      ]
+    },
+    "skylight": {
+      "families": [
+        "cave",
+        "observatory"
+      ],
+      "form": "tower",
+      "depth": "partial",
+      "tags": [
+        "underground"
+      ],
+      "name": "Daylight shaft / Световая шахта",
+      "reading": "A patch of sun indicates a lost surface path / Солнечное пятно указывает на утраченный верхний путь",
+      "survival": "The chimney is cut in stable rock / Канал прорезан в прочной скале",
+      "subjects": [
+        "skylight",
+        "светов",
+        "шахт"
+      ]
+    },
+    "orchard_gate": {
+      "families": [
+        "forest",
+        "garden"
+      ],
+      "form": "courtyard",
+      "depth": "partial",
+      "tags": [
+        "spring"
+      ],
+      "name": "Nursery gate / Ворота питомника",
+      "reading": "Branch tags lead into a fenced row / Бирки ведут к ограждённому ряду",
+      "survival": "The seed store remained in use / Хранилище семян продолжало работать",
+      "subjects": [
+        "nursery",
+        "питомник"
+      ]
+    },
+    "tidal_steps": {
+      "families": [
+        "coast",
+        "cliff"
+      ],
+      "form": "open",
+      "depth": "partial",
+      "tags": [
+        "coast"
+      ],
+      "name": "Tidal steps / Приливные ступени",
+      "reading": "Two landings record opposite tides / Две площадки отмечают крайние уровни воды",
+      "survival": "Steps were cut directly into the shelf / Ступени высечены в породе",
+      "subjects": [
+        "tidal",
+        "прилив"
+      ]
+    },
+    "causeway": {
+      "families": [
+        "marsh",
+        "trail"
+      ],
+      "form": "gallery",
+      "depth": "partial",
+      "tags": [
+        "flood"
+      ],
+      "name": "Flood road / Путь над разливом",
+      "reading": "Missing posts interrupt a repeated shadow / В повторе теней не хватает нескольких столбов",
+      "survival": "The road doubles as a dam / Дорога служит и плотиной",
+      "subjects": [
+        "causeway",
+        "разлив",
+        "плотин"
+      ]
+    },
+    "print_house": {
+      "families": [
+        "archive",
+        "forge"
+      ],
+      "form": "works",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Print shop / Печатный двор",
+      "reading": "Matched plates show the point of censorship / Две доски выдают место правки текста",
+      "survival": "The press braces an old gallery / Пресс поддерживает старую галерею",
+      "subjects": [
+        "print",
+        "типограф",
+        "печатн"
+      ]
+    },
+    "surgery": {
+      "families": [
+        "hospital",
+        "academy"
+      ],
+      "form": "care",
+      "depth": "full",
+      "tags": [
+        "public"
+      ],
+      "name": "Surgical school / Школа врачевания",
+      "reading": "The clean gallery looks down on a demonstration floor / Из чистой галереи виден зал демонстраций",
+      "survival": "Glazed surfaces resist repeated washing / Глазурь выдерживает частое мытьё",
+      "subjects": [
+        "surgery",
+        "хирург",
+        "врачеван"
+      ]
+    },
+    "dormitory": {
+      "families": [
+        "colony",
+        "academy"
+      ],
+      "form": "courtyard",
+      "depth": "partial",
+      "tags": [
+        "public"
+      ],
+      "name": "Student house / Дом учеников",
+      "reading": "Repeated cubbies face one shared table / Ячейки учеников обращены к общему столу",
+      "survival": "The assembly room doubles as shelter / Зал встреч служит укрытием",
+      "subjects": [
+        "student",
+        "dormitory",
+        "ученик",
+        "общежит"
+      ]
+    },
+    "drydock": {
+      "families": [
+        "coast",
+        "forge"
+      ],
+      "form": "hydraulic",
+      "depth": "full",
+      "tags": [
+        "coast"
+      ],
+      "name": "Dry dock / Сухой док",
+      "reading": "A line of sockets records past hulls / Впадины отмечают места прежних корпусов",
+      "survival": "Pumps are maintained for flood relief / Насосы сохраняют для защиты от паводка",
+      "subjects": [
+        "drydock",
+        "док",
+        "верф"
+      ]
+    },
+    "signal_spire": {
+      "families": [
+        "utility",
+        "beacon"
+      ],
+      "form": "tower",
+      "depth": "full",
+      "tags": [
+        "+power",
+        "!machine"
+      ],
+      "name": "Signal spire / Сигнальный шпиль",
+      "reading": "A maintenance walk reaches the dark side of the lens / Обход ведёт к тёмной стороне линзы",
+      "survival": "The service shaft supports the mast / Служебная шахта держит мачту",
+      "subjects": [
+        "spire",
+        "broadcast",
+        "шпиль",
+        "передатч"
+      ]
+    }
+  },
+  "programs": {
+    "institute": {
+      "rooms": [
+        "threshold",
+        "lecture",
+        "benchroom",
+        "records",
+        "cabinetroom"
+      ],
+      "links": [
+        "turnstile",
+        "gallery_walk",
+        "door",
+        "hatch"
+      ]
+    },
+    "civic": {
+      "rooms": [
+        "porch",
+        "atrium",
+        "hall",
+        "records",
+        "alcove"
+      ],
+      "links": [
+        "colonnade",
+        "witness_walk",
+        "door",
+        "screen_door"
+      ]
+    },
+    "sanctuary": {
+      "rooms": [
+        "porch",
+        "transept",
+        "votive",
+        "aisle",
+        "alcove"
+      ],
+      "links": [
+        "windbreak",
+        "colonnade",
+        "arcade",
+        "screen_door"
+      ]
+    },
+    "hydraulic": {
+      "rooms": [
+        "lockhouse",
+        "channel",
+        "pump",
+        "gate",
+        "dryrack"
+      ],
+      "links": [
+        "turnstile",
+        "causeway",
+        "service_run",
+        "hatch"
+      ]
+    },
+    "care": {
+      "rooms": [
+        "porch",
+        "sickbay",
+        "court",
+        "gallery",
+        "dryrack"
+      ],
+      "links": [
+        "screen_door",
+        "gallery_walk",
+        "colonnade",
+        "service_run"
+      ]
+    },
+    "exchange": {
+      "rooms": [
+        "gate",
+        "court",
+        "counter",
+        "dryrack",
+        "shelter"
+      ],
+      "links": [
+        "windbreak",
+        "duckboard",
+        "hatch",
+        "passage"
+      ]
+    },
+    "relay": {
+      "rooms": [
+        "lockhouse",
+        "control",
+        "loft",
+        "bay",
+        "cabinetroom"
+      ],
+      "links": [
+        "turnstile",
+        "service_run",
+        "passage",
+        "screen_door"
+      ]
+    }
+  },
+  "rooms": {
+    "lecture": {
+      "size": [
+        11,
+        10,
+        5
+      ],
+      "name": "Demonstration theatre / Зал демонстраций",
+      "cue": "See what the lecturer can reach that a visitor cannot / Покажите, до чего может дотянуться только лектор",
+      "objects": [
+        "lectern",
+        "orrery"
+      ]
+    },
+    "benchroom": {
+      "size": [
+        9,
+        7,
+        4
+      ],
+      "name": "Experiment room / Опытная палата",
+      "cue": "Align two instrument marks through the partition / Совместите отметки приборов сквозь перегородку",
+      "objects": [
+        "microscope"
+      ]
+    },
+    "cabinetroom": {
+      "size": [
+        6,
+        6,
+        4
+      ],
+      "name": "Specimen room / Коллекционный кабинет",
+      "cue": "A vacant socket identifies the missing specimen / Пустое гнездо выдаёт пропавший образец",
+      "objects": [
+        "vitrine"
+      ]
+    },
+    "atrium": {
+      "size": [
+        12,
+        11,
+        6
+      ],
+      "name": "Public atrium / Общий атрий",
+      "cue": "Read two entrances from the waiting line / Из очереди видны два входа",
+      "objects": [
+        "ballot",
+        "bench"
+      ]
+    },
+    "pump": {
+      "size": [
+        8,
+        7,
+        4
+      ],
+      "name": "Pump room / Насосная",
+      "cue": "Compare the shaft direction with the inlet / Сверьте ось с направлением притока",
+      "objects": [
+        "turbine"
+      ]
+    },
+    "lockhouse": {
+      "size": [
+        7,
+        5,
+        4
+      ],
+      "name": "Control vestibule / Тамбур контроля",
+      "cue": "Display the receiving desk before the second threshold / Покажите стойку перед вторым порогом",
+      "objects": [
+        "register_desk"
+      ]
+    },
+    "dryrack": {
+      "size": [
+        8,
+        6,
+        4
+      ],
+      "name": "Dry store / Сухой склад",
+      "cue": "Lift vulnerable cargo above the old stain / Поднимите уязвимый груз выше старой отметины",
+      "objects": [
+        "pallet",
+        "crate"
+      ]
+    },
+    "alcove": {
+      "size": [
+        6,
+        5,
+        3
+      ],
+      "name": "Witness alcove / Ниша свидетеля",
+      "cue": "Offer a view of a meeting without crossing its floor / Позвольте наблюдать за собранием с его края",
+      "objects": [
+        "screen"
+      ]
+    },
+    "sickbay": {
+      "size": [
+        10,
+        8,
+        4
+      ],
+      "name": "Recovery ward / Палата восстановления",
+      "cue": "Separate arrivals from the clean return route / Отделите входящих от чистого пути назад",
+      "objects": [
+        "cot",
+        "washstand"
+      ]
+    },
+    "loft": {
+      "size": [
+        8,
+        7,
+        4
+      ],
+      "name": "Upper workshop / Верхняя мастерская",
+      "cue": "Read a lower process through the floor / Через пол видна работа внизу",
+      "objects": [
+        "loom"
+      ]
+    },
+    "transept": {
+      "size": [
+        11,
+        7,
+        5
+      ],
+      "name": "Crossing hall / Поперечный зал",
+      "cue": "Reveal a side destination beyond the long axis / За длинной осью видна боковая цель",
+      "objects": [
+        "censer"
+      ]
+    }
+  },
+  "links": {
+    "turnstile": {
+      "width": 2,
+      "name": "Controlled entrance / Проходная",
+      "cue": "Expose the rule on the public side / Покажите условие со стороны посетителей",
+      "family": "threshold"
+    },
+    "gallery_walk": {
+      "width": 2.7,
+      "name": "Viewing gallery / Обзорная галерея",
+      "cue": "Follow one experiment through framed views / Следите за одним опытом через ряд окон",
+      "family": "corridor"
+    },
+    "hatch": {
+      "width": 1.9,
+      "name": "Transfer hatch / Передаточный шлюз",
+      "cue": "Display both latches before the crossing / Покажите обе защёлки до перехода",
+      "family": "door"
+    },
+    "causeway": {
+      "width": 3.4,
+      "name": "Raised causeway / Приподнятая дамба",
+      "cue": "Compare dry and submerged alignments / Сопоставьте сухую и затопленную оси",
+      "family": "bridge"
+    },
+    "colonnade": {
+      "width": 3,
+      "name": "Column walk / Колонная галерея",
+      "cue": "Count bays to locate a side opening / Пролёты помогают найти боковой проём",
+      "family": "arcade"
+    },
+    "screen_door": {
+      "width": 2,
+      "name": "Screened door / Дверь с экраном",
+      "cue": "Reveal moving silhouettes before the crossing / Покажите силуэты до перехода",
+      "family": "door"
+    },
+    "duckboard": {
+      "width": 2.4,
+      "name": "Timber walk / Дощатая тропа",
+      "cue": "Use different planks at the branch / Смените доски на развилке",
+      "family": "passage"
+    },
+    "service_run": {
+      "width": 2.1,
+      "name": "Service passage / Служебный проход",
+      "cue": "Follow a pipe to the equipment it feeds / Идите вдоль трубы к её потребителю",
+      "family": "corridor"
+    },
+    "windbreak": {
+      "width": 2.5,
+      "name": "Sheltered approach / Защищённый подход",
+      "cue": "Turn the approach away from exposure / Отверните вход от открытого ветру края",
+      "family": "threshold"
+    },
+    "witness_walk": {
+      "width": 2.8,
+      "name": "Witness passage / Проход свидетелей",
+      "cue": "Keep the public view without crossing the work line / Оставьте обзор без пересечения рабочего пути",
+      "family": "passage"
+    }
+  },
+  "objects": {
+    "orrery": {
+      "shape": "drum",
+      "size": [
+        0.9,
+        0.9,
+        0.9
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Mechanical planetarium / Механический планетарий"
+    },
+    "microscope": {
+      "shape": "desk",
+      "size": [
+        0.7,
+        0.47,
+        0.83
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Optical bench / Оптический стол"
+    },
+    "vitrine": {
+      "shape": "case",
+      "size": [
+        1.2,
+        0.48,
+        1.18
+      ],
+      "capabilities": [
+        "container",
+        "lock"
+      ],
+      "name": "Display case / Витрина"
+    },
+    "ballot": {
+      "shape": "coffer",
+      "size": [
+        0.64,
+        0.46,
+        0.64
+      ],
+      "capabilities": [
+        "inspect",
+        "container"
+      ],
+      "name": "Ballot box / Урна собрания"
+    },
+    "buoy": {
+      "shape": "vessel",
+      "size": [
+        0.55,
+        0.46,
+        0.8
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Channel buoy / Буй фарватера"
+    },
+    "reedmat": {
+      "shape": "slab",
+      "size": [
+        1.3,
+        0.78,
+        0.08
+      ],
+      "capabilities": [
+        "inspect",
+        "conceals"
+      ],
+      "name": "Reed mat / Циновка"
+    },
+    "salvage_bin": {
+      "shape": "coffer",
+      "size": [
+        0.91,
+        0.59,
+        0.53
+      ],
+      "capabilities": [
+        "container"
+      ],
+      "name": "Sorting bin / Короб разбора"
+    },
+    "pitlamp": {
+      "shape": "sconce",
+      "size": [
+        0.33,
+        0.24,
+        0.4
+      ],
+      "capabilities": [
+        "switch"
+      ],
+      "name": "Pit lantern / Шахтный фонарь"
+    },
+    "seedbox": {
+      "shape": "coffer",
+      "size": [
+        0.51,
+        0.38,
+        0.34
+      ],
+      "capabilities": [
+        "container"
+      ],
+      "name": "Seed box / Короб семян"
+    },
+    "tackle": {
+      "shape": "drum",
+      "size": [
+        0.55,
+        0.54,
+        0.65
+      ],
+      "capabilities": [
+        "switch"
+      ],
+      "name": "Hauling tackle / Подъёмная таль"
+    },
+    "packstand": {
+      "shape": "shelves",
+      "size": [
+        1,
+        0.45,
+        0.77
+      ],
+      "capabilities": [
+        "container"
+      ],
+      "name": "Pack stand / Стойка для вьюков"
+    },
+    "breaker": {
+      "shape": "console",
+      "size": [
+        0.62,
+        0.48,
+        1.1
+      ],
+      "capabilities": [
+        "switch",
+        "inspect"
+      ],
+      "name": "Breaker bank / Блок рубильников"
+    },
+    "turbine": {
+      "shape": "drum",
+      "size": [
+        1.18,
+        0.65,
+        0.95
+      ],
+      "capabilities": [
+        "switch",
+        "inspect"
+      ],
+      "name": "Turbine / Турбина"
+    },
+    "register_desk": {
+      "shape": "desk",
+      "size": [
+        0.96,
+        0.54,
+        0.64
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Registry desk / Стол регистрации"
+    },
+    "pallet": {
+      "shape": "slab",
+      "size": [
+        1.04,
+        0.67,
+        0.15
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Freight pallet / Поддон"
+    },
+    "crate": {
+      "shape": "coffer",
+      "size": [
+        0.72,
+        0.64,
+        0.62
+      ],
+      "capabilities": [
+        "container",
+        "lock"
+      ],
+      "name": "Shipping crate / Грузовой ящик"
+    },
+    "screen": {
+      "shape": "panel",
+      "size": [
+        1.17,
+        0.14,
+        1.25
+      ],
+      "capabilities": [
+        "conceals"
+      ],
+      "name": "Screen / Ширма"
+    },
+    "cot": {
+      "shape": "slab",
+      "size": [
+        0.82,
+        1.63,
+        0.45
+      ],
+      "capabilities": [
+        "rest"
+      ],
+      "name": "Cot / Койка"
+    },
+    "washstand": {
+      "shape": "basin",
+      "size": [
+        0.63,
+        0.48,
+        0.64
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Washstand / Умывальник"
+    },
+    "loom": {
+      "shape": "shelves",
+      "size": [
+        1.16,
+        0.55,
+        1.28
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Loom / Ткацкий станок"
+    },
+    "censer": {
+      "shape": "firepan",
+      "size": [
+        0.37,
+        0.37,
+        0.62
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Censer / Курильница"
+    },
+    "tablet": {
+      "shape": "panel",
+      "size": [
+        0.57,
+        0.09,
+        0.42
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Clay tablet / Глиняная табличка"
+    },
+    "abacus": {
+      "shape": "desk",
+      "size": [
+        0.55,
+        0.28,
+        0.34
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Counting frame / Счёты"
+    },
+    "sundial": {
+      "shape": "post",
+      "size": [
+        0.72,
+        0.55,
+        0.92
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Sundial / Солнечные часы"
+    },
+    "hourglass": {
+      "shape": "vessel",
+      "size": [
+        0.39,
+        0.33,
+        0.66
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Sand timer / Песочные часы"
+    },
+    "press": {
+      "shape": "block",
+      "size": [
+        0.86,
+        0.63,
+        1.05
+      ],
+      "capabilities": [
+        "switch"
+      ],
+      "name": "Seal press / Пресс для печатей"
+    },
+    "reliquary": {
+      "shape": "case",
+      "size": [
+        0.72,
+        0.42,
+        0.68
+      ],
+      "capabilities": [
+        "container",
+        "lock"
+      ],
+      "name": "Reliquary / Реликварий"
+    },
+    "mapdesk": {
+      "shape": "trestle",
+      "size": [
+        1.2,
+        0.81,
+        0.68
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Chart table / Картографический стол"
+    },
+    "oven": {
+      "shape": "block",
+      "size": [
+        1.02,
+        0.81,
+        1.1
+      ],
+      "capabilities": [
+        "switch"
+      ],
+      "name": "Kiln / Обжиговая печь"
+    },
+    "chalice": {
+      "shape": "bowl",
+      "size": [
+        0.4,
+        0.35,
+        0.55
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Ceremonial cup / Потир"
+    },
+    "beacon_lens": {
+      "shape": "sconce",
+      "size": [
+        0.62,
+        0.55,
+        0.85
+      ],
+      "capabilities": [
+        "switch"
+      ],
+      "name": "Beacon lens / Линза маяка"
+    },
+    "toolwall": {
+      "shape": "panel",
+      "size": [
+        1.32,
+        0.12,
+        0.96
+      ],
+      "capabilities": [
+        "inspect"
+      ],
+      "name": "Tool board / Щит инструмента"
+    },
+    "server": {
+      "shape": "shelves",
+      "size": [
+        0.84,
+        0.63,
+        1.68
+      ],
+      "capabilities": [
+        "inspect",
+        "switch"
+      ],
+      "name": "Computing rack / Вычислительная стойка"
+    },
+    "battery": {
+      "shape": "block",
+      "size": [
+        0.88,
+        0.5,
+        0.65
+      ],
+      "capabilities": [
+        "switch"
+      ],
+      "name": "Accumulator / Накопитель"
+    },
+    "valve": {
+      "shape": "drum",
+      "size": [
+        0.63,
+        0.32,
+        0.75
+      ],
+      "capabilities": [
+        "switch"
+      ],
+      "name": "Valve / Вентиль"
+    }
+  },
+  "details": {
+    "academy_interior": {
+      "family": "academy",
+      "side": "interior",
+      "representation": "orrery",
+      "requires": [],
+      "en": [
+        "Demonstration model",
+        "At the instructor’s end",
+        "Moving parts repeat the diagram",
+        "One cycle can be inspected from every tier"
+      ],
+      "ru": [
+        "Модель для демонстраций",
+        "У места преподавателя",
+        "Механизм повторяет чертёж",
+        "Один цикл виден с любого яруса"
+      ]
+    },
+    "academy_exterior": {
+      "family": "academy",
+      "side": "exterior",
+      "representation": "frontage.academy",
+      "requires": [],
+      "en": [
+        "Calibration slit",
+        "Above the entrance",
+        "A line of noon light",
+        "The annual standard stays visible from the court"
+      ],
+      "ru": [
+        "Визирная щель",
+        "Над входом",
+        "Полоса полуденного света",
+        "Годовой эталон виден со двора"
+      ]
+    },
+    "assembly_interior": {
+      "family": "assembly",
+      "side": "interior",
+      "representation": "ballot",
+      "requires": [],
+      "en": [
+        "Voting box",
+        "Beside the witness seat",
+        "Votes once passed through two hands",
+        "The box stays in view of both aisles"
+      ],
+      "ru": [
+        "Урна собрания",
+        "У места свидетеля",
+        "Голоса проходили через две пары рук",
+        "Урна видна из обоих проходов"
+      ]
+    },
+    "assembly_exterior": {
+      "family": "assembly",
+      "side": "exterior",
+      "representation": "frontage.assembly",
+      "requires": [],
+      "en": [
+        "Speaker step",
+        "Above the court",
+        "One voice addressed both sides",
+        "The riser continues into the plinth"
+      ],
+      "ru": [
+        "Ступень оратора",
+        "Над двором",
+        "Одного оратора слышали с двух сторон",
+        "Подступенок переходит в цоколь"
+      ]
+    },
+    "coast_interior": {
+      "family": "coast",
+      "side": "interior",
+      "representation": "buoy",
+      "requires": [],
+      "en": [
+        "Channel float",
+        "Under the drying loft",
+        "Bands mark the safe channel",
+        "Winter storms bring markers inside"
+      ],
+      "ru": [
+        "Буй фарватера",
+        "Под сушильней",
+        "Полосы отмечают проход",
+        "На зиму знаки убирали внутрь"
+      ]
+    },
+    "coast_exterior": {
+      "family": "coast",
+      "side": "exterior",
+      "representation": "frontage.coast",
+      "requires": [],
+      "en": [
+        "Mooring groove",
+        "At the lower jamb",
+        "Moorings moved upward",
+        "A rope cut the stone over years"
+      ],
+      "ru": [
+        "Швартовая борозда",
+        "На нижнем косяке",
+        "Стоянка смещалась выше",
+        "Канат годами резал камень"
+      ]
+    },
+    "marsh_interior": {
+      "family": "marsh",
+      "side": "interior",
+      "representation": "reedmat",
+      "requires": [],
+      "en": [
+        "Replaceable mat",
+        "Inside the landing",
+        "Wet feet stop here",
+        "Reed drains onto the boards"
+      ],
+      "ru": [
+        "Сменная циновка",
+        "У сходней",
+        "Здесь оставляли мокрую обувь",
+        "С камыша вода уходит на доски"
+      ]
+    },
+    "marsh_exterior": {
+      "family": "marsh",
+      "side": "exterior",
+      "representation": "frontage.marsh",
+      "requires": [],
+      "en": [
+        "Sacrificial piles",
+        "Along the water edge",
+        "Fresh piles shadow worn ones",
+        "Renewal leaves the platform level"
+      ],
+      "ru": [
+        "Сменные сваи",
+        "У кромки воды",
+        "Новые опоры дублируют старые",
+        "При замене настил оставался ровным"
+      ]
+    },
+    "ruin_interior": {
+      "family": "ruin",
+      "side": "interior",
+      "representation": "salvage_bin",
+      "requires": [],
+      "en": [
+        "Repair bin",
+        "Under the surviving roof",
+        "Sorted pieces explain a repair",
+        "Profiles match the damaged joints"
+      ],
+      "ru": [
+        "Ящик починки",
+        "Под уцелевшей крышей",
+        "Сортировка объясняет ремонт",
+        "Сечения совпадают со старыми стыками"
+      ]
+    },
+    "ruin_exterior": {
+      "family": "ruin",
+      "side": "exterior",
+      "representation": "frontage.ruin",
+      "requires": [],
+      "en": [
+        "Reused beam",
+        "Across an older window",
+        "A room changed purpose",
+        "The beam spans a later breach"
+      ],
+      "ru": [
+        "Повторная балка",
+        "Поперёк старого окна",
+        "У комнаты сменилось назначение",
+        "Балка перекрывает поздний пролом"
+      ]
+    },
+    "cave_interior": {
+      "family": "cave",
+      "side": "interior",
+      "representation": "pitlamp",
+      "requires": [],
+      "en": [
+        "Survey lantern",
+        "At a fork",
+        "An empty hook marks the return",
+        "The bracket is cut into rock"
+      ],
+      "ru": [
+        "Фонарь проходчика",
+        "У развилки",
+        "Пустой крюк отмечает обратный путь",
+        "Крепление врезано в скалу"
+      ]
+    },
+    "cave_exterior": {
+      "family": "cave",
+      "side": "exterior",
+      "representation": "frontage.cave",
+      "requires": [],
+      "en": [
+        "Draft ribbons",
+        "At the cave lip",
+        "A second vent exists",
+        "Air moves through the hollow"
+      ],
+      "ru": [
+        "Ленты тяги",
+        "На краю пещеры",
+        "У полости есть второй выход",
+        "Сквозная тяга двигает ленты"
+      ]
+    },
+    "forest_interior": {
+      "family": "forest",
+      "side": "interior",
+      "representation": "seedbox",
+      "requires": [],
+      "en": [
+        "Seed store",
+        "At the dry rear",
+        "Planting was planned in seasons",
+        "Separate trays identify seasons"
+      ],
+      "ru": [
+        "Семенной короб",
+        "В сухой глубине",
+        "Посадки вели по сезонам",
+        "Каждому сезону свой лоток"
+      ]
+    },
+    "forest_exterior": {
+      "family": "forest",
+      "side": "exterior",
+      "representation": "frontage.forest",
+      "requires": [],
+      "en": [
+        "Bark tally",
+        "On the porch post",
+        "Certain trees were spared",
+        "The cut repeats the boundary sign"
+      ],
+      "ru": [
+        "Затёс",
+        "На опоре крыльца",
+        "Часть деревьев сохраняли",
+        "Зарубка повторяет знак границы"
+      ]
+    },
+    "cliff_interior": {
+      "family": "cliff",
+      "side": "interior",
+      "representation": "tackle",
+      "requires": [],
+      "en": [
+        "Rescue tackle",
+        "Beside the anchor wall",
+        "A lower landing once worked",
+        "Rope wear drops vertically"
+      ],
+      "ru": [
+        "Спасательная таль",
+        "У опорной стены",
+        "Внизу работала площадка",
+        "След троса уходит вниз"
+      ]
+    },
+    "cliff_exterior": {
+      "family": "cliff",
+      "side": "exterior",
+      "representation": "frontage.cliff",
+      "requires": [],
+      "en": [
+        "Hauling arch",
+        "At the brink",
+        "Materials came from below",
+        "Deep anchors spread the load"
+      ],
+      "ru": [
+        "Подъёмная арка",
+        "У обрыва",
+        "Грузы шли снизу",
+        "Глубокие анкеры держат нагрузку"
+      ]
+    },
+    "trail_interior": {
+      "family": "trail",
+      "side": "interior",
+      "representation": "packstand",
+      "requires": [],
+      "en": [
+        "Pack stand",
+        "Before the inner door",
+        "Travellers removed their loads",
+        "The passage stays clear"
+      ],
+      "ru": [
+        "Стойка вьюков",
+        "Перед внутренней дверью",
+        "Путники снимали груз",
+        "Проход оставался свободным"
+      ]
+    },
+    "trail_exterior": {
+      "family": "trail",
+      "side": "exterior",
+      "representation": "frontage.trail",
+      "requires": [],
+      "en": [
+        "Waypost recess",
+        "At the fork",
+        "A route changed direction",
+        "Earlier peg holes remain"
+      ],
+      "ru": [
+        "Гнездо указателя",
+        "У развилки",
+        "Путь менял направление",
+        "Видны прежние отверстия"
+      ]
+    },
+    "utility_interior": {
+      "family": "utility",
+      "side": "interior",
+      "representation": "breaker",
+      "requires": [],
+      "en": [
+        "Relay bank",
+        "Facing the service aisle",
+        "One feeder bypasses the rest",
+        "The live branch has a separate trip"
+      ],
+      "ru": [
+        "Блок реле",
+        "К проходу обслуживания",
+        "Одна линия идёт в обход",
+        "У неё отдельное отключение"
+      ]
+    },
+    "utility_exterior": {
+      "family": "utility",
+      "side": "exterior",
+      "representation": "frontage.utility",
+      "requires": [],
+      "en": [
+        "Exhaust fins",
+        "Above the cable intake",
+        "Heat reveals activity",
+        "Vents share a service shaft"
+      ],
+      "ru": [
+        "Рёбра отвода тепла",
+        "Над кабельным вводом",
+        "Тепло выдаёт работу",
+        "Вентиляция идёт по общей шахте"
+      ]
+    },
+    "foundry_tools": {
+      "family": "forge",
+      "side": "interior",
+      "representation": "toolwall",
+      "requires": [
+        "layered"
+      ],
+      "en": [
+        "Tool shadows",
+        "Along the old bay",
+        "Missing tools outline a lost craft",
+        "Repeated use wore the board"
+      ],
+      "ru": [
+        "Силуэты инструмента",
+        "У старого пролёта",
+        "По пустотам узнаётся забытое ремесло",
+        "Основание истёрлось от смены инструментов"
+      ]
+    },
+    "water_valve": {
+      "family": "reservoir",
+      "side": "interior",
+      "representation": "valve",
+      "requires": [
+        "power"
+      ],
+      "en": [
+        "Regulator",
+        "Beside the inlet",
+        "Pressure once mattered",
+        "A gauge matches the turn marks"
+      ],
+      "ru": [
+        "Регулятор",
+        "У притока",
+        "Здесь следили за давлением",
+        "Шкала совпадает с поворотными метками"
+      ]
+    },
+    "public_tablet": {
+      "family": "archive",
+      "side": "interior",
+      "representation": "tablet",
+      "requires": [
+        "public"
+      ],
+      "en": [
+        "Open record",
+        "Before the counter",
+        "Witnesses could compare the sums",
+        "The copy bears the same seal"
+      ],
+      "ru": [
+        "Открытая запись",
+        "Перед стойкой",
+        "Свидетели сверяли суммы",
+        "Печать совпадает с оригиналом"
+      ]
+    },
+    "signal_lens": {
+      "family": "beacon",
+      "side": "interior",
+      "representation": "beacon_lens",
+      "requires": [
+        "power"
+      ],
+      "en": [
+        "Reserve lens",
+        "Under the lantern",
+        "A spare beam was possible",
+        "The mount fits both lamps"
+      ],
+      "ru": [
+        "Запасная линза",
+        "Под фонарём",
+        "Имелся второй луч",
+        "Оправа подходит обоим фонарям"
+      ]
+    },
+    "cold_niche": {
+      "family": "tombs",
+      "side": "interior",
+      "representation": "reliquary",
+      "requires": [
+        "votive"
+      ],
+      "en": [
+        "Witness casket",
+        "Near the inner wall",
+        "Offerings were distinct from burials",
+        "The lid faces the visitors"
+      ],
+      "ru": [
+        "Ларец даров",
+        "Вдоль внутренней стены",
+        "Дары отделяли от захоронений",
+        "Крышка обращена к посетителям"
+      ]
+    },
+    "roof_slot": {
+      "family": "colony",
+      "side": "exterior",
+      "representation": "entry-slot",
+      "requires": [
+        "layered"
+      ],
+      "en": [
+        "Patched hatch",
+        "Over an old bay",
+        "Residents entered from above",
+        "A second frame covers a ladder scar"
+      ],
+      "ru": [
+        "Заплатка люка",
+        "Над старым пролётом",
+        "Жители входили сверху",
+        "Рама закрывает след лестницы"
+      ]
+    },
+    "solar_tick": {
+      "family": "observatory",
+      "side": "exterior",
+      "representation": "noon-line",
+      "requires": [
+        "public"
+      ],
+      "en": [
+        "Noon strip",
+        "At the parapet",
+        "Sight lines served a public clock",
+        "A shadow crosses a narrow mark"
+      ],
+      "ru": [
+        "Полоса полудня",
+        "На парапете",
+        "Визиры задавали общее время",
+        "Тень проходит узкую метку"
+      ]
+    },
+    "gate_list": {
+      "family": "castle",
+      "side": "exterior",
+      "representation": "posted-order",
+      "requires": [
+        "public"
+      ],
+      "en": [
+        "Permit board",
+        "Outside the gate",
+        "Visitors once queued here",
+        "Old staples survive under the new sign"
+      ],
+      "ru": [
+        "Список пропусков",
+        "Перед воротами",
+        "Здесь ждали посетители",
+        "Скобы сохранились под новой надписью"
+      ]
+    },
+    "ward_split": {
+      "family": "hospital",
+      "side": "exterior",
+      "representation": "split-rail",
+      "requires": [
+        "public"
+      ],
+      "en": [
+        "Partition rail",
+        "Under the canopy",
+        "The visitors had a separate queue",
+        "The porch has two wear paths"
+      ],
+      "ru": [
+        "Ограждение очереди",
+        "Под навесом",
+        "Посетители шли отдельно",
+        "На крыльце две полосы износа"
+      ]
+    },
+    "crane_stop": {
+      "family": "station",
+      "side": "exterior",
+      "representation": "crane-stop",
+      "requires": [
+        "layered"
+      ],
+      "en": [
+        "Crane stop",
+        "On the gable",
+        "A heavy load could pass below",
+        "The pivot remains after removal"
+      ],
+      "ru": [
+        "Упор крана",
+        "На фронтоне",
+        "Внизу проходил тяжёлый груз",
+        "Ось осталась после демонтажа"
+      ]
+    }
+  },
+  "effects": {
+    "fire": {
+      "state": "damaged",
+      "obstacle": "debris",
+      "technique": "return",
+      "trace": "Scorched lintel / Обугленная перемычка",
+      "action": "Open the fire exit / Открыть пожарный выход"
+    },
+    "resettlement": {
+      "state": "repaired",
+      "obstacle": "none",
+      "technique": "compare",
+      "trace": "New names over the old / Новые имена поверх старых",
+      "action": "Compare tenancies / Сравнить записи заселения"
+    },
+    "blackout": {
+      "state": "worn",
+      "obstacle": "none",
+      "technique": "lookout",
+      "trace": "Empty light fittings / Пустые гнёзда ламп",
+      "action": "Find the manual signal / Найти ручной сигнал"
+    },
+    "diversion": {
+      "state": "flooded",
+      "obstacle": "water",
+      "technique": "drain",
+      "trace": "An uphill outlet / Отвод выше по склону",
+      "action": "Turn the sluice / Повернуть заслонку"
+    },
+    "partition": {
+      "state": "intact",
+      "obstacle": "locked",
+      "technique": "key",
+      "trace": "Two sets of seals / Два набора печатей",
+      "action": "Bring a matching seal / Принести подходящую печать"
+    },
+    "subsidence": {
+      "state": "damaged",
+      "obstacle": "debris",
+      "technique": "drop",
+      "trace": "A broken horizon / Разлом горизонта",
+      "action": "Read the lower landing / Осмотреть нижнюю площадку"
+    },
+    "reform": {
+      "state": "repaired",
+      "obstacle": "none",
+      "technique": "compare",
+      "trace": "A second official stamp / Вторая официальная печать",
+      "action": "Compare both stamps / Сопоставить печати"
+    },
+    "quarantine": {
+      "state": "worn",
+      "obstacle": "locked",
+      "technique": "key",
+      "trace": "Divided receiving counter / Разделённая стойка приёма",
+      "action": "Request clearance / Запросить допуск"
+    },
+    "excavation": {
+      "state": "worn",
+      "obstacle": "debris",
+      "technique": "return",
+      "trace": "Fresh spoil over an old step / Свежая осыпь на старой ступени",
+      "action": "Release the work gate / Отпереть служебную калитку"
+    },
+    "vigil": {
+      "state": "repaired",
+      "obstacle": "none",
+      "technique": "lookout",
+      "trace": "A light near the parapet / Огонёк у парапета",
+      "action": "Observe the procession / Наблюдать шествие"
+    }
+  }
+}

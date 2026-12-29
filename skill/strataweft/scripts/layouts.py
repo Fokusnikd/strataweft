@@ -6,8 +6,9 @@ import json
 import math
 import re
 
-from patterns import ROOMS, LINKS, PROGRAMS, label
+from patterns import ROOMS, LINKS, PROGRAMS, PROGRAM_LINKS, label
 import wings
+import library_data
 
 KEY=re.compile(r"[a-z][a-z0-9_-]{0,63}")
 VARIANTS=("loop","fork","rise","axis")
@@ -31,7 +32,7 @@ def boundary(w,zid):
     return {k for k,r in w["routes"].items() if zid in (r["src"],r["dst"])}
 
 
-def draft(w,zid,variant=None,old=None):
+def draft(w,zid,variant=None,old=None,access=None):
     """A sketch for an editable world. Never infer a new ability, lock or global route."""
     ru=w["language"]=="ru"
     z=w["zones"][zid]
@@ -46,7 +47,12 @@ def draft(w,zid,variant=None,old=None):
         need(old.get("source")=="draft" and old.get("generated"),f"{zid}: authored plan. Revise rooms directly")
     levels={"base":{"name":"Основание" if ru else "Base","z":base}}
     if variant=="rise":
-        levels["upper"]={"name":"Верхний ярус" if ru else "Upper tier","z":base+6}
+        roof_entry = focal and focal.get("pattern")=="roofhouse"
+        if roof_entry:
+            levels["base"]["name"]="Кровля" if ru else "Roof"
+            levels["below"]={"name":"Жилой ярус" if ru else "Living level","z":base-6}
+        else:
+            levels["upper"]={"name":"Верхний ярус" if ru else "Upper tier","z":base+6}
     main=["entry","heart","turn","out"]
     # Different programmes express different uses. A shorter visit stays in the open.
     if focal and focal["depth"]=="partial":
@@ -58,23 +64,32 @@ def draft(w,zid,variant=None,old=None):
         "rise":[(-18,8),(0,8),(0,-10),(18,-10),(-18,-10)],
         "axis":[(-27,6),(-9,6),(9,6),(27,6),(-9,-12)]
     }[variant]
+    if access is not None:
+        coords=library_data.read("recipes")["geometry"].get(form,{}).get(variant,coords)
     rooms={}
     for slot,typ,(x,y) in zip(slots,kinds,coords,strict=True):
         size,name,rule=ROOMS[typ]
         use={"entry":z["state"],"heart":z["purpose"],"turn":z["landmark"],
              "out":z["return_reason"],"spur":z["secret"]}[slot]
-        rooms[slot]=dict(level="upper" if variant=="rise" and slot in ("turn","out","spur") else "base",
+        rooms[slot]=dict(level=("below" if roof_entry else "upper") if variant=="rise" and slot in ("turn","out","spur") else "base",
                          kind=typ,name=label(name,ru),box=[x,y,*size],use=use,cue=label(rule,ru),
                          place=focal["id"] if focal else None)
     links={}
     def join(a,b,kind):
         dims,_,rule=LINKS[kind]
         links[a+"_"+b]=dict(a=a,b=b,kind=kind,both=True,width=dims[0],cue=label(rule,ru))
-    join("entry","heart","threshold")
-    join("heart","turn","stairs" if variant=="rise" else "corridor")
-    join("turn","out","arcade" if form in ("open","yard") else "door")
-    join("turn" if variant in ("loop","rise") else "heart","spur","passage")
-    if variant=="loop":
+    kinds = PROGRAM_LINKS.get(form, ("threshold","corridor","arcade" if form in ("open","yard") else "door","passage"))
+    join("entry","heart",kinds[0])
+    join("heart","turn","stairs" if variant=="rise" else kinds[1])
+    join("turn","out",kinds[2])
+    # Keep the visitor route open. Protect only the work/sample wing, never its own permit.
+    restricted = access == "guarded" and focal and focal["depth"] == "full"
+    side = "turn" if variant in ("loop","rise") else "heart"
+    lower=access is not None and not restricted and variant=="rise" and form=="tower" and not roof_entry
+    if lower:
+        rooms["spur"]["level"]="base"
+    join(side,"spur","stairs" if lower else "lock" if restricted else "service_run" if access=="service" else kinds[3])
+    if variant=="loop" and not restricted:
         join("spur","entry","corridor")
     ports={}
     for k in sorted(boundary(w,zid)):
@@ -83,6 +98,13 @@ def draft(w,zid,variant=None,old=None):
         ports[k]={"room":target}
     p=dict(source="draft",variant=variant,unit="H",levels=levels,rooms=rooms,links=links,
            actions={},ports=ports,objects={},entry="entry",primary=main,locks=[])
+    if restricted:
+        need(not set(z.get("review",{}).get("empty",{})).intersection({"doors","keys"}),
+             f"{zid}: guarded access conflicts with explicit absence of doors or keys")
+        cue = "На стойке повторена печать двери" if ru else "The counter bears the door seal"
+        p["actions"]["permit"]=dict(room="entry",verb="Получить допуск" if ru else "Collect access pass",
+                                      cue=cue,effect="Открыть закрытое крыло" if ru else "Open the restricted wing")
+        links[side+"_spur"].update(requires=["permit"],cue=cue)
     wings.assign(w,zid,p)
     wings.extend(w,zid,p,focal)
     # A direct author edit survives even if the user forgot to lock the field.

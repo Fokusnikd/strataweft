@@ -1,5 +1,7 @@
 # Strataweft 1 · Data contract / Формат данных
 
+**1.4 · Object graph / Объектная модель.** [Scene contract, inheritance and registries / Профили, наследование и реестры](scene.md). A complete v1 world plus optional `scene-profile.json` produces an independent `scene.json`. The v1 schema stays unchanged. Исходный мир сохраняется. Проверяйте принятый результат через `scene DIR --check`, новые предложения через `scene DIR --diff`.
+
 **1.3 · Places and room diagrams / Инфраструктура и планировка.** [Planning contract, recipes and examples / Структура, приёмы и примеры](planning.md). Optional `planning.profiles` → `zones.ID.infrastructure`. The editable `planning.plans.ID` is shared by traversal checks and layout.html. Для мира без этого блока миграция не требуется. Внешние стыки можно фиксировать отдельно от приблизительных размеров помещений.
 
 **1.2 · Optional material culture / Облик мест.** [Heritage input, interior, exterior, examples and validation / Формат, примеры и проверки](heritage.md). Author editable profiles in `heritage`. Derive `zones.ID.setting` or an unzoned `sites.ID.setting` with `dress DIR`. A v1 world without these fields remains valid. Для отдельной работы до карт достаточно названия места и языка. Полный формат ниже относится к проверке игрового мира.

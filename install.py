@@ -10,7 +10,12 @@ HERE = Path(__file__).resolve().parent
 SKILL = HERE/"skill"/"strataweft"
 PREVIOUS = {"24d37c4a8192b7980c1872a5f15cc355995d2ee88c307f0f5894c0a012ba31e9":"1.0.0",
             "7fa3ff7abfd04c306a4574fcf2aadab5c87f09ce1b0d0f727098093ee826aab1":"1.1.0",
-            "073e7b7f36162aed0867d33c42869a590549f39a01f8027f363deb43f0adc95d":"1.2.0"}
+            "073e7b7f36162aed0867d33c42869a590549f39a01f8027f363deb43f0adc95d":"1.2.0",
+            "45d83a1b7054321ddd0ca4f03728994bc0e1881195f7ee95339bdffdb7534d37":"1.3.0",
+            "549b8e1df6569e6ea801f2022ee05103d42573134d7d83903f22332b198f2fab":"1.4.0",
+            "b33f73ea686a99e335ecd4f35f66e7fadaa5ec71f00ae4f636ea082e3dbfd897":"1.5.0-rc1",
+            "9022a27e58796754cf5a07395919563af4daafd9a5f1c8983132a00dc227be4e":"1.5.0",
+            "39dcf6d69823333300ce62f4e52a06cb0844ce85c48c2880994c5758f03c9755":"1.6.0"}
 
 
 def digest(data):
@@ -33,13 +38,27 @@ def payload():
     for p in SKILL.rglob("*"):
         if p.is_symlink():
             raise ValueError(f"unexpected symlink {p}")
-        if p.is_file() and p.suffix in (".md",".py",".json",".yaml",".html"):
+        if p.is_file() and p.suffix in (".md",".py",".json",".yaml",".html",".js",".css"):
             files[p.relative_to(SKILL).as_posix()] = p.read_bytes()
     for name in ("SKILL.md","scripts/world.py","references/format.md","references/placement.md",
                  "scripts/contents.py","scripts/stock.py","scripts/contents.html",
                  "scripts/setting.py","scripts/motifs.py","references/heritage.md",
                  "scripts/patterns.py","scripts/planning.py","scripts/layouts.py",
-                 "scripts/wings.py","scripts/layout.html","references/planning.md"):
+                 "scripts/wings.py","scripts/layout.html","references/planning.md",
+                 "scripts/scene.py","scripts/scene_catalog.py","scripts/scene_space.py",
+                 "scripts/inheritance.py","scripts/registry.py","scripts/furnish.py",
+                 "assets/procession.json","assets/scene/procession.json",
+                 "assets/scene/echo.json","references/scene.md","scripts/spatial.js",
+                 "scripts/viewer.py","viewer/index.html","viewer/index.css",
+                 "viewer/raster.js","viewer/atelier.js","viewer/app.js","references/viewer.md",
+                 "scripts/design.py","scripts/land.js","scripts/proof.js","assets/evidence.json",
+                 "assets/design/procession.json","assets/design/dispatch.json","assets/design/course.json",
+                 "viewer/cards.js","viewer/terrain.js","references/generation.md","references/evidence.md",
+                 "scripts/library_data.py","scripts/catalog_index.py","scripts/knowledge.py","scripts/showcase.py",
+                 "scripts/interview.py","scripts/interview_cli.py","scripts/staging.py","scripts/foundation.py",
+                 "assets/knowledge/meridian.json","assets/knowledge/recipes.json","assets/knowledge/roles.json",
+                 "assets/knowledge/templates.json","assets/knowledge/sources.json","assets/knowledge/profiles.json",
+                 "references/knowledge.md"):
         if name not in files:
             raise ValueError(f"missing {name}")
     return files

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'">
+<title>Strataweft · 3D</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="35" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="m2 17 18-11 18 11-18 10zM3 23l17 10 17-10M11 21l9-10 10 10M20 12v14"/></svg>Strataweft</div>
+ <div class="chooser"><span data-i="world"></span><select id="world" aria-label="Мир"></select><i data-icon="down"></i></div>
+ <div class="spacer"></div>
+ <button id="knowledge" class="outline"></button>
+ <button id="lang" class="plain">EN</button>
+ <button id="help" class="plain" title="?" aria-label="Help" data-icon="help"></button>
+ <button id="export" class="outline"><i data-icon="download"></i><span data-i="export"></span></button>
+ <button id="open" class="gold"><i data-icon="folder"></i><span data-i="open"></span></button>
+ <button id="drawer" data-icon="panel" aria-label="Inspector"></button>
+ <input id="file" type="file" accept=".json,application/json" hidden>
+</header>
+<main>
+ <section id="stage" aria-label="3D">
+  <canvas id="view" tabindex="0"></canvas>
+  <div id="labels"></div>
+  <div id="tools" class="bar"><button id="home" data-icon="home"></button><b></b><button id="roof"><i data-icon="layers"></i><span data-i="roof"></span></button><button id="tags" data-icon="pin"></button><button id="points" data-icon="target"></button></div>
+  <button id="compass" aria-label="North"><em>N</em><svg width="21" height="29" viewBox="0 0 22 31"><path d="M11 0 20 27 11 22 2 27Z" fill="#ffda8a"/><path d="M11 0V22L2 27Z" fill="#b48a55"/></svg></button>
+  <div class="bar" id="zoom"><button id="plus" data-icon="plus"></button><button id="minus" data-icon="minus"></button><b></b><button id="fit" data-icon="fit"></button></div>
+  <div id="modes" class="bar"><button data-mode="orbit"><i data-icon="map"></i><span data-i="orbit"></span></button><button data-mode="fly"><i data-icon="plane"></i><span data-i="fly"></span></button><button data-mode="walk"><i data-icon="person"></i><span data-i="walk"></span></button><button data-mode="review"><i data-icon="layers"></i><span data-i="review"></span></button></div>
+  <button id="interact" hidden></button><button id="compare" class="outline"><i data-icon="map"></i><span data-i="compare"></span></button>
+  <div id="cross" hidden>+</div>
+  <div id="status"></div><div id="toast" hidden role="status"></div>
+  <div id="drop" hidden><i data-icon="folder"></i> scene.json</div>
+ </section>
+ <aside>
+  <nav><button data-tab="info"><i data-icon="cube"></i><span data-i="info"></span></button><button data-tab="state"><i data-icon="sliders"></i><span data-i="state"></span></button><button data-tab="look"><i data-icon="sun"></i><span data-i="look"></span></button></nav>
+  <div id="side"></div>
+  <footer><span id="health"></span><span>STRATAWEFT &nbsp; 1.7</span></footer>
+ </aside>
+</main>
+<div id="shade" hidden><section id="modal" role="dialog" aria-modal="true"><button class="plain" id="close" data-icon="x" aria-label="Close"></button><div id="modalbody"></div></section></div>
+<script id="sources" type="application/json">/*DEMOS*/</script>
+<script id="rules" type="application/json">/*RULES*/</script>
+<script>/*CODE*/</script>
+</body>
+</html>

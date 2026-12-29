@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "regions": {
+    "watershed": {
+      "name": "Долина чаш",
+      "zones": [
+        "city",
+        "yard"
+      ]
+    }
+  },
+  "eras": {
+    "foundry": {
+      "preset": "technological"
+    },
+    "vigil": {
+      "preset": "medieval"
+    }
+  },
+  "cultures": {
+    "guild": {
+      "preset": "makers"
+    },
+    "order": {
+      "preset": "pilgrims"
+    }
+  },
+  "zones": {
+    "city": {
+      "preset": "hills",
+      "terrain": "settled",
+      "layers": [
+        {
+          "year": 195,
+          "reason": "Переложили ступени к празднику",
+          "targets": [
+            "street"
+          ],
+          "values": {
+            "surface": "slabs"
+          }
+        }
+      ]
+    },
+    "yard": {
+      "terrain": "settled"
+    }
+  },
+  "events": {
+    "breach": {
+      "effect": "flood",
+      "zones": [
+        "yard"
+      ],
+      "targets": [
+        "surface",
+        "connection",
+        "room"
+      ],
+      "rooms": [
+        "spill"
+      ]
+    }
+  },
+  "planning": {
+    "version": 1,
+    "profiles": {
+      "city": {
+        "types": [
+          "shrine"
+        ],
+        "pin": [
+          "sanctum"
+        ]
+      },
+      "yard": {
+        "types": [
+          "tombs"
+        ],
+        "tags": [
+          "burial"
+        ],
+        "pin": [
+          "crypt"
+        ]
+      }
+    },
+    "plans": {}
+  },
+  "items": {
+    "left": {
+      "type": "cabinet",
+      "sample": "oak",
+      "zone": "city",
+      "room": "heart",
+      "components": {
+        "container": {
+          "slots": 3
+        },
+        "lock": {
+          "initial": "locked"
+        }
+      }
+    },
+    "right": {
+      "type": "cabinet",
+      "sample": "oak",
+      "zone": "city",
+      "room": "entry",
+      "condition": "worn"
+    },
+    "old": {
+      "type": "cabinet",
+      "sample": "works",
+      "zone": "city",
+      "room": "turn",
+      "origin": "works",
+      "history": [
+        {
+          "year": 151,
+          "culture": "order",
+          "reason": "Перенесли в храм и заменили дверцу",
+          "part": "door",
+          "values": {
+            "material": "timber"
+          }
+        }
+      ]
+    },
+    "east": {
+      "type": "statue",
+      "zone": "city",
+      "room": "heart",
+      "sample": "sister",
+      "origin": "temple"
+    },
+    "west": {
+      "type": "statue",
+      "zone": "yard",
+      "room": "heart",
+      "sample": "sister",
+      "origin": "temple",
+      "condition": "damaged"
+    }
+  },
+  "samples": {
+    "oak": {
+      "type": "cabinet",
+      "values": {
+        "material": "timber"
+      }
+    },
+    "sister": {
+      "type": "statue",
+      "values": {
+        "material": "bronze"
+      }
+    }
+  }
+}

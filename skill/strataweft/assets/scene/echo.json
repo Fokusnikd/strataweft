@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "eras": {
+    "gold": {
+      "preset": "renaissance"
+    },
+    "white": {
+      "preset": "medieval"
+    }
+  },
+  "events": {
+    "winter": {
+      "effect": "frost",
+      "zones": [
+        "ice"
+      ]
+    }
+  },
+  "items": {
+    "bath": {
+      "zone": "water",
+      "room": "heart",
+      "type": "basin",
+      "origin": "pool",
+      "sample": "rim",
+      "history": [
+        {
+          "year": 12,
+          "part": "rim",
+          "reason": "The tuning hammer chipped the northern lip.",
+          "values": {
+            "condition": "damaged"
+          }
+        }
+      ]
+    },
+    "mirror": {
+      "zone": "ice",
+      "room": "heart",
+      "type": "basin",
+      "origin": "pool",
+      "sample": "rim",
+      "history": [
+        {
+          "event": "winter",
+          "values": {
+            "condition": "frozen"
+          }
+        }
+      ]
+    }
+  },
+  "reuse": {
+    "chip": {
+      "from": "instance:author.bath",
+      "to": "instance:author.mirror",
+      "kept": [
+        "rim"
+      ]
+    }
+  }
+}

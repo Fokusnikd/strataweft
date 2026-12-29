@@ -16,7 +16,7 @@ RESOURCES = ("unknown", "frugal", "ordinary", "lavish")
 CODE = re.compile(r"[a-z][a-z0-9_-]{0,63}")
 ROLES = ("function", "identity", "optional")
 STATUS = ("suggested", "authored")
-KNOWN_TAGS = {t for r in LIBRARY.values() for t in r.requires} - set(TYPES) - set(RESOURCES)
+KNOWN_TAGS = {t for r in LIBRARY.values() for t in r.requires} - (set(TYPES) - {"coast"}) - set(RESOURCES)
 TRAITS = {t for r in LIBRARY.values() for t in r.traits}
 TERM = {
     "cremation": ("прах", "ashes"), "burial": ("погребение тел", "burial"),

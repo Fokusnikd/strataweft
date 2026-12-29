@@ -1,0 +1,255 @@
+{
+  "world": {
+    "version": 1,
+    "title": "Тень полудня",
+    "language": "ru",
+    "premise": "В городе Соль исчезли семь минут между сигналом башни и полуденной тенью. Институт открывает свои записи для сверки.",
+    "myth": "Согласно преданию, первая смотрительница сохранила семь минут на случай, если однажды не взойдёт солнце.",
+    "laws": "Луч в своде отмечает полдень. Медные метки не меняют положение при смене хранителя.",
+    "movement": "Ходьба и ступени. Мера H равна росту человека.",
+    "start": "school",
+    "goal": "tower",
+    "required": [],
+    "initial": [],
+    "decisions": [
+      "Оба кабинета пользуются одним образцом шкафа.",
+      "Старая дверца заменена во время переноса."
+    ],
+    "open": [],
+    "next": "Сопоставить знаки над дверью и на мерной доске.",
+    "eras": {
+      "relay": {
+        "name": "Век ретрансляторов",
+        "start": 1,
+        "end": 124
+      },
+      "lens": {
+        "name": "Век открытых опытов",
+        "start": 125,
+        "end": 300
+      }
+    },
+    "cultures": {
+      "watch": {
+        "name": "Ночные связисты",
+        "start": 1,
+        "end": 129,
+        "motive": "Разослать время до смены караула."
+      },
+      "board": {
+        "name": "Собрание мерщиков",
+        "start": 125,
+        "end": 300,
+        "motive": "Каждый должен видеть, как сверяют полдень."
+      }
+    },
+    "places": {
+      "salt": {
+        "name": "Соляная пристань",
+        "x": 0,
+        "y": 0,
+        "terrain": "Солнечная терраса на склоне над пристанью"
+      },
+      "view": {
+        "name": "Западный берег",
+        "x": 24,
+        "y": 9,
+        "terrain": "Равнина у водосброса"
+      }
+    },
+    "events": {
+      "reset": {
+        "name": "Молчание радиосети",
+        "year": 124,
+        "actors": [
+          "watch"
+        ],
+        "cause": "Оборвалась последняя линия питания.",
+        "effects": "Город сохранил сигнальные механизмы и научился измерять время по свету."
+      }
+    },
+    "sites": {
+      "radio": {
+        "name": "Бывшая аппаратная",
+        "place": "salt",
+        "era": "relay",
+        "year": 65,
+        "use": "Приём сигнала",
+        "trace": "Закрытые разъёмы",
+        "builder": "watch",
+        "events": []
+      },
+      "college": {
+        "name": "Исследовательский институт",
+        "place": "salt",
+        "era": "lens",
+        "year": 180,
+        "builder": "board",
+        "use": "Публичные опыты и сверка приборов",
+        "trace": "На подоконнике вырезаны две разные линии полудня.",
+        "events": [
+          "reset"
+        ]
+      },
+      "signal": {
+        "name": "Сигнальная башня",
+        "place": "view",
+        "era": "lens",
+        "year": 188,
+        "builder": "board",
+        "use": "Передача времени",
+        "trace": "Семь засечек на старом противовесе.",
+        "events": [
+          "reset"
+        ]
+      }
+    },
+    "zones": {
+      "school": {
+        "name": "Институт полуденной линии",
+        "site": "college",
+        "state": "День публичной сверки",
+        "z": 5,
+        "purpose": "Найти первую отметку времени",
+        "layout": "Из общего двора в зал опытов и к приборам.",
+        "landmark": "Щель в своде",
+        "rest": "Галерея перед залом",
+        "secret": "В коллекционном шкафу осталась запись аварии.",
+        "return_reason": "Проверить показания по образцу с башни."
+      },
+      "tower": {
+        "name": "Берег сигнальщиков",
+        "site": "signal",
+        "state": "Полуденный сигнал запаздывает",
+        "z": 0,
+        "purpose": "Сравнить две отметки",
+        "layout": "От основания к смотровой площадке.",
+        "landmark": "Медное коромысло",
+        "rest": "Ниша под настилом",
+        "secret": "Старая гиря тяжелее новой.",
+        "return_reason": "Показать мерщикам сдвиг тени."
+      }
+    },
+    "routes": {
+      "beam": {
+        "name": "Мост мерщиков",
+        "kind": "bridge",
+        "src": "school",
+        "dst": "tower",
+        "both": true,
+        "why": "Видны обе отметки времени.",
+        "cue": "Следуйте за полосой меди через воду."
+      }
+    },
+    "links": {
+      "reuse": {
+        "src": "radio",
+        "dst": "college",
+        "kind": "heritage",
+        "name": "Шкаф связиста",
+        "evidence": "Скобы антенны рядом с деревянной дверцей."
+      }
+    },
+    "flags": {}
+  },
+  "profile": {
+    "version": 1,
+    "design": {
+      "version": 1,
+      "seed": 717,
+      "truth": "После обрыва линии смотритель тайно сменил гирю. Скорость хода изменилась.",
+      "crossing": {
+        "over": "connection:world.beam",
+        "entry": "room:tower.spur",
+        "reason": "Под эстакадой проходит старый путь к башне."
+      },
+      "bindings": {
+        "school_trace": {
+          "carrier": "instance:author.old",
+          "part": "door",
+          "hint": "На новой дверце остался отпечаток старой шкалы. Сверьте его с линией полудня.",
+          "mark": "scale"
+        }
+      }
+    },
+    "knowledge": {
+      "version": 1,
+      "eras": {
+        "relay": {
+          "use": [
+            "era.technological"
+          ]
+        },
+        "lens": {
+          "use": [
+            "era.enlightenment"
+          ]
+        }
+      },
+      "cultures": {
+        "board": {
+          "use": [
+            "culture.academics",
+            "belief.secular"
+          ]
+        }
+      },
+      "zones": {
+        "school": {
+          "use": [
+            "land.hills"
+          ],
+          "place": "institute",
+          "access": "shared"
+        },
+        "tower": {
+          "use": [
+            "land.plain"
+          ],
+          "place": "watch",
+          "access": "shared"
+        }
+      }
+    },
+    "items": {
+      "left": {
+        "zone": "school",
+        "type": "cabinet",
+        "room": "heart",
+        "sample": "oak"
+      },
+      "right": {
+        "zone": "tower",
+        "type": "cabinet",
+        "room": "entry",
+        "sample": "oak",
+        "condition": "worn"
+      },
+      "old": {
+        "zone": "school",
+        "type": "cabinet",
+        "room": "turn",
+        "origin": "radio",
+        "history": [
+          {
+            "year": 189,
+            "culture": "board",
+            "part": "door",
+            "values": {
+              "material": "timber"
+            },
+            "reason": "Перенесли из аппаратной и заменили дверцу."
+          }
+        ]
+      }
+    },
+    "samples": {
+      "oak": {
+        "type": "cabinet",
+        "values": {
+          "material": "timber"
+        }
+      }
+    }
+  }
+}

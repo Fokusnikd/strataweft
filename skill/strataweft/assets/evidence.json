@@ -1,0 +1,1513 @@
+{
+  "version": 1,
+  "sources": {
+    "ds2": {
+      "kind": "interview.translated",
+      "url": "https://www.barnardtranslations.com/post/dark-souls-design-works",
+      "where": "Firelink · Satake/Miyazaki",
+      "note": "Положение места отдыха меняли из-за поверхности и событий / Rest location changed with terrain and events",
+      "rule": "ground.rest"
+    },
+    "dm0": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/firelink-shrine",
+      "where": "Firelink · Connections",
+      "note": "Площадка разделяет подъём, спуск и путь через кладбище / Hub distinguishes ascent, descent and graves",
+      "rule": "hub.levels"
+    },
+    "dm1": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/undead-parish",
+      "where": "Parish · Church elevator",
+      "note": "Длинный первый подход и обратный лифт в знакомый узел / Long first approach, lift back to a familiar hub",
+      "rule": "return.release"
+    },
+    "dsalt0": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/new-londo-ruins/noredirect/true",
+      "where": "New Londo · lower ruins",
+      "note": "Спуск воды раскрывает нижний слой и меняет доступ / Drainage opens lower ruins and changes access",
+      "rule": "water.open"
+    },
+    "darea0": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/royal-wood",
+      "where": "DLC · Royal Wood, first bridge",
+      "note": "Облик рощи напоминает другое время, свечение растений похоже на добычу / Related grove and misleading plant glints",
+      "rule": "layer.echo"
+    },
+    "ds1": {
+      "kind": "index",
+      "url": "https://dsmap.link/",
+      "where": "DS Remastered · area directory",
+      "note": "Маршруты и вертикальные переходы зависят от состояния / Routes and vertical links depend on state",
+      "rule": "hub.levels"
+    },
+    "bb4": {
+      "kind": "interview",
+      "url": "https://blog.playstation.com/?p=151536",
+      "where": "PS Blog · fear",
+      "note": "Атмосфера меняет ожидания игрока / Atmosphere shapes expectation",
+      "rule": "reveal.late"
+    },
+    "bb2": {
+      "kind": "interview.translated",
+      "url": "https://www.gigazine.net/gsc_news/en/20150402-bloodborne-miyazaki-hidetaka-interview",
+      "where": "GIGAZINE · setting",
+      "note": "Контекст готического города, не обоснование конкретных маршрутов / Gothic setting context only",
+      "rule": "layer.echo"
+    },
+    "bbw0": {
+      "kind": "walkthrough",
+      "url": "https://bloodborne.wikidot.com/central-yharnam",
+      "where": "Central Yharnam · gate and ladder",
+      "note": "Закрытый с одной стороны вход, видимая вещь, спуск / Far latch, visible reward, ledge",
+      "rule": "return.release"
+    },
+    "bm0": {
+      "kind": "walkthrough",
+      "url": "https://bloodborne.org/map/central-yharnam/",
+      "where": "Lamp, dark house, sewers",
+      "note": "Тёмный дом как вертикальный переход, возврат через ворота / House links heights, gate shortens return",
+      "rule": "house.cross"
+    },
+    "bbalt1": {
+      "kind": "walkthrough",
+      "url": "https://bloodborne.wikidot.com/hypogean-gaol",
+      "where": "Hypogean Gaol · after Rom",
+      "note": "После смены состояния прежний вход теряется, добычу можно искать иначе / A changed entry does not erase all access",
+      "rule": "layer.echo"
+    },
+    "barea1": {
+      "kind": "reference",
+      "url": "https://bloodborne.wikidot.com/keys",
+      "where": "Keys · Hunter Chief Emblem",
+      "note": "Эмблема связана с конкретным порогом / Emblem tied to an actual gate",
+      "rule": "lock.identity"
+    },
+    "areaB1": {
+      "kind": "index",
+      "url": "https://dsmap.link/bloodborne/",
+      "where": "Yharnam, nightmare, DLC",
+      "note": "Чаши с процедурными планами вне индекса / Chalice layouts outside the index",
+      "rule": "layer.echo"
+    },
+    "sk0": {
+      "kind": "interview",
+      "url": "https://stevivor.com/features/interviews/hidetaka-miyazaki-on-sekiros-level-design-verticality/",
+      "where": "Miyazaki · grappling",
+      "note": "Проектирование ступеней высоты под способность / Height design driven by traversal",
+      "rule": "move.landing"
+    },
+    "sk1": {
+      "kind": "interview",
+      "url": "https://blog.playstation.com/2018/07/13/interview-miyazaki-on-the-limbs-and-lore-of-sekiro-shadows-die-twice/",
+      "where": "PS Blog · prosthetic",
+      "note": "Вертикальность связана с новой подвижностью / Verticality and mobility",
+      "rule": "move.landing"
+    },
+    "sw0": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-ashina-castle-walkthrough/",
+      "where": "Castle · roof and window",
+      "note": "Дым ведёт по кровлям, окно меняет сторону подхода / Smoke on roofs, entry through a window",
+      "rule": "look.beacon"
+    },
+    "sw3": {
+      "kind": "walkthrough",
+      "url": "https://www.psu.com/news/sekiro-shadows-die-twice-ashina-castle-invaded-walkthrough/",
+      "where": "Castle invaded · return",
+      "note": "В знакомом месте другой риск у прежней дороги и крыши / Familiar roofs and paths carry changed risks",
+      "rule": "layer.echo"
+    },
+    "areaS8": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-ashina-reservoir-walkthrough/",
+      "where": "Reservoir · ledge",
+      "note": "При закрытом входе есть отверстие со стороны обрыва / Locked door and cliff opening",
+      "rule": "house.cross"
+    },
+    "areaS11": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-ashina-outskirts-walkthrough/",
+      "where": "Outskirts · gate path",
+      "note": "Необязательная вещь находится в проёме выше линии движения / Optional pickup above the route",
+      "rule": "reward.side"
+    },
+    "areaS3": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-abandoned-dungeon-walkthrough",
+      "where": "Dungeon · waterway",
+      "note": "Вода и подъёмник соединяют разные режимы движения / Swimming transitions to a lift",
+      "rule": "hub.levels"
+    },
+    "areaS0": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-ashina-depths-walkthrough/",
+      "where": "Depths · bottomless hole",
+      "note": "Перед опасным спуском даётся указание / A cue precedes a dangerous descent",
+      "rule": "move.drop"
+    },
+    "areaS2": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-sunken-valley-walkthrough/",
+      "where": "Sunken Valley · Gun Fort",
+      "note": "Ключ и тесный перевал ограничивают путь / Locked pass at the fort",
+      "rule": "lock.identity"
+    },
+    "areaS9": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-fountainhead-palace-walkthrough/",
+      "where": "Fountainhead · tree, lake",
+      "note": "Смена угрозы меняет пригодность открытой воды / Threat changes lake access",
+      "rule": "water.open"
+    },
+    "areaS4": {
+      "kind": "index",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-full-walkthrough-all-areas/",
+      "where": "Walkthrough index",
+      "note": "Порядок обзора отличается от полной топологии / Suggested order differs from the full graph",
+      "rule": "hub.levels"
+    },
+    "areaS5": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-all-prayer-bead-locations/",
+      "where": "Beads · route list",
+      "note": "Награды распределены по разным видам препятствий / Multiple reward contexts",
+      "rule": "reward.side"
+    },
+    "qi0": {
+      "kind": "interview.publisher",
+      "url": "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
+      "where": "Beckett with Berger and Boothe · Endu",
+      "note": "Заметный жест учит искать тайник до появления инструментов обнаружения / Early gesture teaches the hidden-wall affordance",
+      "rule": "secret.teach"
+    },
+    "qm0": {
+      "kind": "map",
+      "url": "https://queensdomainmap.wiki/maps/obmuer-temple/",
+      "where": "Obmuer · Surface, Upper caves, Deep caves",
+      "note": "Три фильтра высоты, разные категории предметов / Three height filters and category layers",
+      "rule": "inspect.floor"
+    },
+    "qm3": {
+      "kind": "guide",
+      "url": "https://allthings.how/queens-domain/map/obmuer-temple/",
+      "where": "Obmuer · Cave Entrance",
+      "note": "Углубление содержит улику для другой области / A recess supplies a remote clue",
+      "rule": "reward.side"
+    },
+    "areaQ3": {
+      "kind": "guide",
+      "url": "https://queensdomainmap.wiki/guides/tower-of-knowledge-walkthrough/",
+      "where": "Tower · rotating stair",
+      "note": "Поворот лестницы и архивный ключ меняют доступ по этажам / Stair orientation and archive key change access",
+      "rule": "lock.identity"
+    },
+    "webgame0": {
+      "kind": "walkthrough",
+      "url": "https://allthings.how/queens-domain-walkthrough/",
+      "where": "Beacon heights, Tower approach, Deimpo entrance, shaft",
+      "note": "Башня видна при выходе из пещеры, рычаги возвращают к знакомым местам / Cave reveal and return levers",
+      "rule": "look.beacon"
+    },
+    "qi1": {
+      "kind": "index",
+      "url": "https://allthings.how/queens-domain/map/",
+      "where": "11-area grouping",
+      "note": "Единицы учёта зависят от атласа / Area totals depend on atlas scope",
+      "rule": "inspect.floor"
+    },
+    "qi5": {
+      "kind": "index",
+      "url": "https://queensdomainatlas.com/",
+      "where": "15-area grouping",
+      "note": "Дополнительные боковые области, отдельные планы ярусов / Side areas and separate floors",
+      "rule": "inspect.floor"
+    },
+    "water0": {
+      "kind": "artefact",
+      "url": "https://www.metmuseum.org/art/collection/search/321999",
+      "where": "Met 321999 · Atra-hasis",
+      "note": "Катастрофа и сохранение жизни в месопотамском повествовании / Catastrophe and survival narrative",
+      "rule": "myth.refuge"
+    },
+    "bib0": {
+      "kind": "text.excerpt",
+      "url": "https://www.biblegateway.com/passage/?search=Exodus+17%3A1-7&version=NLT%3BNET%3BNIV%3BNKJV%3BKJV",
+      "where": "Exodus 17.1–7",
+      "note": "Нужда в воде, спор, свидетели и память о месте / Water need, dispute, witnesses, place memory",
+      "rule": "myth.gift"
+    },
+    "dem1": {
+      "kind": "text",
+      "url": "https://www.uh.edu/~cldue/texts/demeter.html",
+      "where": "Hymn to Demeter · Eleusis, withheld growth and return",
+      "note": "Отсутствие, прекращение плодородия и условия возвращения / Absence, failed growth and conditional return",
+      "rule": "myth.return"
+    },
+    "history0": {
+      "kind": "museum",
+      "url": "https://www.metmuseum.org/es/essays/pilgrimage-in-medieval-europe",
+      "where": "Met · ambulatory",
+      "note": "Путь паломников к святыне отделён от службы / Circulation around the relic protects worship",
+      "rule": "rite.walk"
+    },
+    "multi0": {
+      "kind": "heritage",
+      "url": "https://whc.unesco.org/en/list/01194/",
+      "where": "Bali · subak",
+      "note": "Храмы, террасы и коллективное распределение воды / Temples, terraces and cooperative water management",
+      "rule": "water.share"
+    },
+    "hyd0": {
+      "kind": "heritage",
+      "url": "https://whc.unesco.org/en/list/1315",
+      "where": "Shushtar · tunnels, mills",
+      "note": "Перепад, рабочие каналы и мельницы / Drops, service canals and mills",
+      "rule": "water.work"
+    },
+    "ab0": {
+      "kind": "heritage",
+      "url": "https://whc.unesco.org/en/list/1506/",
+      "where": "Persian qanat · shafts",
+      "note": "Ряд видимых шахт указывает на скрытый водовод / Surface shafts indicate a buried line",
+      "rule": "water.trace"
+    },
+    "ag0": {
+      "kind": "heritage",
+      "url": "https://whc.unesco.org/en/list/1030",
+      "where": "Derwent · Cromford",
+      "note": "Фабрика связана с долиной и жильём работников / Mill, valley and worker housing",
+      "rule": "power.mill"
+    },
+    "ban3": {
+      "kind": "register",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079134?section=overview",
+      "where": "Bank of England 1079134 · Lothbury, Court Room",
+      "note": "Части разных дат, дворы и восстановленные интерьеры / Layered courts and reconstructed interiors",
+      "rule": "power.court"
+    },
+    "dat0": {
+      "kind": "operator",
+      "url": "https://datacenters.google/discovering-data-centers/how-does-google-design-its-data-centers/",
+      "where": "Google · computing and cooling, 00:37",
+      "note": "Согласование вычислительных блоков, питания и охлаждения / Linked computing, power and cooling modules",
+      "rule": "power.cool"
+    },
+    "sHirata": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-hirata-estate-walkthrough/",
+      "where": "Hirata",
+      "note": "Возврат к закрытой двери / Return to a latched door",
+      "rule": "return.release"
+    },
+    "sSenpou": {
+      "kind": "walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-senpou-temple-mt-kongo-walkthrough/",
+      "where": "Senpou",
+      "note": "Отдельная цель на нижней крыше / Side goal on the lower roof",
+      "rule": "reward.side"
+    },
+    "debt0": {
+      "kind": "text",
+      "where": "USCCB, Deuteronomy 15:1–5 and note on remission",
+      "url": "https://bible.usccb.org/bible/deuteronomy/15",
+      "note": "Взыскание зависит от срока и отношений. Смысл освобождения оспаривается / Term and kinship affect claims. Scope of release disputed.",
+      "rule": "myth.debt"
+    },
+    "limit0": {
+      "kind": "text",
+      "where": "USCCB, Exodus 16:15–30",
+      "url": "https://bible.usccb.org/bible/exodus/16",
+      "note": "Сбор по потребности и особый день с иным правилом / Need-based gathering with a calendar exception.",
+      "rule": "myth.limit"
+    },
+    "area_undead_burg": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/undead-burg",
+      "where": "Undead Burg · L214",
+      "note": "Через здание на верх стены / House to rampart",
+      "rule": "house.cross"
+    },
+    "area_depths": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/depths",
+      "where": "Depths · L197–207",
+      "note": "Подход к двери и доступ за ней различаются / Approach and entitlement differ",
+      "rule": "lock.identity"
+    },
+    "area_ash_lake": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/ash-lake",
+      "where": "Ash Lake · L186",
+      "note": "Отдых по краям вытянутого участка / Rest at opposite ends",
+      "rule": "ground.rest"
+    },
+    "area_darkroot_garden": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/darkroot-garden",
+      "where": "Darkroot Garden · L192",
+      "note": "Несколько направлений подхода / Multiple approaches",
+      "rule": "house.cross"
+    },
+    "area_darkroot_basin": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/darkroot-basin",
+      "where": "Darkroot Basin · L189–190",
+      "note": "Привал в пещере на пути к другой области / Cave rest on a through route",
+      "rule": "hub.levels"
+    },
+    "area_tomb_of_the_giants": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/tomb-of-the-giants",
+      "where": "Tomb of the Giants · L200",
+      "note": "Увидеть привал с кромки до спуска / View a refuge across a ledge",
+      "rule": "look.beacon"
+    },
+    "area_painted_world_of_ariamis": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/painted-world-of-ariamis",
+      "where": "Painted World of Ariamis · L206",
+      "note": "Требуется предмет из другого места / Remote prerequisite",
+      "rule": "lock.identity"
+    },
+    "area_crystal_cave": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/crystal-cave",
+      "where": "Crystal Cave · L185",
+      "note": "Возврат на невидимую опору особенно труден / Hidden return support complicates recovery",
+      "rule": "move.drop"
+    },
+    "area_kiln_of_the_first_flame": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/kiln-of-the-first-flame",
+      "where": "Kiln of the First Flame · L172",
+      "note": "Общая цель после нескольких условий / Convergent prerequisites",
+      "rule": "lock.identity"
+    },
+    "area_oolacile_sanctuary": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/oolacile-sanctuary",
+      "where": "Oolacile Sanctuary · L179–181",
+      "note": "Находка в стороне от опорной точки / A find beside a rest point",
+      "rule": "reward.side"
+    },
+    "area_chasm_of_the_abyss": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/chasm-of-the-abyss",
+      "where": "Chasm of the Abyss · L190",
+      "note": "Шаг меняет воспринимаемую границу / Contact reveals a false edge",
+      "rule": "secret.teach"
+    },
+    "area_upper_cathedral_ward": {
+      "kind": "walkthrough",
+      "url": "https://bloodborne.wikidot.com/upper-cathedral-ward",
+      "where": "Upper Cathedral Ward · L180",
+      "note": "Необязательная область открывается издалека / Optional district unlocked elsewhere",
+      "rule": "lock.identity"
+    },
+    "area_hemwick_charnel_lane": {
+      "kind": "walkthrough",
+      "url": "https://bloodborne.wikidot.com/hemwick-charnel-lane",
+      "where": "Hemwick Charnel Lane · L181–186",
+      "note": "Боковая дорога от большой святыни / Side route off a landmark",
+      "rule": "house.cross"
+    },
+    "area_lecture_building": {
+      "kind": "walkthrough",
+      "url": "https://bloodborne.wikidot.com/lecture-building",
+      "where": "Lecture Building · L174–175",
+      "note": "Этажи различаются обязательностью / Different obligations by floor",
+      "rule": "inspect.floor"
+    },
+    "area_byrgenwerth": {
+      "kind": "walkthrough",
+      "url": "https://bloodborne.wikidot.com/byrgenwerth",
+      "where": "Byrgenwerth · L184",
+      "note": "Площадка на подъёме к ключу / Landing before a key",
+      "rule": "lock.identity"
+    },
+    "area_valley_of_drakes": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/valley-of-drakes",
+      "where": "Valley of Drakes · L215",
+      "note": "Взятие добычи пробуждает опасность / Looting triggers risk",
+      "rule": "reward.side"
+    },
+    "area_lost_izalith": {
+      "kind": "walkthrough",
+      "url": "https://darksouls.wikidot.com/lost-izalith",
+      "where": "Lost Izalith · L197",
+      "note": "Открытый обход служит позицией обзора / New bypass changes sight lines",
+      "rule": "return.release"
+    },
+    "area_siraatsu-castle": {
+      "kind": "map",
+      "url": "https://queensdomainatlas.com/areas/siraatsu-castle.html",
+      "where": "Siraatsu Castle · overview, all elevations",
+      "note": "Сундуки и скрытые двери считаются отдельно / Separate chest and secret-door totals",
+      "rule": "inspect.floor"
+    },
+    "area_rotting-cavern": {
+      "kind": "map",
+      "url": "https://queensdomainatlas.com/areas/rotting-cavern.html",
+      "where": "Rotting Cavern · overview, all elevations",
+      "note": "Скрытых дверей больше, чем сундуков в указателе / More secret-door entries than chests in this index",
+      "rule": "inspect.floor"
+    }
+  },
+  "rules": {
+    "ground.rest": {
+      "version": 1,
+      "label": "Организовать ровную площадку перед опасностью / Level rest before danger",
+      "when": "rest",
+      "effect": "safe shelf",
+      "reject": "slope",
+      "mode": "logic",
+      "sources": [
+        "ds2",
+        "area_ash_lake"
+      ],
+      "confidence": "multiple collections",
+      "check": "sampleStreet",
+      "fallback": "review",
+      "exception": "slope",
+      "test": "sampleStreet"
+    },
+    "hub.levels": {
+      "version": 1,
+      "label": "Развести подходы по высоте / Separate approaches by height",
+      "when": "crossing",
+      "effect": "overpass",
+      "reject": "flat",
+      "mode": "space",
+      "sources": [
+        "dm0",
+        "ds1",
+        "areaS3",
+        "areaS4",
+        "area_darkroot_basin"
+      ],
+      "confidence": "multiple collections",
+      "check": "twoRoutes",
+      "fallback": "review",
+      "exception": "flat",
+      "test": "twoRoutes"
+    },
+    "return.release": {
+      "version": 1,
+      "label": "Отпереть короткий путь с дальней стороны / Far latch",
+      "when": "loop",
+      "effect": "return gate",
+      "reject": "no saving",
+      "mode": "logic",
+      "sources": [
+        "dm1",
+        "bbw0",
+        "sHirata",
+        "area_lost_izalith"
+      ],
+      "confidence": "multiple collections",
+      "check": "physicalGate",
+      "fallback": "review",
+      "exception": "no saving",
+      "test": "physicalGate"
+    },
+    "water.open": {
+      "version": 1,
+      "label": "Раскрыть нижний слой / Uncover lower stratum",
+      "when": "flood",
+      "effect": "sluice",
+      "reject": "no outlet",
+      "mode": "logic",
+      "sources": [
+        "dsalt0",
+        "areaS9"
+      ],
+      "confidence": "multiple collections",
+      "check": "goal",
+      "fallback": "review",
+      "exception": "no outlet",
+      "test": "goal"
+    },
+    "layer.echo": {
+      "version": 1,
+      "label": "Сохранить ориентир после перемены / Retain landmark across change",
+      "when": "reuse",
+      "effect": "persistent landmark",
+      "reject": "unrelated sites",
+      "mode": "author",
+      "sources": [
+        "darea0",
+        "bb2",
+        "bbalt1",
+        "areaB1",
+        "sw3"
+      ],
+      "confidence": "multiple collections",
+      "check": "carrierAndGate",
+      "fallback": "review",
+      "exception": "unrelated sites",
+      "test": "carrierAndGate"
+    },
+    "reveal.late": {
+      "version": 1,
+      "label": "Скрыть опасность до порога / Delay a reveal",
+      "when": "threshold",
+      "effect": "silhouette",
+      "reject": "mandatory landing",
+      "mode": "author",
+      "sources": [
+        "bb4"
+      ],
+      "confidence": "single collection",
+      "check": "author",
+      "fallback": "review",
+      "exception": "mandatory landing",
+      "test": "manual"
+    },
+    "house.cross": {
+      "version": 1,
+      "label": "Ввести второй вход с уступа / Ledge entrance",
+      "when": "alternate",
+      "effect": "side entry",
+      "reject": "locked boundary",
+      "mode": "space",
+      "sources": [
+        "bm0",
+        "areaS8",
+        "area_undead_burg",
+        "area_darkroot_garden",
+        "area_hemwick_charnel_lane"
+      ],
+      "confidence": "multiple collections",
+      "check": "portal",
+      "fallback": "review",
+      "exception": "locked boundary",
+      "test": "portal"
+    },
+    "lock.identity": {
+      "version": 1,
+      "label": "Связать ключ с замком / Pair key with lock",
+      "when": "key",
+      "effect": "lock",
+      "reject": "self-lock",
+      "mode": "logic",
+      "sources": [
+        "barea1",
+        "areaS2",
+        "areaQ3",
+        "area_depths",
+        "area_painted_world_of_ariamis",
+        "area_kiln_of_the_first_flame",
+        "area_upper_cathedral_ward",
+        "area_byrgenwerth"
+      ],
+      "confidence": "multiple collections",
+      "check": "physicalGate",
+      "fallback": "review",
+      "exception": "self-lock",
+      "test": "physicalGate"
+    },
+    "move.landing": {
+      "version": 1,
+      "label": "Оставить запас посадки / Allow landing margin",
+      "when": "ability",
+      "effect": "landing",
+      "reject": "low ceiling",
+      "mode": "logic",
+      "sources": [
+        "sk0",
+        "sk1"
+      ],
+      "confidence": "multiple collections",
+      "check": "landing",
+      "fallback": "review",
+      "exception": "low ceiling",
+      "test": "landing"
+    },
+    "look.beacon": {
+      "version": 1,
+      "label": "Дать ориентир на выходе / Frame a landmark",
+      "when": "approach",
+      "effect": "landmark",
+      "reject": "blocked sight",
+      "mode": "space",
+      "sources": [
+        "sw0",
+        "webgame0",
+        "area_tomb_of_the_giants"
+      ],
+      "confidence": "multiple collections",
+      "check": "courtSight",
+      "fallback": "review",
+      "exception": "blocked sight",
+      "test": "courtSight"
+    },
+    "reward.side": {
+      "version": 1,
+      "label": "Оправдать обход / Reward a detour",
+      "when": "detour",
+      "effect": "cache",
+      "reject": "excluded",
+      "mode": "space",
+      "sources": [
+        "areaS11",
+        "areaS5",
+        "qm3",
+        "sSenpou",
+        "area_oolacile_sanctuary",
+        "area_valley_of_drakes"
+      ],
+      "confidence": "multiple collections",
+      "check": "reachObject",
+      "fallback": "review",
+      "exception": "excluded",
+      "test": "reachObject"
+    },
+    "move.drop": {
+      "version": 1,
+      "label": "Предупредить о спуске / Telegraph descent",
+      "when": "drop",
+      "effect": "safe shelf",
+      "reject": "no return",
+      "mode": "logic",
+      "sources": [
+        "areaS0",
+        "area_crystal_cave"
+      ],
+      "confidence": "multiple collections",
+      "check": "landing",
+      "fallback": "review",
+      "exception": "no return",
+      "test": "landing"
+    },
+    "secret.teach": {
+      "version": 1,
+      "label": "Подсказать скрытый шов / Teach a seam",
+      "when": "secret",
+      "effect": "panel",
+      "reject": "mandatory blind step",
+      "mode": "space",
+      "sources": [
+        "qi0",
+        "area_chasm_of_the_abyss"
+      ],
+      "confidence": "multiple collections",
+      "check": "reachObject",
+      "fallback": "review",
+      "exception": "mandatory blind step",
+      "test": "reachObject"
+    },
+    "inspect.floor": {
+      "version": 1,
+      "label": "Различить ярусы / Distinguish stacked spaces",
+      "when": "stack",
+      "effect": "floor filter",
+      "reject": "one level",
+      "mode": "display",
+      "sources": [
+        "qm0",
+        "qi1",
+        "qi5",
+        "area_lecture_building",
+        "area_siraatsu-castle",
+        "area_rotting-cavern"
+      ],
+      "confidence": "multiple collections",
+      "check": "floor",
+      "fallback": "review",
+      "exception": "one level",
+      "test": "manual"
+    },
+    "myth.refuge": {
+      "version": 1,
+      "label": "Кто сберёг живое? / Who protected life?",
+      "when": "survival",
+      "effect": "shelter",
+      "reject": "no survivors",
+      "mode": "author",
+      "sources": [
+        "water0"
+      ],
+      "confidence": "single collection",
+      "check": "author",
+      "fallback": "review",
+      "exception": "no survivors",
+      "test": "manual"
+    },
+    "myth.gift": {
+      "version": 1,
+      "label": "Кто засвидетельствовал дар? / Who witnessed the gift?",
+      "when": "gift",
+      "effect": "shared vessel",
+      "reject": "individual taboo",
+      "mode": "author",
+      "sources": [
+        "bib0"
+      ],
+      "confidence": "single collection",
+      "check": "author",
+      "fallback": "review",
+      "exception": "individual taboo",
+      "test": "manual"
+    },
+    "myth.return": {
+      "version": 1,
+      "label": "Какова цена возвращения? / What is the price of return?",
+      "when": "absence",
+      "effect": "seasonal threshold",
+      "reject": "no recurrence",
+      "mode": "author",
+      "sources": [
+        "dem1"
+      ],
+      "confidence": "single collection",
+      "check": "author",
+      "fallback": "review",
+      "exception": "no recurrence",
+      "test": "manual"
+    },
+    "rite.walk": {
+      "version": 1,
+      "label": "Разделить паломников и служителей / Separate pilgrims and keepers",
+      "when": "procession",
+      "effect": "colonnade",
+      "reject": "private rite",
+      "mode": "space",
+      "sources": [
+        "history0"
+      ],
+      "confidence": "single collection",
+      "check": "measureLandmark",
+      "fallback": "review",
+      "exception": "private rite",
+      "test": "measureLandmark"
+    },
+    "water.share": {
+      "version": 1,
+      "label": "Разделить воду у общих ворот / Divide water at common gates",
+      "when": "cooperative",
+      "effect": "paired basins",
+      "reject": "no common water",
+      "mode": "space",
+      "sources": [
+        "multi0"
+      ],
+      "confidence": "single collection",
+      "check": "measureLandmark",
+      "fallback": "review",
+      "exception": "no common water",
+      "test": "measureLandmark"
+    },
+    "water.work": {
+      "version": 1,
+      "label": "Учитывать перепад / Use the head of water",
+      "when": "waterworks",
+      "effect": "canal",
+      "reject": "no head",
+      "mode": "space",
+      "sources": [
+        "hyd0"
+      ],
+      "confidence": "single collection",
+      "check": "twoRoutes",
+      "fallback": "review",
+      "exception": "no head",
+      "test": "twoRoutes"
+    },
+    "water.trace": {
+      "version": 1,
+      "label": "Повторить знак скрытой линии / Repeat a buried route clue",
+      "when": "conduit",
+      "effect": "vents",
+      "reject": "no conduit",
+      "mode": "space",
+      "sources": [
+        "ab0"
+      ],
+      "confidence": "single collection",
+      "check": "twoRoutes",
+      "fallback": "review",
+      "exception": "no conduit",
+      "test": "twoRoutes"
+    },
+    "power.mill": {
+      "version": 1,
+      "label": "Показать путь сырья и привода / Reveal supply and drive",
+      "when": "industry",
+      "effect": "mill",
+      "reject": "no power",
+      "mode": "space",
+      "sources": [
+        "ag0"
+      ],
+      "confidence": "single collection",
+      "check": "measureLandmark",
+      "fallback": "review",
+      "exception": "no power",
+      "test": "measureLandmark"
+    },
+    "power.court": {
+      "version": 1,
+      "label": "Показать иерархию дворов / Layer courts",
+      "when": "treasury",
+      "effect": "enclosure",
+      "reject": "no custody",
+      "mode": "space",
+      "sources": [
+        "ban3"
+      ],
+      "confidence": "single collection",
+      "check": "measureLandmark",
+      "fallback": "review",
+      "exception": "no custody",
+      "test": "measureLandmark"
+    },
+    "power.cool": {
+      "version": 1,
+      "label": "Сопоставить машинный зал и охлаждение / Link plant and cooling",
+      "when": "compute",
+      "effect": "cooling",
+      "reject": "no utility",
+      "mode": "space",
+      "sources": [
+        "dat0"
+      ],
+      "confidence": "single collection",
+      "check": "measureLandmark",
+      "fallback": "review",
+      "exception": "no utility",
+      "test": "measureLandmark"
+    },
+    "myth.debt": {
+      "version": 1,
+      "label": "Отметить срок обязательства / Mark an obligation period",
+      "when": "debt",
+      "effect": "term record",
+      "reject": "unconditional gift",
+      "mode": "author",
+      "sources": [
+        "debt0"
+      ],
+      "confidence": "single collection",
+      "check": "author",
+      "fallback": "review",
+      "exception": "unconditional gift",
+      "test": "manual"
+    },
+    "myth.limit": {
+      "version": 1,
+      "label": "Показать предел и исключение / Show limits and exceptions",
+      "when": "ration",
+      "effect": "measuring marks",
+      "reject": "no scarcity",
+      "mode": "author",
+      "sources": [
+        "limit0"
+      ],
+      "confidence": "single collection",
+      "check": "author",
+      "fallback": "review",
+      "exception": "no scarcity",
+      "test": "manual"
+    }
+  },
+  "area": {
+    "Dark Souls Remastered": [
+      {
+        "name": "Northern Undead Asylum",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "area description",
+        "source": "ds1",
+        "map": "https://dsmap.link/ds1/northern-undead-asylum/"
+      },
+      {
+        "name": "Firelink Shrine",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "dm0",
+        "map": "https://dsmap.link/ds1/firelink-shrine/"
+      },
+      {
+        "name": "Undead Burg",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_undead_burg",
+        "observation": "Через здание на верх стены / House to rampart",
+        "where": "L214"
+      },
+      {
+        "name": "Undead Parish",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "dm1"
+      },
+      {
+        "name": "Lower Undead Burg",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_depths",
+        "observation": "Переход в водостоки по ключу / Keyed descent to waterworks",
+        "where": "L206"
+      },
+      {
+        "name": "The Depths",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_depths",
+        "observation": "Подход к двери и доступ за ней различаются / Approach and entitlement differ",
+        "where": "L197–207"
+      },
+      {
+        "name": "Blighttown",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "area description",
+        "source": "ds1",
+        "map": "https://dsmap.link/ds1/blighttown/"
+      },
+      {
+        "name": "Quelaag's Domain",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "index only",
+        "source": "ds1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "The Great Hollow",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "index only",
+        "source": "ds1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Ash Lake",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_ash_lake",
+        "observation": "Отдых по краям вытянутого участка / Rest at opposite ends",
+        "where": "L186"
+      },
+      {
+        "name": "Darkroot Garden",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_darkroot_garden",
+        "observation": "Несколько направлений подхода / Multiple approaches",
+        "where": "L192"
+      },
+      {
+        "name": "Darkroot Basin",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_darkroot_basin",
+        "observation": "Привал в пещере на пути к другой области / Cave rest on a through route",
+        "where": "L189–190"
+      },
+      {
+        "name": "Valley of Drakes",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_valley_of_drakes",
+        "observation": "Взятие добычи пробуждает опасность / Looting triggers risk",
+        "where": "L215"
+      },
+      {
+        "name": "New Londo Ruins",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "dsalt0"
+      },
+      {
+        "name": "The Abyss",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "index only",
+        "source": "ds1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "The Catacombs",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "index only",
+        "source": "ds1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Tomb of the Giants",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_tomb_of_the_giants",
+        "observation": "Увидеть привал с кромки до спуска / View a refuge across a ledge",
+        "where": "L200"
+      },
+      {
+        "name": "Sen's Fortress",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "index only",
+        "source": "ds1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Anor Londo",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "area description",
+        "source": "ds1",
+        "map": "https://dsmap.link/ds1/anor-londo/"
+      },
+      {
+        "name": "Painted World of Ariamis",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_painted_world_of_ariamis",
+        "observation": "Требуется предмет из другого места / Remote prerequisite",
+        "where": "L206"
+      },
+      {
+        "name": "The Duke's Archives",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "index only",
+        "source": "ds1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Crystal Cave",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_crystal_cave",
+        "observation": "Возврат на невидимую опору особенно труден / Hidden return support complicates recovery",
+        "where": "L185"
+      },
+      {
+        "name": "Demon Ruins",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "area description",
+        "source": "ds1",
+        "map": "https://dsmap.link/ds1/demon-ruins/"
+      },
+      {
+        "name": "Lost Izalith",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_lost_izalith",
+        "observation": "Открытый обход служит позицией обзора / New bypass changes sight lines",
+        "where": "L197"
+      },
+      {
+        "name": "Kiln of the First Flame",
+        "edition": "base",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_kiln_of_the_first_flame",
+        "observation": "Общая цель после нескольких условий / Convergent prerequisites",
+        "where": "L172"
+      },
+      {
+        "name": "Oolacile Sanctuary",
+        "edition": "DLC",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_oolacile_sanctuary",
+        "observation": "Находка в стороне от опорной точки / A find beside a rest point",
+        "where": "L179–181"
+      },
+      {
+        "name": "Royal Wood",
+        "edition": "DLC",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "darea0"
+      },
+      {
+        "name": "Oolacile Township",
+        "edition": "DLC",
+        "index": "ds1",
+        "scope": "index only",
+        "source": "ds1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Chasm of the Abyss",
+        "edition": "DLC",
+        "index": "ds1",
+        "scope": "selected route/state",
+        "source": "area_chasm_of_the_abyss",
+        "observation": "Шаг меняет воспринимаемую границу / Contact reveals a false edge",
+        "where": "L190"
+      }
+    ],
+    "Bloodborne": [
+      {
+        "name": "Hunter's Dream",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "index only",
+        "source": "areaB1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Central Yharnam",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "selected route/state",
+        "source": "bbw0",
+        "map": "https://dsmap.link/bloodborne/central-yharnam/"
+      },
+      {
+        "name": "Cathedral Ward",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "selected route/state",
+        "source": "barea1"
+      },
+      {
+        "name": "Upper Cathedral Ward",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "selected route/state",
+        "source": "area_upper_cathedral_ward",
+        "observation": "Необязательная область открывается издалека / Optional district unlocked elsewhere",
+        "where": "L180"
+      },
+      {
+        "name": "Old Yharnam",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "index only",
+        "source": "areaB1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Hemwick Charnel Lane",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "selected route/state",
+        "source": "area_hemwick_charnel_lane",
+        "observation": "Боковая дорога от большой святыни / Side route off a landmark",
+        "where": "L181–186"
+      },
+      {
+        "name": "Forsaken Castle Cainhurst",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "index only",
+        "source": "areaB1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Forbidden Woods",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "area description",
+        "source": "areaB1",
+        "map": "https://dsmap.link/bloodborne/forbidden-woods/"
+      },
+      {
+        "name": "Byrgenwerth",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "selected route/state",
+        "source": "area_byrgenwerth",
+        "observation": "Площадка на подъёме к ключу / Landing before a key",
+        "where": "L184"
+      },
+      {
+        "name": "Yahar'gul, Unseen Village",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "selected route/state",
+        "source": "bbalt1"
+      },
+      {
+        "name": "Lecture Building",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "selected route/state",
+        "source": "area_lecture_building",
+        "observation": "Этажи различаются обязательностью / Different obligations by floor",
+        "where": "L174–175"
+      },
+      {
+        "name": "Nightmare Frontier",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "area description",
+        "source": "areaB1",
+        "map": "https://dsmap.link/bloodborne/nightmare-frontier/"
+      },
+      {
+        "name": "Nightmare of Mensis",
+        "edition": "base",
+        "index": "areaB1",
+        "scope": "index only",
+        "source": "areaB1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Hunter's Nightmare",
+        "edition": "DLC",
+        "index": "areaB1",
+        "scope": "index only",
+        "source": "areaB1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Research Hall",
+        "edition": "DLC",
+        "index": "areaB1",
+        "scope": "index only",
+        "source": "areaB1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Fishing Hamlet",
+        "edition": "DLC",
+        "index": "areaB1",
+        "scope": "index only",
+        "source": "areaB1",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      }
+    ],
+    "Queen’s Domain": [
+      {
+        "name": "Isle of Neasied",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "selected route/state",
+        "source": "webgame0"
+      },
+      {
+        "name": "Obmuer Temple",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "selected route/state",
+        "source": "qm0",
+        "map": "https://queensdomainatlas.com/areas/obmuer-temple.html"
+      },
+      {
+        "name": "Tower of Knowledge",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "selected route/state",
+        "source": "areaQ3",
+        "map": "https://queensdomainatlas.com/areas/tower-of-knowledge.html"
+      },
+      {
+        "name": "Deimpo Mausoleum",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "selected route/state",
+        "source": "webgame0",
+        "map": "https://queensdomainatlas.com/areas/deimpo-mausoleum.html"
+      },
+      {
+        "name": "Ancient World",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "selected route/state",
+        "source": "webgame0",
+        "map": "https://queensdomainatlas.com/areas/ancient-world.html"
+      },
+      {
+        "name": "Ventilation Shaft",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "selected route/state",
+        "source": "webgame0",
+        "map": "https://queensdomainatlas.com/areas/ventilation-shaft.html"
+      },
+      {
+        "name": "Siraatsu Castle",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "area description",
+        "source": "area_siraatsu-castle",
+        "map": "https://queensdomainatlas.com/areas/siraatsu-castle.html"
+      },
+      {
+        "name": "Underworld",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "index only",
+        "source": "qi5",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Forgotten Dungeon",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "index only",
+        "source": "qi5",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Record of Sin",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "area description",
+        "source": "qi5",
+        "map": "https://queensdomainatlas.com/areas/record-of-sin.html"
+      },
+      {
+        "name": "Rotting Cavern",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "area description",
+        "source": "area_rotting-cavern",
+        "map": "https://queensdomainatlas.com/areas/rotting-cavern.html"
+      },
+      {
+        "name": "Verdant Hollow",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "index only",
+        "source": "qi5",
+        "map": "https://queensdomainatlas.com/areas/verdant-hollow.html",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Puwema's Temple",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "index only",
+        "source": "qi5",
+        "map": "https://queensdomainatlas.com/areas/puwemas-temple.html",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      },
+      {
+        "name": "Petrified Garden",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "area description",
+        "source": "qi5",
+        "map": "https://queensdomainatlas.com/areas/petrified-garden.html"
+      },
+      {
+        "name": "Umbada's Islet",
+        "edition": "base",
+        "index": "qi5",
+        "scope": "index only",
+        "source": "qi5",
+        "limitation": "No verified traversal. Index only / Проверен только указатель."
+      }
+    ],
+    "Sekiro": [
+      {
+        "name": "Ashina Reservoir",
+        "index": "areaS4",
+        "source": "areaS8",
+        "scope": "selected route/state",
+        "edition": "base"
+      },
+      {
+        "name": "Ashina Outskirts",
+        "index": "areaS4",
+        "source": "areaS11",
+        "scope": "selected route/state",
+        "edition": "base"
+      },
+      {
+        "name": "Hirata Estate",
+        "index": "areaS4",
+        "source": "sHirata",
+        "scope": "selected route/state",
+        "edition": "base"
+      },
+      {
+        "name": "Ashina Castle",
+        "index": "areaS4",
+        "source": "sw0",
+        "scope": "selected route/state",
+        "edition": "base"
+      },
+      {
+        "name": "Ashina Castle • invaded",
+        "index": "areaS4",
+        "source": "sw3",
+        "scope": "selected route/state",
+        "edition": "base"
+      },
+      {
+        "name": "Abandoned Dungeon",
+        "index": "areaS4",
+        "source": "areaS3",
+        "scope": "selected route/state",
+        "edition": "base"
+      },
+      {
+        "name": "Senpou Temple",
+        "index": "areaS4",
+        "source": "sSenpou",
+        "scope": "selected route/state",
+        "edition": "base"
+      },
+      {
+        "name": "Ashina Depths",
+        "index": "areaS4",
+        "source": "areaS0",
+        "scope": "selected route/state",
+        "edition": "base"
+      },
+      {
+        "name": "Sunken Valley",
+        "index": "areaS4",
+        "source": "areaS2",
+        "scope": "selected route/state",
+        "edition": "base"
+      },
+      {
+        "name": "Fountainhead Palace",
+        "index": "areaS4",
+        "source": "areaS9",
+        "scope": "selected route/state",
+        "edition": "base"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "url": "https://www.youtube.com/watch?v=tFFJDzK4vYw",
+      "scope": "Index only. Video not verified."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YP7mMyPKEPU",
+      "scope": "Index only. Video not verified."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=cIflr4FGgrg",
+      "scope": "Index only. Video not verified."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0RXuGFHg80o",
+      "scope": "Chapters only 08:10, 19:35, 37:10. No frame verification."
+    },
+    {
+      "url": "https://colouredteh.github.io/sekiro-map/",
+      "scope": "Interactive layout unavailable. Text routes only."
+    }
+  ]
+}

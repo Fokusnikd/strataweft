@@ -1,0 +1,2194 @@
+{
+  "era.enlightenment": {
+    "label": "Enlightenment / Просвещение",
+    "cues": [
+      "enlighten",
+      "просвещени",
+      "experiment",
+      "опытн"
+    ],
+    "trace": "A demonstration axis joins a public lecture room to instrument stores / Ось демонстраций соединяет публичный зал с хранилищем приборов",
+    "sources": [
+      "ri",
+      "orrery"
+    ],
+    "values": {
+      "grid": "radial",
+      "streetWidth": 5,
+      "court": "ring",
+      "route": "axis",
+      "structure": "colonnade",
+      "roof": "vaulted",
+      "openings": "arched",
+      "bayWidth": 3.6,
+      "material": "limestone",
+      "lighting": "lantern",
+      "craft": "turned",
+      "storage": "carved",
+      "surface": "slabs"
+    },
+    "suggest": [
+      "institute",
+      "orrery"
+    ],
+    "status": "design"
+  },
+  "era.technological": {
+    "label": "Systems age / Век систем",
+    "cues": [
+      "technolog",
+      "machine",
+      "сервер",
+      "машин",
+      "технолог",
+      "вычислит"
+    ],
+    "trace": "Service ducts link replaceable units / Короба обслуживания связывают сменные узлы",
+    "sources": [
+      "dat0"
+    ],
+    "base": "technological",
+    "suggest": [
+      "compute",
+      "lab"
+    ],
+    "tags": [
+      "power",
+      "automation"
+    ],
+    "status": "design"
+  },
+  "culture.academics": {
+    "label": "Public experimenters / Общество экспериментаторов",
+    "cues": [
+      "experiment",
+      "лектор",
+      "опыт",
+      "учён",
+      "ученые"
+    ],
+    "trace": "Public demonstrations share a wall with private records / Открытые демонстрации и закрытые записи разделены одной стеной",
+    "sources": [
+      "ri"
+    ],
+    "values": {
+      "access": "shared",
+      "ritual": "reading",
+      "symbol": "seal",
+      "finish": "inlay",
+      "display": "relief",
+      "seating": "bench",
+      "density": "standard",
+      "clearance": 0.75
+    },
+    "suggest": [
+      "institute",
+      "lab"
+    ],
+    "tags": [
+      "public"
+    ],
+    "status": "design"
+  },
+  "belief.secular": {
+    "label": "Civic compact / Светский уклад",
+    "cues": [
+      "secular",
+      "светск",
+      "нерелиги"
+    ],
+    "trace": "Public records give authority to a civic decision / Открытые записи подтверждают решение общины",
+    "sources": [
+      "ri"
+    ],
+    "values": {
+      "ritual": "none",
+      "symbol": "none",
+      "display": "mark"
+    },
+    "suggest": [
+      "council",
+      "register"
+    ],
+    "practice": {
+      "focus": "civic register / городской реестр",
+      "institution": "clerks / писари",
+      "taboo": "no sacred office / без священной должности"
+    },
+    "status": "design"
+  },
+  "land.plain": {
+    "label": "Level ground / Равнина",
+    "cues": [
+      "plain",
+      "level",
+      "равнин",
+      "плоск"
+    ],
+    "trace": "A shared horizon permits an uninterrupted view / Один горизонт оставляет прямой обзор",
+    "sources": [
+      "ri"
+    ],
+    "base": "plain",
+    "status": "design"
+  },
+  "era.rooftowns": {
+    "label": "Agrarian roof settlements / Земледельческие поселения крыш",
+    "cues": [
+      "neolithic",
+      "neolith",
+      "adobe",
+      "неолит",
+      "сырцов",
+      "плотнозастро"
+    ],
+    "trace": "A roof landing serves neighbouring homes without a ground lane / С крыш входят в соседние дома без наземного переулка",
+    "sources": [
+      "roof",
+      "sk0"
+    ],
+    "values": {
+      "grid": "contour",
+      "streetWidth": 2,
+      "court": "stepped",
+      "route": "rise",
+      "structure": "timber",
+      "roof": "flat",
+      "openings": "slits",
+      "bayWidth": 1.8,
+      "material": "clay",
+      "lighting": "daylight",
+      "craft": "hand",
+      "storage": "panel",
+      "surface": "slabs"
+    },
+    "suggest": [
+      "roofhouse",
+      "granary",
+      "hearth"
+    ],
+    "status": "design"
+  },
+  "era.tablets": {
+    "label": "Age of clay ledgers / Век глиняных записей",
+    "cues": [
+      "uruk",
+      "bronze",
+      "cuneiform",
+      "клинопис",
+      "междуреч",
+      "бронзов"
+    ],
+    "trace": "Seal impressions track goods between store and gate / Оттиски печатей связывают хранилище с воротами",
+    "sources": [
+      "uruk",
+      "tablet"
+    ],
+    "values": {
+      "grid": "woven",
+      "streetWidth": 3,
+      "court": "square",
+      "route": "fork",
+      "structure": "masonry",
+      "roof": "flat",
+      "openings": "slits",
+      "bayWidth": 2,
+      "material": "brick",
+      "lighting": "oil",
+      "craft": "hand",
+      "storage": "rack",
+      "surface": "slabs"
+    },
+    "suggest": [
+      "tablet_house",
+      "granary",
+      "toll"
+    ],
+    "status": "design"
+  },
+  "era.aqueducts": {
+    "label": "Aqueduct cities / Век акведуков",
+    "cues": [
+      "aqueduct",
+      "roman",
+      "antiqu",
+      "антич",
+      "акведук",
+      "римск"
+    ],
+    "trace": "The route crosses a conduit at different heights / Маршрут пересекает водовод на разных высотах",
+    "sources": [
+      "aqueduct"
+    ],
+    "values": {
+      "grid": "orthogonal",
+      "streetWidth": 5,
+      "court": "square",
+      "route": "loop",
+      "structure": "colonnade",
+      "roof": "vaulted",
+      "openings": "arched",
+      "bayWidth": 3.8,
+      "material": "stone",
+      "lighting": "oil",
+      "craft": "cast",
+      "storage": "panel",
+      "surface": "slabs"
+    },
+    "suggest": [
+      "aqueduct",
+      "public_bath",
+      "cistern"
+    ],
+    "status": "design"
+  },
+  "era.medieval": {
+    "label": "Medieval towns / Средневековые города",
+    "cues": [
+      "medieval",
+      "feudal",
+      "средневек",
+      "феодаль"
+    ],
+    "trace": "A defended threshold shelters an inner court / За защищённым порогом расположен внутренний двор",
+    "sources": [
+      "abbey",
+      "history0"
+    ],
+    "base": "medieval",
+    "suggest": [
+      "gatehouse",
+      "cloister_house",
+      "market_hall"
+    ],
+    "status": "design"
+  },
+  "era.renaissance": {
+    "label": "Renaissance / Возрождение",
+    "cues": [
+      "renaissance",
+      "ренессанс",
+      "возрождени"
+    ],
+    "trace": "A civic square frames several competing frontages / На площади соперничают фасады нескольких заказчиков",
+    "sources": [
+      "square"
+    ],
+    "base": "renaissance",
+    "suggest": [
+      "council",
+      "assay",
+      "orrery"
+    ],
+    "status": "design"
+  },
+  "era.mills": {
+    "label": "Industrial mills / Промышленные мануфактуры",
+    "cues": [
+      "industrial",
+      "factory",
+      "factories",
+      "steam",
+      "mill",
+      "индустри",
+      "фабрик",
+      "мануфактур",
+      "завод"
+    ],
+    "trace": "Following the drive belt leads back to water and workers’ homes / Привод приводит к воде и домам рабочих",
+    "sources": [
+      "ag0",
+      "hyd0"
+    ],
+    "values": {
+      "grid": "contour",
+      "streetWidth": 4,
+      "court": "covered",
+      "route": "fork",
+      "structure": "masonry",
+      "roof": "pitched",
+      "openings": "framed",
+      "bayWidth": 4.4,
+      "material": "brick",
+      "lighting": "lantern",
+      "craft": "cast",
+      "storage": "rack",
+      "surface": "cobbles"
+    },
+    "suggest": [
+      "spinner",
+      "wheel",
+      "tenement"
+    ],
+    "status": "design"
+  },
+  "era.frame": {
+    "label": "Frame construction / Каркасный модернизм",
+    "cues": [
+      "modernism",
+      "bauhaus",
+      "модернизм",
+      "конструктивизм",
+      "баухаус"
+    ],
+    "trace": "A glazed workshop can be read from the circulation gallery / Через остекление мастерской из галереи виден её распорядок",
+    "sources": [
+      "frame"
+    ],
+    "values": {
+      "grid": "orthogonal",
+      "streetWidth": 6,
+      "court": "covered",
+      "route": "axis",
+      "structure": "shell",
+      "roof": "flat",
+      "openings": "ribbon",
+      "bayWidth": 5,
+      "material": "glass",
+      "lighting": "electric",
+      "craft": "modular",
+      "storage": "rack",
+      "surface": "slabs"
+    },
+    "suggest": [
+      "design_school",
+      "assembly",
+      "terminal"
+    ],
+    "tags": [
+      "power"
+    ],
+    "status": "design"
+  },
+  "era.deepspace": {
+    "label": "Orbital habitats / Орбитальные поселения",
+    "cues": [
+      "orbital",
+      "station",
+      "habitat",
+      "orbit",
+      "космическ",
+      "орбит",
+      "гермо"
+    ],
+    "trace": "Isolated loops separate service and inhabited compartments / Отдельные контуры разводят обслуживание и жильё",
+    "sources": [
+      "dat0"
+    ],
+    "values": {
+      "grid": "radial",
+      "streetWidth": 3.4,
+      "court": "ring",
+      "route": "loop",
+      "structure": "shell",
+      "roof": "ribbed",
+      "openings": "slits",
+      "bayWidth": 2,
+      "material": "iron",
+      "lighting": "electric",
+      "craft": "modular",
+      "storage": "sealed",
+      "surface": "plates"
+    },
+    "suggest": [
+      "airlock",
+      "greenhouse",
+      "receiver"
+    ],
+    "tags": [
+      "automation",
+      "power"
+    ],
+    "status": "design"
+  },
+  "era.salvage": {
+    "label": "Age of repair / Век восстановления",
+    "cues": [
+      "salvage",
+      "rebuild",
+      "postcollapse",
+      "восстановлен",
+      "руин",
+      "катастроф",
+      "уцелел"
+    ],
+    "trace": "New timber repairs follow old foundations / Деревянные вставки идут по старым основаниям",
+    "sources": [
+      "ban3",
+      "firelink"
+    ],
+    "values": {
+      "grid": "woven",
+      "streetWidth": 2.8,
+      "court": "stepped",
+      "route": "loop",
+      "structure": "timber",
+      "roof": "pitched",
+      "openings": "framed",
+      "bayWidth": 2.6,
+      "material": "timber",
+      "lighting": "oil",
+      "craft": "hand",
+      "storage": "panel",
+      "surface": "boards"
+    },
+    "suggest": [
+      "salvage",
+      "repair_hall",
+      "refuge"
+    ],
+    "tags": [
+      "layered"
+    ],
+    "status": "design"
+  },
+  "era.clockwork": {
+    "label": "Precision workshops / Век точных механизмов",
+    "cues": [
+      "clockwork",
+      "automata",
+      "mechanical",
+      "часовщик",
+      "механич",
+      "шестерён",
+      "мануфактур"
+    ],
+    "trace": "A common measure sets the spacing of workstations / Общая мера задаёт шаг рабочих мест",
+    "sources": [
+      "orrery",
+      "sky"
+    ],
+    "values": {
+      "grid": "radial",
+      "streetWidth": 4,
+      "court": "ring",
+      "route": "rise",
+      "structure": "masonry",
+      "roof": "vaulted",
+      "openings": "arched",
+      "bayWidth": 3,
+      "material": "bronze",
+      "lighting": "lantern",
+      "craft": "turned",
+      "storage": "carved",
+      "surface": "slabs"
+    },
+    "suggest": [
+      "clock_hall",
+      "orrery",
+      "assay"
+    ],
+    "status": "design"
+  },
+  "land.hills": {
+    "label": "Stepped hillside / Террасы склона",
+    "cues": [
+      "hill",
+      "slope",
+      "hillside",
+      "холм",
+      "склон",
+      "террас"
+    ],
+    "trace": "Landings turn a steep climb into a chain of views / Площадки разбивают подъём на череду видов",
+    "sources": [
+      "sk0",
+      "grove"
+    ],
+    "base": "hills",
+    "suggest": [
+      "lookout_post",
+      "terrace"
+    ],
+    "status": "design"
+  },
+  "land.shore": {
+    "label": "Tidal coast / Приливное побережье",
+    "cues": [
+      "coast",
+      "shore",
+      "tidal",
+      "берег",
+      "побереж",
+      "прилив"
+    ],
+    "trace": "Boards above the spray show the safe approach / Настил над брызгами выдаёт безопасный подход",
+    "sources": [
+      "water0",
+      "qi0"
+    ],
+    "base": "shore",
+    "suggest": [
+      "slip",
+      "dock"
+    ],
+    "tags": [
+      "coast"
+    ],
+    "status": "design"
+  },
+  "land.wet": {
+    "label": "Rain country / Дождливая местность",
+    "cues": [
+      "rain",
+      "wet",
+      "дожд",
+      "ливн",
+      "сырост"
+    ],
+    "trace": "Drip lines mark shelter boundaries / Капель отмечает край укрытия",
+    "sources": [
+      "multi0"
+    ],
+    "base": "wet",
+    "suggest": [
+      "cistern",
+      "shelter_gate"
+    ],
+    "tags": [
+      "rain"
+    ],
+    "status": "design"
+  },
+  "land.ravine": {
+    "label": "Ravine / Овраг",
+    "cues": [
+      "ravine",
+      "canyon",
+      "gorge",
+      "овраг",
+      "ущель",
+      "каньон"
+    ],
+    "trace": "A high span and low crossing frame one another / Верхний пролёт и нижняя переправа видны друг с друга",
+    "sources": [
+      "aqueduct",
+      "sk0"
+    ],
+    "values": {
+      "ground": "rock",
+      "grid": "contour",
+      "court": "stepped",
+      "surface": "slabs"
+    },
+    "suggest": [
+      "rope_cross",
+      "aqueduct"
+    ],
+    "status": "design"
+  },
+  "land.marsh": {
+    "label": "Wetland / Заболоченная низина",
+    "cues": [
+      "marsh",
+      "swamp",
+      "fen",
+      "болот",
+      "топь",
+      "отмел"
+    ],
+    "trace": "An elevated boardwalk avoids inundated ground / Поднятый настил обходит затопленную землю",
+    "sources": [
+      "multi0",
+      "dsalt0"
+    ],
+    "values": {
+      "ground": "marsh",
+      "climate": "wet",
+      "grid": "contour",
+      "surface": "boards"
+    },
+    "suggest": [
+      "stilt_hut",
+      "peat_dock"
+    ],
+    "tags": [
+      "flood"
+    ],
+    "status": "design"
+  },
+  "land.arid": {
+    "label": "Dry basin / Засушливая котловина",
+    "cues": [
+      "desert",
+      "arid",
+      "drought",
+      "пустын",
+      "засух",
+      "сухой"
+    ],
+    "trace": "A covered court draws paths to a single water point / Дороги сходятся в крытом дворе у единственного источника",
+    "sources": [
+      "road",
+      "ab0"
+    ],
+    "values": {
+      "ground": "level",
+      "climate": "temperate",
+      "court": "covered",
+      "surface": "slabs"
+    },
+    "suggest": [
+      "caravan",
+      "cistern"
+    ],
+    "tags": [
+      "arid"
+    ],
+    "status": "design"
+  },
+  "land.forest": {
+    "label": "Sacred woodland / Лесной массив",
+    "cues": [
+      "forest",
+      "grove",
+      "wood",
+      "лесн",
+      "лес",
+      "рощ"
+    ],
+    "trace": "Glades lead from a broad approach into a sheltered path / От открытых полян тропа уходит под кроны",
+    "sources": [
+      "grove"
+    ],
+    "values": {
+      "ground": "level",
+      "climate": "wet",
+      "grid": "woven",
+      "surface": "boards"
+    },
+    "suggest": [
+      "grove",
+      "forester"
+    ],
+    "tags": [
+      "rain"
+    ],
+    "status": "design"
+  },
+  "land.cavern": {
+    "label": "Underground shelf / Подземный уступ",
+    "cues": [
+      "cave",
+      "cavern",
+      "underground",
+      "подзем",
+      "пещер",
+      "катакомб"
+    ],
+    "trace": "Raised platforms mark the way out of a hollow / Поднятые площадки обозначают выход из полости",
+    "sources": [
+      "area_rotting-cavern",
+      "webgame0"
+    ],
+    "values": {
+      "ground": "rock",
+      "court": "stepped",
+      "grid": "contour",
+      "surface": "slabs"
+    },
+    "suggest": [
+      "cavern",
+      "mine_cage"
+    ],
+    "tags": [
+      "underground"
+    ],
+    "status": "design"
+  },
+  "land.snow": {
+    "label": "Snow pass / Снежный перевал",
+    "cues": [
+      "snow",
+      "frost",
+      "glacier",
+      "snowy",
+      "снег",
+      "ледник",
+      "мороз"
+    ],
+    "trace": "Sheltered stops and posts mark the pass / Вешки и укрытия размечают перевал",
+    "sources": [
+      "sk0",
+      "road"
+    ],
+    "values": {
+      "ground": "slope",
+      "grid": "contour",
+      "court": "covered",
+      "roof": "pitched",
+      "surface": "boards"
+    },
+    "suggest": [
+      "shelter_gate",
+      "pass"
+    ],
+    "tags": [
+      "snow"
+    ],
+    "status": "design"
+  },
+  "culture.pilgrims": {
+    "label": "Pilgrim confraternities / Братства паломников",
+    "cues": [
+      "pilgrim",
+      "procession",
+      "паломн",
+      "шеств",
+      "богомоль"
+    ],
+    "trace": "A worn middle lane leaves room for those carrying offerings / Вытоптанная середина остаётся свободной для даров",
+    "sources": [
+      "history0"
+    ],
+    "base": "pilgrims",
+    "suggest": [
+      "pilgrim",
+      "sanctuary_gate"
+    ],
+    "tags": [
+      "votive"
+    ],
+    "status": "design"
+  },
+  "culture.scribes": {
+    "label": "Record keepers / Хранители записей",
+    "cues": [
+      "scribe",
+      "registrar",
+      "archivist",
+      "писц",
+      "писар",
+      "архивист",
+      "летопис"
+    ],
+    "trace": "A witness reads a seal before admitting a visitor / Свидетель проверяет печать перед входом посетителя",
+    "sources": [
+      "tablet"
+    ],
+    "base": "scribes",
+    "suggest": [
+      "tablet_house",
+      "scriptorium",
+      "register"
+    ],
+    "status": "design"
+  },
+  "culture.makers": {
+    "label": "Workshop guild / Артель мастеров",
+    "cues": [
+      "forge",
+      "maker",
+      "guild",
+      "artisan",
+      "цех",
+      "гильди",
+      "ремесл",
+      "мастер"
+    ],
+    "trace": "Trade marks follow work from station to station / Знаки мастеров сопровождают изделие по всему цеху",
+    "sources": [
+      "ag0"
+    ],
+    "base": "makers",
+    "suggest": [
+      "smithy",
+      "repair_hall",
+      "kiln"
+    ],
+    "status": "design"
+  },
+  "culture.caravans": {
+    "label": "Caravan hosts / Хозяева караванов",
+    "cues": [
+      "caravan",
+      "inn",
+      "merchant",
+      "купец",
+      "купц",
+      "торговец",
+      "караван"
+    ],
+    "trace": "A broad yard receives loads before people enter / Широкий двор принимает груз до входа людей",
+    "sources": [
+      "road"
+    ],
+    "values": {
+      "access": "shared",
+      "ritual": "assembly",
+      "symbol": "knot",
+      "finish": "incised",
+      "display": "mark",
+      "seating": "bench",
+      "density": "standard",
+      "clearance": 1
+    },
+    "suggest": [
+      "caravan",
+      "market_hall",
+      "water_house"
+    ],
+    "status": "design"
+  },
+  "culture.wardens": {
+    "label": "Keepers of thresholds / Привратники",
+    "cues": [
+      "guard",
+      "sentry",
+      "patrol",
+      "караул",
+      "дозор",
+      "страж"
+    ],
+    "trace": "A staffed threshold leaves an inspectable record / У охраняемой границы остаётся журнал проходов",
+    "sources": [
+      "abbey",
+      "barea1"
+    ],
+    "values": {
+      "access": "guarded",
+      "ritual": "vigil",
+      "symbol": "seal",
+      "finish": "plain",
+      "display": "mark",
+      "seating": "stool",
+      "density": "sparse",
+      "clearance": 0.95
+    },
+    "suggest": [
+      "watch",
+      "pass_office",
+      "gatehouse"
+    ],
+    "status": "design"
+  },
+  "culture.waterkeepers": {
+    "label": "Water stewards / Распорядители воды",
+    "cues": [
+      "irrigation",
+      "sluice",
+      "waterkeeper",
+      "орош",
+      "водосбор",
+      "водораспредел",
+      "шлюз"
+    ],
+    "trace": "A public scale records turns at the inlet / Публичная шкала фиксирует очередь у водозабора",
+    "sources": [
+      "multi0"
+    ],
+    "values": {
+      "access": "shared",
+      "ritual": "washing",
+      "symbol": "wave",
+      "finish": "incised",
+      "display": "relief",
+      "seating": "bench",
+      "density": "standard",
+      "clearance": 0.85
+    },
+    "suggest": [
+      "sluice",
+      "gauge",
+      "water_house"
+    ],
+    "tags": [
+      "spring"
+    ],
+    "status": "design"
+  },
+  "culture.ferrymen": {
+    "label": "Boat crews / Перевозчики",
+    "cues": [
+      "ferryman",
+      "boat",
+      "dock",
+      "sailor",
+      "лодоч",
+      "паром",
+      "перевозчик",
+      "матрос"
+    ],
+    "trace": "A waiting bench faces the mooring and tide marks / С места ожидания видны швартовы и метки прилива",
+    "sources": [
+      "road",
+      "qm0"
+    ],
+    "values": {
+      "access": "service",
+      "ritual": "none",
+      "symbol": "wave",
+      "finish": "painted",
+      "display": "mark",
+      "seating": "bench",
+      "density": "sparse",
+      "clearance": 1.1
+    },
+    "suggest": [
+      "dock",
+      "peat_dock",
+      "ferry_house"
+    ],
+    "status": "design"
+  },
+  "culture.houses": {
+    "label": "Kin households / Родовые дома",
+    "cues": [
+      "lineage",
+      "kin",
+      "clan",
+      "household",
+      "родов",
+      "предк",
+      "клан",
+      "родств"
+    ],
+    "trace": "A sequence of thresholds remembers successive households / Разные пороги отмечают смену поколений",
+    "sources": [
+      "roof",
+      "tomb"
+    ],
+    "values": {
+      "access": "shared",
+      "ritual": "vigil",
+      "symbol": "reed",
+      "finish": "painted",
+      "display": "relief",
+      "seating": "stool",
+      "density": "abundant",
+      "clearance": 0.7
+    },
+    "suggest": [
+      "roofhouse",
+      "tenement",
+      "memorial"
+    ],
+    "status": "design"
+  },
+  "culture.recluses": {
+    "label": "Enclosed community / Закрытая община",
+    "cues": [
+      "monastic",
+      "abbey",
+      "monks",
+      "монаш",
+      "обител",
+      "монастыр"
+    ],
+    "trace": "A quiet circuit skirts the visitors’ hall / Тихий обход огибает зал посетителей",
+    "sources": [
+      "abbey"
+    ],
+    "values": {
+      "access": "guarded",
+      "ritual": "reading",
+      "symbol": "palm",
+      "finish": "plain",
+      "display": "none",
+      "seating": "bench",
+      "density": "sparse",
+      "clearance": 0.8
+    },
+    "suggest": [
+      "cloister_house",
+      "herbal_room",
+      "hermitage"
+    ],
+    "status": "design"
+  },
+  "culture.council": {
+    "label": "Council of neighbours / Совет соседей",
+    "cues": [
+      "council",
+      "assembly",
+      "commune",
+      "вече",
+      "совет",
+      "сосед",
+      "общин"
+    ],
+    "trace": "A seated circle leaves a common floor / Между скамьями оставляют общее пространство",
+    "sources": [
+      "square"
+    ],
+    "values": {
+      "access": "shared",
+      "ritual": "assembly",
+      "symbol": "seal",
+      "finish": "painted",
+      "display": "relief",
+      "seating": "bench",
+      "density": "standard",
+      "clearance": 1,
+      "court": "ring"
+    },
+    "suggest": [
+      "council",
+      "forum",
+      "market_hall"
+    ],
+    "tags": [
+      "public"
+    ],
+    "status": "design"
+  },
+  "culture.court": {
+    "label": "Court patrons / Двор правителя",
+    "cues": [
+      "court",
+      "nobility",
+      "king",
+      "royal",
+      "dynasty",
+      "царск",
+      "монарх",
+      "правител",
+      "династи",
+      "королев"
+    ],
+    "trace": "A ceremonial route controls the first view of the patron / Парадный путь задаёт момент появления заказчика в поле зрения",
+    "sources": [
+      "square",
+      "ban3"
+    ],
+    "values": {
+      "access": "procession",
+      "ritual": "assembly",
+      "symbol": "sun",
+      "finish": "inlay",
+      "display": "statue",
+      "seating": "stool",
+      "density": "abundant",
+      "clearance": 1
+    },
+    "suggest": [
+      "court",
+      "audience_hall",
+      "treasury"
+    ],
+    "status": "design"
+  },
+  "culture.healers": {
+    "label": "House of care / Дом попечения",
+    "cues": [
+      "heal",
+      "infirm",
+      "hospital",
+      "лечен",
+      "лекар",
+      "госпитал",
+      "врач"
+    ],
+    "trace": "Clean and used vessels take different paths / Чистые и использованные сосуды несут разными путями",
+    "sources": [
+      "abbey"
+    ],
+    "values": {
+      "access": "service",
+      "ritual": "washing",
+      "symbol": "reed",
+      "finish": "glazed",
+      "display": "none",
+      "seating": "bench",
+      "density": "standard",
+      "clearance": 1.1
+    },
+    "suggest": [
+      "ward",
+      "herbal_room",
+      "lazaret"
+    ],
+    "status": "design"
+  },
+  "culture.engineers": {
+    "label": "Maintenance crews / Служба эксплуатации",
+    "cues": [
+      "engineer",
+      "operator",
+      "mechanic",
+      "инженер",
+      "обслужив",
+      "оператор",
+      "техник"
+    ],
+    "trace": "Numbered stations share a clear repair aisle / Нумерованные посты выходят в свободный ремонтный проход",
+    "sources": [
+      "dat0"
+    ],
+    "values": {
+      "access": "service",
+      "ritual": "none",
+      "symbol": "knot",
+      "finish": "plain",
+      "display": "mark",
+      "seating": "none",
+      "density": "sparse",
+      "clearance": 1.2
+    },
+    "suggest": [
+      "compute",
+      "repair_hall",
+      "substation"
+    ],
+    "status": "design"
+  },
+  "culture.watchers": {
+    "label": "Sky recorders / Наблюдатели неба",
+    "cues": [
+      "astronomer",
+      "calendar",
+      "skywatch",
+      "астроном",
+      "звездоч",
+      "наблюдател",
+      "календар"
+    ],
+    "trace": "Repeated sight lines connect marked positions / Повторяющиеся визиры связывают точки измерения",
+    "sources": [
+      "sky"
+    ],
+    "values": {
+      "access": "shared",
+      "ritual": "reading",
+      "symbol": "sun",
+      "finish": "incised",
+      "display": "mark",
+      "seating": "stool",
+      "density": "sparse",
+      "clearance": 1
+    },
+    "suggest": [
+      "orrery",
+      "clock_hall",
+      "solar_court"
+    ],
+    "status": "design"
+  },
+  "culture.salvagers": {
+    "label": "Salvage crews / Сборщики уцелевшего",
+    "cues": [
+      "salvager",
+      "scavenger",
+      "reclaim",
+      "разборщик",
+      "утиль",
+      "сборщик"
+    ],
+    "trace": "New labels preserve the old use of a part / Свежая бирка сохраняет прежнее назначение детали",
+    "sources": [
+      "ban3"
+    ],
+    "values": {
+      "access": "service",
+      "ritual": "none",
+      "symbol": "knot",
+      "finish": "plain",
+      "display": "mark",
+      "seating": "none",
+      "density": "abundant",
+      "clearance": 0.75
+    },
+    "suggest": [
+      "salvage",
+      "kiln",
+      "repair_hall"
+    ],
+    "tags": [
+      "layered"
+    ],
+    "status": "design"
+  },
+  "belief.procession": {
+    "label": "Votive pilgrimage / Обетное паломничество",
+    "cues": [
+      "pilgrimage",
+      "vow",
+      "pilgrim",
+      "паломнич",
+      "обет",
+      "шеств"
+    ],
+    "trace": "Leave the central lane clear to carry a gift / Середину пути оставляют свободной, чтобы пронести дар",
+    "sources": [
+      "history0",
+      "grove"
+    ],
+    "values": {
+      "ritual": "offering",
+      "access": "procession",
+      "display": "relief",
+      "symbol": "palm"
+    },
+    "suggest": [
+      "pilgrim",
+      "sanctuary_gate"
+    ],
+    "tags": [
+      "votive"
+    ],
+    "evidence": [
+      "rite.walk"
+    ],
+    "practice": {
+      "focus": "processional gate / ворота шествия",
+      "institution": "guides / проводники",
+      "taboo": "no stalls on the route / не торгуют на пути"
+    },
+    "status": "design"
+  },
+  "belief.ancestors": {
+    "label": "Kin remembrance / Память предков",
+    "cues": [
+      "ancestor",
+      "ancestral",
+      "forebear",
+      "предк",
+      "родов",
+      "помин"
+    ],
+    "trace": "A family niche may move while its name remains in view / Семейную нишу можно перенести, оставив имя на виду",
+    "sources": [
+      "tomb"
+    ],
+    "values": {
+      "ritual": "vigil",
+      "display": "relief",
+      "symbol": "reed",
+      "finish": "painted"
+    },
+    "suggest": [
+      "memorial",
+      "graveyard"
+    ],
+    "practice": {
+      "focus": "name stone / именная плита",
+      "institution": "kin council / родовой совет",
+      "taboo": "do not erase names / имена не стирают"
+    },
+    "status": "design"
+  },
+  "belief.water": {
+    "label": "Custody of springs / Хранение источников",
+    "cues": [
+      "spring",
+      "well",
+      "water",
+      "shrine",
+      "родник",
+      "водн",
+      "источник",
+      "чаш"
+    ],
+    "trace": "One shared basin precedes separated channels / Из общей купели вода уходит в разные каналы",
+    "sources": [
+      "multi0",
+      "bib0"
+    ],
+    "values": {
+      "ritual": "washing",
+      "display": "mark",
+      "symbol": "wave"
+    },
+    "suggest": [
+      "spring_house",
+      "sluice"
+    ],
+    "tags": [
+      "spring"
+    ],
+    "evidence": [
+      "water.share"
+    ],
+    "practice": {
+      "focus": "inlet / водозабор",
+      "institution": "channel keepers / смотрители каналов",
+      "taboo": "no private inlet / нет частной врезки"
+    },
+    "status": "design"
+  },
+  "belief.stars": {
+    "label": "Calendar observance / Почитание небесного цикла",
+    "cues": [
+      "sun",
+      "star",
+      "solstice",
+      "solar",
+      "солнц",
+      "звезд",
+      "равноденств",
+      "небес"
+    ],
+    "trace": "A shadow crosses an open threshold on a chosen day / В отведённый день тень проходит через открытый порог",
+    "sources": [
+      "sky"
+    ],
+    "values": {
+      "ritual": "vigil",
+      "symbol": "sun",
+      "display": "mark",
+      "lighting": "daylight"
+    },
+    "suggest": [
+      "solar_court",
+      "orrery"
+    ],
+    "practice": {
+      "focus": "meridian / меридиан",
+      "institution": "observers / наблюдатели",
+      "taboo": "do not shade the line / не затеняют линию"
+    },
+    "status": "design"
+  },
+  "belief.witness": {
+    "label": "Covenant of witnesses / Завет свидетелей",
+    "cues": [
+      "oath",
+      "testament",
+      "law",
+      "клятв",
+      "присяг",
+      "завет",
+      "свидетель"
+    ],
+    "trace": "An exposed text leaves space for a second witness / Рядом с открытой записью оставлено место для второго свидетеля",
+    "sources": [
+      "tablet",
+      "debt0"
+    ],
+    "values": {
+      "ritual": "reading",
+      "symbol": "seal",
+      "display": "relief"
+    },
+    "suggest": [
+      "scriptorium",
+      "oath_hall",
+      "register"
+    ],
+    "practice": {
+      "focus": "oath desk / стол клятв",
+      "institution": "readers / чтецы",
+      "taboo": "no solitary signature / нет одиночной подписи"
+    },
+    "status": "design"
+  },
+  "belief.grove": {
+    "label": "Custody of a living place / Охрана живого места",
+    "cues": [
+      "sacred",
+      "forest",
+      "grove",
+      "рощ",
+      "святын",
+      "природ"
+    ],
+    "trace": "A protected glade has an edge people stop at / Подход прерывается у заповедного края поляны",
+    "sources": [
+      "grove"
+    ],
+    "values": {
+      "ritual": "offering",
+      "display": "none",
+      "symbol": "reed",
+      "seating": "none"
+    },
+    "suggest": [
+      "grove",
+      "clearing"
+    ],
+    "practice": {
+      "focus": "boundary tree / граничное дерево",
+      "institution": "wardens / сторожа",
+      "taboo": "leave roots untouched / корни не трогают"
+    },
+    "status": "design"
+  },
+  "belief.relic": {
+    "label": "Keeping a relic / Почитание реликвии",
+    "cues": [
+      "relic",
+      "holy",
+      "remains",
+      "реликви",
+      "мощи",
+      "останк"
+    ],
+    "trace": "Two sight lines meet at a case out of reach / Две линии взгляда сходятся у недоступного ларца",
+    "sources": [
+      "history0",
+      "amulet"
+    ],
+    "values": {
+      "ritual": "offering",
+      "display": "mark",
+      "access": "guarded",
+      "finish": "inlay"
+    },
+    "suggest": [
+      "reliquary",
+      "sanctum"
+    ],
+    "practice": {
+      "focus": "sealed case / запечатанный ларец",
+      "institution": "custodians / хранители",
+      "taboo": "do not touch the relic / реликвию не трогают"
+    },
+    "status": "design"
+  },
+  "belief.work": {
+    "label": "Rite of one craft / Посвящение ремеслу",
+    "cues": [
+      "forge",
+      "artisan",
+      "craft",
+      "кузн",
+      "ремесл",
+      "мастеров",
+      "посвящени"
+    ],
+    "trace": "An accepted tool hangs beside the test piece / Признанный инструмент висит у пробного изделия",
+    "sources": [
+      "ag0"
+    ],
+    "values": {
+      "ritual": "assembly",
+      "display": "relief",
+      "symbol": "knot"
+    },
+    "suggest": [
+      "smithy",
+      "assay"
+    ],
+    "practice": {
+      "focus": "gauge bench / мерный стол",
+      "institution": "masters / мастера",
+      "taboo": "no untested tool / непроверенным не работают"
+    },
+    "status": "design"
+  },
+  "belief.revelation": {
+    "label": "Machine oracle / Машинный оракул",
+    "cues": [
+      "oracle",
+      "machine",
+      "voice",
+      "оракул",
+      "глас",
+      "машин",
+      "вычисл"
+    ],
+    "trace": "A grille separates petitioners from the service console / Решётка отделяет просителей от служебного пульта",
+    "sources": [
+      "dat0",
+      "barea1"
+    ],
+    "values": {
+      "ritual": "reading",
+      "display": "mark",
+      "access": "guarded",
+      "symbol": "seal"
+    },
+    "suggest": [
+      "receiver",
+      "compute",
+      "relay"
+    ],
+    "practice": {
+      "focus": "answer grille / решётка ответа",
+      "institution": "interpreters / толкователи",
+      "taboo": "public cannot service core / ядро недоступно просителям"
+    },
+    "status": "design"
+  },
+  "belief.hospitality": {
+    "label": "Duty of shelter / Закон гостеприимства",
+    "cues": [
+      "guest",
+      "refuge",
+      "shelter",
+      "изгнан",
+      "гост",
+      "убежищ",
+      "странник"
+    ],
+    "trace": "The first bench is available before identity checks / Первая скамья доступна до проверки личности",
+    "sources": [
+      "road"
+    ],
+    "values": {
+      "ritual": "assembly",
+      "access": "shared",
+      "display": "none",
+      "seating": "bench"
+    },
+    "suggest": [
+      "refuge",
+      "caravan"
+    ],
+    "practice": {
+      "focus": "threshold bench / скамья у входа",
+      "institution": "hosts / хозяева",
+      "taboo": "no charge before rest / до отдыха плату не берут"
+    },
+    "status": "design"
+  },
+  "belief.orientation": {
+    "label": "Common direction / Единое направление молитвы",
+    "cues": [
+      "prayer",
+      "congregation",
+      "молени",
+      "молитв",
+      "собрание"
+    ],
+    "trace": "A floor axis and empty space align the assembly / Ось пола и свободное место задают направление собрания",
+    "sources": [
+      "prayer"
+    ],
+    "values": {
+      "ritual": "vigil",
+      "display": "none",
+      "seating": "none",
+      "symbol": "none",
+      "density": "sparse"
+    },
+    "suggest": [
+      "prayer_hall",
+      "chapel"
+    ],
+    "practice": {
+      "focus": "aligned floor / осевой настил",
+      "institution": "assembly / община",
+      "taboo": "leave central floor clear / проход не загромождают"
+    },
+    "status": "design"
+  },
+  "myth.gift": {
+    "label": "The first gift / Первый дар",
+    "cues": [
+      "gift",
+      "blessing",
+      "дар",
+      "благослов"
+    ],
+    "trace": "A receiver sets two vessels side by side to mark the first exchange / Получатель ставит две чаши рядом в память о первом обмене",
+    "sources": [
+      "bib0"
+    ],
+    "values": {
+      "ritual": "offering",
+      "display": "relief"
+    },
+    "suggest": [
+      "sanctum",
+      "spring_house"
+    ],
+    "tags": [
+      "votive"
+    ],
+    "evidence": [
+      "myth.gift"
+    ],
+    "status": "design"
+  },
+  "myth.refuge": {
+    "label": "Last sanctuary / Последнее убежище",
+    "cues": [
+      "deluge",
+      "catastrophe",
+      "flood",
+      "refuge",
+      "потоп",
+      "катастроф",
+      "спасен",
+      "убежищ"
+    ],
+    "trace": "Survivors mark the highest water beside the dry route / Выжившие отмечают высшую воду у сухого пути",
+    "sources": [
+      "water0"
+    ],
+    "values": {
+      "court": "stepped",
+      "route": "rise"
+    },
+    "suggest": [
+      "refuge",
+      "shelter_gate"
+    ],
+    "tags": [
+      "flood"
+    ],
+    "evidence": [
+      "myth.refuge"
+    ],
+    "status": "design"
+  },
+  "myth.debt": {
+    "label": "Released debt / Прощённый долг",
+    "cues": [
+      "debt",
+      "credit",
+      "loan",
+      "долг",
+      "кредит",
+      "выкуп"
+    ],
+    "trace": "A cancelled seal remains on the public register / Погашенная печать остаётся в открытой книге",
+    "sources": [
+      "debt0"
+    ],
+    "values": {
+      "symbol": "seal",
+      "display": "mark"
+    },
+    "suggest": [
+      "register",
+      "treasury"
+    ],
+    "evidence": [
+      "myth.debt"
+    ],
+    "status": "design"
+  },
+  "myth.limit": {
+    "label": "Rationed plenty / Мера достатка",
+    "cues": [
+      "ration",
+      "divide",
+      "equal",
+      "квот",
+      "делить",
+      "поровну",
+      "лимит"
+    ],
+    "trace": "A measuring station stands between reserve and hall / Между запасом и залом стоит пост измерения",
+    "sources": [
+      "limit0"
+    ],
+    "values": {
+      "access": "guarded",
+      "symbol": "seal"
+    },
+    "suggest": [
+      "weigh",
+      "granary"
+    ],
+    "evidence": [
+      "myth.limit"
+    ],
+    "status": "design"
+  },
+  "myth.return": {
+    "label": "Conditional return / Возвращение с условием",
+    "cues": [
+      "return",
+      "lost",
+      "recover",
+      "возвращ",
+      "утрат",
+      "исчез"
+    ],
+    "trace": "A sealed garden is reopened for one gathering / Закрытый сад открывают для одной встречи",
+    "sources": [
+      "dem1"
+    ],
+    "values": {
+      "route": "loop",
+      "ritual": "assembly"
+    },
+    "suggest": [
+      "orchard",
+      "grove"
+    ],
+    "evidence": [
+      "myth.return"
+    ],
+    "status": "design"
+  },
+  "myth.descent": {
+    "label": "Descent and surrender / Спуск и отказ",
+    "cues": [
+      "descent",
+      "surrender",
+      "подзем",
+      "спуск",
+      "отказ"
+    ],
+    "trace": "Each threshold preserves a sign of the power left there / Каждый порог хранит знак оставленной силы",
+    "sources": [
+      "descent"
+    ],
+    "values": {
+      "route": "rise",
+      "display": "relief"
+    },
+    "suggest": [
+      "cavern",
+      "ossuary"
+    ],
+    "tags": [
+      "underground"
+    ],
+    "status": "design"
+  },
+  "myth.thread": {
+    "label": "Guide through the maze / Проводник в лабиринте",
+    "cues": [
+      "thread",
+      "maze",
+      "лабиринт",
+      "нить",
+      "проводник"
+    ],
+    "trace": "One repeated knot tells travellers how to return / Одинаковый узел показывает обратный путь",
+    "sources": [
+      "thread"
+    ],
+    "values": {
+      "route": "loop",
+      "symbol": "knot",
+      "display": "mark"
+    },
+    "suggest": [
+      "cavern",
+      "register"
+    ],
+    "status": "design"
+  },
+  "myth.hubris": {
+    "label": "Borrowed power / Присвоенная сила",
+    "cues": [
+      "overreach",
+      "sun",
+      "fall",
+      "гордын",
+      "власт",
+      "падени"
+    ],
+    "trace": "A scorched impact mark sits below the forbidden device / Под запретным прибором осталось выжженное пятно",
+    "sources": [
+      "fall"
+    ],
+    "values": {
+      "condition": "damaged",
+      "symbol": "sun"
+    },
+    "suggest": [
+      "solar_court",
+      "scar"
+    ],
+    "status": "design"
+  },
+  "myth.amendment": {
+    "label": "The missing clause / Пропавшее условие",
+    "cues": [
+      "covenant",
+      "clause",
+      "договор",
+      "условие",
+      "завет"
+    ],
+    "trace": "An erasure beside the seal can be compared with a second copy / Стёртое место у печати можно сверить со вторым экземпляром",
+    "sources": [
+      "tablet",
+      "debt0"
+    ],
+    "values": {
+      "symbol": "seal",
+      "ritual": "reading"
+    },
+    "suggest": [
+      "concordance",
+      "tablet_house"
+    ],
+    "status": "design"
+  },
+  "myth.inheritance": {
+    "label": "Line of names / Преемство имён",
+    "cues": [
+      "lineage",
+      "ancestor",
+      "наслед",
+      "родослов",
+      "имен"
+    ],
+    "trace": "A gap in a wall of names identifies a broken succession / Пробел на стене имён показывает разрыв преемства",
+    "sources": [
+      "tomb"
+    ],
+    "values": {
+      "display": "relief",
+      "finish": "painted"
+    },
+    "suggest": [
+      "graveyard",
+      "memorial"
+    ],
+    "status": "design"
+  },
+  "myth.keeper": {
+    "label": "Keeper of the threshold / Хранитель порога",
+    "cues": [
+      "guardian",
+      "warden",
+      "sentinel",
+      "страж",
+      "хранител",
+      "порог"
+    ],
+    "trace": "A visitor must learn the sign before approaching the inner wing / До входа во внутреннее крыло нужно узнать знак",
+    "sources": [
+      "barea1"
+    ],
+    "values": {
+      "access": "guarded",
+      "display": "mark"
+    },
+    "suggest": [
+      "gatehouse",
+      "pass_office"
+    ],
+    "status": "design"
+  },
+  "myth.substitute": {
+    "label": "Replaced relic / Подменённая святыня",
+    "cues": [
+      "impostor",
+      "replica",
+      "replacement",
+      "подмен",
+      "копи",
+      "ложн"
+    ],
+    "trace": "A mount is too large for the current relic / Текущее вложение мало для оправы реликвии",
+    "sources": [
+      "amulet",
+      "history0"
+    ],
+    "values": {
+      "display": "mark",
+      "finish": "inlay"
+    },
+    "suggest": [
+      "reliquary",
+      "assay"
+    ],
+    "status": "design"
+  },
+  "myth.unbound": {
+    "label": "Creation escapes / Творение вышло из повиновения",
+    "cues": [
+      "creation",
+      "rebellion",
+      "creator",
+      "творени",
+      "создател",
+      "восста",
+      "повиновени"
+    ],
+    "trace": "A dismantled control dais faces an intact machine / Разобранный пост управления стоит напротив целой машины",
+    "sources": [
+      "dat0",
+      "fall"
+    ],
+    "values": {
+      "route": "fork",
+      "condition": "damaged"
+    },
+    "suggest": [
+      "compute",
+      "receiver",
+      "salvage"
+    ],
+    "tags": [
+      "layered"
+    ],
+    "status": "design"
+  },
+  "myth.echo": {
+    "label": "Two testimonies / Два свидетельства",
+    "cues": [
+      "witness",
+      "memory",
+      "contradict",
+      "свидетель",
+      "память",
+      "противореч"
+    ],
+    "trace": "Two presentations of the same incident disagree across a court / На противоположных стенах двора события представлены по-разному",
+    "sources": [
+      "thread",
+      "ban3"
+    ],
+    "values": {
+      "court": "ring",
+      "display": "relief"
+    },
+    "suggest": [
+      "concordance",
+      "council"
+    ],
+    "tags": [
+      "layered"
+    ],
+    "status": "design"
+  },
+  "myth.exile": {
+    "label": "Expulsion / Изгнание",
+    "cues": [
+      "exile",
+      "wander",
+      "banish",
+      "изгнан",
+      "скитан",
+      "выселен"
+    ],
+    "trace": "A bench and a token survive outside the gate / Скамья и жетон сохранились снаружи ворот",
+    "sources": [
+      "road"
+    ],
+    "values": {
+      "access": "guarded",
+      "seating": "bench"
+    },
+    "suggest": [
+      "shelter_gate",
+      "refuge"
+    ],
+    "status": "design"
+  },
+  "myth.founding": {
+    "label": "A city from a mark / Город из отметки",
+    "cues": [
+      "foundation",
+      "first",
+      "settlement",
+      "основа",
+      "город",
+      "основател"
+    ],
+    "trace": "Roads converge on the first boundary stone / Дороги сходятся к первому межевому камню",
+    "sources": [
+      "square",
+      "uruk"
+    ],
+    "values": {
+      "grid": "radial",
+      "display": "mark"
+    },
+    "suggest": [
+      "forum",
+      "memorial"
+    ],
+    "status": "design"
+  },
+  "myth.partition": {
+    "label": "Divided spring / Разделённый источник",
+    "cues": [
+      "division",
+      "split",
+      "channel",
+      "раздел",
+      "водозабор",
+      "русл"
+    ],
+    "trace": "Two channels expose the original division of water / Два канала показывают исходное деление воды",
+    "sources": [
+      "multi0"
+    ],
+    "values": {
+      "route": "fork",
+      "symbol": "wave"
+    },
+    "suggest": [
+      "sluice",
+      "water_house"
+    ],
+    "tags": [
+      "spring"
+    ],
+    "evidence": [
+      "water.share"
+    ],
+    "status": "design"
+  },
+  "myth.truce": {
+    "label": "One truce / Перемирие",
+    "cues": [
+      "truce",
+      "treaty",
+      "armistice",
+      "примир",
+      "перемир",
+      "мирный"
+    ],
+    "trace": "Two entry queues face the same empty centre / Две очереди у входа обращены в общий пустой центр",
+    "sources": [
+      "square"
+    ],
+    "values": {
+      "court": "ring",
+      "access": "shared"
+    },
+    "suggest": [
+      "oath_hall",
+      "council"
+    ],
+    "status": "design"
+  },
+  "myth.blackout": {
+    "label": "Day without a signal / День без сигнала",
+    "cues": [
+      "silence",
+      "blackout",
+      "signal",
+      "молчани",
+      "сигнал",
+      "отключ",
+      "отключен"
+    ],
+    "trace": "An unlit housing survives beside a manual signal / Погасший фонарь сохранился рядом с ручным сигналом",
+    "sources": [
+      "dat0"
+    ],
+    "values": {
+      "lighting": "daylight",
+      "display": "mark"
+    },
+    "suggest": [
+      "soundpost",
+      "watch"
+    ],
+    "tags": [
+      "layered"
+    ],
+    "status": "design"
+  },
+  "myth.cycle": {
+    "label": "Repeating season / Возвращение сезона",
+    "cues": [
+      "cycle",
+      "winter",
+      "season",
+      "цикл",
+      "зим",
+      "сезон"
+    ],
+    "trace": "A second entrance serves the seasonal path / Другой вход обслуживает сезонный путь",
+    "sources": [
+      "dem1"
+    ],
+    "values": {
+      "route": "loop",
+      "symbol": "reed"
+    },
+    "suggest": [
+      "orchard",
+      "shelter_gate"
+    ],
+    "status": "design"
+  },
+  "myth.safe_passage": {
+    "label": "Crossing for a price / Плата за переправу",
+    "cues": [
+      "ferry",
+      "fare",
+      "toll",
+      "перевоз",
+      "переправ",
+      "пошлин",
+      "плат"
+    ],
+    "trace": "A ledger before the quay reveals who could cross / Ведомость перед причалом выдаёт круг допущенных",
+    "sources": [
+      "road",
+      "debt0"
+    ],
+    "values": {
+      "access": "guarded",
+      "symbol": "seal"
+    },
+    "suggest": [
+      "toll",
+      "ferry_house"
+    ],
+    "status": "design"
+  },
+  "myth.waking": {
+    "label": "Sleeping instrument / Спящий механизм",
+    "cues": [
+      "awakening",
+      "sleeper",
+      "dormant",
+      "пробуж",
+      "услышит",
+      "спящ"
+    ],
+    "trace": "A hand wheel remains accessible after the power fails / После потери питания доступен ручной привод",
+    "sources": [
+      "dat0",
+      "hyd0"
+    ],
+    "values": {
+      "craft": "hand",
+      "access": "service"
+    },
+    "suggest": [
+      "wheel",
+      "repair_hall"
+    ],
+    "status": "design"
+  },
+  "myth.vigil": {
+    "label": "Unending watch / Бессменная вахта",
+    "cues": [
+      "vigil",
+      "watch",
+      "дозор",
+      "вахт",
+      "бден"
+    ],
+    "trace": "Two seats preserve a change of guard that never came / Два места напоминают о смене, которая не пришла",
+    "sources": [
+      "grove",
+      "road"
+    ],
+    "values": {
+      "ritual": "vigil",
+      "seating": "stool"
+    },
+    "suggest": [
+      "watch",
+      "vigil"
+    ],
+    "status": "design"
+  },
+  "myth.sacrifice": {
+    "label": "The saved fragment / Жертва ради спасения",
+    "cues": [
+      "sacrifice",
+      "destroy",
+      "survive",
+      "жертв",
+      "уничтож",
+      "уцелел"
+    ],
+    "trace": "The retained fragment points at what was dismantled / Сохранённая часть указывает на разобранное целое",
+    "sources": [
+      "water0",
+      "fall"
+    ],
+    "values": {
+      "display": "mark",
+      "condition": "worn"
+    },
+    "suggest": [
+      "memorial",
+      "salvage"
+    ],
+    "tags": [
+      "layered"
+    ],
+    "status": "design"
+  }
+}

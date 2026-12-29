@@ -3,6 +3,7 @@ from copy import deepcopy
 from pathlib import Path
 import json
 import re
+import library_data
 
 from motifs import infer
 from patterns import PLACES, PROGRAMS, SUBJECTS, label
@@ -90,6 +91,13 @@ NEAR = {
 }
 
 
+def adjacent_families(key):
+    if key in NEAR:
+        return NEAR[key]
+    neighbours=library_data.read("recipes")["neighbours"]
+    return sorted({peer for family in PLACES[key].families for peer in neighbours.get(family,[])})
+
+
 def rank(w, profiles, zid, near):
     """Only family matches enter automatically. A pin may override family, never a taboo."""
     cfg=profiles.get(zid,{})
@@ -97,7 +105,7 @@ def rank(w, profiles, zid, near):
     pins=cfg.get("pin",[])
     z=w["zones"][zid]
     site=w["sites"][z["site"]]
-    use=z["name"]+" "+z["purpose"]+" "+z.get("setting",{}).get("context",{}).get("subtype","")
+    use=z["name"]+" "+z["purpose"]+" "+(z.get("setting",{}).get("context",{}).get("subtype") or "")
     local_words=re.findall(r"[^\W\d_]+",use.casefold())
     vocabulary=local_words+re.findall(r"[^\W\d_]+",(site["name"]+" "+site["use"]).casefold())
     adjacent={other:context(w,other,profiles)[0] for other in sorted(near[zid])}
@@ -116,7 +124,7 @@ def rank(w, profiles, zid, near):
             ensure(key not in pins, f"{zid}.{key}: pin conflicts with requirements {sorted(missing)} or exclusions {sorted(blocked)}")
             continue
         cues=sorted(tags.intersection(p.cues)-banned)
-        linked=next((n for n,fs in adjacent.items() if set(fs).intersection(NEAR.get(key,()))),None)
+        linked=next((n for n,fs in adjacent.items() if set(fs).intersection(adjacent_families(key))),None)
         # First site function, supported details and compatible neighbours, in that order.
         score=(8 if family==types[0] else 5 if family else 0)+3*len(cues)+4*len(p.requires)+int(linked is not None)
         if "automation" in tags and "automation" in p.requires:
@@ -165,7 +173,7 @@ def choose(w,zid,profiles,near):
             reason=(f"Назначение места — {historic}. Ориентир — {z['landmark']}." if ru else
                     f"Use — {historic}. Landmark — {z['landmark']}.")
             if key in cfg.get("pin",[]):
-                reason=("Выбор автора. " if ru else "Author choice. ")+reason
+                reason=("Закреплено в плане. " if ru else "Selected in the plan. ")+reason
                 meta["status"]="pinned"
             meta.update(pattern=key,name=label(p.name,ru),reason=reason,trace=site["trace"],
                         survival=label(p.survival,ru),reading=label(p.reading,ru),form=p.form,

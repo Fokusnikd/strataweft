@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "unit": "H",
+  "abilities": {
+    "jump": 3,
+    "dash": 2,
+    "ledge": 1,
+    "fall": 1
+  },
+  "landing": {
+    "depth": 2,
+    "width": 2,
+    "runup": 1.3,
+    "ceiling": 6
+  },
+  "lanes": [
+    {
+      "moves": [
+        "jump"
+      ],
+      "gap": 2.3,
+      "rise": 0.3
+    },
+    {
+      "moves": [
+        "jump",
+        "jump"
+      ],
+      "gap": 3.88,
+      "rise": 0.25
+    },
+    {
+      "moves": [
+        "jump",
+        "jump",
+        "jump"
+      ],
+      "gap": 5.17,
+      "rise": 0.3
+    },
+    {
+      "moves": [
+        "jump",
+        "ledge"
+      ],
+      "gap": 1.7,
+      "rise": 1.78,
+      "grip": true
+    },
+    {
+      "moves": [
+        "fall"
+      ],
+      "gap": 0.78,
+      "rise": -2.1
+    },
+    {
+      "moves": [
+        "dash",
+        "jump",
+        "jump",
+        "dash"
+      ],
+      "gap": 7.14,
+      "rise": 0.32
+    }
+  ]
+}

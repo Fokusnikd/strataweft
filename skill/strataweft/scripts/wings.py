@@ -1,4 +1,5 @@
 """Optional room groups. Repeat a narrative relationship, not a fixed number of rooms."""
+import library_data
 from patterns import ROOMS, LINKS, PROGRAMS, label, pair
 
 TECHNIQUES={
@@ -33,6 +34,8 @@ def extend(w,zid,p,focal):
         r=rooms[src]
         x,y=r["box"][:2]
         directions=[(-18,0),(18,0),(0,-18),(0,18)]
+        if focal:
+            directions=library_data.read("recipes")["geometry"].get(focal["form"],{}).get("adjacent",directions)
         for dx,dy in directions:
             px,py=x+dx,y+dy
             if all(abs(a["box"][0]-px)>=15 or abs(a["box"][1]-py)>=15 for a in rooms.values()):
@@ -102,8 +105,10 @@ def extend(w,zid,p,focal):
             links["climb"]=dict(a="toe",b="out",kind="stairs",both=True,width=2.4,
                 cue=tr("Ряд опор ведёт обратно наверх.","A row of posts guides the climb."))
         elif technique=="lookout":
-            p["levels"]["crest"]=dict(name=tr("Кромка","Crest"),z=max(v["z"] for v in p["levels"].values())+5)
-            side("out","perch","lookout",reason+" · "+z["landmark"],"stairs",tier="crest")
+            tier="base" if rooms["out"]["level"]=="below" else "crest"
+            if tier=="crest":
+                p["levels"][tier]=dict(name=tr("Кромка","Crest"),z=max(v["z"] for v in p["levels"].values())+5)
+            side("out","perch","lookout",reason+" · "+z["landmark"],"stairs",tier=tier)
     if reasons:
         p["note"]=" · ".join(reasons)
     # Where an existing wall already guards a reward, spatially realise that dependency.

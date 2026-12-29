@@ -1,4 +1,4 @@
 interface:
   display_name: "Strataweft"
-  short_description: "Turn history into places, floor plans and hidden routes"
-  default_prompt: "Use $strataweft to co-design my game world and show how its history shapes buildings, rooms and routes."
+  short_description: "Turn a story into a world and inspect how its places work"
+  default_prompt: "Use $strataweft to co-design a game world. Start with my story, ask only what still matters, suggest traditions and places, and let me review the foundation before generating space."

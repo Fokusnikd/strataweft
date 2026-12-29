@@ -4,7 +4,7 @@ import hashlib
 import json
 import sys
 from pathlib import Path
-from tempfile import TemporaryDirectory
+from staging import stage
 from model import analyze, blank, check, impact, records, GROUPS
 from render import render
 from stock import populate
@@ -52,7 +52,7 @@ def build(folder, w, report):
         if not all((dst/p).read_bytes() == s.encode() for p,s in files.items()):
             raise ValueError("generated atlas changed, keep edits separately before rebuilding")
     else:
-        with TemporaryDirectory(dir=root) as tmp:
+        with stage(root) as tmp:
             temp = Path(tmp) / "new"
             for p,s in files.items():
                 path = temp / p
@@ -68,7 +68,7 @@ def apply_draft(path,original,updated,kind="stock"):
     raw=path.read_bytes()
     if json.loads(raw.decode("utf-8-sig"),object_pairs_hook=unique)!=original:
         raise ValueError("source changed during population")
-    backup=path.with_name(f"world.before-{kind}."+hashlib.sha256(raw).hexdigest()[:16]+".json")
+    backup=path.with_name(f"{path.stem}.before-{kind}."+hashlib.sha256(raw).hexdigest()[:16]+".json")
     if path.is_symlink() or backup.is_symlink():
         raise ValueError("refusing symlink source or backup")
     if backup.exists():
@@ -77,7 +77,7 @@ def apply_draft(path,original,updated,kind="stock"):
     else:
         with backup.open("xb") as f:
             f.write(raw)
-    with TemporaryDirectory(dir=path.parent) as tmp:
+    with stage(path.parent) as tmp:
         new=Path(tmp)/"world.json"
         new.write_bytes(dump(updated).encode())
         if path.read_bytes()!=raw or read(new)!=updated:
@@ -86,9 +86,79 @@ def apply_draft(path,original,updated,kind="stock"):
     return str(backup)
 
 
+def scene_command(a,source):
+    import scene
+    from registry import digest
+    path=a.folder/"scene.json"
+    profile_path=a.folder/"scene-profile.json"
+    if path.is_symlink() or profile_path.is_symlink():
+        raise ValueError("refusing linked scene or profile")
+    prior=read(path) if path.exists() else None
+    saved=scene.load_scene(prior) if path.exists() else None
+    if a.inspect or a.instances or a.check:
+        if not saved:
+            raise ValueError("no accepted scene.json; run scene DIR --apply")
+        if a.inspect:
+            output(saved.inspect(a.inspect))
+            return 0
+        if a.instances:
+            output([v.id for v in saved.instances_of(a.instances)])
+            return 0
+        stale=prior["source"]!=digest(source) or (profile_path.exists() and prior["profile"]!=read(profile_path))
+        if "design" in prior:
+            from design import library
+            stale=stale or prior["design"]["library"]!=digest(library()) or bool(prior["design"]["issues"])
+        changed=prior["catalog"]!=scene.manifest()
+        if "knowledge" in prior:
+            from knowledge import signature
+            changed=changed or prior["knowledge"]["library"]!=signature()
+            stale=stale or changed
+        output(dict(counts=prior["counts"],catalog=prior["catalog"],notices=prior["notices"],
+                    stale=stale,catalogChanged=changed))
+        return int(stale)
+    profile=read(profile_path) if profile_path.exists() else (prior["profile"] if prior else {"version":1})
+    draft=scene.compile_scene(source,profile,a.limit)
+    changes=scene.preview(prior,draft)
+    issues=draft.get("design",{}).get("issues",[])
+    if issues and a.apply:
+        raise ValueError("resolve design conflicts before --apply: "+str(issues))
+    result=dict(counts=draft["counts"],notices=draft["notices"],catalog=draft["catalog"],
+                applied=False,changed=draft!=prior,**({"issues":issues} if issues else {}))
+    if prior or a.diff:
+        result["diff"]=changes
+    if a.apply and draft!=prior:
+        if changes["review"] and not a.accept_removals:
+            raise ValueError("review removed authored items with scene DIR --diff before --apply --accept-removals")
+        if read(a.folder/"world.json")!=source or (profile_path.exists() and read(profile_path)!=profile):
+            raise ValueError("input changed while building")
+        if prior:
+            result["backup"]=apply_draft(path,prior,draft,"scene")
+        else:
+            with path.open("x",encoding="utf8") as out:
+                out.write(dump(draft))
+        result.update(applied=True,path=str(path))
+    output(result)
+    return 0
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Strataweft • world.json → atlas")
     subs = parser.add_subparsers(dest="cmd",required=True)
+    import interview_cli
+    import showcase
+    interview_cli.register(subs)
+    c=subs.add_parser("catalog",help="browse stable rule IDs and consumers")
+    c.add_argument("query",nargs="?",default="")
+    c.add_argument("--audit",action="store_true",help="check definitions and related rules")
+    s=subs.add_parser("scene",help="preview, save or inspect an independent object snapshot")
+    s.add_argument("folder",type=Path)
+    s.add_argument("--limit",type=int,default=100000)
+    actions=s.add_mutually_exclusive_group()
+    for option in ("apply","check","diff"):
+        actions.add_argument("--"+option,action="store_true")
+    for option in ("inspect","instances"):
+        actions.add_argument("--"+option,metavar="ID")
+    s.add_argument("--accept-removals",action="store_true")
     for name in ["init","demo","resume","validate","impact","build","find","stock","dress","plan"]:
         p = subs.add_parser(name)
         if name == "find":
@@ -99,7 +169,7 @@ def main(argv=None):
             p.add_argument("--lang", choices=["ru","en"],default="en")
             p.add_argument("--title", required=True)
         if name == "demo":
-            p.add_argument("sample", choices=["tide","echo","postal"])
+            p.add_argument("sample", choices=["tide","echo","postal","procession","procession16","dispatch",*showcase.SAMPLES])
         if name == "stock":
             p.add_argument("--apply",action="store_true",help="save validated suggestions with a backup")
             p.add_argument("--slots",type=Path,help="optional prepared object positions in JSON")
@@ -119,6 +189,26 @@ def main(argv=None):
             p.add_argument("record", nargs="?")
             p.add_argument("--since",type=Path)
     a = parser.parse_args(argv)
+    if a.cmd=="interview":
+        try:
+            return interview_cli.run(a,read,dump,output,apply_draft)
+        except (TypeError,AttributeError,IndexError,KeyError) as exc:
+            raise ValueError("review foundation data: "+str(exc)) from exc
+    if a.cmd=="catalog":
+        from scene_catalog import inventory
+        from design import library
+        if a.audit:
+            import catalog_index
+            output(catalog_index.audit())
+            return 0
+        rows=inventory()
+        if a.query.startswith('source.'):
+            import knowledge
+            rows={'source.'+k:v for k,v in knowledge.sources().items()}
+        if a.query.startswith('evidence.'):
+            rows={'evidence.'+k:v for k,v in library()['rules'].items()}
+        output({k:r for k,r in rows.items() if a.query.casefold() in (k+" "+dump(r)).casefold()})
+        return 0
     if a.cmd == "find":
         rows = [line for name in ("catalog","placement") if (BASE/"references"/(name+".md")).is_file() for line in
                 (BASE/"references"/(name+".md")).read_text(encoding="utf8").splitlines()]
@@ -132,6 +222,11 @@ def main(argv=None):
         for line in patterns.lines():
             if a.query.casefold() in line.casefold():
                 print(line)
+        from design import library
+        for key,row in library()["rules"].items():
+            line=f"- evidence.{key} · {row['label']} · {row['when']} → {row['effect']}"
+            if a.query.casefold() in line.casefold():
+                print(line)
         for key,names in planning.TECHNIQUES.items():
             line=f"- technique.{key} · {' / '.join(names)}"
             if a.query.casefold() in line.casefold():
@@ -139,14 +234,32 @@ def main(argv=None):
         return 0
     f = a.folder / "world.json"
     if a.cmd in ("init","demo"):
-        w = (blank(a.title,a.lang) if a.cmd=="init" else
-             read(BASE/"assets"/(a.sample+".json")))
+        profile=None
+        if a.cmd=="demo" and a.sample in showcase.SAMPLES:
+            w,profile=showcase.example(a.sample)
+        elif a.cmd=="demo" and a.sample in ("procession16","dispatch"):
+            from design import example
+            w,profile=example(a.sample)
+        else:
+            w=blank(a.title,a.lang) if a.cmd=="init" else read(BASE/"assets"/(a.sample+".json"))
         f.parent.mkdir(exist_ok=True,parents=True)
+        extra=(BASE/"assets"/"scene"/(a.sample+".json")) if a.cmd=="demo" else None
+        target=f.parent/"scene-profile.json"
+        if (profile or extra and extra.is_file()) and (target.exists() or target.is_symlink()):
+            raise ValueError("scene profile already exists")
         with f.open("x",encoding="utf8") as out:
             out.write(dump(w))
+        if profile or extra and extra.is_file():
+            with target.open("x",encoding="utf8") as out:
+                out.write(dump(profile or read(extra)))
         print(f)
         return 0
     w = read(f)
+    if a.cmd=="scene":
+        try:
+            return scene_command(a,w)
+        except (AttributeError,KeyError,TypeError,IndexError,OverflowError) as exc:
+            raise ValueError(f"review scene data: {exc}") from exc
     if a.cmd=="plan":
         if a.variant and not a.zone:
             raise ValueError("--variant needs --zone")

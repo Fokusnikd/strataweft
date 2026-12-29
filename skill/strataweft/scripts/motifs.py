@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 import re
 import unicodedata
+import library_data as data
 
 
 # Root fragments are matched at a word boundary, in priority order by field.
@@ -21,6 +22,10 @@ TYPES = {
     "beacon": "beacon lighthouse signal маяк сигнальн светофор",
     "garden": "garden nursery orchard greenhouse сад питомник рощ теплиц оранжер",
 }
+
+
+TYPES["tombs"] += " погост churchyard"
+data.extend(TYPES, {k:" ".join(v["cues"]) for k,v in data.read("templates")["families"].items()})
 
 
 def infer(name, use):
@@ -216,3 +221,7 @@ for key, tag, en, ru in [
      "Капельник|Вдоль открытого края|Тёмная полоса выдаёт сток|Выступ отводит дождевую воду от нижнего шва."),
 ]:
     option(key, "weather", "exterior", en, ru, needs=tag, role="optional")
+
+for code, detail in data.read("templates")["details"].items():
+    option(code, code, detail["side"], "|".join(detail["en"]), "|".join(detail["ru"]),
+           needs=" ".join([detail["family"], *detail["requires"]]))

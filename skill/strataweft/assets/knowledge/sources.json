@@ -1,0 +1,122 @@
+{
+  "ri": {
+    "title": "Our history · Royal Institution",
+    "url": "https://www.rigb.org/about-us/our-history",
+    "note": "Laboratories and public lectures in one institution / Лаборатории и публичные лекции в одном учреждении"
+  },
+  "orrery": {
+    "title": "Orrery · History of Science Museum, Oxford",
+    "url": "https://www.hsm.ox.ac.uk/orrery",
+    "note": "Moving models demonstrate celestial motions / Модели для показа движения небесных тел"
+  },
+  "roof": {
+    "title": "Neolithic Site of Çatalhöyük - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1405",
+    "note": "Roof access in a dense settlement / Вход с крыши при плотной застройке"
+  },
+  "gothic": {
+    "title": "Gothic Art - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/it/essays/gothic-art",
+    "note": "Gothic building and the treatment of light / Готическая конструкция и работа со светом"
+  },
+  "uruk": {
+    "title": "Uruk: The First City - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/uruk-the-first-city",
+    "note": "Monumental earthen facades with inlaid cones / Глинобитные фасады с мозаикой из конусов"
+  },
+  "tablet": {
+    "title": "The Origins of Writing - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/fr/essays/the-origins-of-writing",
+    "note": "Clay tablets record several kinds of information / Разные виды записей на глиняных табличках"
+  },
+  "aqueduct": {
+    "title": "Pont du Gard (Roman Aqueduct) - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/pg.cfm?cid=31&id_site=344",
+    "note": "Water conduit carried over a valley on tiers / Многоярусная переправа водовода через долину"
+  },
+  "square": {
+    "title": "Historic Centre of the City of Pienza - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/789/",
+    "note": "One piazza, several patrons, distinct exterior and interior idioms / Разные заказчики вокруг площади и разные стили внутри и снаружи собора"
+  },
+  "road": {
+    "title": "The Persian Caravanserai - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1668",
+    "note": "Water and shelter support long routes / Вода и кров на дальних путях"
+  },
+  "abbey": {
+    "title": "Maulbronn Monastery Complex - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/546/",
+    "note": "Monastery within a walled complex / Обитель внутри ограды"
+  },
+  "grove": {
+    "title": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1142",
+    "note": "Pilgrimage in wooded mountains and interacting traditions / Паломничество в лесистых горах и сосуществование традиций"
+  },
+  "sky": {
+    "title": "The Jantar Mantar, Jaipur - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1338/",
+    "note": "Architecture as a fixed measuring instrument / Здание как неподвижный измерительный прибор"
+  },
+  "tomb": {
+    "title": "Complex of Koguryo Tombs - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1091/",
+    "note": "Groups of tombs with wall paintings / Группы гробниц с росписью"
+  },
+  "altar": {
+    "title": "Greek Gods and Religious Practices - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/de/essays/greek-gods-and-religious-practices",
+    "note": "Ritual observance at sanctuaries / Обряд и пространство святилища"
+  },
+  "prayer": {
+    "title": "The Mosque",
+    "url": "https://www.metmuseum.org/it/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/the-mosque",
+    "note": "Gathering and the orientation of prayer / Собрание и направление молитвы"
+  },
+  "frame": {
+    "title": "Bauhaus and its Sites in Weimar, Dessau and Bernau - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/729",
+    "note": "Steel, glass and frame construction / Стекло и сталь в каркасной конструкции"
+  },
+  "descent": {
+    "title": "The Divine Body",
+    "url": "https://www.metmuseum.org/exhibitions/listings/2018/jewelry/divine-body",
+    "note": "Removal of ornaments accompanies loss of power / Утрата украшений сопровождает утрату силы"
+  },
+  "amulet": {
+    "title": "Ancient Egyptian Amulets - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/egyptian-amulets",
+    "note": "Shape, colour and material matter together / Значение зависит одновременно от цвета, формы и материала"
+  },
+  "thread": {
+    "title": "Marble sarcophagus with garlands and the myth of Theseus and Ariadne - Roman - Hadrianic or early Antonine - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/art/collection/search/245585",
+    "note": "Episodes in sequence on one sarcophagus / Несколько эпизодов на одном саркофаге"
+  },
+  "fall": {
+    "title": "The Fall of Phaeton | National Gallery of Art",
+    "url": "https://www.nga.gov/educational-resources/greco-roman-origin-myths/fall-phaeton",
+    "note": "Collapse of a chariot as a visible consequence / Падение колесницы как видимое последствие"
+  },
+  "firelink": {
+    "title": "Dark Souls 1 - Design Works Interview - Souls Lore",
+    "url": "https://soulslore.wikidot.com/das1-design-works",
+    "note": "Hub mood persists as the initial water theme recedes / Роль места отдыха сохраняется при изменении темы воды"
+  },
+  "gates": {
+    "title": "Bloodborne: 24 Tips for Survival – PlayStation.Blog",
+    "url": "https://blog.playstation.com/2015/03/23/bloodborne-24-tips-for-survival/",
+    "note": "Reopened gates shorten a subsequent trip / Открытые ворота ускоряют повторный путь"
+  },
+  "climb": {
+    "title": "Hidetaka Miyazaki On Sekiro: Shadows Die Twice - Game Informer",
+    "url": "https://gameinformer.com/interview/2018/08/21/hidetaka-miyazaki-on-sekiro-shadows-die-twice",
+    "note": "Vertical maps need suitable means of ascent / Вертикальной карте нужны подходящие средства подъёма"
+  },
+  "floors": {
+    "title": "Queen's Domain Interactive Map",
+    "url": "https://allthings.how/queens-domain/map/",
+    "note": "Community index separates wings and levels, not an authoritative item count / Пользовательский указатель делит находки по крыльям и этажам, числа не принимаются за эталон"
+  }
+}

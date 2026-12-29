@@ -1,5 +1,6 @@
 """Original, bilingual design patterns. The text is a suggestion, never a fact about a world."""
 from dataclasses import dataclass
+import library_data as data
 
 
 @dataclass(frozen=True)
@@ -271,3 +272,21 @@ SUBJECTS = {
     "grove":"grove рощ",
     "orchard":"orchard прививо плодов",
 }
+
+
+def _register():
+    t = data.read("templates")
+    data.extend(ROOMS, {k: (tuple(v["size"]), pair(v["name"]), pair(v["cue"])) for k,v in t["rooms"].items()})
+    data.extend(LINKS, {k: ((v["width"],), pair(v["name"]), pair(v["cue"])) for k,v in t["links"].items()})
+    data.extend(PROGRAMS, {k: " ".join(v["rooms"]) for k,v in t["programs"].items()})
+    for k,v in t["places"].items():
+        tags = v["tags"]
+        row = Place(k, tuple(v["families"]), tuple(s for s in tags if s[0] not in "+!"),
+                    tuple(s[1:] for s in tags if s[0] == "+"), tuple(s[1:] for s in tags if s[0] == "!"),
+                    v["form"], v["depth"], pair(v["name"]), pair(v["reading"]), pair(v["survival"]))
+        data.extend(PLACES, {k:row})
+        data.extend(SUBJECTS, {k:" ".join(v["subjects"])})
+
+
+_register()
+PROGRAM_LINKS = {k:v["links"] for k,v in data.read("templates")["programs"].items()}

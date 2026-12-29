@@ -1,0 +1,694 @@
+{
+  "items": {
+    "tablet_house": [
+      "tablet"
+    ],
+    "treasury": [
+      "abacus"
+    ],
+    "solar_court": [
+      "sundial"
+    ],
+    "clock_hall": [
+      "hourglass"
+    ],
+    "print_house": [
+      "press"
+    ],
+    "reliquary": [
+      "reliquary"
+    ],
+    "chart": [
+      "mapdesk"
+    ],
+    "kiln": [
+      "oven"
+    ],
+    "sanctuary_gate": [
+      "chalice"
+    ],
+    "signal_spire": [
+      "beacon_lens"
+    ],
+    "repair_hall": [
+      "toolwall"
+    ],
+    "compute": [
+      "server"
+    ],
+    "substation": [
+      "battery"
+    ],
+    "sluice": [
+      "valve"
+    ],
+    "institute": [
+      "mapdesk"
+    ]
+  },
+  "sources": {
+    "tombs": [
+      "tomb",
+      "thread"
+    ],
+    "shrine": [
+      "history0",
+      "abbey",
+      "prayer"
+    ],
+    "forge": [
+      "ag0",
+      "hyd0"
+    ],
+    "castle": [
+      "abbey",
+      "gates"
+    ],
+    "mine": [
+      "ab0"
+    ],
+    "archive": [
+      "tablet"
+    ],
+    "market": [
+      "road"
+    ],
+    "hospital": [
+      "abbey"
+    ],
+    "observatory": [
+      "sky"
+    ],
+    "reservoir": [
+      "multi0",
+      "aqueduct"
+    ],
+    "colony": [
+      "roof",
+      "ag0"
+    ],
+    "station": [
+      "road"
+    ],
+    "beacon": [
+      "webgame0"
+    ],
+    "garden": [
+      "grove"
+    ],
+    "other": [
+      "firelink"
+    ]
+  },
+  "styles": {
+    "era.enlightenment": "renaissance",
+    "era.renaissance": "renaissance",
+    "era.rooftowns": "ruin",
+    "era.tablets": "ruin",
+    "era.frame": "technological",
+    "era.mills": "medieval",
+    "era.clockwork": "renaissance",
+    "era.medieval": "medieval",
+    "era.aqueducts": "renaissance",
+    "era.salvage": "ruin",
+    "era.deepspace": "technological",
+    "era.technological": "technological"
+  },
+  "movement": {
+    "return": [
+      "dm1",
+      "gates"
+    ],
+    "compare": [
+      "thread",
+      "ban3"
+    ],
+    "lookout": [
+      "sk0",
+      "climb"
+    ],
+    "key": [
+      "barea1",
+      "floors"
+    ],
+    "drain": [
+      "dsalt0",
+      "multi0"
+    ],
+    "drop": [
+      "sSenpou",
+      "climb"
+    ]
+  },
+  "motifs": {
+    "myth.gift": [
+      "compare"
+    ],
+    "myth.descent": [
+      "lookout"
+    ],
+    "myth.keeper": [
+      "key"
+    ],
+    "myth.amendment": [
+      "compare"
+    ],
+    "myth.echo": [
+      "compare"
+    ],
+    "myth.exile": [
+      "lookout"
+    ],
+    "myth.thread": [
+      "return"
+    ],
+    "myth.refuge": [
+      "lookout"
+    ],
+    "myth.sacrifice": [
+      "compare"
+    ],
+    "myth.cycle": [
+      "lookout"
+    ],
+    "myth.partition": [
+      "compare"
+    ]
+  },
+  "roles": {
+    "compute": "compute",
+    "substation": "compute",
+    "treasury": "treasury",
+    "assay": "treasury",
+    "spinner": "industry",
+    "smithy": "industry",
+    "wheel": "industry",
+    "sluice": "cooperative",
+    "water_house": "cooperative",
+    "sanctum": "procession",
+    "pilgrim": "procession"
+  },
+  "geometry": {
+    "institute": {
+      "axis": [
+        [
+          -2,
+          13
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          -12
+        ],
+        [
+          16,
+          -12
+        ],
+        [
+          -13,
+          0
+        ]
+      ],
+      "fork": [
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          13,
+          -2
+        ],
+        [
+          15,
+          -15
+        ],
+        [
+          -14,
+          -2
+        ]
+      ],
+      "adjacent": [
+        [
+          0,
+          18
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          -18,
+          0
+        ],
+        [
+          0,
+          -18
+        ]
+      ]
+    },
+    "civic": {
+      "axis": [
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          14,
+          -2
+        ],
+        [
+          14,
+          -16
+        ],
+        [
+          -13,
+          1
+        ]
+      ]
+    },
+    "exchange": {
+      "axis": [
+        [
+          0,
+          12
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          16,
+          -1
+        ],
+        [
+          16,
+          -15
+        ],
+        [
+          -12,
+          -1
+        ]
+      ]
+    },
+    "sanctuary": {
+      "axis": [
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -13
+        ],
+        [
+          13,
+          -14
+        ],
+        [
+          -13,
+          0
+        ]
+      ]
+    },
+    "tower": {
+      "rise": [
+        [
+          -12,
+          11
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          3,
+          -7
+        ],
+        [
+          13,
+          -8
+        ],
+        [
+          -13,
+          -8
+        ]
+      ]
+    }
+  },
+  "preferred": {
+    "watch": "rise",
+    "signal_spire": "rise",
+    "roofhouse": "rise",
+    "lookout_post": "rise",
+    "skylight": "rise",
+    "sanctuary_gate": "loop"
+  },
+  "neighbours": {
+    "forge": [
+      "mine",
+      "market"
+    ],
+    "castle": [
+      "assembly",
+      "station"
+    ],
+    "mine": [
+      "forge",
+      "cave"
+    ],
+    "shrine": [
+      "tombs",
+      "assembly"
+    ],
+    "tombs": [
+      "shrine",
+      "garden"
+    ],
+    "archive": [
+      "academy",
+      "assembly"
+    ],
+    "market": [
+      "station",
+      "assembly"
+    ],
+    "hospital": [
+      "garden",
+      "reservoir"
+    ],
+    "observatory": [
+      "academy",
+      "cliff"
+    ],
+    "reservoir": [
+      "utility",
+      "garden"
+    ],
+    "colony": [
+      "station",
+      "utility"
+    ],
+    "station": [
+      "market",
+      "trail"
+    ],
+    "beacon": [
+      "coast",
+      "cliff"
+    ],
+    "garden": [
+      "reservoir",
+      "assembly"
+    ],
+    "academy": [
+      "observatory",
+      "archive"
+    ],
+    "assembly": [
+      "market",
+      "shrine"
+    ],
+    "coast": [
+      "station",
+      "beacon"
+    ],
+    "marsh": [
+      "reservoir",
+      "trail"
+    ],
+    "ruin": [
+      "archive",
+      "trail"
+    ],
+    "cave": [
+      "mine",
+      "cliff"
+    ],
+    "forest": [
+      "trail",
+      "garden"
+    ],
+    "cliff": [
+      "beacon",
+      "cave"
+    ],
+    "trail": [
+      "station",
+      "forest"
+    ],
+    "utility": [
+      "reservoir",
+      "forge"
+    ]
+  },
+  "linkTechniques": {
+    "passage": "compare",
+    "door": "key",
+    "corridor": "compare",
+    "arcade": "lookout",
+    "bridge": "lookout",
+    "stairs": "drop",
+    "ramp": "drop",
+    "spiral": "lookout",
+    "lift": "return",
+    "drop": "drop",
+    "crawl": "return",
+    "threshold": "compare",
+    "seam": "compare",
+    "return": "return",
+    "lock": "key",
+    "sluice": "drain",
+    "jump": "drop",
+    "dash": "drop",
+    "combo": "drop",
+    "portal": "return",
+    "turnstile": "key",
+    "gallery_walk": "compare",
+    "hatch": "return",
+    "causeway": "drain",
+    "colonnade": "compare",
+    "screen_door": "key",
+    "duckboard": "drain",
+    "service_run": "return",
+    "windbreak": "lookout",
+    "witness_walk": "compare"
+  },
+  "finds": {
+    "academy": {
+      "kind": "collectibles",
+      "slot": "spur",
+      "name": "Control specimen / Контрольный образец",
+      "hint": "The empty tray casts a second shadow / Пустой лоток отбрасывает вторую тень",
+      "reward": "A correction to the public result / Поправка к опубликованному результату",
+      "modular": {
+        "kind": "devices",
+        "name": "Calibration log / Журнал калибровки",
+        "hint": "One indicator pulses out of sequence / Один индикатор выбивается из ритма",
+        "reward": "Time before synchronisation / Время до синхронизации"
+      }
+    },
+    "observatory": {
+      "kind": "devices",
+      "slot": "spur",
+      "name": "Signal dial / Сигнальный круг",
+      "hint": "The scale ends one mark short of the sight / Шкала кончается за деление до визира",
+      "reward": "The reading before calibration / Показание до калибровки"
+    },
+    "tombs": {
+      "kind": "secret_walls",
+      "slot": "spur",
+      "name": "False grave slab / Ложная надгробная плита",
+      "hint": "One joint crosses the inscription / Шов пересекает надпись",
+      "reward": "The missing family name / Утраченное родовое имя"
+    },
+    "shrine": {
+      "kind": "collectibles",
+      "slot": "turn",
+      "name": "Witness token / Жетон свидетеля",
+      "hint": "A recess repeats the entrance mark / Выемка повторяет знак входа",
+      "reward": "An earlier use of the threshold / Прежнее назначение порога"
+    },
+    "castle": {
+      "kind": "chests",
+      "slot": "spur",
+      "name": "Quartermaster’s strongbox / Ларец интенданта",
+      "hint": "The broken seal matches the gate / Сломанная печать повторяет знак ворот",
+      "reward": "The first watch list / Первый список караула"
+    },
+    "forge": {
+      "kind": "devices",
+      "slot": "heart",
+      "name": "Stamp die / Штамп клейма",
+      "hint": "The handle carries a reversed mark / На рукояти зеркальное клеймо",
+      "reward": "Maker of the repair / Имя мастера, выполнившего ремонт"
+    },
+    "mine": {
+      "kind": "collectibles",
+      "slot": "out",
+      "name": "Shift tally / Бирка смены",
+      "hint": "Look below the oldest pick marks / Ищите под старыми зарубками",
+      "reward": "The last occupied gallery / Последняя действовавшая штольня"
+    },
+    "archive": {
+      "kind": "secret_walls",
+      "slot": "spur",
+      "name": "Catalogue gap / Пробел описи",
+      "hint": "Two adjacent numbers have the same dust line / У двух номеров общая полоса пыли",
+      "reward": "A missing entry / Удалённая запись"
+    },
+    "market": {
+      "kind": "chests",
+      "slot": "spur",
+      "name": "Sealed weights / Опечатанные гири",
+      "hint": "Follow the stamp on the scales / Ищите оттиск с весов",
+      "reward": "A second measure of value / Иной эталон стоимости"
+    },
+    "hospital": {
+      "kind": "collectibles",
+      "slot": "turn",
+      "name": "Intake slip / Запись о приёме",
+      "hint": "A red thread runs below the shelf / Под полкой тянется красная нить",
+      "reward": "The date the ward closed / Дата закрытия палаты"
+    },
+    "reservoir": {
+      "kind": "devices",
+      "slot": "out",
+      "name": "Gauge stop / Фиксатор уровня",
+      "hint": "The high mark faces the wrong way / Верхняя риска направлена в другую сторону",
+      "reward": "The former water level / Прежняя отметка воды"
+    },
+    "colony": {
+      "kind": "chests",
+      "slot": "spur",
+      "name": "First stores / Запасы поселенцев",
+      "hint": "Look where the oldest floor meets the new one / Ищите на стыке двух полов",
+      "reward": "The original inventory / Опись первых запасов"
+    },
+    "station": {
+      "kind": "collectibles",
+      "slot": "turn",
+      "name": "Unsent receipt / Неотправленная квитанция",
+      "hint": "Two postmarks share one date / На двух штемпелях одна дата",
+      "reward": "A changed destination / Изменённый пункт назначения"
+    },
+    "beacon": {
+      "kind": "devices",
+      "slot": "spur",
+      "name": "Time signal / Сигнал времени",
+      "hint": "Align the indicator with the distant slit / Совместите указатель с дальней щелью",
+      "reward": "The original signal time / Первоначальное время сигнала"
+    },
+    "garden": {
+      "kind": "collectibles",
+      "slot": "turn",
+      "name": "Seed tag / Бирка семян",
+      "hint": "One bed bears two names / У грядки два названия",
+      "reward": "The previous crop / Прежняя культура"
+    },
+    "assembly": {
+      "kind": "collectibles",
+      "slot": "heart",
+      "name": "Voting shard / Черепок для голосования",
+      "hint": "Look along the edge of the circle / Осмотрите край круга",
+      "reward": "A dissenting vote / Голос несогласного"
+    },
+    "coast": {
+      "kind": "chests",
+      "slot": "spur",
+      "name": "Salvage chest / Сундук со спасённым грузом",
+      "hint": "Salt stops abruptly below the latch / Соляная кромка обрывается под защёлкой",
+      "reward": "A wreck’s provenance / Происхождение затонувшего судна"
+    },
+    "marsh": {
+      "kind": "collectibles",
+      "slot": "turn",
+      "name": "Sounding rod / Мерный шест",
+      "hint": "Count the old cuts below the reeds / Сосчитайте насечки ниже камыша",
+      "reward": "Depth before the diversion / Глубина до отвода воды"
+    },
+    "ruin": {
+      "kind": "secret_walls",
+      "slot": "spur",
+      "name": "Earlier threshold / Прежний порог",
+      "hint": "The lintel continues behind rubble / Перемычка уходит за завал",
+      "reward": "An older floor plan / Прежний план здания"
+    },
+    "cave": {
+      "kind": "collectibles",
+      "slot": "out",
+      "name": "Mineral print / Минеральный отпечаток",
+      "hint": "A pale stripe divides the seam / Светлая полоса разделяет жилу",
+      "reward": "The direction of the earlier flow / Прежнее направление потока"
+    },
+    "forest": {
+      "kind": "collectibles",
+      "slot": "turn",
+      "name": "Boundary mark / Межевая отметка",
+      "hint": "Three cuts turn away from the trail / Три зарубки поворачивают от тропы",
+      "reward": "The former commons / Граница общинной земли"
+    },
+    "cliff": {
+      "kind": "devices",
+      "slot": "out",
+      "name": "Anchor socket / Гнездо опоры",
+      "hint": "The paired hole is on the other lip / Ответное отверстие на другом краю",
+      "reward": "A vanished span / Следы исчезнувшего пролёта"
+    },
+    "trail": {
+      "kind": "collectibles",
+      "slot": "turn",
+      "name": "Guide stone / Путевой камень",
+      "hint": "Look at its sheltered face / Осмотрите подветренную сторону",
+      "reward": "A forgotten destination / Забытый пункт назначения"
+    },
+    "utility": {
+      "kind": "devices",
+      "slot": "spur",
+      "name": "Inspection seal / Контрольная пломба",
+      "hint": "The maintenance line changes colour / Техническая линия меняет цвет",
+      "reward": "Date of the last repair / Дата последнего ремонта"
+    }
+  },
+  "climate": {
+    "temperate": [
+      8885352,
+      5798250,
+      2380359
+    ],
+    "wet": [
+      6588785,
+      4090207,
+      1654583
+    ],
+    "dry": [
+      13740652,
+      11831635,
+      8483133
+    ],
+    "frost": [
+      13951460,
+      10009028,
+      4416373
+    ],
+    "coastal": [
+      11773300,
+      6784641,
+      3297611
+    ]
+  }
+}

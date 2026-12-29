@@ -25,11 +25,69 @@ Use `codex` or `claude` instead of `both` for a single client. Targets are [Code
 - **Claude Code** — `/strataweft I want to create a game world. Help me design its first region.`
 - Natural prompts such as “I want to create a game world” can activate the skill. Explicit invocation selects it directly.
 - For persistence, specify a world directory. Keep creative projects outside the installation. Resume with “Continue the world in PATH, show the last decision and its consequences.”
-- For an unchanged 1.0.0, 1.1.0 or 1.2.0 install run `python install.py both --update`, then verify. The previous directory is preserved under strataweft-backups outside skills. A modified install stops the update before either client is changed. Preserve your local edits and reconcile them separately.
+- For an unchanged 1.0.0, 1.1.0, 1.2.0, 1.3.0, 1.4.0, 1.5.0 or 1.6.0 install run `python install.py both --update`, then verify. The previous directory is preserved under strataweft-backups outside skills. A modified install stops the update before either client is changed. Preserve your local edits and reconcile them separately.
+
+## 1.7 · From a story to a place
+
+Start with your own idea. Try “The townspeople call an ancient computer the Oracle. Help me create a game world.” The agent matches your story to the [knowledge library](skill/strataweft/references/knowledge.md), offers alternatives and asks about consequential gaps. Review the foundation before generating space. Keep several traditions, explicitly decline religion or delegate open decisions. A saved conversation can be resumed.
+
+Explore 12 period profiles, 16 cultural practices, 10 environments, 24 myth motifs, 12 belief and civic models and 16 historical changes. The library covers 120 places in 24 families, 16 layout programmes, 50 room types, 30 connections, 80 interior and exterior details and 60 object types. See the [research notes](skill/strataweft/references/evidence.md) and [additional sources](skill/strataweft/assets/knowledge/sources.json).
+
+**Try the institute.** Open the standalone HTML. Select the institute, collection room or transferred cabinet in the first example. Change Public to Permit and then to Systems. Inspect construction, sample access, equipment and the replaced cabinet door. Compare preserves the camera. The world menu includes a 1.7 copy of the Two Cups example.
+
+```sh
+python skill/strataweft/scripts/world.py catalog --audit
+python skill/strataweft/scripts/world.py demo ../institute institute
+python skill/strataweft/scripts/world.py scene ../institute --apply
+python skill/strataweft/scripts/viewer.py ../strataweft-3d-1.7.html
+```
+
+See [interviews, keys and overrides](skill/strataweft/references/knowledge.md) to create a world. Source decisions remain separate from built snapshots. Library changes are previewed before application. Some fields explain history without a distinct model. Physical checks on the demonstration routes and player comprehension are separate acceptance steps.
+
+## 1.6 · From belief to a walkable route
+
+Build the offline HTML as described below. Select the Two Cups 1.6 example in the world menu. **World review** exposes historical layers, funding, design choices and measurements. Pick a roof or search for a cabinet. **Compare** preserves the camera between versions. **Player** starts without author markers. Press E to act nearby.
+
+Build the example independently from the repository root
+
+```sh
+python skill/strataweft/scripts/world.py demo ../two-cups-16 procession16
+python skill/strataweft/scripts/world.py scene ../two-cups-16 --apply
+node skill/strataweft/scripts/spatial.js ../two-cups-16/scene.json ../two-cups-16/spatial.json
+node skill/strataweft/scripts/proof.js ../two-cups-16/scene.json
+```
+
+[Generation and verification](skill/strataweft/references/generation.md) · [Research scope](skill/strataweft/references/evidence.md). Try `dispatch` for a different patronage model. Use `procession` for the preserved 1.5 example.
+
+## 1.5 · Offline 3D inspector
+
+Build one HTML file from the repository root. Select the 1.5 example for the two-zone procession walkthrough. Use Open or drag in a saved `scene.json`. The browser and the headless CLI share the same spatial compiler.
+
+```sh
+python skill/strataweft/scripts/viewer.py strataweft-3d.html
+```
+
+[Walkthrough, controls and data formats](skill/strataweft/references/viewer.md#en). Use 1 to orbit, 2 to fly, 3 to walk. Drain the crypt in States or change a shared design for all its instances in Style.
+
+## 1.4 · Object model and registries
+
+In [The Two Cups](skill/strataweft/assets/procession.json) one workshop casts two statues for different sites. Two cabinets share a design. A third has an older case with a replacement door. Change `samples.oak.values.material` in `scene-profile.json` and run `scene ../two-cups --diff` to see the two affected copies. The lock, wear and repair remain local.
+
+```sh
+python skill/strataweft/scripts/world.py demo ../two-cups procession
+python skill/strataweft/scripts/world.py scene ../two-cups
+python skill/strataweft/scripts/world.py scene ../two-cups --apply
+python skill/strataweft/scripts/world.py scene ../two-cups --check
+python skill/strataweft/scripts/world.py scene ../two-cups --instances variant:cabinet.oak
+python skill/strataweft/scripts/world.py scene ../two-cups --inspect instance:author.old
+python skill/strataweft/scripts/world.py scene ../two-cups --inspect effect:yard.breach
+```
+
+[Scene model, examples and extensions](skill/strataweft/references/scene.md) · [Profile](skill/strataweft/assets/scene/procession.json). The scene command accepts 1.3 worlds. It preserves `world.json` and writes choices, references and approximate sizes in hero heights to `scene.json`.
 
 ## 1.3 · Story-bearing places, room plans and 3D views
 
-[Planning guide](skill/strataweft/references/planning.md) · [Postal example](skill/strataweft/assets/planning/en.json). Choose the few surviving structures that explain a place. The local catalog offers 74 structures and traces, 39 space types, 20 connection types and six reusable exploration techniques. A full world can keep room plans for only the zones that need them.
+[Planning guide](skill/strataweft/references/planning.md) · [Postal example](skill/strataweft/assets/planning/en.json). Choose the few surviving structures that explain a place. The local catalog offers 120 structures and traces, 50 space types, 30 connection types and six reusable exploration techniques. A full world can keep room plans for only the zones that need them.
 
 ```sh
 python skill/strataweft/scripts/world.py demo post postal
@@ -42,7 +100,7 @@ Open `layout.html` beside the reported world.md. The floor view and the rotating
 
 ## 1.2 · Interiors and exteriors before maps
 
-Start with [the story and its patrons](skill/strataweft/references/heritage.md). Let Strataweft propose a compact set of functional and cultural details for each place. A reusable library covers 14 types, mixed uses, local overrides and explicit absences. Compare a temple and a family crypt in the same society.
+Start with [the story and its patrons](skill/strataweft/references/heritage.md). Let Strataweft propose a compact set of functional and cultural details for each place. A reusable library covers 24 place families, mixed uses, local overrides and explicit absences. Compare a temple and a family crypt in the same society.
 
 ```text
 python skill/strataweft/scripts/world.py dress skill/strataweft/assets/heritage/en --summary

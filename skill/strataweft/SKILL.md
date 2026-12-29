@@ -1,17 +1,37 @@
 ---
 name: strataweft
-description: "Co-design original game worlds, history, zones, meaningful buildings, room layouts, floor plans, secrets and quests. Use for 'I want to create a game world', 'хочу создать мир для игры', мифология, облик локаций, интерьер и экстерьер, инфраструктура, планировка зон, этажи, сокращения, наполнение карты, квесты, проверка проходимости and resuming a Strataweft world. Includes a read-only floor and 3D atlas. Excludes engine construction and asset generation."
+description: "Interview the author, match eras, cultures, beliefs and place types to reusable rules. Co-design original game worlds, history, zones, buildings, rooms, shared object variants, placements, secrets and quests. Use for 'I want to create a game world', 'хочу создать мир для игры', мифология, облик локаций, интерьер и экстерьер, инфраструктура, планировка зон, эпохи и культуры, реестр объектов, наполнение карты, квесты, проверка проходимости and resuming Strataweft. Use for evidence-backed generation, quest placement and physical route checks, проверка мира и генерация рельефа. Includes the floor atlas and an offline 3D inspector for scene.json, просмотр мира в 3D, облик и состояния. Excludes engine construction and asset generation."
 ---
 
 # Strataweft
 
 Work in the user's language. Be a co-author. Offer concrete, consequential choices and a recommendation. Let the author own canon. Keep an easy path for "surprise me". Respect prior answers and scope. A conversational request alone can stay in chat. Use files when authorized. Keep each world outside this skill. Never publish as part of designing a world.
 
+## First conversation · 1.7 / Первое обсуждение
+
+Use [knowledge.md](references/knowledge.md) when a user starts or resumes a world, asks what profiles fit, or revises the foundation. With a story already given, start by reflecting it. Without one, invite the user to tell it in their own words. Offer seeds only if helpful. The author never has to write IDs or run a command.
+
+1. Read any agreed foundation first. Separate facts, traditions, unresolved points and decisions explicitly delegated to you. Match local periods, communities, terrain, practices, changes and places through `catalog`. Treat a keyword match as evidence to discuss. Keep past makers separate from present users.
+2. With file permission, create or resume `interview DIR`. Record clear facts using `--fact`, preserve confirmed answers, and check the review before asking. In chat-only work follow the same method without writing. Gather material unknowns together in one concise message. Tailor questions to what a choice would actually change in this story. Include options, costs, a recommended reason and a visible trace. Fill minor choices yourself as proposals.
+3. When beliefs are unspecified, offer plausible practices and a secular reading. Keep explicit absence, several traditions and a specific community’s exception distinct. A machine called an Oracle may be an archive, a shrine, or the boundary between two groups. Never infer worship from its name alone.
+4. Show a brief foundation with places and connections, differences between belief and history, proposals, exclusions, local assumptions and unresolved conflicts. Stop for the author's decision before spatial generation. Only after acceptance of that review use its token with `--approve` and `--export`. Explicit prior approval of the same foundation counts. A token is a version check. Never treat a generated token as consent.
+5. Trace a chosen profile through a real object and a route. Show what was omitted and why. On changes show affected decisions, preserve overrides and existing snapshots, and offer a reviewed update. Use `institute`, `permit`, `systems` or `cups17` for a disposable demonstration.
+
+Сначала выслушайте авторский рассказ. При продолжении восстановите решения и задайте одним блоком только существенные вопросы, ответы на которые ещё неизвестны. Объясните, что каждый вариант изменит в местах, доступе и следах истории. Предложите традиции, светский вариант и возможность обойтись без религии. Обсудите исключения и отделите авторские факты от предположений. До сборки покажите краткую основу мира вместе со связями зон и получите решение автора. Ведите разговор сами. Ключи, проверка и команды остаются на стороне агента.
+
 ## Open or resume
 
 1. Identify whether the user wants a whole world, a single pass, a review or a continuation. Use the smallest relevant part. If an existing world is specified, run `resume`, then read just the involved records in world.json. Prefer current source over any atlas. Summarize the last decision and next unresolved dependency. Acknowledge changed source before revising.
-2. For a blank world, reflect any seed in one sentence. Offer 2–3 original mythic premises that lead to visibly different paths. Each gets a cost, a surviving trace and one traversal consequence. Recommend one in terms of the desired experience. Gather only the consequential unknowns together, including genre, movement and scale when needed. Don't hand the author an empty questionnaire. Stop for their choice if material decisions remain. No full atlas in the first turn unless delegated.
+2. When the author wants help finding a premise, offer 2–3 original mythic premises that lead to visibly different paths. Each gets a cost, a surviving trace and one traversal consequence. Recommend one in terms of the desired experience. Gather only the consequential unknowns together, including genre, movement and scale when needed. Don't hand the author an empty questionnaire. Stop for their choice if material decisions remain. No full atlas in the first turn unless delegated.
 3. Load [workshop.md](references/workshop.md) for the relevant stage. Use `find` to sample [catalog.md](references/catalog.md) by tag, or read a matching section. Use [research.md](references/research.md) for precedent, tradeoffs and playtests. Never import a named game's map, cast or lore into the new design.
+
+## Generating spaces from history · 1.6
+
+For new spatial worlds, use [generation.md](references/generation.md) and [evidence.md](references/evidence.md). Reuse applicable entries from [evidence.json](assets/evidence.json). Match the story to several motifs. Keep belief, recorded facts, your proposals and the author's decisions separate. Derive sponsor, labour, resource, access and visible traces from evidence for that site. A period alone cannot prescribe a temple. State one incompatible alternative. Record the accepted interpretation in the design block of the scene profile, including explicit absences. Retain the authorship of existing worlds. Never upgrade snapshots on open.
+
+Plan alternate ways into a physical destination before placing decoration. Put important clues on actual supports with approach, action and state. Compile the scene and use the headless spatial checks when available. Verify the approach and the return, a state change, and a deliberate failure on disposable data. Report missing inputs, unverified claims and the limits of any search. Show how to inspect the cause by picking the building or object. Keep secrets out of the player's view.
+
+Для нового мира начните с мифа и причин появления мест. Покажите, где расходятся предание и факты. Предложите подходящие обряды и заказчиков, сохраняя возможность обойтись без культового здания. До выбора декора выведите подходы из рельефа и истории. Проверьте путь от старта до результата и обратно. Укажите, что измерено и что требует проверки человеком. Примеры — `procession16` и `dispatch`. Для команды «покажи, что получилось» используйте «Проверку мира». Для первого знакомства без подсказок включите «Игрок».
 
 ## Build in passes
 
@@ -19,7 +39,7 @@ Work in the user's language. Be a co-author. Offer concrete, consequential choic
 - At each pass show one compact diagram or before/after comparison where it clarifies the choice. Trace **cause → material trace → player decision → consequence**. Offer alternatives with costs. Group unresolved questions for this pass. Do not reopen settled decisions. When authorized to choose, state the assumptions and proceed.
 - Keep confirmed facts separate from candidate ideas. On changes trace dependencies with `impact` and surface conflicts with approved facts. Update the smallest affected set. Store decisions, open questions and next step even between incomplete passes. A historical place need not become playable.
 - With file authorization, use [format.md](references/format.md). Resolve scripts relative to the directory containing this SKILL.md. Run Python 3.10+ as `python "<skill>/scripts/world.py" COMMAND ...`. In Claude Code the root may be available as `${CLAUDE_SKILL_DIR}`. No external packages. Read an example only as needed, [tide](assets/tide.json) for RU vertical loops, [echo](assets/echo.json) for two eras or [postal](assets/postal.json) for noncombat.
-- `init DIR --title "..." --lang ru` creates a draft once. `resume DIR` reports structural gaps. `find forge` searches references. `impact DIR events.ID` lists dependants. `validate DIR` checks the full model. `build DIR` writes an atlas on success. Never edit generated cards to change canon.
+- For manual construction outside the interview, `init DIR --title "..." --lang ru` creates a draft once. `resume DIR` reports structural gaps. `find forge` searches references. `impact DIR events.ID` lists dependants. `validate DIR` checks the full model. `build DIR` writes an atlas on success. Never edit generated cards to change canon.
 - On failure give the shortest counterexample available, identify the cause and offer a local repair with a cost. Confirm story changes unless delegated. Rerun validation after changes. Never call an incomplete search a pass. In chat-only mode label manual checks as manual.
 - For a full level brief deliver a playable route, a return path, spatial and time views, handoff cards, unresolved questions and limits of verification. Do not claim proof of emotional pacing, movement feasibility or historical meaning. Name the first blockout test. No engine work unless requested separately.
 
@@ -43,6 +63,16 @@ Use [planning.md](references/planning.md) for building selection, room programme
 4. For writable worlds use `plan DIR --apply` with the same selection arguments. For compiled worlds change source profiles and room plans through their builder. Check how every object and quest stage binds to a room, then `validate` and `build`. Review the route before and after each release and inspect `layout.html`. Report limits of the graph and the first test in an engine.
 
 Отбирайте только места и следы, которые раскрывают историю. Различайте игровое здание, доступную часть, фон и руины. Дайте один вариант с обоснованием. Для полноценной планировки свяжите ярусы, действия и предметы с конкретными помещениями. Пересчитывайте зависимые части, сохраняя решения автора. Для запроса только об облике остановитесь до планировки.
+
+## From history to objects / От истории к предметам
+
+For a full structured handoff or an object pass read [scene.md](references/scene.md). While writing the myth, keep the prose and map evidenced facts to era, culture, geography, site and event properties. Offer a reasoned default. Reuse `catalog QUERY`, combine compatible rules, then define missing traits locally. Record author decisions separately. Keep the original maker, later owners, host and local damage distinct.
+
+Use `scene DIR` to preview a complete world. Explain one choice through `--inspect` on an accepted snapshot. Review changed references, deliberate absences and unsatisfied rules. Apply only within authorized scope, then run `scene DIR --check`. Read accepted choices on resume. Never regenerate objects when opening a saved snapshot.
+
+For 3D review, spatial handoff or a visual profile, read [viewer.md](references/viewer.md). Build a standalone HTML with `python scripts/viewer.py NEW_PATH.html` outside the installation. Open an existing scene.json or the included procession demo. Check the physical join, the reason for the selected object and the before/after state from one viewpoint. Distinguish measured facts, derived geometry and unresolved connections. Export geometry and style separately. Keep temporary preview states out of canon. Run the portable spatial compiler directly with Node.js only when headless output is needed.
+
+На этапе мифа сохраните факты и их последствия в профиле. Выберите совместимые правила по эпохе, культурам, местности и событиям. Переиспользуйте образцы. При переносе вещи оставьте автора и происхождение, отдельно запишите переделки. Покажите цепочку от события до доступного действия и разницу до и после. Подтверждённые данные мира и ручные решения сохраняйте. Пример [Дорога двух чаш](assets/scene/procession.json).
 
 ## Populate every playable zone / Наполнение зон
 

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "seed": 8,
+  "belief": "An address belongs to the tide.",
+  "truth": "The port authority keeps two address tables and switches them with the water level.",
+  "motifs": [
+    "myth.return"
+  ],
+  "authorities": {
+    "office": {
+      "name": "Quay bondholders",
+      "role": "treasury",
+      "reason": "Fees pay for dry receipt storage.",
+      "work": "Twin vault towers, sealed payout windows"
+    },
+    "archive": {
+      "name": "Island dispatch union",
+      "role": "compute",
+      "reason": "The union rents spare calculation time to shippers.",
+      "work": "Cooling fins over two tide registers"
+    },
+    "recipient": {
+      "name": "Postal workers",
+      "role": "industry",
+      "reason": "Pneumatic pumps keep the sandbar kiosk dry.",
+      "work": "Two brick exhaust stacks at the kiosk"
+    }
+  }
+}

@@ -121,7 +121,7 @@ def install_both(folder, temp):
     return verified
 
 
-def release(out):
+def release(out, previous=None):
     out = out.resolve()
     out.mkdir(exist_ok=True, parents=True)
     if any((out / p).exists() for p in (NAME + ".zip", NAME + "-offline.zip", HTML, REPORT, "worlds-2.2")):
@@ -145,12 +145,18 @@ def release(out):
         for p in sorted(clean.rglob("*.js")):
             if "survey" not in p.parts:
                 run(clean, "node", "--check", p, capture=True)
+        run(clean, sys.executable, "-B", "tests/test_install.py")
+        previous_report = None
+        if previous is not None:
+            previous_report = json.loads(run(clean, sys.executable, "-B", "tests/upgrade_history.py",
+                                             previous.resolve(), capture=True))
         report = work / "audit.json"
         run(clean, "node", "tests/verify.js", report)
         output = clean / "offline"
         run(clean, "node", "tools/bundle.js", output)
         data = json.loads(report.read_bytes())
         data["isolatedInstalls"] = install_both(clean, work / "hosts")
+        data["installationHistory"] = previous_report
         data["sourceZIP"] = sha(sourceZip.read_bytes())
         data["standalone"] = sha((output / HTML).read_bytes())
         data["proof"] = "Fresh source ZIP -> checks -> offline HTML -> two temporary installs -> same world bytes"
@@ -182,4 +188,6 @@ def release(out):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True, help="Unused directory for a new distribution")
-    release(parser.parse_args().out)
+    parser.add_argument("--previous-dir", type=Path, help="Optional directory with the 2.0 and 2.1 ZIPs")
+    args = parser.parse_args()
+    release(args.out, args.previous_dir)

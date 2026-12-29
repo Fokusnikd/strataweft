@@ -59,9 +59,9 @@ def archive(file, root):
 
 
 def prepare(folder):
-    for item in ("skill", "tests", "research", "tools"):
+    for item in ("skill", "tests", "research", "tools", "site", "docs"):
         shutil.copytree(ROOT / item, folder / item, ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".DS_Store", "node_modules"))
-    for item in ("LICENSE", "README.md", "README.ru.md", "install.py"):
+    for item in ("LICENSE", "README.md", "README.ru.md", "CHANGELOG.md", "CHANGELOG.ru.md", "CONTRIBUTING.md", "install.py"):
         shutil.copyfile(ROOT / item, folder / item)
     if (folder / "LICENSE").read_bytes() != (folder / SKILL / "LICENSE").read_bytes():
         raise RuntimeError("Missing MIT notice")
@@ -69,7 +69,8 @@ def prepare(folder):
     run(folder, sys.executable, "-B", "tools/pack_research.py")
     if source != index(folder):
         raise RuntimeError("The evidence import changed the package")
-    for f in [*(folder / SKILL).rglob("*.md"), *(folder / "research").glob("*.md"), *folder.glob("*.md")]:
+    for f in [*(folder / SKILL).rglob("*.md"), *(folder / "research").glob("*.md"),
+              *(folder / "docs").rglob("*.md"), *folder.glob("*.md")]:
         for link in re.findall(r"\]\(([^)]+)\)", f.read_text(encoding="utf8")):
             if link.startswith(("http:", "https:", "#", "mailto:")):
                 continue

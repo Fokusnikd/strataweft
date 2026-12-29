@@ -1,0 +1,202 @@
+{
+  "schema": "strataweft.story/2",
+  "title": "Соль на кровле",
+  "language": "ru",
+  "seed": 73,
+  "story": "Носильщики пересекают крышу святилища и сходят к реликвии через люк над соляными воротами. После голода нижний зал служит хранилищем. Вход на кровлю и положение двух подходов остаются прежними.",
+  "accounts": [
+    {
+      "id": "path",
+      "kind": "fact",
+      "text": "Единственный вход в зал идёт через кровлю."
+    },
+    {
+      "id": "seawind",
+      "kind": "legend",
+      "text": "По рассказу носильщиков, над этим местом когда-то было море. Поднять соль над домом означает проститься с водой."
+    }
+  ],
+  "cultures": [
+    {
+      "id": "brotherhood",
+      "name": "Братство носильщиков",
+      "motive": "При каждом подношении повторить путь первого каравана.",
+      "properties": {
+        "roof": "slate",
+        "wall": "pale"
+      }
+    },
+    {
+      "id": "storekeepers",
+      "name": "Хранители запаса",
+      "motive": "Выдать долю под роспись, сохранить соль до весны.",
+      "properties": {
+        "wall": "brick",
+        "lining": "timber"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "gift",
+      "name": "Первое подношение",
+      "horizon": "craft",
+      "culture": "brotherhood",
+      "event": "Певчие следуют за сосудом. На кровле видны оба берега."
+    },
+    {
+      "id": "ration",
+      "name": "Сезон выдачи",
+      "horizon": "craft",
+      "culture": "storekeepers",
+      "event": "Начался голод. Под святилищем хранят местный запас соли, дверцу у лестницы закрывают."
+    }
+  ],
+  "sites": [
+    {
+      "id": "base",
+      "name": "Пристань певчих",
+      "terrain": "bank",
+      "height": 0,
+      "region": "Озёрный уступ",
+      "purpose": "Собрать носильщиков перед подъёмом.",
+      "history": [
+        {
+          "from": "gift",
+          "name": "Двор носильщиков",
+          "purpose": "council",
+          "change": "found",
+          "activities": [
+            "assembly",
+            "public"
+          ],
+          "patron": "community",
+          "influences": [
+            {
+              "ref": "soc.kgotla",
+              "why": "Сначала выслушать того, кто отвечает за запас.",
+              "decision": "adopt"
+            }
+          ]
+        }
+      ],
+      "entry": [
+        -52,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "vault",
+      "name": "Соляная скала",
+      "terrain": "plain",
+      "height": 3,
+      "region": "Озёрный уступ",
+      "purpose": "Показать, как старый обряд направляет даже выдачу припасов.",
+      "history": [
+        {
+          "from": "gift",
+          "name": "Дом последней волны",
+          "purpose": "worship",
+          "change": "found",
+          "activities": [
+            "procession",
+            "vow"
+          ],
+          "needs": [
+            "roofEntry",
+            "inside",
+            "relic"
+          ],
+          "reason": "За стеной только кровля соединяет двор с залом."
+        },
+        {
+          "from": "ration",
+          "name": "Запас под хором",
+          "purpose": "store",
+          "change": "reuse",
+          "activities": [
+            "reserve",
+            "license"
+          ],
+          "needs": [
+            "inside",
+            "archive",
+            "roofEntry",
+            "locked"
+          ],
+          "reason": "Соль хранят за закрытой створкой у подножия внутренней лестницы.",
+          "influences": [
+            {
+              "ref": "tech.storage",
+              "why": "Наследники старшин поддерживают запас до весенней выдачи.",
+              "decision": "adopt",
+              "mode": "use"
+            }
+          ]
+        }
+      ],
+      "entry": [
+        52,
+        0,
+        3
+      ],
+      "boundary": [
+        15,
+        16
+      ]
+    }
+  ],
+  "player": {
+    "start": "base",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "charters": [
+    {
+      "id": "pledge",
+      "from": "gift",
+      "claim": "seawind",
+      "sponsor": "brotherhood",
+      "sites": [
+        "vault"
+      ],
+      "institution": "caravan",
+      "teaches": "Первый подъём делают сообща, груз передают у люка.",
+      "belief": "procession",
+      "access": "public",
+      "funding": "ordinary",
+      "symbol": "salt",
+      "why": "Братство даёт камень в обмен на право вести сосуд.",
+      "influences": [
+        {
+          "ref": "rite.travelling-relic",
+          "why": "Носильщики передают сосуд на пороге.",
+          "decision": "adopt"
+        }
+      ]
+    },
+    {
+      "id": "saltduty",
+      "from": "ration",
+      "claim": "path",
+      "sponsor": "storekeepers",
+      "sites": [
+        "vault"
+      ],
+      "institution": "intake",
+      "teaches": "Получить разрешение до спуска.",
+      "belief": "none",
+      "access": "key",
+      "funding": "ordinary",
+      "why": "За новое хранилище отвечает смотритель двора."
+    }
+  ],
+  "journey": {
+    "objective": "relic",
+    "destination": "vault",
+    "name": "Пройти к сосуду",
+    "reason": "Убедиться, что сосуд хранится вместе с солью.",
+    "return": true
+  }
+}

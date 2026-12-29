@@ -1,0 +1,4 @@
+interface:
+  display_name: "Strataweft 2"
+  short_description: "Trace story facts into places and inspect them in 3D"
+  default_prompt: "Use $strataweft-2 to co-design an original game world. Interpret my story as scoped facts. Ask about consequential uncertainties in one batch. Show why the library chose particular places, objects and routes. Preview the changes before building an offline 3D world."

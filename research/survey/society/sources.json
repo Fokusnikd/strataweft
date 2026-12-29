@@ -1,0 +1,416 @@
+{
+  "soc.aflaj": {
+    "publisher": "UNESCO · World Heritage Centre",
+    "title": "Aflaj Irrigation Systems of Oman",
+    "url": "https://whc.unesco.org/en/list/1207",
+    "note_ru": "Раздел о ценности объекта, пункт о кооперации. Солнечные часы задают очередь, затворы направляют воду к участку."
+  },
+  "soc.akan": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Akan artist - Sword, fly whisk, and amulet gold weights - Akan peoples - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/art/collection/search/698426",
+    "note_ru": "Описание латунных гирек XVIII–XIX веков объясняет их применение для стандартизации торговли золотым песком."
+  },
+  "soc.althing": {
+    "publisher": "Alþingi",
+    "title": "Historical background",
+    "url": "https://www.althingi.is/pdf/enska.pdf#page=8",
+    "note_ru": "Раздел Historical background, абзацы об участниках и Lögberg. Законоговоритель ежегодно оглашает порядок собрания и треть свода."
+  },
+  "soc.anand": {
+    "publisher": "National Dairy Development Board, India",
+    "title": "The Anand Pattern | nddb.coop",
+    "url": "https://www.nddb.coop/node/11",
+    "note_ru": "В разделах о деревенском кооперативе, районном союзе и федерации определены покупка пая, проверка молока и годовая премия."
+  },
+  "soc.athens": {
+    "publisher": "Epigraphic Museum, Athens",
+    "title": "Epigraphic Museum · Allotment and the kleroterion",
+    "url": "https://museumday.epigraphicmuseum.gr/en",
+    "note_ru": "В описании гелиэи и клеротериев различаются годовой набор, утреннее распределение присяжных и применение бронзовых табличек."
+  },
+  "soc.bala": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Cultural space of Sosso-Bala",
+    "url": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009",
+    "note_ru": "В описании Ньягассола названы семья Дёкала, роль её главы как хранителя балафона и обязанность передавать умение. Сверено по индексированному тексту источника."
+  },
+  "soc.bark": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Barkcloth making in Uganda",
+    "url": "https://ich.unesco.org/en/RL/barkcloth-making-in-uganda-00139",
+    "note_ru": "Во вводной и заключительной частях описаны ремесленники клана Нгонге, наследственная старшая должность и сокращение производства при распространении хлопка. Сверено по индексированному тексту источника."
+  },
+  "soc.benin": {
+    "publisher": "The Metropolitan Museum of Art · World Monuments Fund",
+    "title": "Bronze Casters of Igun Street, Benin City, Nigeria - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/fr/perspectives/bronze-casters-igun-street",
+    "note_ru": "В сопроводительном тексте и разделе About Igun Street названы придворное покровительство, гильдия на улице Игун и работа с частными заказчиками."
+  },
+  "soc.bridge": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Knowledge, skills and rituals related to the annual renewal of the Q’eswachaka bridge",
+    "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594?RL=00594",
+    "note_ru": "В описании трёх дней обновления указаны четыре общины, изготовление верёвок в семьях и работа двух мостовых мастеров. Сверено по индексированному тексту источника."
+  },
+  "soc.budj": {
+    "publisher": "AIATSIS · Jessica K. Weir",
+    "title": "The Gunditjmara land justice story",
+    "url": "https://aiatsis.gov.au/sites/default/files/research_pub/weir-2009-gunditjmara-land-justice-story_0_3.pdf#page=10",
+    "note_ru": "Отрывок о лавовых полях Будж-Бима описывает отвод воды, пруды и съёмные плетёные ловушки в каменных запрудах."
+  },
+  "soc.camel": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Coaxing ritual for camels",
+    "url": "https://ich.unesco.org/en/USL/coaxing-ritual-for-camels-01061",
+    "note_ru": "Заключительные абзацы связывают распространение мотоциклов и отъезд молодёжи с сокращением числа носителей навыка. Описаны обычные исполнительницы и привлекаемые специалисты. Сверено по индексированному тексту источника."
+  },
+  "soc.chaski": {
+    "publisher": "Smithsonian · National Museum of the American Indian",
+    "title": "The Chaski · Official Messengers of the Inka Empire",
+    "url": "https://americanindian.si.edu/inkaroad/pdf/inka-teachers-guide.pdf#page=6",
+    "note_ru": "Разделы What is a chaski? и What is a khipu? описывают смену гонцов, устные сообщения и учёт запасов с помощью узлов."
+  },
+  "soc.cherokee": {
+    "publisher": "Library of Congress",
+    "title": "Cherokee Phoenix (New Echota [Ga.]) 1828-1829",
+    "url": "https://www.loc.gov/item/sn83020866",
+    "note_ru": "Раздел о Cherokee Phoenix описывает заказ двух наборов шрифта в 1825 году, план параллельных колонок и конфискацию оборудования в 1835 году. Сверено по индексированному тексту источника."
+  },
+  "soc.companions": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Compagnonnage, network for on-the-job transmission of knowledge and identities",
+    "url": "https://ich.unesco.org/en/RL/compagnonnage-network-for-on-the-job-transmission-of-knowledge-and-identities-00441?RL=00441",
+    "note_ru": "Абзац о Tour de France объединяет поездки, практику и обучение. Право передавать навык требует оценки образцовой работы. Сверено по индексированному тексту источника."
+  },
+  "soc.edir": {
+    "publisher": "World Bank Group",
+    "title": "What People Want · Investigating Inclusive Insurance Demand in Ethiopia",
+    "url": "https://documents.worldbank.org/curated/en/495701521789026178/pdf/What-people-want-investigating-inclusive-insurance-demand-in-Ethiopia.pdf#page=30",
+    "note_ru": "Врезка 1 о взаимопомощи эдыр описывает ежемесячные взносы, частичное покрытие расходов на похороны и помощь вещами."
+  },
+  "soc.edoprint": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Woodblock Prints in the Ukiyo-e Style - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/woodblock-prints-in-the-ukiyo-e-style",
+    "note_ru": "В абзацах о календарях 1765 года и четырёх участниках издательского дела указаны роли заказчиков, издателя, художника, резчика и печатника."
+  },
+  "soc.foggara": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Knowledge and skills of the water measurers of the foggaras or water bailiffs of Touat and Tidikelt",
+    "url": "https://ich.unesco.org/en/USL/knowledge-and-skills-of-the-water-measurers-of-the-foggaras-or-water-bailiffs-of-touat-and-tidikelt-01274",
+    "note_ru": "В абзацах об угрозах отдельно перечислены участники сети, возраст измерителей и разрыв контактов с молодёжью. Сверено по индексированному тексту источника."
+  },
+  "soc.foundling": {
+    "publisher": "Foundling Museum, London",
+    "title": "Tokens - Foundling Museum",
+    "url": "https://foundlingmuseum.org.uk/our-art-and-objects/foundling-collections/tokens/",
+    "note_ru": "В начале раздела Tokens описаны смена имени и помещение предмета вместе с приёмным документом в архив приюта."
+  },
+  "soc.freedbank": {
+    "publisher": "U.S. National Archives and Records Administration",
+    "title": "The Freedman's Savings and Trust Company and African American Genealogical Research | National Archives",
+    "url": "https://www.archives.gov/publications/prologue/1997/summer/freedmans-savings-and-trust.html",
+    "note_ru": "Описание краха банка в 1874 году и абзац о требованиях к наследникам объясняют замену утраченной книжки анкетой и сверкой с записями."
+  },
+  "soc.freedmen": {
+    "publisher": "U.S. National Archives and Records Administration",
+    "title": "The Freedmen’s Bureau Preservation Project | National Archives",
+    "url": "https://www.archives.gov/publications/prologue/2002/summer/freedmens-bureau.html",
+    "note_ru": "В абзацах о брачных регистрах Бюро вольноотпущенников различаются длительность союза и официальное оформление после освобождения."
+  },
+  "soc.gada": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Gada system, an indigenous democratic socio-political system of the Oromo",
+    "url": "https://ich.unesco.org/en/RL/gadaa-system-01164",
+    "note_ru": "В описании порядка правления указаны пять групп, восьмилетняя смена, условия членства и консультаций с женщинами. Сверено по индексированному тексту источника."
+  },
+  "soc.genealogy": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Wooden movable-type printing of China",
+    "url": "https://ich.unesco.org/en/USL/wooden-movable-type-printing-of-china-00322",
+    "note_ru": "В описании Жуйаня указаны работа с древней грамматикой, набор родословной, переплёт и редкость мастеров, освоивших все операции. Сверено по индексированному тексту источника."
+  },
+  "soc.glass": {
+    "publisher": "Corning Museum of Glass",
+    "title": "Inside a Renaissance Glasshouse | The Techniques of Renaissance Venetian Glassworking",
+    "url": "https://renvenetian.cmog.org/chapter/look-inside-renaissance-venetian-glasshouse",
+    "note_ru": "Вступление к Inside a Renaissance Glasshouse. Ограничение выезда работников связывается со стремлением Венеции удержать секреты и рынок."
+  },
+  "soc.hawkers": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Hawker culture in Singapore, community dining and culinary practices in a multicultural urban context",
+    "url": "https://ich.unesco.org/en/RL/hawker-culture-in-singapore-community-dining-and-culinary-practices-in-a-multicultural-urban-context-01568",
+    "note_ru": "Описание центров торговли готовой едой различает семейную передачу блюда, обучение учеников и программы общественных объединений. Сверено по индексированному тексту источника."
+  },
+  "soc.igbo": {
+    "publisher": "The Conversation",
+    "title": "Lessons from Igbo trans-generational entrepreneurship: why it matters",
+    "url": "https://theconversation.com/lessons-from-igbo-trans-generational-entrepreneurship-why-it-matters-158478",
+    "note_ru": "В авторском обзоре семейного предпринимательства игбо, третий механизм, описана роль старших родственников в деловых разногласиях."
+  },
+  "soc.jeju": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Culture of Jeju Haenyeo (women divers)",
+    "url": "https://ich.unesco.org/en/RL/culture-of-jeju-haenyeo-women-divers-01068?RL=01068&lang=en",
+    "note_ru": "В описании хэнё перечислены три ступени опыта, роль старших ныряльщиц и промысловые права кооперативов. Сверено по индексированному тексту источника."
+  },
+  "soc.kanesh": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Cuneiform tablet with a small second tablet: private letter - Old Assyrian Trading Colony - Middle Bronze Age–Old Assyrian Trading Colony - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/art/collection/search/326712",
+    "note_ru": "В разделе о Кюльтепе указаны домашние архивы, записи займов, писем и споров, а также добавочная табличка в общем конверте."
+  },
+  "soc.kgotla": {
+    "publisher": "Government of Botswana",
+    "title": "Using Tribal court (Kgotla) for consultation and decision - making | Government of Botswana",
+    "url": "https://www.gov.bw/public-safety/using-tribal-court-kgotla-consultation-and-decision-making",
+    "note_ru": "Разделы об участниках и порядке обращения описывают право обсуждать общие вопросы и запрос вождю с указанием даты и времени. Сверено по индексированному тексту источника."
+  },
+  "soc.kimjang": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Kimjang, making and sharing kimchi in the Republic of Korea",
+    "url": "https://ich.unesco.org/en/RL/kimjang-00881",
+    "note_ru": "В описании годового цикла отдельно названы обмен между домами и передача семейного способа от свекрови невестке. Сверено по индексированному тексту источника."
+  },
+  "soc.kula": {
+    "publisher": "Australian Museum",
+    "title": "Pacific Voyaging: Sailing Imperative - The Australian Museum Blog",
+    "url": "https://australian.museum/blog/science/pacific-voyaging-sailing-imperative/",
+    "note_ru": "В абзацах о Kula Ring указаны две встречные цепочки дарения и связь передачи вещей со статусом."
+  },
+  "soc.language-nests": {
+    "publisher": "Te Ara · Encyclopedia of New Zealand",
+    "title": "Kaupapa Māori education | Te Ara Encyclopedia of New Zealand",
+    "url": "https://teara.govt.nz/en/maori-education-matauranga/page-5",
+    "note_ru": "Разделы о kōhanga reo и их росте связывают языковое погружение с участием семьи и ограниченной государственной помощью в первые годы."
+  },
+  "soc.linear-b": {
+    "publisher": "Thomas G. Palaima · University of Texas at Austin",
+    "title": "Mycenaean Society and Kingship",
+    "url": "https://sites.utexas.edu/scripts/wp-content/uploads/sites/3428/2020/06/2007-TGP-MycenaeanSocietyAndKingship.pdf#page=4",
+    "note_ru": "С. 132, обсуждение Sherratt. Палайма объясняет разрыв практики письма утратой задач дворцового управления. Выживание писцов рассматривается как допущение."
+  },
+  "soc.lobster": {
+    "publisher": "Sustainability Science · Springer",
+    "title": "Evidence of cultural group selection in territorial lobstering in Maine",
+    "url": "https://link.springer.com/article/10.1007/s11625-017-0501-x",
+    "note_ru": "В историческом обзоре сопоставлены ограничения на ловушки на четырёх островах с 1970-х и создание семи зон в 1995 году."
+  },
+  "soc.lowell": {
+    "publisher": "U.S. National Park Service · Lowell National Historical Park",
+    "title": "The Mill Girls of Lowell - Lowell National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/lowe/learn/historyculture/the-mill-girls-of-lowell.htm",
+    "note_ru": "Разделы Life in a Boardinghouse и Voices of Protest и предшествующий абзац связывают надзор в пансионе с самоорганизацией работниц."
+  },
+  "soc.lukasa": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Luba artist - Lukasa (memory board) - Luba peoples - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/art/collection/search/690570",
+    "note_ru": "В описании резной доски указаны совет мбудье, его отношение к власти вождей, ступени посвящения и право толкования верхней ступени."
+  },
+  "soc.lunar-image": {
+    "publisher": "NASA Ames Research Center · Kimberly Newton",
+    "title": "NASA restores historic Lunar Orbiter 1 image of Earth",
+    "url": "https://www.nasa.gov/wp-content/uploads/2023/09/293780main_nov08astrogramfinal.smallfile.pdf#page=1",
+    "note_ru": "В первом материале Astrogram за ноябрь 2008 года приведён результат восстановления снимка 1966 года с помощью отремонтированной аппаратуры и цифровой обработки."
+  },
+  "soc.manzanar": {
+    "publisher": "U.S. National Park Service · Manzanar",
+    "title": "Manzanar - A Site of Conscience (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/manzanarconscience.htm",
+    "note_ru": "В воспоминаниях Сиро Номуры и Кадзуюки Ямамото описаны сигнал к еде, очереди и изменение семейных трапез при заключении."
+  },
+  "soc.mita": {
+    "publisher": "Smithsonian · National Museum of the American Indian",
+    "title": "The Great Inka Road · Building the Road",
+    "url": "https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html",
+    "note_ru": "Раздел о строительстве дороги объясняет повинность домохозяйств, виды работ и выдачу продуктов государством."
+  },
+  "soc.nasa": {
+    "publisher": "NASA History Division",
+    "title": "Lunar Orbiter Image Rescue and the NASA Headquarters History Office",
+    "url": "https://www.nasa.gov/wp-content/uploads/2023/11/nltr26-2.pdf#page=48",
+    "note_ru": "В продолжении статьи, с. 48 и далее, автор рассказывает о сохранённых магнитофонах Ampex, старой заявке, поисках средств и предоставленном помещении."
+  },
+  "soc.nushu": {
+    "publisher": "The UNESCO Courier",
+    "title": "Nüshu: from tears to sunshine | The UNESCO Courier",
+    "url": "https://courier.unesco.org/en/articles/nushu-tears-sunshine",
+    "note_ru": "Абзацы о проекте в Цзянъюне и Nüshu Character Unification описывают отбор частых знаков и различия индивидуальных манер письма."
+  },
+  "soc.oak": {
+    "publisher": "U.S. National Park Service · Manhattan Project National Historical Park",
+    "title": "The Calutron Girls (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/000/the-calutron-girls.htm",
+    "note_ru": "В абзацах о секретности автор сопоставляет повседневную работу операторов со знанием конечного назначения предприятия."
+  },
+  "soc.onondaga": {
+    "publisher": "Onondaga Nation",
+    "title": "Clan Mothers – Onondaga Nation",
+    "url": "https://www.onondaganation.org/government/clan-mothers/",
+    "note_ru": "В абзацах о хояне (Hoyane) и детях община объясняет право отзыва представителя и возврат имени умершего."
+  },
+  "soc.paper": {
+    "publisher": "U.S. National Archives and Records Administration",
+    "title": "A Chinese Exclusion Act Coaching Book | National Archives",
+    "url": "https://www.archives.gov/publications/prologue/2008/spring/coaching-book",
+    "note_ru": "Абзацы о приёме приезжих и редкой уцелевшей записной книжке показывают побочные последствия иммиграционных ограничений."
+  },
+  "soc.pass": {
+    "publisher": "South African History Online · Elizabeth S. Schmidt",
+    "title": "Now You Have Touched the Women - African Women’s Resistance to the Pass Laws in South Africa 1950-1960 by Elizabeth S. Schmidt | South African History Online",
+    "url": "https://sahistory.org.za/archive/now-you-have-touched-women-african-womens-resistance-pass-laws-south-africa-1950-1960",
+    "note_ru": "В разделе о Западной Капской области после обсуждения закона 1952 года сопоставлены категории статуса, выдача разрешений и риск высылки."
+  },
+  "soc.pasto": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Traditional knowledge and techniques associated with Pasto Varnish mopa-mopa of Putumayo and Nariño",
+    "url": "https://ich.unesco.org/en/USL/traditional-knowledge-and-techniques-associated-with-pasto-varnish-mopa-mopa-of-putumayo-and-narino-01599?USL=01599",
+    "note_ru": "Начало описания различает сбор почек в Путумайо, обработку дерева в Нариньо и покрытие смолой. Сверено по индексированному тексту источника."
+  },
+  "soc.permissions": {
+    "publisher": "AIATSIS",
+    "title": "Using the Collection | AIATSIS corporate website",
+    "url": "https://aiatsis.gov.au/collection/using-collection",
+    "note_ru": "В начале раздела Using the Collection оговорены ограничения доступа к культурно чувствительным материалам и возможность обращения за разрешением."
+  },
+  "soc.pullman": {
+    "publisher": "U.S. National Park Service · Pullman",
+    "title": "Fact or Fiction: Did Pullman use Scrip? (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/000/fact-or-fiction-did-pullman-use-scrip.htm",
+    "note_ru": "В разделе Evidence разобраны вычет за жильё и последующая выдача двух чеков, сопоставленные со свидетельствами комиссии 1894 года."
+  },
+  "soc.pyx": {
+    "publisher": "Royal Mint Museum",
+    "title": "Trial of the Pyx",
+    "url": "https://www.royalmintmuseum.org.uk/journal/history/trial-of-the-pyx/",
+    "note_ru": "В начале статьи объясняются происхождение названия от ящика с образцами и современные обязанности независимого жюри."
+  },
+  "soc.qing": {
+    "publisher": "Columbia University · Asia for Educators",
+    "title": "The Grandeur of the Qing · The Qing State",
+    "url": "https://afe.easia.columbia.edu/qing/state.html",
+    "note_ru": "The Qing State, раздел 3, Examination System for Entry to Government Service. Семьи объединяли средства для подготовки к экзаменам."
+  },
+  "soc.returns": {
+    "publisher": "AIATSIS",
+    "title": "Return of Material to Indigenous Communities | AIATSIS corporate website",
+    "url": "https://aiatsis.gov.au/collection/using-collection/return-material-indigenous-communities",
+    "note_ru": "В разделе программы ROMTIC объясняется выдача копий для личного пользования и различие между личными и коммерческими целями."
+  },
+  "soc.rosca": {
+    "publisher": "J-PAL",
+    "title": "Constraints to Saving for Health Expenditures in Kenya | The Abdul Latif Jameel Poverty Action Lab",
+    "url": "https://www.povertyactionlab.org/evaluation/constraints-saving-health-expenditures-kenya?lang=en",
+    "note_ru": "В разделах Context of the evaluation и Details of the intervention указаны очередь получения взносов и дополнительный фонд с целевыми расходами."
+  },
+  "soc.rosca-claims": {
+    "publisher": "The Quarterly Journal of Economics · Oxford University Press",
+    "title": "The Economics of Roscas and Intrahousehold Resource Allocation",
+    "url": "https://academic.oup.com/qje/article-abstract/117/3/963/1933053",
+    "note_ru": "В аннотации исследования Найроби различаются наблюдаемый состав групп и предложенное авторами объяснение защиты сбережений. Использован доступный текст аннотации."
+  },
+  "soc.sewa": {
+    "publisher": "Women’s World Banking",
+    "title": "Making Finance Work for Women for 45 Years | Ela Bhatt - Women's World Banking",
+    "url": "https://www.womensworldbanking.org/insights/making-finance-work-for-women-for-45-years-ela-bhatt/",
+    "note_ru": "Абзацы о кооперативном банке SEWA сообщают, сколько женщин внесли по десять рупий и для чего предоставлялись займы."
+  },
+  "soc.siida": {
+    "publisher": "International Centre for Reindeer Husbandry",
+    "title": "Sámi - Norway - International Centre for Reindeer Husbandry - ICR",
+    "url": "https://www.reindeerherding.org/sami-norway",
+    "note_ru": "Разделы о совместной работе siida и праве на ушную метку в изложении норвежского закона 2007 года."
+  },
+  "soc.strike": {
+    "publisher": "Museo Egizio, Torino",
+    "title": "Highlights: Turin Strike Papyrus",
+    "url": "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/",
+    "note_ru": "Раздел The so-called “Strike Papyrus”, рукопись Cat. 1880. Описаны перерыв в снабжении зерном и передвижения бастующих."
+  },
+  "soc.subak": {
+    "publisher": "UNESCO · World Heritage Centre",
+    "title": "Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy",
+    "url": "https://whc.unesco.org/en/list/01194",
+    "note_ru": "Brief synthesis и критерий (v) связывают коллективы у одного источника, сети водных храмов и террасы целого водосбора."
+  },
+  "soc.taquile": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Taquile and its textile art",
+    "url": "https://ich.unesco.org/en/RL/textile-art-of-taquile-00166",
+    "note_ru": "В описании пояса-календаря и туристического спроса отмечены годовые циклы и изменения материала, изготовления и значения вещей. Сверено по индексированному тексту источника."
+  },
+  "soc.timbuktu": {
+    "publisher": "UNESCO · World Heritage Centre",
+    "title": "Bamako conference urges emergency action to safeguard manuscripts",
+    "url": "https://whc.unesco.org/en/news/1228",
+    "note_ru": "Начальные абзацы о вывозе рукописей в Бамако в 2012 году, участии семей-владельцев, упаковке и оцифровке."
+  },
+  "soc.treasure": {
+    "publisher": "Agency for Cultural Affairs, Japan",
+    "title": "Intangible Cultural Properties | AGENCY FOR CULTURAL AFFAIRS",
+    "url": "https://www.bunka.go.jp/english/policy/cultural_properties/introduction/intangible/",
+    "note_ru": "Абзацы о трёх формах признания и поддержке хранителей различают личные гранты, субсидии на подготовку преемников и публичный показ."
+  },
+  "soc.vault": {
+    "publisher": "Crop Trust",
+    "title": "Svalbard Global Seed Vault - Crop Trust",
+    "url": "https://www.croptrust.org/what-we-do/programs/svalbard-global-seed-vault/",
+    "note_ru": "Пример ICARDA. После закрытия коллекции близ Алеппо копии из Свальбарда помогли восстановить фонды в других странах. Раздел о собственности отделяет хранение от владения."
+  },
+  "soc.violin": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Traditional violin craftsmanship in Cremona",
+    "url": "https://ich.unesco.org/en/RL/traditional-violin-craftsmanship-in-cremona-00719",
+    "note_ru": "В описании школы, местных мастерских и общения с музыкантами названы разные стадии совершенствования ремесла. Сверено по индексированному тексту источника."
+  },
+  "soc.war-language": {
+    "publisher": "Smithsonian · National Museum of the American Indian",
+    "title": "Chapter 3: Boarding Schools | Native Words, Native Warriors",
+    "url": "https://americanindian.si.edu/nk360/code-talkers/boarding-schools/",
+    "note_ru": "Введение и рассказ о жизни в интернате описывают принудительное разделение семей, запреты родной речи и её позднее использование на военной службе."
+  },
+  "soc.water": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Irrigators’ tribunals of the Spanish Mediterranean coast: the Council of Wise Men of the plain of Murcia and the Water Tribunal of the plain of Valencia",
+    "url": "https://ich.unesco.org/en/RL/water-tribunal-of-the-plain-of-valencia-00171",
+    "note_ru": "В карточке 00171 отмечены юридическое признание обоих судов и их местная символика. Сверено по индексированному тексту источника."
+  },
+  "soc.water-panel": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Intangible cultural heritage and sustainable development · Irrigators’ tribunals, Spain",
+    "url": "https://ich.unesco.org/expo-sustainable/index.php",
+    "note_ru": "Подписи к снимкам из Мурсии и Валенсии описывают выборы или жеребьёвку земледельцев и применение местного обычая. Сверено по индексированному тексту источника."
+  },
+  "soc.wayuu": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Wayuu normative system, applied by the Pütchipü’üi (palabrero)",
+    "url": "https://ich.unesco.org/doc/src/17331-EN.pdf#page=48",
+    "note_ru": "Раздел 14 о народе вайю на полуострове Гуахира, с. 48. Обсуждаются посредничество, родство по материнской линии и компенсация на встрече семей."
+  },
+  "soc.whangai": {
+    "publisher": "Te Ara · Encyclopedia of New Zealand",
+    "title": "Whāngai – customary fostering and adoption | Te Ara Encyclopedia of New Zealand",
+    "url": "https://teara.govt.nz/en/whangai-customary-fostering-and-adoption",
+    "note_ru": "В обзоре практики whāngai приведены примеры воспитания внуков и обучения их преданиям. В разделе о праве приведены условия наследования с 1901 года."
+  },
+  "soc.whangai-law": {
+    "publisher": "Te Ara · Encyclopedia of New Zealand",
+    "title": "Whāngai and the law | Te Ara Encyclopedia of New Zealand",
+    "url": "https://teara.govt.nz/en/whangai-customary-fostering-and-adoption/page-3",
+    "note_ru": "Раздел Whāngai and dual inheritance описывает спор о долях в землях обеих семей и требование регистрации 1901 года."
+  },
+  "soc.winter": {
+    "publisher": "Smithsonian · National Museum of American History",
+    "title": "NMAH | Albert H. Small Documents Gallery - Keeping History: Plains Indian Ledger Drawings | Before and After the Ledger Drawings",
+    "url": "https://amhistory.si.edu/documentsgallery/exhibitions/ledger_drawing_5.html",
+    "note_ru": "В разделе Before and After the Ledger Drawings сопоставлены годовые рисунки лакота, устный рассказ, копирование и сезонная запись кайова."
+  },
+  "soc.yap": {
+    "publisher": "UNESCO · Intangible Cultural Heritage",
+    "title": "Carolinian wayfinding and canoe making",
+    "url": "https://ich.unesco.org/en/USL/carolinian-wayfinding-and-canoe-making-01735",
+    "note_ru": "Заключительные абзацы связывают уменьшение числа мастеров и возможностей ученичества с размером семей и миграцией. Сверено по индексированному тексту источника."
+  }
+}

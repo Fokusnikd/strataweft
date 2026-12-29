@@ -1,0 +1,231 @@
+{
+  "uses": {
+    "ritual worship sanctuary": [
+      "altar",
+      "votive",
+      "archive",
+      "bench"
+    ],
+    "burial": [
+      "bier",
+      "votive",
+      "urn",
+      "archive"
+    ],
+    "housing household care": [
+      "hearth",
+      "bench",
+      "cot",
+      "cabinet"
+    ],
+    "defence stronghold lordship": [
+      "desk",
+      "rack",
+      "cabinet",
+      "bench"
+    ],
+    "energy repair water supply": [
+      "gauge",
+      "rack",
+      "valve",
+      "cabinet"
+    ],
+    "craft industry work": [
+      "bench",
+      "rack",
+      "desk",
+      "gear"
+    ],
+    "science communication": [
+      "gauge",
+      "console",
+      "archive",
+      "cabinet"
+    ],
+    "storage store food trade": [
+      "scales",
+      "crate",
+      "cabinet",
+      "rack"
+    ],
+    "civic council education knowledge culture": [
+      "desk",
+      "bench",
+      "archive",
+      "scales"
+    ],
+    "transport waterfront": [
+      "desk",
+      "crate",
+      "rack",
+      "gauge"
+    ],
+    "coercion leisure": [
+      "bench",
+      "rack",
+      "desk",
+      "bench"
+    ]
+  },
+  "roles": [
+    "heart",
+    "service",
+    "inner",
+    "side"
+  ],
+  "kit": {
+    "altar": [
+      "Плита обряда",
+      "Ritual slab",
+      "Середину зала оставляют свободной для участников.",
+      "stone",
+      1.48,
+      0.78,
+      1.31
+    ],
+    "votive": [
+      "Чаша приношений",
+      "Offering bowl",
+      "Дар остаётся рядом с порогом обряда.",
+      "brass",
+      0.78,
+      0.78,
+      1.09
+    ],
+    "archive": [
+      "Полки записей",
+      "Record shelves",
+      "Память учреждения хранят в стороне от потока посетителей.",
+      "oak",
+      1.41,
+      0.55,
+      1.62
+    ],
+    "bench": [
+      "Рабочая скамья",
+      "Work bench",
+      "Там, где участники ждут своей очереди, остаётся место для сидения.",
+      "timber",
+      1.38,
+      0.58,
+      0.86
+    ],
+    "bier": [
+      "Каменное ложе",
+      "Stone bier",
+      "Носильщикам нужен открытый подход сбоку.",
+      "pale",
+      1.76,
+      0.86,
+      0.82
+    ],
+    "urn": [
+      "Закрытая урна",
+      "Sealed urn",
+      "Сосуд ставят у защищённой стены, в стороне от ступеней.",
+      "clay",
+      0.76,
+      0.76,
+      1.27
+    ],
+    "hearth": [
+      "Очаг",
+      "Hearth",
+      "Обогрев вблизи места общего труда.",
+      "stone",
+      1.04,
+      1.04,
+      0.61
+    ],
+    "cot": [
+      "Ложе",
+      "Cot",
+      "У стены остаётся длинный край для ухода.",
+      "timber",
+      1.84,
+      0.87,
+      0.74
+    ],
+    "cabinet": [
+      "Шкаф снабжения",
+      "Supply cabinet",
+      "Служебный запас рядом с местом работы.",
+      "oak",
+      1.16,
+      0.56,
+      1.59
+    ],
+    "desk": [
+      "Стол учёта",
+      "Record desk",
+      "Поверхность для приёма записей и сравнения мер.",
+      "timber",
+      1.53,
+      0.76,
+      0.87
+    ],
+    "rack": [
+      "Стойка оснастки",
+      "Equipment rack",
+      "Инструмент можно снять, не пересекая главный поток.",
+      "timber",
+      1.43,
+      0.59,
+      1.72
+    ],
+    "gauge": [
+      "Стол образцов",
+      "Sample table",
+      "У рабочей точки остаются эталоны и запасная деталь.",
+      "iron",
+      1.54,
+      0.76,
+      1.28
+    ],
+    "valve": [
+      "Запорный узел",
+      "Service valve",
+      "Рабочий конец трубопровода доступен из служебной части.",
+      "iron",
+      0.9,
+      0.86,
+      1.46
+    ],
+    "gear": [
+      "Шкив привода",
+      "Drive pulley",
+      "Сохранилась рабочая деталь у стены цеха.",
+      "iron",
+      1,
+      0.71,
+      1.39
+    ],
+    "scales": [
+      "Весовая стойка",
+      "Balance stand",
+      "Эталон обращён к посетителю.",
+      "brass",
+      1.18,
+      0.56,
+      1.32
+    ],
+    "crate": [
+      "Ящик расходных материалов",
+      "Supply crate",
+      "Низкий запас рядом со служебным подходом.",
+      "timber",
+      1.18,
+      0.78,
+      0.83
+    ],
+    "console": [
+      "Контрольный пост",
+      "Console",
+      "Контроль отделён от движения по залу.",
+      "metal",
+      1.34,
+      0.72,
+      1.54
+    ]
+  }
+}

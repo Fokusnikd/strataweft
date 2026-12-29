@@ -1,0 +1,123 @@
+[
+  {
+    "purpose": "industry",
+    "type": "form.guild",
+    "mark": "bench",
+    "jobs": [
+      "craft",
+      "work",
+      "metal",
+      "repair",
+      "heat"
+    ],
+    "ru": "Ручная мастерская вместо серийного производства.",
+    "en": "Batch work at benches, without serial production."
+  },
+  {
+    "purpose": "science",
+    "type": "arch.stonecircle",
+    "mark": "dial",
+    "jobs": [
+      "calendar",
+      "sky",
+      "assembly",
+      "seasonal"
+    ],
+    "ru": "Круг наблюдения за небом вместо вычислительной лаборатории.",
+    "en": "A calendar observation circle without a computational laboratory."
+  },
+  {
+    "purpose": "science",
+    "type": "form.council",
+    "mark": "dial",
+    "jobs": [
+      "calendar",
+      "assembly",
+      "measure",
+      "study",
+      "sky"
+    ],
+    "ru": "Хранители сверяют наблюдения на общем дворе без лаборатории.",
+    "en": "A meeting yard for observers, without laboratory equipment."
+  },
+  {
+    "purpose": "transport",
+    "type": "form.council",
+    "mark": "posts",
+    "jobs": [
+      "relay",
+      "guest",
+      "public",
+      "reserve",
+      "supply"
+    ],
+    "ru": "Перевалочный двор для передачи ноши, без механизированного транспорта.",
+    "en": "A portage yard with manual handover, without powered transit."
+  },
+  {
+    "purpose": "transport",
+    "type": "modern.multiterminal",
+    "mark": "hoist",
+    "jobs": [
+      "relay",
+      "divide",
+      "supply",
+      "public"
+    ],
+    "ru": "Унаследованный узел пересадки, без предположения о способе тяги.",
+    "en": "A transfer node with no claim about propulsion."
+  },
+  {
+    "purpose": "defence",
+    "type": "arch.postbuilding",
+    "mark": "grille",
+    "jobs": [
+      "watch",
+      "patrol",
+      "refuge",
+      "timber",
+      "defence"
+    ],
+    "ru": "Сторожевой навес с оградой без каменной крепости.",
+    "en": "A screened guard shelter without a masonry fortress."
+  },
+  {
+    "purpose": "defence",
+    "type": "arch.semaphore",
+    "mark": "mast",
+    "jobs": [
+      "watch",
+      "patrol",
+      "signal",
+      "relay",
+      "defence"
+    ],
+    "ru": "Сеть предупреждения о нападении без крепостных стен.",
+    "en": "A warning signal network without a curtain wall."
+  },
+  {
+    "purpose": "defence",
+    "type": "modern.flightcontrol",
+    "mark": "grille",
+    "jobs": [
+      "command",
+      "watch",
+      "signal",
+      "defence"
+    ],
+    "ru": "Узел наблюдения и управления без укреплённого периметра.",
+    "en": "A command and observation room without a fortified perimeter."
+  },
+  {
+    "purpose": "housing",
+    "type": "modern.tenement",
+    "mark": "bunks",
+    "jobs": [
+      "rent",
+      "home",
+      "public"
+    ],
+    "ru": "Обычное многоярусное жильё по старой технологии без требований к автоматике.",
+    "en": "Shared housing using established methods, without automation."
+  }
+]

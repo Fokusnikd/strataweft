@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=3">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; font-src 'none'; object-src 'none'">
+<title>Strataweft · Атлас миров</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 44 44" width="35" height="35" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 24 22 4l20 20-20 16ZM8 24l14-14 14 14-14 10Z"/><path d="m2 24 13-1 7-7 7 7 13 1M22 4v13m0 11v12"/></g><circle cx="22" cy="23" r="2.3" fill="currentColor"/></svg><span>Strataweft</span><small>2.2</small></div>
+ <div class="worldSelect"><span id="bookIcon"></span><select id="world" aria-label="Мир"></select></div>
+ <span class="spacer"></span>
+ <nav id="modes" aria-label="Камера"></nav>
+ <div class="utility">
+   <button id="open"></button><input type="file" hidden id="file" accept=".json,application/json">
+   <button id="lang"></button><button id="help"></button><button id="sidebar"></button>
+ </div>
+</header>
+<main>
+ <section id="stage" aria-label="3D">
+  <div id="viewport">
+   <canvas id="right" tabindex="0" aria-label="Пространство мира"></canvas>
+   <canvas id="left" hidden></canvas>
+   <div id="labels"></div>
+   <div class="glow"></div>
+   <div id="sights" class="glass"><span id="focusIcon"></span><select id="sight" aria-label="Ракурс"></select></div>
+   <div id="compass"><svg viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="26" fill="none" stroke="currentColor" opacity=".32"/><g id="needle"><path d="m34 12-5 23 5-3 5 3Z" fill="#f5ca83"/><path d="m34 53-5-19 5 3 5-3Z" fill="#edeee2"/><path d="M6 34h7m42 0h7M34 56v6" stroke="currentColor"/></g></svg><span>N</span></div>
+   <div class="bar glass" id="layers"></div>
+   <div class="bar glass" id="zoom"></div>
+   <div id="tools" hidden></div>
+   <div id="hint" hidden></div>
+   <div id="walkFocus" hidden></div>
+   <button id="action" class="glass" hidden></button>
+   <div id="divider" hidden><button id="slider" role="slider" aria-label="Сравнение" aria-valuemin="8" aria-valuemax="92">‹ ›</button></div>
+   <div id="before" hidden><select id="prior"></select></div>
+   <span id="current" hidden></span>
+   <div id="scale"><i></i><small></small></div>
+   <div id="caption"></div>
+   <div id="replay" class="glass" hidden></div>
+   <div id="notice" class="glass" role="status" hidden></div>
+  </div>
+  <div id="time">
+   <div class="timeHead"><span id="timeLabel"></span><button id="compare"></button></div>
+   <div id="ticks"></div>
+  </div>
+ </section>
+ <aside id="panel">
+  <div id="tabs"></div>
+  <article id="content"></article>
+  <footer id="foot"></footer>
+ </aside>
+</main>
+<div id="modal" hidden><section role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button id="close"></button><div id="instructions"></div></section></div>
+<noscript>Включите JavaScript / Enable JavaScript.</noscript>
+<script>/*CODE*/</script>
+</body></html>

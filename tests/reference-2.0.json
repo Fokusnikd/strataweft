@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "probe": "comparison.js",
+  "blind": {
+    "total": 398,
+    "winners": 79,
+    "catalogue": 78,
+    "prototypes": 9,
+    "tied": 302,
+    "exact": 76,
+    "listed": 248
+  },
+  "standard": {
+    "total": 210,
+    "winners": 35,
+    "catalogue": 28,
+    "prototypes": 105,
+    "tied": 60
+  },
+  "interior": {
+    "total": 290,
+    "topology": 12,
+    "geometry": 259
+  },
+  "exterior": {
+    "total": 108,
+    "topology": 1,
+    "geometry": 99
+  }
+}

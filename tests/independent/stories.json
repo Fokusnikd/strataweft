@@ -1,0 +1,62 @@
+[
+  {
+    "caseId": "idyll",
+    "language": "ru",
+    "story": "На возвышении за изгибом реки стоит средневековая школа. Её держит братство писцов. Наставники дают детям переписывать старые книги, а дубликаты рукописей прячут подальше от двери. Братство никогда не возило людей через реку."
+  },
+  {
+    "caseId": "riverbank",
+    "language": "en",
+    "story": "A small medieval town keeps a school beside the river. The sisters teach pupils to copy books and keep spare copies of the manuscripts. There is no ferry."
+  },
+  {
+    "caseId": "ferry",
+    "language": "en",
+    "story": "A small medieval town keeps a school beside the river. The sisters teach pupils to copy books and keep spare copies of the manuscripts. They also ferry the finished books across the river."
+  },
+  {
+    "caseId": "hall",
+    "language": "ru",
+    "story": "На площади ремесленного города у старого колодца собирается совет. Любой житель может слушать, как старейшины разрешают споры. Воду здесь давно не раздают."
+  },
+  {
+    "caseId": "orchard",
+    "language": "en",
+    "story": "The market stands on a hillside. Each merchant must weigh goods in public. The council checks the scales at dawn. The traders do not run a school."
+  },
+  {
+    "caseId": "shelter",
+    "language": "ru",
+    "story": "На склоне у склепа стоят три старых дерева. Местные рассказывают, будто из камня на могиле слышен голос предка. Никто не умеет оживлять умерших."
+  },
+  {
+    "caseId": "beds",
+    "language": "en",
+    "story": "After the flood the village built a warehouse on the river bank to store dry grain. A guard admits only people with a pass. The river is too dangerous to cross."
+  },
+  {
+    "caseId": "press",
+    "language": "ru",
+    "story": "В пору книгопечатания у городской школы печатники набирают тексты из отдельных литер. Мастера делают новые оттиски книг и учат подмастерьев. Школой ведает цех."
+  },
+  {
+    "caseId": "remnant",
+    "language": "en",
+    "story": "A temple stands in the hills. The keepers tell children that their god once lifted the sun above the mountains. No one here can build a machine. Families leave offerings in a small shrine."
+  },
+  {
+    "caseId": "furnace",
+    "language": "ru",
+    "story": "В Средневековье на окраине посёлка работает кузница. Семья умеет плавить металл в печи. Ученики перенимают ремесло у старшего мастера. Рынок в соседней долине сгорел, его так и не восстановили."
+  },
+  {
+    "caseId": "permit",
+    "language": "en",
+    "story": "In an archive on a hill the scribes used to welcome everyone. Later a decree reserved the reading room for licensed readers. An official at the entrance now issues permits."
+  },
+  {
+    "caseId": "voice",
+    "language": "ru",
+    "story": "На берегу есть мастерская. В ней хранится древняя машина с медной рамой. Семьи считают её голосом моря. У хранительницы есть право включать её, но никто не умеет её чинить или сделать заново."
+  }
+]

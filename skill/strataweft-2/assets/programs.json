@@ -1,0 +1,230 @@
+[
+  {
+    "id": "temple",
+    "purpose": "worship",
+    "ru": "Храм",
+    "en": "Shrine",
+    "need": "procession",
+    "patron": "order",
+    "group": "ritual",
+    "models": [
+      "form.temple",
+      "arch.rockchurch",
+      "arch.cathedral"
+    ],
+    "requires": "только при принятом обряде",
+    "impact": "общий уличный ход и следы слова"
+  },
+  {
+    "id": "tomb",
+    "purpose": "burial",
+    "ru": "Погребальный двор",
+    "en": "Burial precinct",
+    "need": "remembrance",
+    "patron": "community",
+    "group": "burial",
+    "models": [
+      "form.rest",
+      "arch.passagetomb",
+      "arch.communitycemetery"
+    ],
+    "requires": "по обычаю общины",
+    "impact": "метки памяти и вход к погребениям"
+  },
+  {
+    "id": "foundry",
+    "purpose": "work",
+    "ru": "Литейный цех",
+    "en": "Foundry",
+    "need": "production",
+    "patron": "guild",
+    "group": "industry",
+    "models": [
+      "form.guild",
+      "arch.foundry",
+      "arch.oremill"
+    ],
+    "requires": "энергия и поставка сырья",
+    "impact": "грузовой двор, печь и место сборки"
+  },
+  {
+    "id": "maintenance",
+    "purpose": "repair",
+    "ru": "Ремонтная мастерская",
+    "en": "Repair workshop",
+    "need": "repair",
+    "patron": "guild",
+    "group": "craft",
+    "models": [
+      "form.waterwheel",
+      "arch.watermill"
+    ],
+    "requires": "сохранившийся механизм и мастер",
+    "impact": "право на вход, хранение частей"
+  },
+  {
+    "id": "water",
+    "purpose": "supply",
+    "ru": "Дом водосбора",
+    "en": "Intake pavilion",
+    "need": "supply",
+    "patron": "community",
+    "group": "water",
+    "models": [
+      "form.head",
+      "arch.reservoir",
+      "arch.qanat"
+    ],
+    "requires": "источник или явно иссякший отвод",
+    "impact": "отметка воды и приёмник"
+  },
+  {
+    "id": "store",
+    "purpose": "store",
+    "ru": "Склад",
+    "en": "Store",
+    "need": "reserve",
+    "patron": "guild",
+    "group": "storage",
+    "models": [
+      "form.archive",
+      "arch.raisedgranary",
+      "arch.porthorrea"
+    ],
+    "requires": "долговременный запас",
+    "impact": "приёмка, контроль и выдача"
+  },
+  {
+    "id": "commons",
+    "purpose": "council",
+    "ru": "Общий двор",
+    "en": "Council",
+    "need": "assembly",
+    "patron": "community",
+    "group": "civic",
+    "models": [
+      "form.council",
+      "arch.principia"
+    ],
+    "requires": "общественные решения",
+    "impact": "порядок выступлений, свидетель или мера"
+  },
+  {
+    "id": "crossing",
+    "purpose": "transport",
+    "ru": "Переправа",
+    "en": "Crossing",
+    "need": "route",
+    "patron": "authority",
+    "group": "transport",
+    "models": [
+      "arch.suspension",
+      "arch.ironbridge",
+      "modern.brtstation"
+    ],
+    "requires": "ограничение перехода или обмен",
+    "impact": "направление движения и полоса ожидания"
+  },
+  {
+    "id": "tower",
+    "purpose": "defence",
+    "ru": "Укрепление",
+    "en": "Fortification",
+    "need": "defence",
+    "patron": "authority",
+    "group": "stronghold",
+    "models": [
+      "hall.guest-keep",
+      "hall.circular-palace",
+      "hall.unfinished-marsh",
+      "hall.inherited-fort"
+    ],
+    "requires": "ресурсы на охрану переправы",
+    "impact": "гостевой вход, рубежи, снабжение"
+  },
+  {
+    "id": "dwelling",
+    "purpose": "housing",
+    "ru": "Жилой квартал",
+    "en": "Dwelling",
+    "need": "life",
+    "patron": "household",
+    "group": "housing",
+    "models": [
+      "arch.pithouse",
+      "arch.roofhouse",
+      "arch.floodhouse",
+      "arch.tulou",
+      "modern.tenement",
+      "modern.ballotblock"
+    ],
+    "requires": "повседневное обитание или его след",
+    "impact": "очаг, следы деления участков и порог"
+  },
+  {
+    "id": "archive",
+    "purpose": "knowledge",
+    "ru": "Место передачи знаний",
+    "en": "Archive",
+    "need": "knowledge",
+    "patron": "college",
+    "group": "knowledge",
+    "models": [
+      "arch.library",
+      "arch.scriptorium",
+      "modern.climateschool"
+    ],
+    "requires": "передача практики или свидетельства",
+    "impact": "стол сверки и ограниченное хранение"
+  },
+  {
+    "id": "plant",
+    "purpose": "industry",
+    "ru": "Предприятие",
+    "en": "Works",
+    "need": "production",
+    "patron": "operator",
+    "group": "industry",
+    "models": [
+      "arch.cottonmill",
+      "arch.foundry",
+      "modern.finalassembly",
+      "modern.batterypack"
+    ],
+    "requires": "устойчивый поток материалов и энергии",
+    "impact": "внешняя доставка и раздельная обработка"
+  },
+  {
+    "id": "data",
+    "purpose": "science",
+    "ru": "Вычислительный комплекс",
+    "en": "Computing facility",
+    "need": "computation",
+    "patron": "operator",
+    "group": "science",
+    "models": [
+      "modern.physicsdata",
+      "modern.researchhpc",
+      "modern.sciencegrid"
+    ],
+    "requires": "электроэнергия, охлаждение и сеть",
+    "impact": "ряды вычислителей, узел связи и служебный вход"
+  },
+  {
+    "id": "exchange",
+    "purpose": "trade",
+    "ru": "Торговый двор",
+    "en": "Exchange",
+    "need": "commerce",
+    "patron": "guild",
+    "group": "trade",
+    "models": [
+      "arch.macellum",
+      "arch.guildhouse",
+      "arch.bazaar",
+      "modern.hawker"
+    ],
+    "requires": "маршрут обмена или сохранившаяся мера",
+    "impact": "разгрузка, свидетели и навес"
+  }
+]

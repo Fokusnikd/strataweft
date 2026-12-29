@@ -1,0 +1,572 @@
+{
+  "arch.jomon": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Jomon Prehistoric Sites in Northern Japan",
+    "url": "https://whc.unesco.org/en/list/1632/",
+    "note_ru": "Описание и раздел о ценности связывают длительную оседлость охотников, рыбаков и собирателей с местными ресурсами и каменными кругами."
+  },
+  "arch.sannai": {
+    "publisher": "Jomon Prehistoric Sites in Northern Japan",
+    "title": "Sannai Maruyama Site – 〖official website〗World Heritage Jomon Prehistoric Sites in Northern Japan",
+    "url": "https://jomon-japan.jp/en/learn/jomon-sites/sannai-maruyama",
+    "note_ru": "Датировка памятника, список жилищ, столбовых построек, хозяйственных ям и погребений в описании поселения."
+  },
+  "arch.sanmaru": {
+    "publisher": "Sannai Maruyama Site Jomon Digital Archive",
+    "title": "Remains of Structures ｜ Sanmaru Search｜Sannai Maruyama Site Jomon Digital Archive",
+    "url": "https://sannaimaruyama.pref.aomori.jp/sanmaru_search/en/cat_buildings/",
+    "note_ru": "Вводные определения двух конструкций по следам пола, очага и столбов. Размерные категории относятся к этому архиву."
+  },
+  "arch.gobekli": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Göbekli Tepe",
+    "url": "https://whc.unesco.org/en/list/1572/",
+    "note_ru": "Описание датирует монументальные сооружения и обозначает обрядовую трактовку как предположение."
+  },
+  "arch.catal": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Neolithic Site of Çatalhöyük",
+    "url": "https://whc.unesco.org/en/list/1405/",
+    "note_ru": "Восточный холм и критерий iv. Смежные дома с верхним входом в кварталах без улиц."
+  },
+  "arch.alps": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Prehistoric Pile Dwellings around the Alps",
+    "url": "https://whc.unesco.org/en/list/1363/",
+    "note_ru": "В описании серии указаны берега, заболоченные места и интервал дат. Обзор ценности отмечает сохранность дерева."
+  },
+  "arch.orkney": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Heart of Neolithic Orkney",
+    "url": "https://whc.unesco.org/en/list/514/",
+    "note_ru": "В описании памятников перечислены дома Скара-Брей с крытыми связями, Мейсхау и кольца с земляными сооружениями."
+  },
+  "arch.henge": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Stonehenge, Avebury and Associated Sites",
+    "url": "https://whc.unesco.org/en/list/373/",
+    "note_ru": "В обосновании ценности различены насыпь Силбери-Хилл, коллективная гробница Уэст-Кеннет и кремации у Стоунхенджа."
+  },
+  "arch.liangzhu": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Archaeological Ruins of Liangzhu City",
+    "url": "https://whc.unesco.org/en/list/1592/",
+    "note_ru": "Среди четырёх частей памятника выделены высокие плотины долины и низкие равнины, указаны рисоводство и государственная организация."
+  },
+  "arch.memphis": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur",
+    "url": "https://whc.unesco.org/en/list/86/",
+    "note_ru": "Краткое описание перечисляет мастабы, пирамиды, храмы и высеченные в скале гробницы некрополя."
+  },
+  "arch.pompeii": {
+    "publisher": "Parco archeologico di Pompei",
+    "title": "Along the streets of Pompeii - Pompeii Sites",
+    "url": "https://pompeiisites.org/en/pompeii-map/analysis/along-the-streets-of-pompeii/",
+    "note_ru": "Начало экскурсии связывает форум с дорожными направлениями, храмами и рынком, где продавали рыбу."
+  },
+  "arch.guide": {
+    "publisher": "Parco archeologico di Pompei",
+    "title": "A Guide to the Pompeii Excavations",
+    "url": "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf",
+    "note_ru": "Страницы 16, 23, 62, 88–89, 105, 112–115 о мастерской, лавке, пекарне, арках, банях, базилике и зрелищах. Статья Macellum отдельно уточняет очистку и продажу рыбы."
+  },
+  "arch.ostia": {
+    "publisher": "Ostia Antica, archaeological research portal",
+    "title": "Ostia's golden years: the second and early third century",
+    "url": "https://www.ostia-antica.org/introduction/ostia-golden.htm",
+    "note_ru": "Разделы о жилищах, ввозе товаров и объединениях перевозчиков. Отмечены наёмные квартиры разного качества, склады и конторы на площади корпораций."
+  },
+  "arch.fort": {
+    "publisher": "English Heritage",
+    "title": "Description of Housesteads Roman Fort | English Heritage",
+    "url": "https://www.english-heritage.org.uk/visit/places/housesteads-roman-fort-hadrians-wall/history/description",
+    "note_ru": "Разделы Fort Wall and Gates, описание построек внутри укрепления и Outside the Fort. Уточнены поздние ремонты, переиспользование склада и гипотеза о лазарете."
+  },
+  "arch.budjbim": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Budj Bim Cultural Landscape",
+    "url": "https://whc.unesco.org/en/list/1577/",
+    "note_ru": "Раздел о ценности описывает сооружения из вулканического камня для многотысячелетнего промысла кооянга."
+  },
+  "arch.taputapu": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Taputapuātea",
+    "url": "https://whc.unesco.org/en/list/1529/",
+    "note_ru": "В описании мараэ упомянуты мощёные площадки, платформы аху, власть вождей и путь встречи гостей с океана."
+  },
+  "arch.tierradentro": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "National Archeological Park of Tierradentro",
+    "url": "https://whc.unesco.org/en/list/743/",
+    "note_ru": "Приведены датировка подземных гробниц, размер и связь украшений с обликом домов."
+  },
+  "arch.teotihuacan": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Pre-Hispanic City of Teotihuacan",
+    "url": "https://whc.unesco.org/en/list/414/",
+    "note_ru": "Характеристика связывает храм Кетцалькоатля и две пирамиды с общей геометрией священного города."
+  },
+  "arch.chichen": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Pre-Hispanic City of Chichen-Itza",
+    "url": "https://whc.unesco.org/en/list/483/",
+    "note_ru": "Вводный перечень памятников включает Эль-Караколь, который здесь интерпретируется как обсерватория."
+  },
+  "arch.ball": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "The Mesoamerican Ballgame - The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/the-mesoamerican-ballgame",
+    "note_ru": "В разделе о площадках сопоставлены Чичен-Ица, Эль-Тахин и другие памятники. Указаны боковые стены с рельефами и разные формы окончания поля."
+  },
+  "arch.chaco": {
+    "publisher": "US National Park Service",
+    "title": "Pueblo Period - Chaco Culture National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/chcu/learn/historyculture/pueblo-period.htm",
+    "note_ru": "Обзор эпохи пуэбло и раздел Architecture сопоставляют большие дома, жилища, кивы, дороги и возможную ограниченную заселённость."
+  },
+  "arch.bonito": {
+    "publisher": "US National Park Service",
+    "title": "Pueblo Bonito - Chaco Culture National Historical Park (U.S. National Park Service)",
+    "url": "https://www.nps.gov/chcu/planyourvisit/pueblo-bonito.htm",
+    "note_ru": "В справке о Пуэбло-Бонито указано поэтапное строительство в 850–1150 годах."
+  },
+  "arch.qhapaq": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Qhapaq Ñan, Andean Road System",
+    "url": "https://whc.unesco.org/en/list/1459/",
+    "note_ru": "Отмечено использование более ранних дорог, рост сети к XV веку и сооружения для проживания и хранения."
+  },
+  "arch.inka": {
+    "publisher": "Smithsonian National Museum of the American Indian",
+    "title": "Impressions of the Road | The Great Inka Road",
+    "url": "https://americanindian.si.edu/nk360/inka-innovation/impressions/impressions",
+    "note_ru": "Подписи к рисункам 1615 года о мастере моста, эстафете гонцов, станциях и караванах лам. Музейная интерпретация более позднего свидетельства."
+  },
+  "arch.ifugao": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Rice Terraces of the Philippine Cordilleras",
+    "url": "https://whc.unesco.org/en/list/722/",
+    "note_ru": "Описание и обзор ценности связывают пять групп возделываемых рисовых террас с общинами ифугао. Дат отдельных полей карточка не даёт."
+  },
+  "arch.zimbabwe": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Great Zimbabwe National Monument",
+    "url": "https://whc.unesco.org/en/list/364/",
+    "note_ru": "В обзоре выделены предположительная верхняя резиденция, Большая ограда XIV века и семейные участки."
+  },
+  "arch.lalibela": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Rock-Hewn Churches, Lalibela",
+    "url": "https://whc.unesco.org/en/list/18/",
+    "note_ru": "Указаны одиннадцать церквей, система траншей, предание о заказчике и продолжающееся паломничество."
+  },
+  "arch.gondar": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Fasil Ghebbi, Gondar Region",
+    "url": "https://whc.unesco.org/en/list/19/",
+    "note_ru": "Описание укреплённого двора правителей с дворцами и религиозными зданиями за общей стеной."
+  },
+  "arch.abomey": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Royal Palaces of Abomey",
+    "url": "https://whc.unesco.org/en/list/323/",
+    "note_ru": "Вводный раздел описывает появление резиденций преемников за общей оградой и исключение при Акабе."
+  },
+  "arch.kasubi": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Tombs of Buganda Kings at Kasubi",
+    "url": "https://whc.unesco.org/en/list/1022/",
+    "note_ru": "Приведены годы постройки и смены функции дворца, упомянуты аграрный участок, материалы и четыре царских захоронения."
+  },
+  "arch.gao": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Tomb of Askia",
+    "url": "https://whc.unesco.org/en/list/1139/",
+    "note_ru": "Названы заказчик и дата гробницы, мечети, кладбище и место собраний. Указана роль торговли золотом и солью."
+  },
+  "arch.batammariba": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Koutammakou, the Land of the Batammariba",
+    "url": "https://whc.unesco.org/en/list/1140/",
+    "note_ru": "Критерий v связывает башенные земляные дома с продолжающейся традицией, сельскими и ритуальными местами."
+  },
+  "arch.djenne": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Old Towns of Djenné",
+    "url": "https://whc.unesco.org/en/list/116/",
+    "note_ru": "Краткое описание связывает размещение домов на возвышениях с защитой от разливов."
+  },
+  "arch.goree": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Island of Gorée",
+    "url": "https://whc.unesco.org/en/list/26/",
+    "note_ru": "Описаны места заточения невольников и жильё работорговцев. Числа прошедших через отдельные здания не выводятся."
+  },
+  "arch.valongo": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Valongo Wharf Archaeological Site",
+    "url": "https://whc.unesco.org/en/list/1548/",
+    "note_ru": "Описание причала для принудительной высадки людей с 1811 года и старых покрытий в нижних слоях."
+  },
+  "arch.yin": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Yin Xu",
+    "url": "https://whc.unesco.org/en/list/1114/",
+    "note_ru": "Описание поздней столицы Шан указывает дворцы, царские захоронения и район царских святилищ предков."
+  },
+  "arch.negev": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Incense Route - Desert Cities in the Negev",
+    "url": "https://whc.unesco.org/en/list/1107/",
+    "note_ru": "В описании пути благовоний названы форты, караван-сараи и оросительные сооружения Негева."
+  },
+  "arch.dujiangyan": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Mount Qingcheng and the Dujiangyan Irrigation System",
+    "url": "https://whc.unesco.org/en/list/1001/",
+    "note_ru": "Указаны начало строительства в III веке до н. э. и продолжающееся распределение воды Миньцзяна по сельским угодьям."
+  },
+  "arch.qanat": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "The Persian Qanat",
+    "url": "https://whc.unesco.org/en/list/1506/",
+    "note_ru": "Описаны самотёк из водоносных отложений, водяные мельницы, резервуары и общинное управление."
+  },
+  "arch.nalanda": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar",
+    "url": "https://whc.unesco.org/en/list/1502/",
+    "note_ru": "Среди построек монастырского центра перечислены ступы, святилища и вихары с жилыми и образовательными функциями."
+  },
+  "arch.stepwell": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Rani-ki-Vav (the Queen’s Stepwell) at Patan, Gujarat",
+    "url": "https://whc.unesco.org/en/list/922/",
+    "note_ru": "Вводная часть связывает хранение воды, усложнение ступенчатых колодцев и мемориальную функцию объекта в Патане."
+  },
+  "arch.tulou": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Fujian Tulou",
+    "url": "https://whc.unesco.org/en/list/1113/",
+    "note_ru": "Описание серии уточняет разные геометрические формы, оборону, совместное проживание рода и предельную вместимость отдельных домов."
+  },
+  "arch.sericulture": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic Villages of Shirakawa-go and Gokayama",
+    "url": "https://whc.unesco.org/en/list/734/",
+    "note_ru": "Дома с крутой соломенной кровлей сопоставлены с шелководством и выращиванием шелковицы в горных селениях."
+  },
+  "arch.persiagarden": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "The Persian Garden",
+    "url": "https://whc.unesco.org/en/list/1372/",
+    "note_ru": "В серии садов отмечены адаптация к климату, деление территории и двойная роль воды."
+  },
+  "arch.shalamar": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Fort and Shalamar Gardens in Lahore",
+    "url": "https://whc.unesco.org/en/list/171/",
+    "note_ru": "Описание могольских садов у Лахора указывает три террасы с павильонами, каскадами и водоёмами."
+  },
+  "arch.sanahin": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Monasteries of Haghpat and Sanahin",
+    "url": "https://whc.unesco.org/en/list/777/",
+    "note_ru": "Описание монастыря Санаин отмечает школу каллиграфов и художников рукописей в эпоху Кюрикидов."
+  },
+  "arch.ephesus": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Ephesus",
+    "url": "https://whc.unesco.org/en/list/1018/",
+    "note_ru": "В обзоре памятников Эфеса названы библиотека Цельса и святилище Артемиды с дальним паломничеством."
+  },
+  "arch.hercules": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Tower of Hercules",
+    "url": "https://whc.unesco.org/en/list/1312/",
+    "note_ru": "Указаны римская кладка и надстройка XVIII века над древним маяком у входа в гавань."
+  },
+  "arch.istanbul": {
+    "publisher": "Archnet, Aga Khan Trust for Culture and MIT",
+    "title": "Archnet > Site > Süleymaniye Külliyesi",
+    "url": "https://next.archnet.org/sites/2024",
+    "note_ru": "Обзор и разделы о медресе и благотворительных учреждениях дают заказчика, даты, список служб и различия учебных зданий."
+  },
+  "arch.waqf": {
+    "publisher": "Belleten, Turkish Historical Society",
+    "title": "Kayhan Orbay, The Magnificent Süleymaniye Owed a Debt to the Butcher and the Grocer",
+    "url": "https://www.belleten.gov.tr/eng/full-text-pdf/132/eng",
+    "note_ru": "Кайхан Орбай, с. 89 и примечание 9. Положения учредительного акта о рабочих местах, питании и доходном имуществе. Автор отличает нормы от фактических счетов."
+  },
+  "arch.farm": {
+    "publisher": "Historic England",
+    "title": "Historic Farmsteads: A Manual for Recording",
+    "url": "https://historicengland.org.uk/images-books/publications/historic-farmsteads-manual-for-recording/historic-farmsteads-manual-recording/",
+    "note_ru": "Таблицы функций на с. 6–7 и очерк сельского строительства связывают обмолот, хранение урожая, размещение животных и повозок с формами построек."
+  },
+  "arch.farmtypes": {
+    "publisher": "Historic England",
+    "title": "National Farm Building Types",
+    "url": "https://historicengland.org.uk/images-books/publications/national-farm-building-types/national-building-types-2014/#page=28",
+    "note_ru": "Тематические статьи о коровниках, сидродельнях, молочнях, голубятнях, плодохранилищах, хмеле, конном приводе и овцеводстве с примерами из английских графств."
+  },
+  "arch.provins": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Provins, Town of Medieval Fairs",
+    "url": "https://whc.unesco.org/en/list/873/",
+    "note_ru": "Вводное описание связывает развитие укреплённого города с обслуживанием международных ярмарок и шерстяного производства."
+  },
+  "arch.beguinage": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Flemish Béguinages",
+    "url": "https://whc.unesco.org/en/list/855/",
+    "note_ru": "Указаны возникновение общин бегинок в XIII веке, жилые и церковные сооружения, общая территория."
+  },
+  "arch.belfry": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Belfries of Belgium and France",
+    "url": "https://whc.unesco.org/en/list/943/",
+    "note_ru": "Описание датирует серию башен XI–XVII веками и сопоставляет муниципальную символику с башнями других властей."
+  },
+  "arch.brussels": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "La Grand-Place, Brussels",
+    "url": "https://whc.unesco.org/en/list/857/",
+    "note_ru": "В обзоре ценности перечислены рыночная площадь, ратуша и дома корпораций, описано восстановление после 1695 года."
+  },
+  "arch.yurt": {
+    "publisher": "UNESCO Multimedia Archives",
+    "title": "Traditional Knowledge and Skills In Making Kyrgyz and Kazakh Yurts | Intangible Heritage - UNESCO Multimedia Archives",
+    "url": "https://www.unesco.org/archives/multimedia/document-3669",
+    "note_ru": "В описании киргизской и казахской юрты указаны разборная деревянная рама, войлок, верёвки и разделение работы между мастерами."
+  },
+  "arch.plains": {
+    "publisher": "Mandan, Hidatsa and Arikara Nation / US National Park Service",
+    "title": "Housing (U.S. National Park Service)",
+    "url": "https://www.nps.gov/articles/housing.htm",
+    "note_ru": "В разделах о планировании и размещении жилища и во введении авторы сопоставляют постоянный дом и типи, указывают строителей и владельцев."
+  },
+  "arch.wall": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "The Great Wall",
+    "url": "https://whc.unesco.org/en/list/438/",
+    "note_ru": "Описание связывает объединение более ранних линий при Цинь с продолжавшимися до Мин работами."
+  },
+  "arch.galle": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Old Town of Galle and its Fortifications",
+    "url": "https://whc.unesco.org/en/list/451/",
+    "note_ru": "В карточке выделены основание города португальцами, развитие до XVIII века и соединение разных строительных традиций."
+  },
+  "arch.lemorne": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Le Morne Cultural Landscape",
+    "url": "https://whc.unesco.org/en/list/1259/",
+    "note_ru": "В описании названы труднодоступные пещеры и вершина как места небольших поселений людей, бежавших из рабства."
+  },
+  "arch.pingyao": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Ancient City of Ping Yao",
+    "url": "https://whc.unesco.org/en/list/812/",
+    "note_ru": "Особо указана роль зданий банковского центра XIX и начала XX века в историческом городе."
+  },
+  "arch.augsburg": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Water Management System of Augsburg",
+    "url": "https://whc.unesco.org/en/list/1580/",
+    "note_ru": "Обзор ценности перечисляет две раздельные сети, насосные башни, мясной рынок, фонтаны, водопровод конца XIX века и гидроэлектростанции."
+  },
+  "arch.london": {
+    "publisher": "Historic England",
+    "title": "The Great Stink - A Victorian Solution to the Problem of London's Waste | Historic England",
+    "url": "https://historicengland.org.uk/images-books/archive/collections/photographs/the-great-stink",
+    "note_ru": "Разделы о проекте Базэлджета и насосных станциях описывают отведение стоков, набережные, мост и смену парома."
+  },
+  "arch.gas": {
+    "publisher": "Historic England",
+    "title": "HEAG 296 Gasworks and Gasholders",
+    "url": "https://historicengland.org.uk/images-books/publications/iha-gasworks-gasholders/heag296-gasworks-gasholders/#page=21",
+    "note_ru": "В описании газового завода и параграфах о ретортных, очистительных и регулирующих зданиях разобраны разные требования к объёму и позднейшая судьба оборудования."
+  },
+  "arch.utility": {
+    "publisher": "Historic England",
+    "title": "Infrastructure: Utilities and Communication — Listing Selection Guide",
+    "url": "https://historicengland.org.uk/images-books/publications/dlsg-utilities-communication-structures/heag117-infrastructure-utilities-and-communication-lsg/",
+    "note_ru": "Разделы о газе, электричестве и связи. Примеры газгольдеров, автономных и центральных электростанций, оптической связи, почты, телефонии и радиостанции Полдью."
+  },
+  "arch.karelia": {
+    "publisher": "Музей-заповедник «Кижи»",
+    "title": "Текст экскурсии по экспозиционному сектору «Усадьба пряжинского карела»",
+    "url": "https://site.kizhi.karelia.ru/media/library/files/2104/tekst_ekskursii_po_usadbe_pryazhinskogo_karela.pdf#page=10",
+    "note_ru": "Разделы о доме Яковлева, амбарах и риге, с. 9–13 и 26. Происхождение построек, участие владельца и артели, состояние дома до переноса, отличие собранной экспозиции от исходной усадьбы."
+  },
+  "arch.smokebath": {
+    "publisher": "Музей-заповедник «Кижи»",
+    "title": "Баня. Усадьба пряжинского карела",
+    "url": "https://site.kizhi.karelia.ru/library/tekst-ekskursii-po-ekspozitsionnomu-sektoru-usadba-pryazhinskogo-karela/2150.html",
+    "note_ru": "Основной текст объясняет использование бани в крестьянском быту. В примечании 1 прямо оговорено, что рядом с домом в музее находится макет."
+  },
+  "arch.vauban": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Fortifications of Vauban",
+    "url": "https://whc.unesco.org/en/list/1283/",
+    "note_ru": "В перечне укреплений французского королевского инженера перечислены новые города, бастионные стены, цитадели, морские и горные форты."
+  },
+  "arch.penal": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Australian Convict Sites",
+    "url": "https://whc.unesco.org/en/list/1306/",
+    "note_ru": "Вводный обзор одиннадцати памятников указывает сроки депортации, принудительный труд и колониальные цели британской системы."
+  },
+  "arch.tomioka": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Tomioka Silk Mill and Related Sites",
+    "url": "https://whc.unesco.org/en/list/1449/",
+    "note_ru": "Назначение четырёх объектов шелководства, французские машины и технические знания для размотки шёлка."
+  },
+  "arch.gunma": {
+    "publisher": "Gunma Prefecture",
+    "title": "Tomioka Silk Mill and Related Sites — guidebook",
+    "url": "https://worldheritage.pref.gunma.jp/pdf/201404BL-en.pdf#page=1",
+    "note_ru": "Разделы о Томиоке, ферме Тадзимы Яхэя и школе Такаяма-ся. Указаны государственный заказ 1872 года, размеры зданий, вентиляция и работа выездных преподавателей."
+  },
+  "arch.arafune": {
+    "publisher": "Gunma Prefecture",
+    "title": "Arafune Cold Storage — Tomioka Silk Mill and Related Sites",
+    "url": "https://worldheritage.pref.gunma.jp/tomikinu/index.php/en/arafune/",
+    "note_ru": "Описаны естественное поступление холодного воздуха из каменной осыпи, ограждения, деревянные постройки и отсрочка выхода личинок."
+  },
+  "arch.ombilin": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Ombilin Coal Mining Heritage of Sawahlunto",
+    "url": "https://whc.unesco.org/en/list/1610/",
+    "note_ru": "В краткой характеристике названы колониальный заказчик, местные и контрактные работники, заключённые, добыча, железная дорога и портовый склад."
+  },
+  "arch.fraybentos": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Fray Bentos Industrial Landscape",
+    "url": "https://whc.unesco.org/en/list/1464/",
+    "note_ru": "Описание указывает фабрику 1859 года, вывоз мясного экстракта и консервов с 1865 года и замороженного мяса с 1924 года."
+  },
+  "arch.lanark": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "New Lanark",
+    "url": "https://whc.unesco.org/en/list/429/",
+    "note_ru": "В Нью-Ланарке зафиксированы хлопковые фабрики, жильё работников, образовательный институт и школа при преобразовании поселения Оуэном."
+  },
+  "arch.wallonia": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Major Mining Sites of Wallonia",
+    "url": "https://whc.unesco.org/en/list/1344/",
+    "note_ru": "В описании серии отмечены шахтёрский город Гран-Орню первой половины XIX века и исчезновение инфраструктуры большинства других шахт."
+  },
+  "arch.cornwall": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Cornwall and West Devon Mining Landscape",
+    "url": "https://whc.unesco.org/en/list/1215/",
+    "note_ru": "В описании ландшафта меди и олова названы глубокие шахты, машинные здания, литейные, малые хозяйства и порты."
+  },
+  "arch.ironbridge": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Ironbridge Gorge",
+    "url": "https://whc.unesco.org/en/list/371/",
+    "note_ru": "В описании промышленного района приведены дата постройки домны Колбрукдейла и использование железа для моста."
+  },
+  "arch.blaenavon": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Blaenavon Industrial Landscape",
+    "url": "https://whc.unesco.org/en/list/984/",
+    "note_ru": "Вводный перечень связывает карьеры, рудники, уголь, железную дорогу, печи и жильё района Блайнавон."
+  },
+  "arch.manchester": {
+    "publisher": "Science and Industry Museum, Manchester",
+    "title": "Transforming Liverpool Road Station | Science and Industry Museum",
+    "url": "https://blog.scienceandindustrymuseum.org.uk/transforming-liverpool-road-station/",
+    "note_ru": "Музей описывает конечную станцию линии Ливерпуль — Манчестер 1830 года, пассажиров, грузы и сохранение станционных зданий."
+  },
+  "arch.warehouse": {
+    "publisher": "Science and Industry Museum, Manchester",
+    "title": "New Warehouse: what's in a name? | Science and Industry Museum",
+    "url": "https://blog.scienceandindustrymuseum.org.uk/new-warehouse-name/",
+    "note_ru": "В очерке о New Warehouse приведены названия операторов, последствия пожара 1866 года, рост складского хозяйства и появление виадука."
+  },
+  "arch.steamtown": {
+    "publisher": "US National Park Service",
+    "title": "Park Structures - Steamtown National Historic Site (U.S. National Park Service)",
+    "url": "https://www.nps.gov/stea/learn/historyculture/park-structures.htm",
+    "note_ru": "Разделы Roundhouse, Locomotive Machine Shop и Oil House дают даты и последующее использование трёх зданий железнодорожного комплекса."
+  },
+  "arch.antigua": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Antigua Naval Dockyard and Related Archaeological Sites",
+    "url": "https://whc.unesco.org/en/list/1499/",
+    "note_ru": "Описание связывает укрытые бухты, ремонт кораблей британского флота, интересы владельцев плантаций и труд порабощённых африканцев."
+  },
+  "arch.karlskrona": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Naval Port of Karlskrona",
+    "url": "https://whc.unesco.org/en/list/871/",
+    "note_ru": "Описан основанный в конце XVII века шведский военно-морской город и сохранность разных этапов его развития."
+  },
+  "arch.swedendocks": {
+    "publisher": "Swedish World Heritage nomination, hosted by UNESCO",
+    "title": "Naval Port of Karlskrona",
+    "url": "https://whc.unesco.org/uploads/nominations/871.pdf#page=21",
+    "note_ru": "Шведское номинационное досье. История первого ремонтного дока и описания сооружений C:229, C:304 и C:402, складов древесины и служб Бьёркхольмена."
+  },
+  "arch.tabriz": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Tabriz Historic Bazaar Complex",
+    "url": "https://whc.unesco.org/en/list/1346/",
+    "note_ru": "Описание связывает крытые кирпичные сооружения, группу разных функций и сохранение торговли после утраты столичного статуса."
+  },
+  "arch.caravan": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "The Persian Caravanserai",
+    "url": "https://whc.unesco.org/en/list/1668/",
+    "note_ru": "Для серии из 54 караван-сараев описаны питание, вода, ночлег и зависимость местоположения от географии и безопасности."
+  },
+  "arch.berlin": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Museumsinsel (Museum Island), Berlin",
+    "url": "https://whc.unesco.org/en/list/896/",
+    "note_ru": "В карточке острова назван интервал постройки пяти музеев и связь каждого здания с характером коллекции."
+  },
+  "arch.potosi": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "City of Potosí",
+    "url": "https://whc.unesco.org/en/list/420/",
+    "note_ru": "Вводное описание и раздел о ценности связывают гидротехнические сооружения, мельницы, монетный двор и раздельные кварталы колонистов и принудительных работников."
+  },
+  "arch.puebla": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic Centre of Puebla",
+    "url": "https://whc.unesco.org/en/list/416/",
+    "note_ru": "Среди построек города с колониальным основанием названы кафедральный собор XVI–XVII веков и бывший дворец архиепископа."
+  },
+  "arch.trebic": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Jewish Quarter and St Procopius' Basilica in Třebíč",
+    "url": "https://whc.unesco.org/en/list/1078/",
+    "note_ru": "Обзор ценности упоминает политические ограничения территории, синагоги, школы, кладбище и бывшее кожевенное производство."
+  },
+  "arch.safranbolu": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "City of Safranbolu",
+    "url": "https://whc.unesco.org/en/list/614/",
+    "note_ru": "В описании назван комплекс городской бани, мечети и медресе 1322 года и охарактеризовано значение караванной остановки."
+  },
+  "arch.passion": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Baptism Site “Bethany Beyond the Jordan” (Al-Maghtas)",
+    "url": "https://whc.unesco.org/en/list/1446/",
+    "note_ru": "В описании памятников римской и византийской эпох названы церкви, монастырь, крещальные водоёмы и пещеры отшельников."
+  },
+  "arch.stenness": {
+    "publisher": "Historic Environment Scotland",
+    "title": "Stones of Stenness · History and stories",
+    "url": "https://www.historicenvironment.scot/visit/all/stones-of-stenness/history-and-stories/",
+    "note_ru": "Описание рва и овала из стоячих камней. Кости во рву позволяют датировать памятник рубежом IV и III тысячелетий до н. э."
+  }
+}

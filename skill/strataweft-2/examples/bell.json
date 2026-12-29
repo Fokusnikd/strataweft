@@ -1,0 +1,160 @@
+{
+  "schema": "strataweft.story/2",
+  "seed": 96,
+  "title": "The bell that still rings",
+  "story": "A medieval reading house stands on an old terrace. Its keepers record the chimes of an older machine. They say the bell keeps a list of debts to the makers whose names were erased. They kneel before it as a god. The winter keeper is allowed to start the working machine. A fitter once repaired its worn bearings. After the last fitter left, the keepers could no longer repair the mechanism. They can still start it.",
+  "language": "en",
+  "cultures": [
+    {
+      "id": "keepers",
+      "name": "The winter watch",
+      "motive": "Keep the warning audible on the mountain."
+    }
+  ],
+  "phases": [
+    {
+      "id": "watch",
+      "year": 18,
+      "name": "The fitter’s winter",
+      "event": "The old drive can still be repaired.",
+      "horizon": "craft",
+      "culture": "keepers"
+    },
+    {
+      "id": "loss",
+      "year": 29,
+      "name": "The empty bench",
+      "event": "The keeper remains. The repairer has gone.",
+      "horizon": "craft",
+      "culture": "keepers"
+    }
+  ],
+  "sites": [
+    {
+      "id": "watch",
+      "name": "Winter reading house",
+      "region": "Northern marches",
+      "purpose": "A medieval reading house stands on an old terrace. Its keepers record the chimes of an older machine.",
+      "terrain": "terrace",
+      "height": 5,
+      "history": [
+        {
+          "name": "Winter reading house",
+          "from": "watch",
+          "purpose": "knowledge",
+          "change": "found",
+          "reason": "A medieval reading house stands on an old terrace. Its keepers record the chimes of an older machine.",
+          "needs": [
+            "inside"
+          ]
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "id": "account",
+      "text": "A medieval reading house stands on an old terrace. Its keepers record the chimes of an older machine.",
+      "kind": "fact",
+      "from": "watch"
+    }
+  ],
+  "meaning": {
+    "version": 1,
+    "facts": [
+      {
+        "id": "location",
+        "site": "watch",
+        "from": "watch",
+        "quote": "A medieval reading house stands on an old terrace. Its keepers record the chimes of an older machine.",
+        "role": "place",
+        "stance": "stated",
+        "tags": [
+          "terrace",
+          "bell"
+        ],
+        "actor": "keepers"
+      },
+      {
+        "id": "ledger",
+        "site": "watch",
+        "from": "watch",
+        "quote": "A medieval reading house stands on an old terrace. Its keepers record the chimes of an older machine.",
+        "role": "activity",
+        "stance": "stated",
+        "tags": [
+          "archive",
+          "reading",
+          "records"
+        ],
+        "actor": "keepers"
+      },
+      {
+        "id": "fable",
+        "site": "watch",
+        "from": "watch",
+        "quote": "They say the bell keeps a list of debts to the makers whose names were erased. They kneel before it as a god.",
+        "role": "belief",
+        "stance": "tradition",
+        "tags": [
+          "object",
+          "debt",
+          "maker",
+          "machine",
+          "worship"
+        ],
+        "actor": "keepers",
+        "required": true
+      },
+      {
+        "id": "start",
+        "site": "watch",
+        "from": "watch",
+        "quote": "The winter keeper is allowed to start the working machine.",
+        "role": "skill",
+        "stance": "stated",
+        "tags": [
+          "machine"
+        ],
+        "actor": "keepers",
+        "mode": "use",
+        "state": "operating",
+        "right": true,
+        "required": true
+      },
+      {
+        "id": "service",
+        "site": "watch",
+        "from": "watch",
+        "quote": "A fitter once repaired its worn bearings.",
+        "role": "skill",
+        "stance": "stated",
+        "tags": [
+          "machine"
+        ],
+        "actor": "Fitter",
+        "mode": "repair",
+        "until": "loss",
+        "required": true
+      },
+      {
+        "id": "closed",
+        "site": "watch",
+        "from": "loss",
+        "quote": "After the last fitter left, the keepers could no longer repair the mechanism. They can still start it.",
+        "role": "skill",
+        "stance": "denied",
+        "tags": [
+          "machine"
+        ],
+        "actor": "keepers",
+        "mode": "repair"
+      }
+    ]
+  },
+  "player": {
+    "start": "watch",
+    "jumps": 1,
+    "dashes": 0
+  }
+}

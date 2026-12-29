@@ -1,0 +1,530 @@
+{
+  "modern.tenement": {
+    "publisher": "US National Park Service",
+    "title": "Lower East Side Tenement Museum (U.S. National Park Service)",
+    "url": "https://www.nps.gov/places/lower-east-side-tenement-museum.htm?parkID=202",
+    "note_ru": "История здания в Нижнем Ист-Сайде. Названы период проживания семей и суммарная оценка числа жильцов за несколько поколений."
+  },
+  "modern.vienna": {
+    "publisher": "Stadt Wien, Wiener Wohnen",
+    "title": "Municipal Housing in Vienna — History, Facts & Figures",
+    "url": "https://www.wienerwohnen.at/dms/workspace/SpacesStore/aecc8bcc-66e5-4768-b989-53bdded6eb3f/Wiener-Gemeindebau-english-WEB.pdf#page=4",
+    "note_ru": "С. 3–4, разделы History и Karl-Marx-Hof. Финансирование программы городскими налогами, первоначальное число квартир и жильцов, общие прачечные и медицинские службы."
+  },
+  "modern.hof": {
+    "publisher": "Stadt Wien, Wiener Wohnen",
+    "title": "Karl-Marx-Hof",
+    "url": "https://www.wienerwohnen.at/info/hof-informationen/220/Karl-Marx-Hof.html",
+    "note_ru": "Описание протяжённого фронта жилого комплекса и служб, включая прачечные, библиотеку, аптеку и консультацию для матерей."
+  },
+  "modern.marseille": {
+    "publisher": "Fondation Le Corbusier",
+    "title": "Le Corbusier, Unité d'habitation, Marseille, France, 1945-1952",
+    "url": "https://www.fondationlecorbusier.fr/oeuvre-architecture/realisations-unite-dhabitation-marseille-france-1945-1952/",
+    "note_ru": "В исторической карточке приведены государственный заказ 1945 года, размеры, 23 типа жилья, торговля, детские и спортивные учреждения."
+  },
+  "modern.toapayoh": {
+    "publisher": "National Heritage Board Singapore",
+    "title": "Toa Payoh Heritage Trail",
+    "url": "https://www.roots.gov.sg/~/media/Roots/Files/toa-payoh-heritage-trail/toapayohtrail11-brochure.pdf#page=25",
+    "note_ru": "Разделы об истории строительства, спортивных играх 1973 года и кинотеатрах. См. жеребьёвку 1966 года, продажу 384 квартир и воспоминания о Block 179."
+  },
+  "modern.elemental": {
+    "publisher": "The Pritzker Architecture Prize",
+    "title": "Alejandro Aravena — 2016 Pritzker Architecture Prize, Image Book",
+    "url": "https://www.pritzkerprize.com/sites/default/files/file_fields/field_files_inline/2016-Pritzker-Prize-Image_Book_0.pdf#page=12",
+    "note_ru": "Авторские пояснения к Quinta Monroy, с. 12–14, UC Innovation Center и Writer’s Cabin. Отличаются площадь участка, задача размещения семей и финансируемая часть жилья."
+  },
+  "modern.admiralty": {
+    "publisher": "Urban Redevelopment Authority Singapore",
+    "title": "President’s Design Award — recipients and jury citations",
+    "url": "https://www.ura.gov.sg/-/media/Corporate/Media-Room/2021/Jun/pr21-22a.pdf#page=24",
+    "note_ru": "Карточки Kampung Admiralty, Goodlife! Makan и AirMesh Pavilion дают исходные показатели жилья и питания, переиспользование открытого этажа и способ изготовления узлов павильона."
+  },
+  "modern.dano": {
+    "publisher": "Kéré Architecture",
+    "title": "Dano Secondary School",
+    "url": "https://www.kerearchitecture.com/work/building/dano-secondary-school",
+    "note_ru": "Паспорт завершённой школы и описание местного камня, управления светом и естественным движением воздуха. Указан заказчик."
+  },
+  "modern.arcadia": {
+    "publisher": "Aga Khan Trust for Culture",
+    "title": "Arcadia Education Project - AKDN",
+    "url": "https://the.akdn/akdn/akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/arcadia-education-project",
+    "note_ru": "Описание амфибийной школы и подписи к снимкам указывают сезонную работу сооружения, бамбук и обслуживание до и после муссона."
+  },
+  "modern.satkhira": {
+    "publisher": "Friendship NGO",
+    "title": "Transformative Innovative Visionary - Friendship NGO",
+    "url": "https://friendship.ngo/transformative-innovative-visionary/",
+    "note_ru": "Оператор описывает наземную больницу в заболоченной и засолённой прибрежной местности и сбор дождевой воды каналом."
+  },
+  "modern.barge": {
+    "publisher": "Friendship NGO",
+    "title": "Mobile Medics - Friendship NGO",
+    "url": "https://friendship.ngo/mobile-medics/",
+    "note_ru": "В статье о работе на речных островах указано, что в 2002 году старую баржу переоборудовали под плавучую больницу."
+  },
+  "modern.oodi": {
+    "publisher": "Helsinki Central Library Oodi",
+    "title": "Floors - Oodi",
+    "url": "https://oodihelsinki.fi/en/facilities/floors/",
+    "note_ru": "Среди служб центральной библиотеки перечислены показ фильмов, книговыдача, студии, мастерские и коллективная работа."
+  },
+  "modern.maker": {
+    "publisher": "Helsinki Central Library Oodi",
+    "title": "Urban Workshop - Oodi",
+    "url": "https://oodihelsinki.fi/en/services/urban-workshop/",
+    "note_ru": "Правила открытой мастерской различают бесплатный доступ к оборудованию, оплату расходных материалов и предварительную запись в городском сервисе."
+  },
+  "modern.chicago": {
+    "publisher": "Chicago Architecture Center",
+    "title": "Home Insurance Building | Chicago Architecture Center",
+    "url": "https://www.architecture.org/online-resources/buildings-of-chicago/home-insurance-building",
+    "note_ru": "История Home Insurance Building, проект Уильяма Ле Барона Дженни. В разделах о каркасе и влиянии описаны десятиэтажная исходная постройка, свет и последующий снос."
+  },
+  "modern.reliance": {
+    "publisher": "Chicago Architecture Center",
+    "title": "Reliance Building | Chicago Architecture Center",
+    "url": "https://www.architecture.org/online-resources/buildings-of-chicago/reliance-building/",
+    "note_ru": "Особенности найма врачебных кабинетов в 1895 году, роль больших окон, выкуп и превращение в гостиницу."
+  },
+  "modern.capital": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Brasilia",
+    "url": "https://whc.unesco.org/en/list/445/",
+    "note_ru": "Сведения о создании столицы в 1956–1960 годах и объединении крупных административных, общественных и жилых территорий."
+  },
+  "modern.senate": {
+    "publisher": "Senado Federal do Brasil",
+    "title": "Praça dos Três Poderes representa a essência da República — Senado Notícias",
+    "url": "https://www12.senado.leg.br/noticias/materias/2006/12/29/praca-dos-tres-poderes-representa-a-essencia-da-republica",
+    "note_ru": "Официальное описание площади, трёх органов власти, объёмов двух парламентских палат и административных башен."
+  },
+  "modern.sydney": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Sydney Opera House",
+    "url": "https://whc.unesco.org/en/list/166/",
+    "note_ru": "Постройка 1973 года на полуострове. Группы оболочек, два основных зрелищных зала, террасы и платформа."
+  },
+  "modern.zeitz": {
+    "publisher": "Zeitz Museum of Contemporary Art Africa",
+    "title": "Architecture Tour - Zeitz MOCAA",
+    "url": "https://zeitzmocaa.museum/audio-tour/afrisam-architecture-tour/",
+    "note_ru": "Текст архитектурной экскурсии музея указывает зернохранилище 1921 года и преобразование его объёма Томасом Хезервиком."
+  },
+  "modern.highline": {
+    "publisher": "Friends of the High Line",
+    "title": "High Line Fact Sheet",
+    "url": "https://assets.thehighline.org/pdf/high_line_fact_sheet.pdf#page=1",
+    "note_ru": "Справка о грузовой эстакаде 1934 года, прекращении движения, парке, управлении и сохранении рельсов."
+  },
+  "modern.ban": {
+    "publisher": "The Pritzker Architecture Prize",
+    "title": "Shigeru Ban | The Pritzker Architecture Prize",
+    "url": "https://www.pritzkerprize.com/laureates/2014",
+    "note_ru": "Биографический очерк различает построенные объекты гуманитарной помощи, временную школу, перегородки в эвакуационных центрах и национальный павильон выставки."
+  },
+  "modern.paperhouse": {
+    "publisher": "Shigeru Ban Architects",
+    "title": "Paper Log House - Kobe - Shigeru Ban",
+    "url": "https://shigerubanarchitects.com/works/paper-tubes/paper-log-house-kobe/",
+    "note_ru": "Описание построек для пострадавших в Кобе фиксирует требования к цене, местной сборке и разборке, типы применённых материалов."
+  },
+  "modern.banarchive": {
+    "publisher": "The Pritzker Architecture Prize",
+    "title": "2014 Pritzker Prize Media Kit — Shigeru Ban",
+    "url": "https://www.pritzkerprize.com/sites/default/files/file_fields/field_files_inline/2014-PP-Media-Kit-Shigeru-Ban.pdf#page=2",
+    "note_ru": "В тексте о проектах в Кобе и Nomadic Museum описаны разборка и перенос общинной церкви и применение транспортных контейнеров."
+  },
+  "modern.packard": {
+    "publisher": "Library of Congress",
+    "title": "The Packard Campus — transcript",
+    "url": "https://wwws.loc.gov/avconservation/packard/transcript.html",
+    "note_ru": "Стенограмма Библиотеки Конгресса об участии частного института и государства, назначении кампуса и множестве поколений аудиовизуальных носителей."
+  },
+  "modern.kowloon": {
+    "publisher": "MTR Corporation",
+    "title": "MTR > Airport Express stations",
+    "url": "https://www.mtr.com.hk/en/customer/services/aestations_kln.html",
+    "note_ru": "Оператор связывает станцию Kowloon с жильём, деловыми функциями, гостиницами, парковками и торговой галереей ELEMENTS."
+  },
+  "modern.mall": {
+    "publisher": "MTR Corporation",
+    "title": "MTR > Shopping Malls",
+    "url": "https://www.mtr.com.hk/en/corporate/properties/mtrshopping_centres.html",
+    "note_ru": "Описание ELEMENTS подтверждает магазины, питание и мост к внешнему общественному пространству. Заявленная площадь отличается от карточки Kowloon, численное значение не используется."
+  },
+  "modern.railfund": {
+    "publisher": "World Bank PPP Resource Center",
+    "title": "Maximizing Revenue for Funding Infrastructure Public Private Partnership",
+    "url": "https://ppp.worldbank.org/maximizing-revenue-funding-infrastructure",
+    "note_ru": "Врезка о Hong Kong Mass Transit Railway описывает получение прав застройки над станциями и депо, участие застройщиков и роль доходов от недвижимости."
+  },
+  "modern.bogota": {
+    "publisher": "World Bank PPP Resource Center",
+    "title": "Transmilenio Bus Rapid Transit Project, Bogotá, Colombia Public Private Partnership",
+    "url": "https://ppp.worldbank.org/transportation/transmilenio-bus-rapid-transit-project-bogota-colombia",
+    "note_ru": "В примере государственно-частного партнёрства описаны налоговое финансирование стационарной инфраструктуры, частная эксплуатация парка автобусов и сочетание магистральных и подвозящих линий."
+  },
+  "modern.busway": {
+    "publisher": "World Bank PPP Resource Center",
+    "title": "TransMilenio Bus Rapid Transit (BRT) system | Public Private Partnership",
+    "url": "https://ppp.worldbank.org/library/transmilenio-bus-rapid-transit-brt-system",
+    "note_ru": "Открытие в декабре 2000 года, выделенные полосы и посадочные станции вдоль маршрутов TransMilenio."
+  },
+  "modern.bike": {
+    "publisher": "Gemeente Utrecht",
+    "title": "Bicycle parking Stationsplein | gemeente Utrecht",
+    "url": "https://www.utrecht.nl/city-of-utrecht/mobility/cycling/bicycle-parking/bicycle-parking-stationsplein",
+    "note_ru": "Карточка Stationsplein даёт дату открытия последней части и отдельно число мест одной стоянки и более широкой программы у вокзала."
+  },
+  "modern.changi": {
+    "publisher": "Changi Airport Group",
+    "title": "Transfer Between Terminals & Jewel | Changi Airport",
+    "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/transferring-between-terminals-jewel.html",
+    "note_ru": "Руководство различает перемещение между терминалами, общедоступную часть и выход в Jewel, включая варианты беспересадочного сообщения и автобусы."
+  },
+  "modern.jewel": {
+    "publisher": "Jewel Changi Airport",
+    "title": "Jewel Changi Airport — Fact Sheet, April 2026",
+    "url": "https://www.changiairport.com/content/dam/jca-project/media/Jewel%20Changi%20Airport%20Fact%20Sheet%20%28Apr%202026%29.pdf#page=1",
+    "note_ru": "Первые разделы и карточки Forest Valley, YOTELAIR. Приведены дата открытия, суммарная площадь этажей, их число вверх и вниз, назначения помещений и доступ из терминалов."
+  },
+  "modern.aircargo": {
+    "publisher": "Changi Airport Group",
+    "title": "Changi Air Cargo Hub — Cargo Brochure 2024",
+    "url": "https://www.changiairport.com/content/dam/cacorp/partnership/media/Changi%20Air%20Cargo%20Hub.pdf#page=11",
+    "note_ru": "Разделы о dnata Coolchain, SATS eCommerce AirHub и SingPost. Указаны площади операций, оборудование сортировки и производительность в почтовых мешках в час."
+  },
+  "modern.seaport": {
+    "publisher": "Port of Rotterdam Authority",
+    "title": "Terminals | Port of Rotterdam",
+    "url": "https://www.portofrotterdam.com/en/logistics/storage-and-transhipment/terminals",
+    "note_ru": "Оператор порта различает контейнеры, навалочные и штучные грузы. Приведены доступные связи с фидерными судами, речными, дорожными и железнодорожными перевозками."
+  },
+  "modern.depots": {
+    "publisher": "Port of Rotterdam Authority",
+    "title": "Storage and transhipment in Rotterdam",
+    "url": "https://www.portofrotterdam.com/en/logistics/storage-and-transhipment",
+    "note_ru": "Разделы о складах и депо различают хранение пищевых грузов, обслуживание порожних контейнеров, перегрузку и транспортные связи."
+  },
+  "modern.bulk": {
+    "publisher": "Port of Rotterdam Authority",
+    "title": "Dry bulk | Port of Rotterdam",
+    "url": "https://www.portofrotterdam.com/en/logistics/cargo/dry-bulk",
+    "note_ru": "Изменение состава навалочных грузов, включая биомассу и вторичное сырьё, в описании перегрузки сухих грузов."
+  },
+  "modern.line": {
+    "publisher": "The Henry Ford",
+    "title": "Ford Model T Assembly Line at the Highland Park Plant, 1915",
+    "url": "https://www.thehenryford.org/collections/explore/artifact/156416",
+    "note_ru": "Описание музейного снимка 1915 года связывает корпус H с последовательной сборкой готовых автомобилей из разных узлов."
+  },
+  "modern.subassembly": {
+    "publisher": "The Henry Ford",
+    "title": "Magneto Assembly at the Ford Highland Park Plant, 1913",
+    "url": "https://www.thehenryford.org/collections/explore/artifact/31264",
+    "note_ru": "Подпись к снимку 1913 года описывает разделение труда и ручную передачу полусобранного узла следующему рабочему."
+  },
+  "modern.rouge": {
+    "publisher": "The Henry Ford",
+    "title": "Ford Rouge Factory History and Timeline | The Henry Ford",
+    "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rouge-factory-tour-history-and-timeline",
+    "note_ru": "Хронология связывает сырьё, металлургию, стекольный завод и сборку. Указаны масштаб сети поставщиков и позднейшее отделение металлургии."
+  },
+  "modern.electric": {
+    "publisher": "Ford Motor Company",
+    "title": "Ford F-150 Lightning Truck | Articles | Ford Motor Company",
+    "url": "https://corporate.ford.com/articles/products/f-150-lightning/",
+    "note_ru": "Сообщение от 26 апреля 2022 года называет места сборки электроприводов и батарей, запуск конечной сборки и использование самоходных тележек."
+  },
+  "modern.prototype": {
+    "publisher": "Ford Motor Company",
+    "title": "Rapid Prototyping at Ford | Articles | Ford Motor Company",
+    "url": "https://corporate.ford.com/articles/products/building-in-the-automotive-sandbox/",
+    "note_ru": "Корпоративная история 3D-печати описывает лабораторию и назначение машин для изготовления и проверки опытных деталей."
+  },
+  "modern.fab": {
+    "publisher": "ASML",
+    "title": "How microchips are made | ASML Description",
+    "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+    "note_ru": "В разделе о производственных зданиях описаны регулируемая среда и автоматизированное перемещение пластин между установками."
+  },
+  "modern.network": {
+    "publisher": "Intel",
+    "title": "How Many Manufacturing Fabs Does Intel Have?",
+    "url": "https://www.intel.com/content/www/us/en/support/articles/000089875/programs/intel-corporation.html",
+    "note_ru": "В справке указаны производственные площадки в нескольких странах и отдельные места разработки сборки и испытаний. Изменяемые числа предприятий не использованы."
+  },
+  "modern.packaging": {
+    "publisher": "TSMC",
+    "title": "TSMC Announces the Opening of Advanced Backend Fab 6, Marking a Milestone in the Expansion of 3DFabric™ System Integration Technology",
+    "url": "https://pr.tsmc.com/english/news/3033",
+    "note_ru": "В сообщении об открытии 8 июня 2023 года названы назначение площадки Чжунань, размер основания в гектарах и отдельные прогнозные показатели мощности."
+  },
+  "modern.supplier": {
+    "publisher": "ASML",
+    "title": "Manufacturing – Teams | Careers at ASML",
+    "url": "https://www.asml.com/en/careers/teams/manufacturing",
+    "note_ru": "В разделе Manufacturing указаны чистые производства в разных регионах, где собирают и испытывают оборудование для производителей микросхем."
+  },
+  "modern.campus": {
+    "publisher": "ASML",
+    "title": "ASML Headquarters - Veldhoven, Netherlands | ASML",
+    "url": "https://www.asml.com/en/company/about-asml/locations/veldhoven",
+    "note_ru": "Описание штаб-квартиры в Велдховене подтверждает соседство разработок, изготовления, поддержки и центрального управления."
+  },
+  "modern.reclaimed": {
+    "publisher": "TSMC",
+    "title": "TSMC 2025 Annual Report — Water Resource Management",
+    "url": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20Annual%20Report.E.pdf#page=85",
+    "note_ru": "Раздел Water Resource Management отчёта 2025 года. Центр образования в Тайнане, поставщики оборотной воды и межрайонный обмен водными квотами у Жэньде."
+  },
+  "modern.dtss": {
+    "publisher": "PUB, Singapore’s National Water Agency",
+    "title": "Deep Tunnel Sewerage System | PUB, Singapore's National Water Agency",
+    "url": "https://www.pub.gov.sg/Professionals/Requirements/Used-Water/DTSS",
+    "note_ru": "Раздел Phase 1. Завершение очереди в 2008 году, протяжённость главного туннеля и коллекторов, площадь и проектная производительность станции в Чанги."
+  },
+  "modern.waterhistory": {
+    "publisher": "PUB, Singapore’s National Water Agency",
+    "title": "PUB’s 60th Anniversary | PUB, Singapore's National Water Agency",
+    "url": "https://www.pub.gov.sg/AboutUs/PUB60",
+    "note_ru": "Юбилейная хронология PUB указывает открытие первых производств NEWater и SingSpring, роль Marina Barrage и общественное использование каналов."
+  },
+  "modern.newater": {
+    "publisher": "PUB, Singapore’s National Water Agency",
+    "title": "NEWater | PUB, Singapore's National Water Agency",
+    "url": "https://www.pub.gov.sg/public/waterloop/ourwaterstory/newater",
+    "note_ru": "Раздел Non-potable Use описывает промышленных потребителей. Исторический обзор подтверждает закрытие площадки и посетительского центра в Бедоке в июле 2024 года."
+  },
+  "modern.solar": {
+    "publisher": "PUB and Sembcorp",
+    "title": "Sembcorp and PUB officially open the Sembcorp Tengeh Floating Solar Farm | PUB, Singapore's National Water Agency",
+    "url": "https://www.pub.gov.sg/Resources/News-Room/PressReleases/2021/07/SEMBCORP-AND-PUB-OFFICIALLY-OPEN-THE-SEMBCORP-TENGEH-FLOATING-SOLAR-FARM",
+    "note_ru": "В сообщении об открытии на водохранилище Тенге уточнены 45 гектаров водной площади, пиковая мощность и участники проекта."
+  },
+  "modern.districtheat": {
+    "publisher": "ARC",
+    "title": "From waste to energy - ARC",
+    "url": "https://a-r-c.dk/amager-bakke/from-waste-to-energy/",
+    "note_ru": "Оператор Копенгагена описывает приём остаточных отходов и две формы выпускаемой энергии для города."
+  },
+  "modern.copenhill": {
+    "publisher": "ARC",
+    "title": "About ARC - waste management in Copenhagen",
+    "url": "https://a-r-c.dk/english/",
+    "note_ru": "Описаны пять муниципалитетов-владельцев, службы обращения с отходами и совмещение энергетики с лыжами и скалолазанием в Amager Bakke."
+  },
+  "modern.kauai": {
+    "publisher": "US Department of Energy",
+    "title": "Success Story — Improving the Interconnection for Solar Energy and Battery Storage",
+    "url": "https://www.energy.gov/cmei/systems/articles/success-story-improving-interconnection-solar-energy-and-battery-storage",
+    "note_ru": "Подпись к фотографии называет пилотное сочетание солнечной установки и батарей на Кауаи, площадь и мощность фотоэлектрической части."
+  },
+  "modern.datamodel": {
+    "publisher": "Amazon Web Services",
+    "title": "What is a Data Center? - Cloud Data Center Explained - AWS",
+    "url": "https://aws.amazon.com/what-is/data-center/",
+    "note_ru": "В разделе о типах ЦОД AWS разводит собственность на здание и оборудование, аренду места и покупку вычислительной услуги."
+  },
+  "modern.cloudzone": {
+    "publisher": "Amazon Web Services",
+    "title": "AWS Regions and Availability Zones",
+    "url": "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions-availability-zones.html",
+    "note_ru": "В определении Availability Zone одной зоне соответствует один или несколько отдельных ЦОД."
+  },
+  "modern.amsterdam": {
+    "publisher": "Equinix",
+    "title": "Amsterdam Data Centers | Premium Colocation Provider and Internet Exchange Point by Equinix",
+    "url": "https://www.equinix.com/data-centers/europe-colocation/netherlands-colocation/amsterdam-data-centers",
+    "note_ru": "В описании амстердамских кампусов отдельно указаны услуги размещения клиентского оборудования и подключения к сетям."
+  },
+  "modern.altoona": {
+    "publisher": "Meta",
+    "title": "Meta Announces New Expansion to Altoona Campus + New Hardhat in Hand Graduates - Meta Data Centers",
+    "url": "https://datacenters.atmeta.com/2021/12/meta-announces-new-expansion-to-altoona-campus-new-hardhat-in-hand-graduates/",
+    "note_ru": "Абзацы о седьмом объявлении расширения отделяют начатое в 2013 году строительство и работающую команду от прогноза общей площади после добавления двух зданий."
+  },
+  "modern.cold": {
+    "publisher": "Facebook Engineering",
+    "title": "Under the hood: Facebook’s cold storage system - Engineering at Meta",
+    "url": "https://engineering.fb.com/2015/05/04/core-infra/under-the-hood-facebook-s-cold-storage-system/",
+    "note_ru": "В начале статьи 2015 года приведены назначение хранения старых фотографий и два уже открытых объекта в США."
+  },
+  "modern.hamina": {
+    "publisher": "Google",
+    "title": "Hamina, Finland – Google Data Center Location",
+    "url": "https://datacenters.google/locations/hamina-finland/",
+    "note_ru": "Хронология различает покупку комбината в 2009 году и открытие в 2011-м. В описании возврата тепла 80% названы оценкой."
+  },
+  "modern.kenya": {
+    "publisher": "Internet Society / Michael Kende",
+    "title": "Anchoring the African Internet Ecosystem: Lessons from Kenya and Nigeria’s Internet Exchange Point Growth",
+    "url": "https://www.internetsociety.org/wp-content/uploads/2020/06/Anchoring-the-African-Internet-Ecosystem-Lessons-from-Kenya-and-Nigeria.pdf",
+    "note_ru": "В разделе о Кении сопоставлены 2012 и 2020 годы, рост числа сетей на KIXP, независимых от оператора связи ЦОД и локальных узлов доставки контента."
+  },
+  "modern.prevessin": {
+    "publisher": "CERN",
+    "title": "A new data centre at CERN – Home | CERN",
+    "url": "https://home.cern/new-data-centre-cern/",
+    "note_ru": "В сообщении об открытии 23 февраля 2024 года даны площадь и разные роли нового вычислительного центра и площадки в Мейрене."
+  },
+  "modern.grid": {
+    "publisher": "CERN",
+    "title": "The Worldwide LHC Computing Grid (WLCG) – Home | CERN",
+    "url": "https://home.cern/science/computing/grid/",
+    "note_ru": "Описание миссии WLCG указывает число площадок и стран, объединение обработки и хранения данных."
+  },
+  "modern.esif": {
+    "publisher": "National Laboratory of the Rockies",
+    "title": "High-Performance Computing Data Center Heat Capture and Reuse | Computational Science | NLR",
+    "url": "https://www.nlr.gov/computational-science/waste-heat-energy-reuse",
+    "note_ru": "Раздел о повторном использовании тепла в ESIF перечисляет потребителей энергии вычислительного центра в самом здании и на его территории."
+  },
+  "modern.hpc": {
+    "publisher": "National Laboratory of the Rockies",
+    "title": "A Decade of Greener Computing Blooms Inside NREL's Data Center | NLR",
+    "url": "https://www.nlr.gov/news/detail/program/2023/a-decade-of-greener-computing-blooms-inside-nrels-data-center",
+    "note_ru": "Ретроспектива 2023 года связывает вычислительный центр лаборатории NREL с программой исследования энергоэффективности."
+  },
+  "modern.natick": {
+    "publisher": "Microsoft",
+    "title": "Microsoft finds underwater datacenters are reliable, practical and use energy sustainably - Source",
+    "url": "https://news.microsoft.com/source/features/sustainability/project-natick-underwater-datacenter/",
+    "note_ru": "Репортаж о подъёме Northern Isles в 2020 году указывает примерный размер, район и фактический двухлетний срок испытаний."
+  },
+  "modern.concordia": {
+    "publisher": "European Space Agency",
+    "title": "20 years in Antarctica",
+    "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/20-years-in-antarctica",
+    "note_ru": "В разделе Concordia station приведены совместное управление, круглогодичная работа с 2005 года и ограничения зимнего доступа."
+  },
+  "modern.halley": {
+    "publisher": "Hugh Broughton Architects",
+    "title": "Halley VI British Antarctic Research Station | Hugh Broughton Architects",
+    "url": "https://hbarchitects.co.uk/projects/halley-vi-british-antarctic-research-station",
+    "note_ru": "Архитекторы указывают заказ BAS, открытие в 2013 году, подготовку секций вне участка, их опоры и фактическую перевозку на 15 км при сооружении станции."
+  },
+  "modern.caslab": {
+    "publisher": "British Antarctic Survey",
+    "title": "Clean Air Sector Laboratory (CASLab) - British Antarctic Survey",
+    "url": "https://www.bas.ac.uk/polar-operations/sites-and-facilities/facility/halley/clean-air-sector-laboratory-caslab/",
+    "note_ru": "Назначение атмосферной обсерватории, удаление от источников загрязнения и состоявшийся перенос лаборатории в сезон 2017–2018 годов."
+  },
+  "modern.eden": {
+    "publisher": "Deutsches Zentrum für Luft- und Raumfahrt",
+    "title": "EDEN ISS",
+    "url": "https://www.dlr.de/en/irs/research-transfer/missions-and-projects/eden-iss",
+    "note_ru": "В описании проекта Horizon 2020 указаны год полевых испытаний у станции Ноймайер III, назначение теплицы и два контейнера на платформе."
+  },
+  "modern.aquarius": {
+    "publisher": "NASA",
+    "title": "NEEMO 18 Aquanauts Complete Underwater Mission - NASA",
+    "url": "https://www.nasa.gov/missions/analog-field-testing/neemo-18-aquanauts-complete-underwater-mission/",
+    "note_ru": "Отчёт NEEMO 18 от 2014 года даёт срок пребывания, состав подводной группы, название университетской базы и участие команды с поверхности."
+  },
+  "modern.chapea": {
+    "publisher": "NASA",
+    "title": "Voyagers of Mars: The First CHAPEA Crew’s Yearlong Journey",
+    "url": "https://www.nasa.gov/missions/voyagers-of-mars-the-first-chapea-crews-yearlong-journey/",
+    "note_ru": "Итоги первого опыта в Хьюстоне, завершённого 6 июля 2024 года. Приведены способ изготовления, площадь, численность участников и продолжительность."
+  },
+  "modern.paranal": {
+    "publisher": "European Southern Observatory",
+    "title": "Very Large Telescope | ESO",
+    "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/",
+    "note_ru": "Описание VLT и раздел об основных телескопах различают состав комплекса, самостоятельные наблюдения и вращающиеся здания."
+  },
+  "modern.hotel": {
+    "publisher": "European Southern Observatory",
+    "title": "Oasis in the Desert | ESO",
+    "url": "https://www.eso.org/public/images/potw2025a/",
+    "note_ru": "Подпись к фотографии называет пользователей гостиницы в Паранале, её вместимость в номерах и условия пустыни."
+  },
+  "modern.lodging": {
+    "publisher": "European Southern Observatory",
+    "title": "Architecture at ESO | ESO",
+    "url": "https://www.eso.org/public/about-eso/architecture/",
+    "note_ru": "Раздел о Residencia датирует открытие 2002 годом и поясняет связь гостиницы с удалёнными рабочими местами обсерватории."
+  },
+  "modern.array": {
+    "publisher": "ALMA Observatory",
+    "title": "How ALMA Works | ALMA Observatory",
+    "url": "https://www.almaobservatory.org/en/about-alma/how-alma-works/",
+    "note_ru": "В разделе о совместном использовании антенн объяснена работа 66 отдельных объектов как одного телескопа."
+  },
+  "modern.firstlight": {
+    "publisher": "ALMA Observatory",
+    "title": "ALMA celebrates 10 years of science | ALMA Observatory",
+    "url": "https://www.almaobservatory.org/en/announcements/alma-celebrates-10-years-of-science/",
+    "note_ru": "В сообщении к десятилетию обсерватории указан выход первого изображения для научного сообщества в октябре 2011 года."
+  },
+  "modern.planetarium": {
+    "publisher": "ESO Supernova Planetarium & Visitor Centre",
+    "title": "The Opening of the ESO Supernova | ESO Supernova",
+    "url": "https://supernova.eso.org/news/videos/es1802e/",
+    "note_ru": "Сообщение об апрельском открытии 2018 года и примечание об участниках проекта указывают дарителя здания и оператора центра."
+  },
+  "modern.assembly": {
+    "publisher": "NASA",
+    "title": "Kennedy at 60: Vehicle Assembly Building Ready for New Era of Launch Vehicles - NASA",
+    "url": "https://www.nasa.gov/centers-and-facilities/kennedy/kennedy-at-60-vehicle-assembly-building-ready-for-new-era-of-launch-vehicles/",
+    "note_ru": "Описаны объём корпуса VAB во Флориде, использование в пилотируемых программах с 1968 года и обновление для следующего поколения техники."
+  },
+  "modern.mission": {
+    "publisher": "NASA",
+    "title": "Apollo Mission Control Reopens in All Its Historic Glory - NASA",
+    "url": "https://www.nasa.gov/news-release/apollo-mission-control-reopens-in-all-its-historic-glory/",
+    "note_ru": "Сообщение об открытии после реставрации описывает задачи центра в программе Apollo, работу до 1992 года и дальнейшую просветительскую роль."
+  },
+  "modern.spacecomm": {
+    "publisher": "NASA Science",
+    "title": "Chapter 18: Deep Space Network - NASA Science",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter18-1/",
+    "note_ru": "Обзор Deep Space Network связывает три территориально разделённых комплекса с наблюдением за межпланетными миссиями в течение суток."
+  },
+  "modern.orbital": {
+    "publisher": "NASA",
+    "title": "International Space Station Facts and Figures - NASA",
+    "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "note_ru": "Сводка о МКС указывает число агентств, начало непрерывного пребывания экипажей в 2000 году и доставку конструкции по частям."
+  },
+  "modern.columbus": {
+    "publisher": "NASA",
+    "title": "Columbus Laboratory Module - NASA",
+    "url": "https://www.nasa.gov/international-space-station/columbus-laboratory-module/",
+    "note_ru": "Страница модуля Columbus датирует установку февралем 2008 года и описывает совместную работу исследователей на Земле и на станции."
+  },
+  "modern.radiohouse": {
+    "publisher": "Historic England",
+    "title": "Broadcasting House, Non Civil Parish – 1265570",
+    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1265570",
+    "note_ru": "В описании памятника указаны 1930–1932 годы, совмещение студий и офисов BBC, девять этажей и утрата первоначального оборудования."
+  },
+  "modern.tower": {
+    "publisher": "CN Tower",
+    "title": "History | CN Tower",
+    "url": "https://www.cntower.ca/history",
+    "note_ru": "Хроника CN Tower включает влияние высотной застройки на радиовещание, железнодорожную землю, организацию строительства и открытие для посетителей."
+  },
+  "modern.park": {
+    "publisher": "Queen Elizabeth Olympic Park",
+    "title": "Celebrating a Memorable ten years for the Park | Queen Elizabeth Olympic Park",
+    "url": "https://www.queenelizabetholympicpark.co.uk/our-stories/celebrating-memorable-ten-years-park",
+    "note_ru": "В разделе A memorable ten years об использовании площадок после Игр 2012 года перечислены постоянные спортивные объекты и уже созданное жильё."
+  },
+  "modern.velodrome": {
+    "publisher": "Queen Elizabeth Olympic Park",
+    "title": "Lee Valley VeloPark | Queen Elizabeth Olympic Park",
+    "url": "https://www.queenelizabetholympicpark.co.uk/venues/lee-valley-velopark",
+    "note_ru": "Оператор описывает крытый велотрек как площадку Игр и предлагает её для выставок, встреч и конференций."
+  },
+  "modern.aquatics": {
+    "publisher": "The Concrete Centre",
+    "title": "Aquatics Centre, London",
+    "url": "https://www.concretecentre.com/Case-Studies/Aquatics-Centre%2C-London.aspx",
+    "note_ru": "В описании Aquatics Centre приведены бассейны, общая и временная зрительская вместимость и режим работы для местного сообщества после Игр. Доступно переизложение с перенаправлением. Современное общественное использование отдельно подтверждает оператор парка."
+  }
+}

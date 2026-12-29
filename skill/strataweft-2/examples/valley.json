@@ -1,0 +1,96 @@
+{
+  "schema": "strataweft.story/2",
+  "title": "Долина двух общин",
+  "language": "ru",
+  "seed": 119,
+  "story": "Две общины содержат террасы над нижним рынком. Источник один, и к концу сезона воды едва хватает на обе стороны. Любой двор умеет починить шпильку на заслонке.",
+  "accounts": [
+    {
+      "id": "water",
+      "kind": "fact",
+      "text": "Поток меняется по сезонам. Доступ регулируют жители."
+    },
+    {
+      "id": "bond",
+      "kind": "decision",
+      "text": "У долины нет ни угасшей технической сети, ни последствий войны."
+    }
+  ],
+  "cultures": [
+    {
+      "id": "bank",
+      "name": "Ближний и дальний берега",
+      "motive": "Провести воду, не потеряв нижний посев.",
+      "properties": {
+        "roof": "clay",
+        "wall": "plaster",
+        "lining": "tile"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "law",
+      "name": "Сезон малой воды",
+      "horizon": "craft",
+      "culture": "bank",
+      "event": "На спорном участке учреждён постоянный порядок очереди."
+    }
+  ],
+  "sites": [
+    {
+      "id": "shares",
+      "name": "Террасы у делителя",
+      "region": "Излучина",
+      "terrain": "terrace",
+      "height": 3,
+      "climate": "arid",
+      "purpose": "Увидеть, кто управляет общей водой и что именно приходится согласовывать.",
+      "history": [
+        {
+          "from": "law",
+          "change": "found",
+          "name": "Двор у делителя",
+          "purpose": "council",
+          "institution": "measure",
+          "resource": "seasonal",
+          "patron": "community"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "name": "Нижний рынок",
+      "region": "Излучина",
+      "terrain": "bank",
+      "height": 0,
+      "climate": "arid",
+      "purpose": "Связать снабжение со спуском к рынку.",
+      "history": [
+        {
+          "from": "law",
+          "change": "found",
+          "name": "Весовой ряд",
+          "type": "form.archive",
+          "purpose": "trade"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "banks",
+      "name": "Дорога к весам",
+      "a": "shares",
+      "b": "market",
+      "kind": "road",
+      "from": "law",
+      "reason": "Выход с террас на торг."
+    }
+  ],
+  "player": {
+    "start": "shares",
+    "jumps": 1,
+    "dashes": 0
+  }
+}

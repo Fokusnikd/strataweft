@@ -1,0 +1,191 @@
+{
+  "layer.rome": {
+    "publisher": "Basilica di San Clemente",
+    "title": "A Virtual Tour",
+    "url": "https://www.basilicasanclemente.com/eng/a-virtual-tour/",
+    "note_ru": "Секции The Lower 4th century Basilica и First Century Buildings. Особое пояснение о фундаментах XII и опорах XIX века.",
+    "access": "page_excerpt"
+  },
+  "layer.troy": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Archaeological Site of Troy",
+    "url": "https://whc.unesco.org/en/list/849",
+    "note_ru": "Описание крепостных стен разных периодов, уцелевшая часть стены Трои I близ южных ворот.",
+    "access": "page_excerpt"
+  },
+  "layer.split": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historical Complex of Split with the Palace of Diocletian",
+    "url": "https://whc.unesco.org/en/list/097/",
+    "note_ru": "Вводная часть о разновременных сооружениях и материале мавзолея в соборе.",
+    "access": "page_excerpt"
+  },
+  "layer.arles": {
+    "publisher": "Ville d’Arles",
+    "title": "Amphithéâtre",
+    "url": "https://www.patrimoine.ville-arles.fr/index.php?action=edifice&id=3",
+    "note_ru": "Раздел Histoire. Жильё, улицы и четыре башни внутри амфитеатра. Решение 1735 года и последующая расчистка.",
+    "access": "page_excerpt"
+  },
+  "layer.mex": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic Centre of Mexico City and Xochimilco",
+    "url": "https://whc.unesco.org/en/list/412",
+    "note_ru": "Критерий iv и описание влияния прежней сети водотоков на новую столицу.",
+    "access": "page_excerpt"
+  },
+  "layer.temple": {
+    "publisher": "Museo del Templo Mayor, INAH",
+    "title": "Zona Arqueológica, Templo Mayor",
+    "url": "https://www.templomayor.inah.gob.mx/images/home/tripticos/zona_arqueologica.pdf#page=2",
+    "note_ru": "Указатель по памятнику, описание двора шестой очереди и полов нескольких этапов. Источник прочитан по индексированному отрывку PDF.",
+    "access": "indexed_excerpt"
+  },
+  "layer.herculaneum": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Archaeological Areas of Pompei, Herculaneum and Torre Annunziata",
+    "url": "https://whc.unesco.org/pg.cfm?cid=31&id_site=829",
+    "note_ru": "Текст об исследовании Геркуланума ходами XVIII века и пределах видимой части города.",
+    "access": "page_excerpt"
+  },
+  "layer.wet": {
+    "publisher": "York Archaeology, JORVIK Viking Centre",
+    "title": "Coppergate Dig",
+    "url": "https://www.jorvikvikingcentre.co.uk/about/jorvik-story/coppergate-dig/",
+    "note_ru": "Coppergate, описание особой влажности и сохранности органических предметов.",
+    "access": "page_excerpt"
+  },
+  "layer.paris": {
+    "publisher": "Paris Musées",
+    "title": "Site history, Catacombes de Paris",
+    "url": "https://www.catacombes.paris.fr/en/history/site-history",
+    "note_ru": "Хронология укрепления старых каменоломен и переноса из кладбища Невинных, 1785–1787 годы.",
+    "access": "page_excerpt"
+  },
+  "layer.seattle": {
+    "publisher": "City of Seattle",
+    "title": "Pioneer Square Historic Context Statement",
+    "url": "https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/historicresourcessurvey/context-pioneer-square.pdf#page=20",
+    "note_ru": "Пассаж ground floors suddenly became basement levels, стеклянные блоки в тротуарах. Индексированный фрагмент отчёта, PDF с. 20.",
+    "access": "indexed_excerpt"
+  },
+  "layer.port": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Ephesus",
+    "url": "https://whc.unesco.org/en/list/1018/",
+    "note_ru": "Во вводной части объяснено смещение города по мере отступления воды.",
+    "access": "page_excerpt"
+  },
+  "layer.relocate": {
+    "publisher": "UNESCO",
+    "title": "Cultural heritage: 7 successes of UNESCO’s preservation work",
+    "url": "https://www.unesco.org/en/cultural-heritage-7-successes-unescos-preservation-work",
+    "note_ru": "Фрагмент о переносе нубийских храмов, смещение и подъём относительно реки.",
+    "access": "page_excerpt"
+  },
+  "layer.renew": {
+    "publisher": "Ise Jingū",
+    "title": "Rituals and Ceremonies",
+    "url": "https://www.isejingu.or.jp/en/ritual/",
+    "note_ru": "Объяснение сикинэн сэнгу от хранителей. Интервал в двадцать лет, соседний участок, обновление утвари.",
+    "access": "page_excerpt"
+  },
+  "layer.bridge": {
+    "publisher": "UNESCO",
+    "title": "An Inca suspension bridge is restored in Peru",
+    "url": "https://www.unesco.org/en/articles/inca-suspension-bridge-restored-peru-0",
+    "note_ru": "Описан коллективный цикл работ с висячим мостом, участие жителей.",
+    "access": "page_excerpt"
+  },
+  "layer.coat": {
+    "publisher": "UNESCO",
+    "title": "Conservation et sauvegarde de la Grande Mosquée de Djenné",
+    "url": "https://www.unesco.org/fr/articles/lunesco-aux-cotes-des-autorites-et-des-communautes-de-djenne-pour-la-conservation-et-la-sauvegarde",
+    "note_ru": "О ежегодной коллективной обмазке Большой мечети и участии традиционных каменщиков.",
+    "access": "page_excerpt"
+  },
+  "layer.fragment": {
+    "publisher": "Stiftung Frauenkirche Dresden",
+    "title": "Dates, facts and figures of the Frauenkirche Dresden",
+    "url": "https://www.frauenkirche-dresden.de/statistical-data",
+    "note_ru": "Цифры повторно использованного материала здания и алтаря приведены раздельно.",
+    "access": "page_excerpt"
+  },
+  "layer.restore": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic Centre of Warsaw",
+    "url": "https://whc.unesco.org/en/list/30",
+    "note_ru": "Руководящие принципы реставрации. Выбор целевого исторического облика и использование архивов.",
+    "access": "page_excerpt"
+  },
+  "layer.replace": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Le Havre, the City Rebuilt by Auguste Perret",
+    "url": "https://whc.unesco.org/en/list/1181/",
+    "note_ru": "Уцелевшие структуры, отражение прежнего плана, модульная сетка и сборное строительство.",
+    "access": "page_excerpt"
+  },
+  "layer.witness": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Hiroshima Peace Memorial (Genbaku Dome)",
+    "url": "https://whc.unesco.org/en/list/775/",
+    "note_ru": "Разделы об аутентичности мемориала и сохранении конструктивных элементов после атомной бомбардировки.",
+    "access": "page_excerpt"
+  },
+  "layer.earth": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Bam and its Cultural Landscape",
+    "url": "https://whc.unesco.org/en/list/1208",
+    "note_ru": "В абзацах об аутентичности и управлении различены ремесленная преемственность и намерения генерального плана.",
+    "access": "page_excerpt"
+  },
+  "layer.silo": {
+    "publisher": "Heatherwick Studio",
+    "title": "Zeitz MOCAA",
+    "url": "https://heatherwick.com/project/zeitz-mocaa/",
+    "note_ru": "Описание двух исходных объёмов, 42 ячеек и выреза после смены функции, рассказ авторов проекта.",
+    "access": "page_excerpt"
+  },
+  "layer.canal": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "The Grand Canal",
+    "url": "https://whc.unesco.org/en/list/1443",
+    "note_ru": "Время строительства отдельных секций и их интеграции при разных династиях.",
+    "access": "page_excerpt"
+  },
+  "layer.cascade": {
+    "publisher": "Penny и соавт., Science Advances",
+    "title": "The demise of Angkor: Systemic vulnerability of urban infrastructure to climatic variations",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6192684/",
+    "note_ru": "Резюме и обсуждение. Описана уязвимость сети в модели, сама модель не доказывает единственную причину упадка.",
+    "access": "indexed_excerpt"
+  },
+  "layer.tel": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Biblical Tels – Megiddo, Hazor, Beer Sheba",
+    "url": "https://whc.unesco.org/en/list/1108/",
+    "note_ru": "Многослойное заселение и водосборные сооружения на трёх памятниках.",
+    "access": "page_excerpt"
+  },
+  "layer.wall": {
+    "publisher": "Historic England",
+    "title": "London Wall, section of Roman wall within the London Wall underground car park",
+    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1018885",
+    "note_ru": "Карточка 1018885, границы уцелевшей части и исключение новых конструкций паркинга из охраны.",
+    "access": "page_excerpt"
+  },
+  "layer.granite": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Great Zimbabwe National Monument",
+    "url": "https://whc.unesco.org/en/list/00364/",
+    "note_ru": "Hill Ruins и описание семейных участков внутри каменных оград.",
+    "access": "page_excerpt"
+  },
+  "layer.reef": {
+    "publisher": "Номинационное досье ФШМ, UNESCO World Heritage Centre",
+    "title": "Nan Madol, nomination file 1503",
+    "url": "https://whc.unesco.org/uploads/nominations/1503.pdf#page=19",
+    "note_ru": "Раздел 2, с. 19 PDF. Расширение островков, базальт и коралл, каналы, высота некоторых стен. Использован индексированный фрагмент.",
+    "access": "indexed_excerpt"
+  }
+}

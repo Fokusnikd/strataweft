@@ -1,0 +1,63 @@
+# Планы и разрезы исторических комплексов / Historical complexes in plan and section
+
+[Каталог семейств / Family catalogue](../skill/strataweft-2/assets/families/complexes.json)
+
+## Как читать материал
+
+75 семейств охватывают 80 записей `hall.*`. Семейство выделено по связи между частями сооружения. У одного объекта такой связью служит порог приёмного зала, у другого — перепад между берегом и верхним двором. Выбранный масштаб указан в описании. Исторические периоды относятся к конкретным местам.
+
+- **Свидетельства.** Поля `plan` и `section` сопоставляют расположение в плане и устройство по высоте. В `sources` указаны публикация, прямая ссылка и пояснение к нужному фрагменту. Среди 112 разных ссылок есть поэтажные планы, публикации разрезов, охранные описи, отчёты о памятниках и описания их хранителей. При работе со схемами использованы доступные подписи и пояснения авторов. Абсолютные размеры по графике не снимались.
+- **Проектные допущения.** `requires` перечисляет исходные условия, `avoid` предупреждает о ложных выводах, `inference` объясняет предел применения. 13 значений `pattern` обозначают способы связи частей. Пять пар в `rooms` называют роли на русском и английском. Роль может повторяться или занимать часть общего пространства. В башне это может быть площадка, в городе — край площади.
+- **Масштаб.** `span` — ширина и глубина выбранной группы в проектных единицах H, по 8–32 H. `rise` — условный шаг уровня в 3–7 H. Высоту скалы, пустоту над залом, толщину засыпки, пространство купола и амплитуду прилива учитывают отдельно. Для сети или большой площади размеры относятся к участку. Рисунки, исторические обмеры и планы в набор не перенесены.
+
+## Четыре замка и четыре разных задачи
+
+| Пример и опора | Что засвидетельствовано | Вывод для семейства |
+| --- | --- | --- |
+| Портчестер · [схема на с. 5 и история на с. 10](https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/portchester-castle/schools/accordion/portchester-castle-teachers-kit-2023.pdf#page=5) · [описание памятника](https://www.english-heritage.org.uk/visit/places/portchester-castle/history-and-stories/history/) | Нормандский двор в северо-западном углу римского форта сосуществует с удалённой от него церковью. Донжон надстраивали. | `hall.corner-bailey` описывает группу внутри унаследованного периметра. Отдельно датируются граница, центр власти и церковные строения. |
+| Дувр · [парадный вход](https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/becket-henry-dover-castle) · [разрез 1729 года, с. 9–10](https://historicengland.org.uk/images-books/publications/research-news-12/researchnews12/#page=9) | Входная лестница поднимается выше порога зала. Пара зала и покоев повторяется на двух уровнях. На месте крутых крыш в 1799 году появились кирпичные своды. | `hall.paired-state-floors` различает жилой уровень и площадку лестницы. Для выбора покрытия нужна дата. |
+| Рестормел · [планы ярусов](https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/restormel-castle/history/restormel-castle-plan.pdf#page=1) · [описание следов конструкции](https://www.english-heritage.org.uk/visit/places/restormel-castle/history/description/) | Радиальные стены делят жилой пояс вокруг двора. Из двора к разным палатам вели лестницы. Под залом устроено хранилище. Кухня продолжается в верхнем срезе. | В `hall.radial-residence` периметр имеет жилую глубину. У каждой секции свой доступ и своя высота. |
+| Бомарис · [схема Cadw, пункты 3–6](https://cadw.gov.wales/sites/default/files/2025-05/Beaumaris%20Croeso%20leaflet%20v3%20AW.pdf#page=1) · [незавершённые части](https://cadw.gov.wales/visit/places-to-visit/beaumaris-castle?lang=en) | С приливного дока доставляли груз во внешний двор. За ним находится отдельный внутренний пояс. Южный надвратный корпус и шесть внутренних башен не достигли задуманной высоты. | В `hall.concentric-dock` разгрузка и внутренний двор относятся к разным границам. Замысел и построенное состояние дают разные силуэты. |
+
+## Что меняется по высоте
+
+- **Пустота.** На [планах Орфорда](https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/orford-castle/history/orford-castle-plan.pdf#page=1) верх высокого зала виден на следующем срезе. В [Стоксее](https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/stokesay-castle/history-and-stories/history/stokesay-castle-phased-plan.pdf#page=1) рядом с таким залом отдельно развиваются башни и жилой блок с подклетом. По описанию FAI, [башня Кампателли высотой 28 м](https://fondoambiente.it/luoghi/torre-e-casa-campatelli) сохраняет единый полый объём. При подсчёте жилых уровней нужно проследить каждое перекрытие до его опоры.
+- **Земля под зданием.** В [Кхами](https://www.zimfieldguide.com/sites/bulawayo/khame-previously-khami-ruins-unesco-world-heritage-cultural-site) камень удерживает засыпку, а дом начинается на подготовленной террасе. В [Хусуни-Кубва на Килве](https://www.archnet.org/sites/3780) некоторые кладовые примерно на 1,5 м ниже передних палат. В обоих случаях соседние места находятся на разной высоте. Только второй пример подтверждает локальное понижение пола внутри группы комнат.
+- **Быт и учреждение.** В [Истбридже](https://eastbridgehospital.org.uk/explore/) спальные отсеки лежат под трапезной. В [Йорке](https://historicengland.org.uk/listing/the-list/list-entry/1257828) под [купеческим залом](https://merchantshallyork.org/the-hall/) находился приют. В [Валенсии](https://whc.unesco.org/en/list/782/) муниципальный банк действовал в самом биржевом зале. Название учреждения само по себе не устанавливает наличие перегородки.
+- **Смена строительной фазы.** В доме из [Борханта](https://www.wealddown.co.uk/buildings/hall-house-boarhunt/) вставка этажа связана с появлением дымохода. В [Соловецком монастыре](https://solovki-monastyr.ru/abbey/development/) проёмы галереи начала XVII века получили стенки с окнами в конце XVIII века. В [Брюггене](https://whc.unesco.org/en/list/59/) после пожара 1702 года сохранился прежний принцип деления участков. Конструкция, оболочка и границы собственности могут меняться независимо.
+- **Разные источники знания.** Для [обсерватории Улугбека](https://mathshistory.st-andrews.ac.uk/DSB/Ulugh_Beg.pdf#page=1) описаны выемка и облицованные мрамором стенки уцелевшей части дуги. [Обзор Вашингтонского университета](https://depts.washington.edu/silkroad/cities/uz/samarkand/obser.html) отдельно приводит слова Бабура о трёх этажах и обсуждает гипотезу о форме инструмента. Названия «секстант» и «квадрант» отражают разные трактовки. Верхняя часть остаётся реконструкцией.
+
+## Где объединение двух примеров допустимо
+
+Остальные 70 семейств содержат по одной исходной записи. Пять пар ниже объединены в пределах одного признака.
+
+| Семейство | Общий признак и граница |
+| --- | --- |
+| `hall.tower-and-close` | [Долбадарн](https://cadw.gov.wales/visit/places-to-visit/castell-dolbadarn?lang=en) и [Кисимул](https://www.historicenvironment.scot/visit/all/kisimul-castle/history-and-stories/) связывают башенное жильё с малым двором на скале. Служба гребцов относится к островному примеру. |
+| `hall.graded-convent` | В [Мальборке](https://zamek.malbork.pl/en/home/visit/history-of-the-castle/years-1280-1457/) и [Поблете](https://whc.unesco.org/en/list/518/) хозяйство и жизнь общины распределены по разным участкам. Династические погребения и приём рыцарей относятся к разным заказам. |
+| `hall.terrain-chain` | В [Беллинцоне](https://whc.unesco.org/en/list/884/) долину пересекает стена. [Форты маратхов](https://whc.unesco.org/en/list/1739/) образуют региональную сеть. Линейная связь в сети допускает большие разрывы. |
+| `hall.civic-garrison` | На [Родосе](https://whc.unesco.org/en/list/493/) и в [Намхансансоне](https://whc.unesco.org/en/list/1439/) внутри оборонительных границ есть городские учреждения. Устройство квартала госпитальеров не определяет состав корейской запасной столицы. |
+| `hall.veranda-and-court` | [Харэр](https://whc.unesco.org/en/list/1189/) и [Ламу](https://whc.unesco.org/en/list/1055/) дают примеры веранд на границе жилья. [Связь гостевой и двора](https://www.archnet.org/sites/6076) и [комнаты над улицами](https://whc.unesco.org/uploads/nominations/1055.pdf#page=14) описаны для Ламу. |
+
+## English reading guide
+
+The catalogue assigns **80 source records to 75 families**. A family describes one relationship at a stated scale. The subject can be a room group, a whole building, a court, a street frontage or part of a regional system. The historical periods follow the individual places.
+
+**Reading the evidence.** The Russian `plan` and `section` fields report horizontal and vertical relationships. The 112 distinct URLs include labelled plans, published sections, heritage inventories and custodians’ accounts. Each source note identifies the part that supports the observation. Some sites have descriptive evidence only. Plan labels and published explanations were used without tracing drawings or measuring images.
+
+**Using the hypotheses.** The 13 patterns describe relationships. The five bilingual entries in `rooms` are repeatable roles. They can share a room or name an outdoor feature. `span` gives a hypothetical width and depth of 8–32 H each. `rise` gives a nominal 3–7 H level interval. A cliff, terrace fill or the void above a hall has its own vertical extent. `requires`, `avoid` and `inference` identify assumptions, common misreadings and the limits of a proposed interpretation.
+
+### Four castles
+
+| Evidence | Design implication |
+| --- | --- |
+| [Portchester, site plan and history](https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/portchester-castle/schools/accordion/portchester-castle-teachers-kit-2023.pdf#page=5) places a Norman castle in a corner of a much larger Roman fort, with a separate church. | Keep the inherited boundary distinct from the later residential core. |
+| [Dover’s two hall-and-chamber pairs](https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/becket-henry-dover-castle) have a ceremonial approach. The [1729 section and account of the 1799 vaults](https://historicengland.org.uk/images-books/publications/research-news-12/researchnews12/#page=9) document a change overhead. | Track landings separately from occupied floors and date the covering. |
+| [Restormel’s level plans](https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/restormel-castle/history/restormel-castle-plan.pdf#page=1) and [surviving structural evidence](https://www.english-heritage.org.uk/visit/places/restormel-castle/history/description/) show radial divisions, stairs from the court and storage under the hall. | Each sector of an inhabited ring may have its own entrance and height. |
+| [Beaumaris, Cadw diagram](https://cadw.gov.wales/sites/default/files/2025-05/Beaumaris%20Croeso%20leaflet%20v3%20AW.pdf#page=1) links the tidal dock to the outer ward. [Some inner towers and a gatehouse](https://cadw.gov.wales/visit/places-to-visit/beaumaris-castle?lang=en) remained unfinished. | Distinguish the supply edge from the inner enclosure and retain the unfinished profile when describing the surviving work. |
+
+### Testing the limits of a family
+
+A second horizontal cut may still pass through the same high hall, as the [Orford plans](https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/orford-castle/history/orford-castle-plan.pdf#page=1) illustrate. At [Khami](https://www.zimfieldguide.com/sites/bulawayo/khame-previously-khami-ruins-unesco-world-heritage-cultural-site) the retaining wall contains fill, while at [Husuni Kubwa](https://www.archnet.org/sites/3780) some stores have a lower floor than their front rooms. For [Ulugh Beg’s observatory](https://mathshistory.st-andrews.ac.uk/DSB/Ulugh_Beg.pdf#page=1) surviving fabric establishes the buried arc. [A historical account and a proposed reconstruction](https://depts.washington.edu/silkroad/cities/uz/samarkand/obser.html) address different questions about the lost upper structure.
+
+The five paired entries in the table above share only one feature each. A rock-bound tower and court need locally specific services. A monastic precinct can support different patrons. A line can describe either [a built cross-valley wall](https://whc.unesco.org/en/list/884/) or [a regional network of separate forts](https://whc.unesco.org/en/list/1739/). A fortified town can house different civic institutions. Finally, a veranda alone cannot establish the internal arrangement of a house. The detailed [Lamu examples](https://whc.unesco.org/uploads/nominations/1055.pdf#page=14) should stay local to Lamu.

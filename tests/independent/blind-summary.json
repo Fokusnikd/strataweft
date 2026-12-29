@@ -1,0 +1,736 @@
+{
+  "method": "One in-session assistant extraction per prompt, then the same library with heuristic input only. Judgement by executable checks against a pre-written rubric. Scores are not a sample of unseen users.",
+  "lock": {
+    "version": "2.2.0",
+    "compiler": "182b1f51d23286bd3f09aa04a2b5a8ff8734026b1a41278f4c91731d8c816b57",
+    "library": "70657e42979b00db473aa79fe4defc5a8e2032f73c191c4364ecc7c731a4ba23"
+  },
+  "hashes": {
+    "stories.json": "c64f0ac1ec6ed6c235c38f3c37edfd0618dbc22f9836e6905a320f18f178badf",
+    "expectations.json": "6bf70ba7306821a4b173e66c7ebbc570e67ac6c1b0b5be32cbbe675845a5d1f0",
+    "readings.json": "4da45ee6e9e5e89ccd7948ad5e2349e75e24ecfe7677a6d940ac48c34806f19d"
+  },
+  "rows": [
+    {
+      "id": "idyll",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.scriptorium"
+        ],
+        "periods": 1,
+        "items": [
+          "desk",
+          "shelf",
+          "bench"
+        ],
+        "applied": [
+          "arch.scriptorium",
+          "soc.community-copies"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "idyll",
+      "mode": "offline",
+      "decoded": [
+        "crossing"
+      ],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.scriptorium"
+        ],
+        "periods": 1,
+        "items": [
+          "desk",
+          "shelf",
+          "bench"
+        ],
+        "applied": [
+          "arch.scriptorium",
+          "soc.community-copies"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "riverbank",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.scriptorium"
+        ],
+        "periods": 1,
+        "items": [
+          "desk",
+          "shelf",
+          "bench"
+        ],
+        "applied": [
+          "arch.scriptorium",
+          "soc.community-copies"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "riverbank",
+      "mode": "offline",
+      "decoded": [
+        "primary"
+      ],
+      "missing": [
+        "primary",
+        "copy"
+      ],
+      "extra": [
+        "unasked-site"
+      ],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.floodhouse",
+          "arch.scriptorium"
+        ],
+        "periods": 1,
+        "items": [
+          "steps",
+          "desk",
+          "shelf",
+          "bench",
+          "hearth",
+          "bench",
+          "cabinet"
+        ],
+        "applied": [
+          "arch.floodhouse",
+          "arch.scriptorium",
+          "soc.community-copies",
+          "soc.nushu"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "ferry",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.scriptorium",
+          "arch.suspension"
+        ],
+        "periods": 1,
+        "items": [
+          "desk",
+          "shelf",
+          "posts",
+          "jetty",
+          "bench"
+        ],
+        "applied": [
+          "arch.scriptorium",
+          "arch.suspension",
+          "soc.community-copies"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "ferry",
+      "mode": "offline",
+      "decoded": [
+        "primary"
+      ],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": [],
+      "changes": [],
+      "conflicts": [
+        "Граф и геометрия не совпадают / Physical mismatch {\"edge\":\"branch.transport.24f73c609d.service.242252658a4ba0.shore\",\"forward\":true,\"expected\":true,\"on\":[],\"ok\":false,\"blocked\":\"bench:branch.transport.24f73c609d\",\"pos\":[72,6.2921,0.081],\"target\":[72,11.1982,0.074],\"length\":1.6138613861386153,\"contacts\":[\"approach:route.2.b\"]}"
+      ],
+      "built": false
+    },
+    {
+      "id": "hall",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.townhall"
+        ],
+        "periods": 1,
+        "items": [
+          "desk",
+          "seats",
+          "bench"
+        ],
+        "applied": [
+          "arch.townhall",
+          "soc.kgotla"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "hall",
+      "mode": "offline",
+      "decoded": [
+        "primary",
+        "supply"
+      ],
+      "missing": [
+        "public"
+      ],
+      "extra": [
+        "unasked-site"
+      ],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.greathouse",
+          "arch.beguinage"
+        ],
+        "periods": 1,
+        "items": [
+          "hearth",
+          "bench",
+          "desk",
+          "bench",
+          "hearth",
+          "cot",
+          "cabinet"
+        ],
+        "applied": [
+          "arch.beguinage",
+          "arch.greathouse"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "orchard",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [
+        "measure"
+      ],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.fairtown"
+        ],
+        "periods": 1,
+        "items": [
+          "awning"
+        ],
+        "applied": [
+          "arch.fairtown"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "orchard",
+      "mode": "offline",
+      "decoded": [
+        "primary"
+      ],
+      "missing": [
+        "measure"
+      ],
+      "extra": [
+        "unasked-site"
+      ],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "hall.paired-shops",
+          "arch.belfry"
+        ],
+        "periods": 1,
+        "items": [
+          "table",
+          "mast",
+          "scales",
+          "crate",
+          "cabinet",
+          "rack"
+        ],
+        "applied": [
+          "arch.belfry",
+          "hall.paired-shops"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "shelter",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.hypogeum"
+        ],
+        "periods": 1,
+        "items": [
+          "niche",
+          "urn"
+        ],
+        "applied": [
+          "arch.hypogeum"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "shelter",
+      "mode": "offline",
+      "decoded": [
+        "tradition"
+      ],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.hypogeum"
+        ],
+        "periods": 1,
+        "items": [
+          "niche",
+          "urn"
+        ],
+        "applied": [
+          "arch.hypogeum"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "beds",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.raisedgranary"
+        ],
+        "periods": 1,
+        "items": [
+          "steps",
+          "crate",
+          "cabinet",
+          "rack"
+        ],
+        "applied": [
+          "arch.raisedgranary"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "beds",
+      "mode": "offline",
+      "decoded": [
+        "primary",
+        "crossing"
+      ],
+      "missing": [
+        "primary",
+        "grain",
+        "pass"
+      ],
+      "extra": [
+        "unasked-site"
+      ],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.floodhouse",
+          "arch.raisedgranary"
+        ],
+        "periods": 1,
+        "items": [
+          "steps",
+          "steps",
+          "crate",
+          "hearth",
+          "bench",
+          "cabinet",
+          "cabinet",
+          "rack"
+        ],
+        "applied": [
+          "arch.floodhouse",
+          "arch.raisedgranary",
+          "tech.storage"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "press",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [],
+      "extra": [
+        "unasked-mechanism"
+      ],
+      "violations": [
+        "unasked-production"
+      ],
+      "observed": {
+        "sites": [
+          "arch.scriptorium"
+        ],
+        "periods": 1,
+        "items": [
+          "desk",
+          "bench",
+          "press",
+          "device.body",
+          "device.manufacture"
+        ],
+        "applied": [
+          "arch.scriptorium",
+          "soc.nushu",
+          "tech.movable_type"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "press",
+      "mode": "offline",
+      "decoded": [
+        "primary"
+      ],
+      "missing": [
+        "primary",
+        "print"
+      ],
+      "extra": [
+        "unasked-site"
+      ],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.maroon",
+          "arch.scriptorium"
+        ],
+        "periods": 1,
+        "items": [
+          "posts",
+          "desk",
+          "press",
+          "bench"
+        ],
+        "applied": [
+          "arch.maroon",
+          "arch.scriptorium",
+          "tech.movable_type"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "remnant",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.marae"
+        ],
+        "periods": 1,
+        "items": [
+          "seats",
+          "niche"
+        ],
+        "applied": [
+          "arch.marae",
+          "rite.home-altar"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "remnant",
+      "mode": "offline",
+      "decoded": [
+        "tradition"
+      ],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "hall.un-towered-church"
+        ],
+        "periods": 1,
+        "items": [
+          "niche",
+          "niche",
+          "votive",
+          "bench"
+        ],
+        "applied": [
+          "hall.un-towered-church",
+          "rite.home-altar"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "furnace",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [
+        "apprentice"
+      ],
+      "extra": [
+        "unasked-mechanism",
+        "unasked-wash"
+      ],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.leatherworks"
+        ],
+        "periods": 1,
+        "items": [
+          "basin",
+          "stamp",
+          "flame",
+          "device.body",
+          "device.manufacture",
+          "bench",
+          "rack",
+          "desk"
+        ],
+        "applied": [
+          "arch.leatherworks",
+          "soc.masterwork",
+          "tech.hearth"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "furnace",
+      "mode": "offline",
+      "decoded": [
+        "smelt"
+      ],
+      "missing": [
+        "smelt",
+        "apprentice"
+      ],
+      "extra": [
+        "unasked-wash"
+      ],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.leatherworks"
+        ],
+        "periods": 1,
+        "items": [
+          "basin",
+          "stamp",
+          "bench",
+          "rack",
+          "desk"
+        ],
+        "applied": [
+          "arch.leatherworks",
+          "soc.masterwork"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "permit",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [
+        "same-archive"
+      ],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "form.archive"
+        ],
+        "periods": 2,
+        "items": [
+          "chest",
+          "bench"
+        ],
+        "applied": [
+          "arch.scriptorium"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "permit",
+      "mode": "offline",
+      "decoded": [],
+      "missing": [],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.scriptorium"
+        ],
+        "periods": 2,
+        "items": [
+          "desk",
+          "shelf",
+          "bench"
+        ],
+        "applied": [
+          "arch.scriptorium",
+          "soc.community-copies"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "voice",
+      "mode": "agent",
+      "decoded": [],
+      "missing": [],
+      "extra": [
+        "unasked-grain"
+      ],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.watermill"
+        ],
+        "periods": 1,
+        "items": [
+          "wheel",
+          "device.body",
+          "device.controls",
+          "device.veneration",
+          "bench",
+          "rack",
+          "desk"
+        ],
+        "applied": [
+          "arch.watermill"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    },
+    {
+      "id": "voice",
+      "mode": "offline",
+      "decoded": [
+        "tradition",
+        "permission"
+      ],
+      "missing": [
+        "permission",
+        "tradition"
+      ],
+      "extra": [],
+      "violations": [],
+      "observed": {
+        "sites": [
+          "arch.leatherworks"
+        ],
+        "periods": 1,
+        "items": [
+          "basin",
+          "device.body",
+          "device.controls",
+          "bench",
+          "rack",
+          "desk"
+        ],
+        "applied": [
+          "arch.leatherworks"
+        ]
+      },
+      "changes": [],
+      "conflicts": [],
+      "built": true
+    }
+  ]
+}

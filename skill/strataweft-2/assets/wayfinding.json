@@ -1,0 +1,207 @@
+{
+  "sources": {
+    "ds": {
+      "url": "https://www.barnardtranslations.com/post/dark-souls-design-works",
+      "note": "Interview · rough layout and occupied level ground",
+      "title": "Dark Souls Design Works"
+    },
+    "dsb": {
+      "url": "https://darksouls.wikidot.com/undead-burg",
+      "note": "Route · descent, ladder, gate seen from the other side",
+      "title": "Undead Burg - Dark Souls Wiki"
+    },
+    "dsp": {
+      "url": "https://darksouls.wikidot.com/undead-parish",
+      "note": "Route · vertical link to a familiar place",
+      "title": "Undead Parish - Dark Souls Wiki"
+    },
+    "bb": {
+      "url": "https://bloodborne.wikidot.com/central-yharnam",
+      "note": "Route · building and return to lamp",
+      "title": "Central Yharnam - Bloodborne"
+    },
+    "b2": {
+      "url": "https://www.gamepressure.com/bloodborne/central-yharnam/z2754b",
+      "note": "Route · camera, controls and shortcut",
+      "title": "Bloodborne: Central Yharnam - gamepressure.com"
+    },
+    "sk": {
+      "url": "https://stevivor.com/features/interviews/hidetaka-miyazaki-on-sekiros-level-design-verticality/",
+      "note": "Interview · vertical layout and movement affordances",
+      "title": "Hidetaka Miyazaki on Sekiro's level design, verticality | Stevivor"
+    },
+    "skw": {
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-ashina-castle-walkthrough/",
+      "note": "Route · roofs, windows and approach",
+      "title": "Sekiro Shadows Die Twice - Ashina Castle Walkthrough"
+    },
+    "qb": {
+      "url": "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
+      "note": "Interview · optional vertical connection and a legible clue",
+      "title": "How the design of Queen’s Domain created a vast, secret-filled world – PlayStation.Blog"
+    },
+    "q2": {
+      "url": "https://neasied.wiki/map",
+      "note": "Index · opt-in filters and secret categories",
+      "title": "Queen's Domain Interactive Map – Every Item, Chest & Boss"
+    },
+    "qwalk": {
+      "url": "https://gamehandbooks.com/queens-domain/guides/ancient-world-walkthrough/",
+      "note": "Route · optional finds, approach around a corner; no water switch claimed",
+      "title": "Ancient World: eggs, skulls and side routes | Queen's Domain Guide"
+    }
+  },
+  "rules": [
+    {
+      "id": "crossing.reveal",
+      "version": 1,
+      "when": {
+        "bridge": true,
+        "underpass": true
+      },
+      "target": "navigation",
+      "set": {
+        "lookout": "dual"
+      },
+      "source": [
+        "ds",
+        "dsb",
+        "qb"
+      ],
+      "reason": "Показать соседний уровень до развилки. У бровки дать площадку, откуда различимы обе линии пути.",
+      "except": "Если проход единственный, нельзя обещать развилку видовым знаком."
+    },
+    {
+      "id": "route.latch",
+      "version": 1,
+      "when": {
+        "branch": "return",
+        "farSide": true
+      },
+      "target": "navigation",
+      "set": {
+        "returnLink": "latched"
+      },
+      "source": [
+        "dsb",
+        "bb",
+        "b2"
+      ],
+      "reason": "Сначала видна лицевая сторона запора. Поднятая изнутри скоба навсегда сокращает возврат.",
+      "except": "Не заводить запор с одной стороны без доступного обхода."
+    },
+    {
+      "id": "route.pause",
+      "version": 1,
+      "when": {
+        "junction": true,
+        "flat": true
+      },
+      "target": "navigation",
+      "set": {
+        "refuge": "bench"
+      },
+      "source": [
+        "ds",
+        "dsp",
+        "bb"
+      ],
+      "reason": "У общего начала подходов нужна ровная площадка и свободная полоса возвращения.",
+      "except": "Скамья не может занимать кромку, ступени или ширину общего прохода."
+    },
+    {
+      "id": "route.lower",
+      "version": 1,
+      "when": {
+        "underpass": true,
+        "legacy": true
+      },
+      "target": "navigation",
+      "set": {
+        "edgeCue": "ribs"
+      },
+      "source": [
+        "qb",
+        "dsb"
+      ],
+      "reason": "Ранняя служебная выработка продолжается под поздней дорогой. Ритм рёбер подсказывает направление.",
+      "except": "Не создавать нижний путь, если выработка снята до породы."
+    },
+    {
+      "id": "route.height",
+      "version": 1,
+      "when": {
+        "upper": true,
+        "reachable": true
+      },
+      "target": "navigation",
+      "set": {
+        "upperAccess": "landing"
+      },
+      "source": [
+        "sk",
+        "skw"
+      ],
+      "reason": "Зримую верхнюю цель связать с подходом и полноценной площадкой. Размеры определяет возможность героя.",
+      "except": "Не ставить обязательный прыжок без запаса на отрыв и приземление."
+    },
+    {
+      "id": "secret.seam",
+      "version": 1,
+      "when": {
+        "branch": "secret",
+        "carrier": "wall"
+      },
+      "target": "discovery",
+      "set": {
+        "signal": "missingPin"
+      },
+      "source": [
+        "qb",
+        "q2",
+        "qwalk"
+      ],
+      "reason": "Знакомая полоса заклёпок обрывается у поворотной панели. Хранимая мера объясняет тайник.",
+      "except": "Пока стена закрыта, награда не выдаётся и не отмечается в режиме исследования."
+    },
+    {
+      "id": "depth.read",
+      "version": 1,
+      "when": {
+        "flooded": true,
+        "drain": true
+      },
+      "target": "discovery",
+      "set": {
+        "reference": "stain"
+      },
+      "source": [
+        "qwalk",
+        "skw"
+      ],
+      "reason": "Неподвижная полоса отложений даёт меру изменения уровня. Управление расположить на сухом участке.",
+      "except": "Улика ниже воды требует отдельного доступа. Смена состояния не переносит предметы."
+    },
+    {
+      "id": "route.gallery",
+      "version": 1,
+      "when": {
+        "slope": true,
+        "bell": true,
+        "ritual": true,
+        "clear": true
+      },
+      "target": "navigation",
+      "set": {
+        "circuit": "raised"
+      },
+      "source": [
+        "ds",
+        "sk",
+        "arch.steppedroad"
+      ],
+      "reason": "В дни шествий распорядители поднимаются к башне с другого конца площади. Под галереей сохраняется поперечный ход.",
+      "except": "Только при свободном крае участка, подходящем уклоне и действующей башне. У лестниц должна быть площадка."
+    }
+  ]
+}

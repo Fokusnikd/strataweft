@@ -1,0 +1,251 @@
+{
+  "schema": "strataweft.story/2",
+  "seed": 37,
+  "title": "Архив Соляной излучины",
+  "story": "В средневековой долине у реки монахи ведут архив. Ученики переписывают рукописи и читают летописи. Братья спасли часть рукописей при пожаре и хранят их вместе с копиями. Монахи переправляют книги через реку. Во дворе паломники обменивают соль на бумагу. После завоевания архив перешёл городской канцелярии. Читать отныне разрешено только писцам. Переплётчики заменили створку старого дубового шкафа и отдали ключ старшему писцу.",
+  "language": "ru",
+  "cultures": [
+    {
+      "id": "brothers",
+      "name": "Братство переписчиков",
+      "motive": "Сохранить копии летописей для обоих берегов.",
+      "properties": {
+        "emblem": "reed"
+      }
+    },
+    {
+      "id": "scribes",
+      "name": "Городская канцелярия",
+      "motive": "Сверять документы перед выдачей.",
+      "properties": {
+        "emblem": "seal"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "court",
+      "year": 408,
+      "name": "Двор переписчиков",
+      "event": "В архиве собирают списки утраченных хроник.",
+      "horizon": "craft",
+      "culture": "brothers"
+    },
+    {
+      "id": "oath",
+      "year": 461,
+      "name": "Присяга писцов",
+      "event": "Канцелярия ввела пропуска. Переправа продолжает работать.",
+      "horizon": "craft",
+      "culture": "scribes"
+    }
+  ],
+  "sites": [
+    {
+      "id": "house",
+      "name": "Монастырский архив",
+      "region": "Прибрежные земли",
+      "purpose": "В средневековой долине у реки монахи ведут архив.",
+      "terrain": "bank",
+      "height": 2,
+      "history": [
+        {
+          "name": "Монастырский архив",
+          "from": "court",
+          "purpose": "knowledge",
+          "change": "found",
+          "reason": "В средневековой долине у реки монахи ведут архив.",
+          "needs": [
+            "inside",
+            "archive"
+          ]
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "id": "account",
+      "text": "В средневековой долине у реки монахи ведут архив.",
+      "kind": "fact",
+      "from": "court"
+    }
+  ],
+  "meaning": {
+    "version": 1,
+    "facts": [
+      {
+        "id": "river",
+        "site": "house",
+        "from": "court",
+        "quote": "В средневековой долине у реки монахи ведут архив.",
+        "role": "place",
+        "stance": "stated",
+        "tags": [
+          "river",
+          "valley"
+        ],
+        "actor": "brothers"
+      },
+      {
+        "id": "guard",
+        "site": "house",
+        "from": "court",
+        "quote": "В средневековой долине у реки монахи ведут архив.",
+        "role": "activity",
+        "stance": "stated",
+        "tags": [
+          "archive",
+          "preserve",
+          "records"
+        ],
+        "actor": "brothers"
+      },
+      {
+        "id": "lesson",
+        "site": "house",
+        "from": "court",
+        "quote": "Ученики переписывают рукописи и читают летописи.",
+        "role": "activity",
+        "stance": "stated",
+        "tags": [
+          "reading",
+          "apprentice",
+          "copy",
+          "manuscript"
+        ],
+        "actor": "Ученики",
+        "required": true
+      },
+      {
+        "id": "salvage",
+        "site": "house",
+        "from": "court",
+        "quote": "Братья спасли часть рукописей при пожаре и хранят их вместе с копиями.",
+        "role": "practice",
+        "stance": "stated",
+        "tags": [
+          "manuscript",
+          "rescue"
+        ],
+        "actor": "brothers",
+        "required": true
+      },
+      {
+        "id": "delivery",
+        "site": "house",
+        "from": "court",
+        "quote": "Монахи переправляют книги через реку.",
+        "role": "service",
+        "stance": "stated",
+        "tags": [
+          "crossing",
+          "harbor"
+        ],
+        "actor": "brothers",
+        "purpose": "transport",
+        "required": true
+      },
+      {
+        "id": "trade",
+        "site": "house",
+        "from": "court",
+        "quote": "Во дворе паломники обменивают соль на бумагу.",
+        "role": "service",
+        "stance": "stated",
+        "tags": [
+          "trade",
+          "exchange",
+          "paper"
+        ],
+        "actor": "Паломники",
+        "purpose": "trade",
+        "required": true
+      },
+      {
+        "id": "control",
+        "site": "house",
+        "from": "oath",
+        "quote": "После завоевания архив перешёл городской канцелярии. Читать отныне разрешено только писцам.",
+        "role": "rule",
+        "stance": "stated",
+        "tags": [
+          "authority"
+        ],
+        "actor": "scribes",
+        "required": true
+      },
+      {
+        "id": "access",
+        "site": "house",
+        "from": "oath",
+        "quote": "После завоевания архив перешёл городской канцелярии. Читать отныне разрешено только писцам.",
+        "role": "access",
+        "stance": "stated",
+        "tags": [
+          "reading",
+          "license"
+        ],
+        "actor": "scribes",
+        "access": "permit",
+        "required": true
+      },
+      {
+        "id": "joinery",
+        "site": "house",
+        "from": "oath",
+        "quote": "Переплётчики заменили створку старого дубового шкафа и отдали ключ старшему писцу.",
+        "role": "activity",
+        "stance": "stated",
+        "tags": [
+          "repair",
+          "timber"
+        ],
+        "actor": "Переплётчики"
+      }
+    ]
+  },
+  "player": {
+    "start": "house",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "samples": [
+    {
+      "id": "oak",
+      "kind": "cabinet",
+      "name": "Шкаф для летописей",
+      "material": "oak",
+      "motif": "reed",
+      "creator": "brothers"
+    }
+  ],
+  "items": [
+    {
+      "id": "case",
+      "name": "Шкаф старшего писца",
+      "sample": "oak",
+      "history": [
+        {
+          "from": "court",
+          "site": "house",
+          "slot": "heart",
+          "reason": "Списки до пожара.",
+          "custodian": "brothers"
+        },
+        {
+          "from": "oath",
+          "site": "house",
+          "slot": "heart",
+          "reason": "Переплётчики заменили только створку.",
+          "repair": {
+            "door": "timber"
+          },
+          "culture": "scribes",
+          "custodian": "Старший писец",
+          "access": "key"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "myth.weather": {
+    "publisher": "Te Ara · The Encyclopedia of New Zealand",
+    "title": "Tāwhirimātea – the weather. Origins of the weather",
+    "url": "https://teara.govt.nz/en/tawhirimatea-the-weather/page-1",
+    "note_ru": "Разделы о разделении родителей и нападениях на братьев, особенно Tāwhirimātea and Tūmatauenga."
+  },
+  "myth.baskets": {
+    "publisher": "Te Ara · The Encyclopedia of New Zealand",
+    "title": "Tāne battles the insects",
+    "url": "https://teara.govt.nz/en/artwork/12608/tane-battles-the-insects",
+    "note_ru": "Комментарий к работе Роберта Янке. Две попытки преградить путь и судьба нападавших."
+  },
+  "myth.tawhaki": {
+    "publisher": "Te Ara · The Encyclopedia of New Zealand",
+    "title": "Hawaiki. Tāwhaki",
+    "url": "https://teara.govt.nz/en/object/476/tawhaki",
+    "note_ru": "Подпись к работе Боба Коко прямо указывает традицию тайнуи и имя получателя знания."
+  },
+  "myth.trees": {
+    "publisher": "Te Ara · The Encyclopedia of New Zealand",
+    "title": "Te ngahere – forest lore. The great trees",
+    "url": "https://teara.govt.nz/en/te-ngahere-forest-lore/page-2",
+    "note_ru": "Making fire. Обман Махуики, последний огонь и древесина нескольких пород."
+  },
+  "myth.rata": {
+    "publisher": "Te Ara · The Encyclopedia of New Zealand",
+    "title": "Te aitanga pepeke – the insect world. Insects and canoes",
+    "url": "https://teara.govt.nz/en/te-aitanga-pepeke-the-insect-world/page-2",
+    "note_ru": "Rātā and the multitude. Два восстановления дерева, вопрос об основании рубки и изготовление лодки."
+  },
+  "myth.hiiaka": {
+    "publisher": "Hawaiʻi Volcanoes National Park · National Park Service",
+    "title": "Pele & Hiʻiaka",
+    "url": "https://www.nps.gov/articles/pele-and-hiiaka.htm",
+    "note_ru": "Просьба перед отъездом, задержка на островах и остановка перед последним слоем у кратера. В конце оговорка о вариантах."
+  },
+  "myth.ohia": {
+    "publisher": "Hawaiʻi Volcanoes National Park · National Park Service",
+    "title": "ʻŌhiʻa",
+    "url": "https://www.nps.gov/articles/000/ohia.htm",
+    "note_ru": "Сопоставлены история влюблённых и история двух хозяйств. Во второй проследить судьбу улова и сестры рыбака."
+  },
+  "myth.guahan": {
+    "publisher": "Guampedia",
+    "title": "Folktale. The Young Maidens",
+    "url": "https://www.guampedia.com/how-the-young-maidens-saved-guam-folktale/",
+    "note_ru": "От пропажи берега к кожуре в заливе Паго. Редакция указывает учебный сборник Legends of Guam 1962 года."
+  },
+  "myth.bay": {
+    "publisher": "National Climate Change Adaptation Research Facility · Carolyn Briggs",
+    "title": "Boon Wurrung Story of the Creation of Port Philip Bay",
+    "url": "https://nccarf.edu.au/wp-content/uploads/2024/03/918dc-lowchoy_2013_understanding_coastal_urban_peri-urban.pdf#page=6",
+    "note_ru": "Low Choy и др., Understanding coastal urban and peri-urban Indigenous people’s vulnerability and adaptive capacity to climate change, с. iii, PDF с. 6. Выступление 31 мая 2000 года."
+  },
+  "myth.name": {
+    "publisher": "UCL · Digital Egypt for Universities",
+    "title": "Isis and the Name of Ra",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/isisandra.html",
+    "note_ru": "Введение о рукописях из Дейр-эль-Медины и перевод. Условие о Горе дано в редакторском резюме."
+  },
+  "myth.ife": {
+    "publisher": "University of Florida · Center for African Studies · John Ayọtunde Iṣọla Bẹwaji",
+    "title": "Yorùbá Values and the Environment",
+    "url": "https://africa.ufl.edu/yoruba-values-and-the-environment/",
+    "note_ru": "Абзацы с цитатой Stride и Ifeka (1971, с. 288–290), вариантами и комментарием о совместном творении."
+  },
+  "myth.calabar": {
+    "publisher": "Elphinstone Dayrell · Project Gutenberg",
+    "title": "Folk Stories from Southern Nigeria, West Africa (1910)",
+    "url": "https://www.gutenberg.org/files/34655/34655-h/34655-h.htm",
+    "note_ru": "Гл. IV, The King’s Magic Drum, с. 20 и далее. Гл. XVI, Why the Sun and the Moon live in the Sky, с. 64–65. Использовать сами рассказы."
+  },
+  "myth.spider": {
+    "publisher": "Storybooks Canada · African Storybook",
+    "title": "Anansi and Wisdom",
+    "url": "https://www.storybookscanada.ca/stories/en/0006/",
+    "note_ru": "Ганская сказка в учебном пересказе, от перечисления недоступных ремёсел до совета сына и осколков."
+  },
+  "myth.mali": {
+    "publisher": "University of California, Berkeley · ORIAS",
+    "title": "Sundiata Plot Summary",
+    "url": "https://orias.berkeley.edu/sundiata-plot-summary",
+    "note_ru": "Рынок, приём послов и плата за погребение в Меме. Далее побег Наны Трибан с рассказчиком и битва при Крине."
+  },
+  "myth.bena": {
+    "publisher": "Ethiopian Folktales · Iyasu Origo",
+    "title": "Origin of Bena People",
+    "url": "https://ethiopianfolktales.com/stories/origin-of-bena-people/",
+    "note_ru": "Омо. Конец английского и амхарского текста о ловушке для чудовища после засухи."
+  },
+  "myth.appointment": {
+    "publisher": "Ethiopian Folktales · Yisahak Aldade",
+    "title": "The Flood and the Lake",
+    "url": "https://ethiopianfolktales.com/stories/the-flood-and-the-lake/",
+    "note_ru": "Волайта. Переговоры старейшин и назначенная на сухой сезон встреча."
+  },
+  "myth.message": {
+    "publisher": "W. H. I. Bleek · Project Gutenberg",
+    "title": "Reynard the Fox in South Africa (1864)",
+    "url": "https://www.gutenberg.org/files/73413/73413-h/73413-h.htm",
+    "note_ru": "Раздел Sun and Moon Fables, № 31–32. Составитель ссылается на рукопись Кренлейна и описание Намакваленда Кнудсена 1848 года."
+  },
+  "myth.powers": {
+    "publisher": "University of Oxford · Electronic Text Corpus of Sumerian Literature",
+    "title": "Inana and Enki · 1.3.1",
+    "url": "https://etcsl.orinst.ox.ac.uk/section1/tr131.htm",
+    "note_ru": "Список дарованных ремёсел, протрезвление Энки, повторяющееся требование вернуть лодку и прибытие, строки 206–223 соответствующего фрагмента."
+  },
+  "myth.descent": {
+    "publisher": "University of Oxford · Electronic Text Corpus of Sumerian Literature",
+    "title": "Inana’s descent to the nether world · 1.4.1",
+    "url": "https://etcsl.orinst.ox.ac.uk/section1/tr141.htm",
+    "note_ru": "Строки 114–172, возвращение к жизни и требование замены, затем 348–358 и повреждённый финал 404–410. Сверять варианты в скобках."
+  },
+  "myth.wall": {
+    "publisher": "University of Oxford · Electronic Text Corpus of Sumerian Literature",
+    "title": "The Flood story · 1.7.4",
+    "url": "https://etcsl.orinst.ox.ac.uk/section1/tr174.htm",
+    "note_ru": "Речь к стене перед лакуной примерно в 38 строк, затем буря, свет Уту и дар Зиусудре в последнем фрагменте."
+  },
+  "myth.dilmun": {
+    "publisher": "University of Oxford · Electronic Text Corpus of Sumerian Literature",
+    "title": "Enki and Ninhursanga · 1.1.1",
+    "url": "https://etcsl.orinst.ox.ac.uk/section1/tr111.htm",
+    "note_ru": "Строки 29–62, жалоба Нинсикилы на непригодность города и появление пресной воды."
+  },
+  "myth.tablet": {
+    "publisher": "University of Oxford · Electronic Text Corpus of Sumerian Literature",
+    "title": "Enmerkar and the lord of Aratta · 1.8.2.3",
+    "url": "https://etcsl.orinst.ox.ac.uk/section1/tr1823.htm",
+    "note_ru": "Строки 500–556 о невозможности повторить речь, записи и получении таблички."
+  },
+  "myth.yima": {
+    "publisher": "Encyclopaedia Iranica · Prods Oktor Skjærvø",
+    "title": "Jamšid i. Myth of Jamšid",
+    "url": "https://www.iranicaonline.org/articles/jamsid-i/",
+    "note_ru": "Yima and the golden age, Yima and the vara и Yima’s sin and loss of the divine Fortune. О чтении прилагательного при описании зимы см. обсуждение перевода Vidēvdād 2."
+  },
+  "myth.kava": {
+    "publisher": "Encyclopaedia Iranica · Mahmoud Omidsalar",
+    "title": "Kāva",
+    "url": "https://www.iranicaonline.org/articles/kava-hero/",
+    "note_ru": "Начало статьи о «Шахнаме», включая ссылки на стихи 226–243. Далее см. версию Балами о занятии героя."
+  },
+  "myth.simorg": {
+    "publisher": "Encyclopaedia Iranica · Hanns-Peter Schmidt",
+    "title": "Simorḡ",
+    "url": "https://www.iranicaonline.org/articles/simorg/",
+    "note_ru": "Часть о Симурге в «Шахнаме», спасении Заля, двух обращениях за помощью и предупреждении о судьбе Исфандияра."
+  },
+  "myth.manu": {
+    "publisher": "Wisdom Library · Julius Eggeling, trans.",
+    "title": "Śatapatha Brāhmaṇa I.8.1",
+    "url": "https://www.wisdomlib.org/hinduism/book/satapatha-brahmana-english/d/doc63144.html",
+    "note_ru": "Перевод 1882 года, §§ 1–7. Рыба, последовательная смена водоёмов, северная гора и постепенный спуск."
+  },
+  "myth.savitri": {
+    "publisher": "Wisdom Library · Kisari Mohan Ganguli, trans.",
+    "title": "Mahabharata · Pativrata-mahatmya Parva, Section CCLXLV",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc7579.html",
+    "note_ru": "Разговор Савитри и Ямы. Сопоставить первое ограничение, четвёртый дар и требование исполнить обещанное. Номер раздела дан как на странице."
+  },
+  "myth.astika": {
+    "publisher": "Wisdom Library · Kisari Mohan Ganguli, trans.",
+    "title": "Mahabharata · Astika Parva, Section LVI",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc3920.html",
+    "note_ru": "Конец раздела, приближение Такшаки к огню, обещание царя и отказ Астики от замены дара."
+  },
+  "myth.truce": {
+    "publisher": "Wisdom Library · Kisari Mohan Ganguli, trans.",
+    "title": "Mahabharata · Astika Parva, Section LVIII",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc3922.html",
+    "note_ru": "Ретроспективный вопрос о задержке Такшаки, решение прекратить жертвоприношение и проводы посредника."
+  },
+  "myth.caravan": {
+    "publisher": "Ancient Buddhist Texts · Ānandajoti Bhikkhu",
+    "title": "Ja 1 · Apaṇṇakajātakaṃ · The Story about what is Unquestionable",
+    "url": "https://ancient-buddhist-texts.net/Texts-and-Translations/Jatakas/001-Apannaka.htm",
+    "note_ru": "Палийский текст с построчным переводом. В рассказе о прошлом сначала сцена с мокрой одеждой, далее расспросы о грозе и находка повозок."
+  },
+  "myth.kojiki": {
+    "publisher": "Kokugakuin University · 古典文化学事業",
+    "title": "『古事記』あらすじ",
+    "url": "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/",
+    "note_ru": "Японский обзор. 黄泉国 о запретном взгляде и преграде, 八俣大蛇退治神話 о гибели семи дочерей и мече из хвоста."
+  },
+  "myth.jumong": {
+    "publisher": "Korea.net",
+    "title": "Jumong. Founder of Goguryeo Kingdom is man of legend, history",
+    "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=121572",
+    "note_ru": "Фрагмент о происхождении Чумона, яйце, защите животных и переходе реки."
+  },
+  "myth.founders": {
+    "publisher": "Korea.net",
+    "title": "Founding myths of ancient Korea on stamps · Part 1",
+    "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=121789",
+    "note_ru": "Excellent marksman born from an egg. Сюжет о переходе и подборка почтовых марок 2010 года."
+  },
+  "myth.repair": {
+    "publisher": "David K. Jordan · University of California, San Diego",
+    "title": "Nǚwā Repairs the World",
+    "url": "https://pages.ucsd.edu/~dkjordan/chin/chtales/story237.html",
+    "note_ru": "Пересказ № 237. Сопоставить начальную оговорку о причине беды с тремя способами исправления ущерба."
+  },
+  "myth.pebbles": {
+    "publisher": "David K. Jordan · University of California, San Diego",
+    "title": "How the Jīngwèi Bird Filled the Sea",
+    "url": "https://pages.ucsd.edu/~dkjordan/chin/chtales/story230.html",
+    "note_ru": "Пересказ № 230. Беседа птицы с морем и развилка вариантов в последнем абзаце."
+  },
+  "myth.badang": {
+    "publisher": "National Library Board Singapore · BiblioAsia · William L. Gibson",
+    "title": "Uncovering the Origins of Badang the Strongman",
+    "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-21-issue-1-apr-jun-2025-origins-badang-strongman-singapore-stone/",
+    "note_ru": "Статья от 1 апреля 2025 года. Вступление, A Herculean Feat и The Singapore Stone различают несколько камней и версии Sejarah Melayu."
+  },
+  "myth.rivals": {
+    "publisher": "Báo Dân Việt · Vietnam.vn",
+    "title": "This is how the ancient Vietnamese conquered the Red River Delta!",
+    "url": "https://www.vietnam.vn/en/nguoi-viet-co-chinh-phuc-chau-tho-song-hong-nhu-the",
+    "note_ru": "Эпизод о соперничестве Sơn Tinh и Thủy Tinh. Условия, наземные животные, первенство и ежегодный подъём воды."
+  },
+  "myth.letter": {
+    "publisher": "VietNamNet",
+    "title": "“Thủy Tinh không hoàn toàn đáng ghét!”",
+    "url": "https://vietnamnet.vn/thuy-tinh-khong-hoan-toan-dang-ghet-120949.html",
+    "note_ru": "Современный отклик. Школьница Тхюи Зыонг объясняет выбор точки зрения в конкурсном письме и говорит о предпочтении правителя."
+  },
+  "myth.clans": {
+    "publisher": "Oneida Indian Nation",
+    "title": "How the Clans were Chosen",
+    "url": "https://www.oneidaindiannation.com/how-the-clans-were-chosen",
+    "note_ru": "Начало о всеобщем трауре и отложенных решениях. Затем рассказ старших женщин и распределение трёх обязанностей."
+  },
+  "myth.doll": {
+    "publisher": "Oneida Indian Nation",
+    "title": "The Legend of the No Face Doll",
+    "url": "https://www.oneidaindiannation.com/the-legend-of-the-no-face-doll",
+    "note_ru": "От желания духа кукурузы принести людям ещё одну пользу до сцены у воды и авторского пояснения смысла."
+  },
+  "myth.light": {
+    "publisher": "Native Languages of the Americas · J. R. Swanton",
+    "title": "Raven · A Tlingit Legend",
+    "url": "https://www.native-languages.org/tlingitstory.htm",
+    "note_ru": "Редакция указывает Tlingit Myths and Texts, 1909. Сопоставить три части — просьбы ребёнка, источник воды и спор у реки."
+  },
+  "myth.glass": {
+    "publisher": "Smithsonian · National Museum of the American Indian",
+    "title": "Preston Singletary. Raven and the Box of Daylight",
+    "url": "https://americanindian.si.edu/explore/exhibitions/item?id=976",
+    "note_ru": "Описание выставки 2022–2023 годов и современной работы тлинкитского художника. Подтверждает тему дарования светил."
+  },
+  "myth.emergence": {
+    "publisher": "Museum of Anthropology at UBC",
+    "title": "The Raven and the First Men. From Conception to Completion",
+    "url": "https://moa.ubc.ca/2020/01/the-raven-and-the-first-men-from-conception-to-completion/",
+    "note_ru": "Абзац A Haida Legend of the Raven and the First Men. Место действия, колебания и любопытство. Отдельно изложена история работы Билла Рида."
+  },
+  "myth.family": {
+    "publisher": "Inuit Art Foundation · Gayle Uyagaqi Kabloona",
+    "title": "How I Choose to Carry on My Family’s Artistic Legacy",
+    "url": "https://www.inuitartfoundation.org/inuit-art-quarterly/iaq-online/how-i-choose-to-carry-on-my-family-s-artistic-legacy",
+    "note_ru": "Воспоминания от 20 октября 2021 года. Рассказ отца по-английски в палатке и краткое упоминание Нулиаюк."
+  },
+  "myth.sea": {
+    "publisher": "Inuit Art Foundation",
+    "title": "Listening for Sedna. Contemporary Inuit Art and Climate",
+    "url": "https://www.inuitartfoundation.org/inuit-art-quarterly/iaq-online/29-1-listening-for-sedna",
+    "note_ru": "Разбор от 30 сентября 2016 года. Связь между превращением пальцев в морских животных и современным художественным прочтением."
+  },
+  "myth.coin": {
+    "publisher": "Inuit Art Foundation · interview with Jason Sikoak",
+    "title": "Nunatsiavut Artist Jason Sikoak Designs Coin for the Royal Canadian Mint",
+    "url": "https://www.inuitartfoundation.org/inuit-art-quarterly/iaq-online/nunatsiavut-artist-jason-sikoak-designs-coin-for-the-royal-canadian-mint",
+    "note_ru": "Ответы художника о нескольких версиях, обсуждении со старейшинами и выборе тюленей для композиции."
+  },
+  "myth.salmon": {
+    "publisher": "University of Idaho Library · Rodney Frey",
+    "title": "Salmon Always Goes Up River",
+    "url": "https://www.lib.uidaho.edu/digital/turning/PDF/Salmon.pdf#page=10",
+    "note_ru": "Story Background, с. 10. Две короткие истории о Койоте рядом. Не путать с основным рассказом о Лососе, у которого отдельно указаны версии разных народов."
+  },
+  "myth.popol": {
+    "publisher": "Allen J. Christenson · Mesoweb, hosted by Northern Virginia Community College Pressbooks",
+    "title": "Popol Vuh. Sacred Book of the Quiché Maya People (2007)",
+    "url": "https://pressbooks.nvcc.edu/app/uploads/sites/78/2025/04/PopolVuh.pdf#page=1",
+    "note_ru": "Страницы издания 70–73 о деревянных людях и их вещах, 147–150 об испытании имён, 185–186 об ограничении зрения. Введение о передаче текста."
+  },
+  "myth.conch": {
+    "publisher": "Arqueología Mexicana · Julio Estrada",
+    "title": "Quetzalcóatl y la trompeta de caracol",
+    "url": "https://arqueologiamexicana.mx/mexico-antiguo/quetzalcoatl-y-la-trompeta-de-caracol",
+    "note_ru": "Фрагмент о спуске за костями в Leyenda de los Soles, условии хозяина мёртвых и вкладе насекомых."
+  },
+  "myth.maize": {
+    "publisher": "UNAM · Instituto de Investigaciones Históricas · Miguel León-Portilla",
+    "title": "Rostro del México antiguo. Veinte textos",
+    "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/obras_leon_portilla/434/434_04_10_rostroveinte.pdf#page=12",
+    "note_ru": "El descubrimiento del maíz, PDF с. 12–13. Отказ муравья, первая переноска и безуспешная попытка сдвинуть всю гору."
+  },
+  "myth.ant": {
+    "publisher": "Arqueología Mexicana",
+    "title": "Hormigas",
+    "url": "https://arqueologiamexicana.mx/mexico-antiguo/hormigas",
+    "note_ru": "Раздел Convertido en hormiga, Quetzalcóatl roba el maíz para los hombres. Сравнить с переводом Леона-Портильи."
+  },
+  "myth.moon": {
+    "publisher": "UNAM · Estudios de Cultura Náhuatl · Yólotl González Torres",
+    "title": "Algunos aspectos del culto a la luna",
+    "url": "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78504/69452/231516#page=3",
+    "note_ru": "PDF с. 3–4. Выбор будущего солнца, последовательность входа в огонь, несколько объяснений меньшей яркости луны."
+  },
+  "myth.iguake": {
+    "publisher": "Museo del Oro · Banco de la República, Colombia",
+    "title": "Los muiscas y su organización social",
+    "url": "https://admin.banrepcultural.org/sites/default/files/adjunto-minisitios/maleta-didactica-muisca-banrepcultural.pdf#page=25",
+    "note_ru": "PDF с. 23–25. Фрагменты хроники Педро Симона о Бачуэ у озера Игуаке и Бочике у Текендамы. Сверить атрибуцию хроники на с. 23."
+  },
+  "myth.stones": {
+    "publisher": "Biblioteca Nacional del Perú · Karina Pacheco Medrano",
+    "title": "Ecos de Huarochirí · Piedra de la muerte, piedra de la eternidad",
+    "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/ecos-de-huarochiri/68/",
+    "note_ru": "С. 68. Кавильяка, её ребёнок, облик преследователя, два острова и счастливый конец в детском переложении."
+  },
+  "myth.huarochiri": {
+    "publisher": "Casa de la Literatura Peruana · Bruno Ysla Heredia",
+    "title": "Publicación de la semana. Dioses y hombres de Huarochirí",
+    "url": "https://www.casadelaliteratura.gob.pe/publicacion-de-la-semana-dioses-y-hombres-de-huarochiri/",
+    "note_ru": "Происхождение кечуанской рукописи, контекст её сбора и история перевода Хосе Марии Аргедаса."
+  },
+  "myth.mani": {
+    "publisher": "Ciência Hoje das Crianças",
+    "title": "A primeira mandioca",
+    "url": "https://chc.org.br/artigo/a-primeira-mandioca/",
+    "note_ru": "Короткий рассказ и редакционная сноска о вольной адаптации по сборнику Силвиу Ромеру. Передача не называет конкретное сообщество."
+  },
+  "myth.mate": {
+    "publisher": "University of Michigan · Cuentos y reflexiones",
+    "title": "Leyenda de la yerba mate (leyenda guaraní)",
+    "url": "https://cuentos.rll.lsa.umich.edu/blog/2018/03/22/leyenda-de-la-yerba-mate-leyenda-guarani/",
+    "note_ru": "Испаноязычная публикация 2018 года с указанием Ruta de la Yerba Mate. Угощение, вознаграждение, обучение и судьба дочери."
+  },
+  "myth.bridge": {
+    "publisher": "Ancient Buddhist Texts",
+    "title": "Ja 407 · Mahākapijātaka · The Birth Story about the Great Monkey",
+    "url": "https://ancient-buddhist-texts.net/English-Texts/Jataka/407.htm",
+    "note_ru": "Эпизод из прошлой жизни у Ганга. Упавший плод, побег по бамбуку, строфы 5–7 и вывод царя."
+  },
+  "myth.hunter": {
+    "publisher": "University of Washington · Silk Road Seattle",
+    "title": "The Kyrgyz Epic Kojojash · Translator’s Introduction",
+    "url": "https://depts.washington.edu/silkroad/culture/epic/kojojash/kojojash.html",
+    "note_ru": "Сопоставление трёх исполнений, затем краткое изложение версии Алымкула Усенбаева, сны, дары для отца, погоня и история сына. В веб-копии часть диакритики повреждена."
+  },
+  "myth.oath": {
+    "publisher": "University of Washington · Silk Road Seattle",
+    "title": "Kojojash Sweares an Oath to Sur Eçki · 7",
+    "url": "https://depts.washington.edu/silkroad/culture/epic/kojojash/kojojash07.html",
+    "note_ru": "Последняя часть диалога. Охотник отказывается от выстрела и обещает догнать горную козу. Написание заголовка дано по источнику."
+  },
+  "myth.cliff": {
+    "publisher": "University of Washington · Silk Road Seattle",
+    "title": "Kojojash Gets Stranded on the Cliff · 11",
+    "url": "https://depts.washington.edu/silkroad/culture/epic/kojojash/kojojash11.html",
+    "note_ru": "Погоня в тумане, изменение высоты утёса, слова о клятве и о будущем горе семьи охотника."
+  },
+  "myth.chains": {
+    "publisher": "Encyclopaedia Iranica · Teresa P. Omidsalar and Mahmoud Omidsalar",
+    "title": "Dog i. In literature and folklore",
+    "url": "https://www.iranicaonline.org/articles/dog/dog-i-in-literature-and-folklore/",
+    "note_ru": "Абзац об армянском царе Ardāvāzd, горе Масис, собаках и кузнецах. Отдельный пример внутри сравнительной статьи."
+  },
+  "myth.plough": {
+    "publisher": "Фундаментальная электронная библиотека «Русская литература и фольклор»",
+    "title": "Вольга и Микула · Былины, 1988, с. 41–46",
+    "url": "https://feb-web.ru/feb/byliny/texts/rf1/rf1-0412.htm?cmd=p",
+    "note_ru": "С. 44–46. Поочерёдная отправка дружинников, возвращение пахаря и предложение стать наместником."
+  },
+  "myth.weight": {
+    "publisher": "Русская виртуальная библиотека · Л. Н. Толстой",
+    "title": "Святогор-богатырь",
+    "url": "https://rvb.ru/tolstoy/01text/vol_10/01text/0093.htm",
+    "note_ru": "Собрание сочинений, т. 10, издание 1982 года, с. 50–51. Попытки поднять сумку и ответ прохожего."
+  },
+  "myth.mabinogi": {
+    "publisher": "Lady Charlotte Guest, trans. · Project Gutenberg",
+    "title": "The Mabinogion",
+    "url": "https://www.gutenberg.org/files/5160/5160-h/5160-h.htm",
+    "note_ru": "Branwen the Daughter of Llyr, возмещение за коней и котёл в битве. Manawyddan the Son of Llyr, три нивы и выкуп мыши в конце повествования."
+  },
+  "myth.snorri": {
+    "publisher": "Snorri Sturluson · Rasmus B. Anderson, trans. · Project Gutenberg",
+    "title": "The Younger Edda",
+    "url": "https://www.gutenberg.org/files/18947/18947-h/18947-h.htm",
+    "note_ru": "The Fooling of Gylfe, §§ 50–53 о Бальдре и Тёкк, § 58 о возобновлении мира, рассказах богов и укрытии двух людей. Проверять по именам Balder, Thok, Lif."
+  },
+  "myth.sampo": {
+    "publisher": "Finnish Literature Society · Tietävä",
+    "title": "What is the Kalevala and who are its characters?",
+    "url": "https://tietava.finlit.fi/en/kalevala/what-is-the-kalevala-and-who-are-the-characters-whose-adventures-we-can-read-about-in-it/",
+    "note_ru": "Введение о составлении издания 1849 года и абзацы Sampo, Aino, Louhi. Отмечена неопределённость облика Сампо."
+  },
+  "myth.karelia": {
+    "publisher": "Finnish Literature Society · Tietävä",
+    "title": "Is the Kalevala Finnish, Karelian or European?",
+    "url": "https://tietava.finlit.fi/en/kalevala/is-the-kalevala-finnish-karelian-or-european/",
+    "note_ru": "Введение о происхождении устного материала и работе Лённрота. Контекст для разграничения эпоса и отдельных исполнений."
+  },
+  "myth.fragments": {
+    "publisher": "John Martin Crawford, trans. · Project Gutenberg",
+    "title": "Kalevala. The Epic Poem of Finland (1888)",
+    "url": "https://www.gutenberg.org/files/5186/5186-h/5186-h.htm",
+    "note_ru": "Руна XLIII. После боя обломки делятся между морем и берегами, затем Вяйнямёйнен говорит о посевах. Старый английский перевод."
+  },
+  "myth.demeter": {
+    "publisher": "University of Houston · Gregory Nagy, trans.",
+    "title": "Homeric Hymn to Demeter",
+    "url": "https://www.uh.edu/~cldue/texts/demeter.html",
+    "note_ru": "Сокрытие семян и посольство Гермеса, зерно граната в речи повествователя и в рассказе Персефоны. Стихи 445–447 и 470 и далее об условиях и урожае."
+  }
+}

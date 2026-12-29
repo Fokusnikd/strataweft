@@ -1,143 +1,88 @@
-# Strataweft
+# Strataweft 2.2.0
 
-[Русский](README.ru.md) · [Workshop](skill/strataweft/references/workshop.md) · [Pattern library](skill/strataweft/references/catalog.md) · [Field notes](skill/strataweft/references/research.md) · [Data reference](skill/strataweft/references/format.md)
+[Русская версия](README.ru.md) · [Skill](skill/strataweft-2/SKILL.md) · [Authoring format](skill/strataweft-2/references/format.md) · [3D controls](skill/strataweft-2/references/viewer.md)
 
-A bilingual design skill and offline toolkit for original game worlds. Start with a belief, follow its consequences through history, and turn places into playable routes. Use it with Codex, Claude Code, or directly from Python. MIT licensed.
+The assistant reads your story in Codex or Claude Code, records the evidence and asks about consequential uncertainties. A local compiler selects compatible precedents and builds the landscape, buildings, contents and routes. You can repeat a build from the approved design with the same compiler and catalogue. See [how prose becomes evidence](skill/strataweft-2/references/meaning.md).
 
-> The sea has loaned the city one dry day. Its old bell keeps the tide away. Why is the bell across the channel, and who still maintains the lift?
+## See it first
 
-In the included **Salt on the Bells** example, the player can see the destination from the lighthouse. Restoring pressure at the bottom of a dry dock activates both a return lift and the bridge to the bell. The former signal station survives as a historical layer, without requiring a visit to the past.
+Open `offline/worlds-2.2/ford/scene.html` to see the archive. In **Review**, search for `soc.timbuktu`. Follow its physical result to the shelves. Two observations share the same object. Compare periods to see the permit, building and repaired cabinet. The quay and exchange court are accessible additions to the school.
 
-![Vertical routes in the Russian tide example](docs/tide.svg)
+Open `offline/worlds-2.2/bell/scene.html` to compare a functioning device before and after the loss of repair knowledge. The ability to start it, the right to do so and its ritual meaning have separate sources.
 
-## Install
+Open `offline/strataweft-3d-2.2.html` in the offline package. No server or installation is needed. **EN** switches the interface. Descriptions and source notes retain their original language. The quarry example, *The Weights of Glass*, has an English story.
 
-From the extracted repository root with Python 3.10 or newer, no third-party packages required.
+- **Road of the Two Bowls** starts on the high bank. Choose the upper temple viewpoint, select Compare and set the left year to 45. Slide the divider across the workshop and temple. The ritual starts before the temple exists. Exit comparison to inspect the old stamped cabinet.
+- Switch to the spillway stair in the present. In Review, change the sluice. The same stairs become accessible. Reset and replay each round trip with the opposite crossing closed. Walk uses WASD, drag to look and E to act. M toggles markers, X cuts roofs and H frames the world.
+- In the three **River Throat** examples, compare repair rights and water supply independently. Then compare three institutions in the same valley and four castles with different land and construction histories. Switch to grey with labels off to compare massing.
 
-```sh
-python install.py both
-python install.py both --verify
-```
+`offline/worlds-2.2/` contains the input, approved design and built JSON for every example. Each folder includes its review. Open a `world.json` in the viewer. Edit a copy of `story.json` or the draft before review. Keep the approved design for reproducibility.
 
-Use `codex` or `claude` instead of `both` for a single client. Targets are [Codex](https://learn.chatgpt.com/docs/build-skills) at `~/.agents/skills/strataweft` and [Claude Code](https://code.claude.com/docs/en/skills) at `~/.claude/skills/strataweft` (or its configured CLAUDE_CONFIG_DIR). No changes to client settings. Restart the client or open a fresh session to refresh the list.
+## What the library actually changes
 
-- **Codex** — `$strataweft I want to create a game world. Start with three myths and let me choose.`
-- **Claude Code** — `/strataweft I want to create a game world. Help me design its first region.`
-- Natural prompts such as “I want to create a game world” can activate the skill. Explicit invocation selects it directly.
-- For persistence, specify a world directory. Keep creative projects outside the installation. Resume with “Continue the world in PATH, show the last decision and its consequences.”
-- For an unchanged 1.0.0, 1.1.0, 1.2.0, 1.3.0, 1.4.0, 1.5.0 or 1.6.0 install run `python install.py both --update`, then verify. The previous directory is preserved under strataweft-backups outside skills. A modified install stops the update before either client is changed. Preserve your local edits and reconcile them separately.
+Open `offline/strataweft-2.2.0-coverage.html`. **Stories** shows 12 new Russian and English prompts, expected effects, extracted facts and the first and current outcomes. The assistant interpreted each story once in this development session. The first run passed 7 of 12 with these readings. All 12 later passed on replay after compiler fixes. There is a separate unassisted keyword baseline. These are regression tests, with no estimates of general language accuracy or independent human rating.
 
-## 1.7 · From a story to a place
+**Observations** distinguishes four different questions.
 
-Start with your own idea. Try “The townspeople call an ancient computer the Oracle. Help me create a game world.” The agent matches your story to the [knowledge library](skill/strataweft/references/knowledge.md), offers alternatives and asks about consequential gaps. Review the foundation before generating space. Keep several traditions, explicitly decline religion or delegate open decisions. A saved conversation can be resumed.
+- Across the 16 legacy demos, 31 records directly determined a building or object and 28 informed effective rules or profiles. The two new demos bring the totals to 36 direct and 27 additional sources. There are 706 outside the 18 demos. Among the original 710, ten were directly used in either new demos or checked stories.
+- For 398 architectural records the test with contextual traits supplies a suitable purpose, era, site and catalogue-derived traits, withholding the type ID and its name. Adding the traits changed 310 winners and raised the scores of the other 88. The older probes with a fixed building, without traits and with suggested activities are separate.
+- For 371 other records the test supplies compatible evidence. Each was selected without an adoption directive, both with its original test host and with the choice of host open. Removing the cause changes a visible physical result. A refusal is checked independently for all 769.
+- The 35 base rules belong to the property and traversal layers. They do not cap how many observations a story can use. The complete audit is `offline/strataweft-2.2.0-audit.json`. The compiler reasons about the recorded conditions. An unrecorded circumstance can still be missed.
 
-Explore 12 period profiles, 16 cultural practices, 10 environments, 24 myth motifs, 12 belief and civic models and 16 historical changes. The library covers 120 places in 24 families, 16 layout programmes, 50 room types, 30 connections, 80 interior and exterior details and 60 object types. See the [research notes](skill/strataweft/references/evidence.md) and [additional sources](skill/strataweft/assets/knowledge/sources.json).
+Examples of the other design controls
 
-**Try the institute.** Open the standalone HTML. Select the institute, collection room or transferred cabinet in the first example. Change Public to Permit and then to Systems. Inspect construction, sample access, equipment and the replaced cabinet door. Compare preserves the camera. The world menu includes a 1.7 copy of the Two Cups example.
+- **Salt on the Roof** (`salt`) keeps the high entry on a small plot. Inspect the original request, the outside ascent and the later locked store. Cut away the roof to see the five spaces below.
+- **Voice of the Foundry** (`voice` and `relic`) changes one fact, the ability to maintain a machine. The workshop gives way to controlled storage. Compare the older periods on the same terrain.
+- **Three Orchards** (`orchards`) gives the player a choice between the hearing on the ridge and a path around it. Try both recorded trips with one path blocked.
 
-```sh
-python skill/strataweft/scripts/world.py catalog --audit
-python skill/strataweft/scripts/world.py demo ../institute institute
-python skill/strataweft/scripts/world.py scene ../institute --apply
-python skill/strataweft/scripts/viewer.py ../strataweft-3d-1.7.html
-```
+Read the [planning guide](skill/strataweft-2/references/planning.md) for interview decisions, adaptive choices, regeneration and interpretation of these measurements. Keep your 2.0 / 2.1 tools and designs together for exact reproduction. To try 2.2, review a copy of the source and approve a separate design. Never overwrite a prior release to perform a comparison.
 
-See [interviews, keys and overrides](skill/strataweft/references/knowledge.md) to create a world. Source decisions remain separate from built snapshots. Library changes are previewed before application. Some fields explain history without a distinct model. Physical checks on the demonstration routes and player comprehension are separate acceptance steps.
+## Build locally
 
-## 1.6 · From belief to a walkable route
-
-Build the offline HTML as described below. Select the Two Cups 1.6 example in the world menu. **World review** exposes historical layers, funding, design choices and measurements. Pick a roof or search for a cabinet. **Compare** preserves the camera between versions. **Player** starts without author markers. Press E to act nearby.
-
-Build the example independently from the repository root
+The commands below start at the root of this source package. Use Node.js 18+ with no npm dependencies. Use fresh paths in a writable directory. The first command alone builds the whole tour if you only have source.
 
 ```sh
-python skill/strataweft/scripts/world.py demo ../two-cups-16 procession16
-python skill/strataweft/scripts/world.py scene ../two-cups-16 --apply
-node skill/strataweft/scripts/spatial.js ../two-cups-16/scene.json ../two-cups-16/spatial.json
-node skill/strataweft/scripts/proof.js ../two-cups-16/scene.json
+node skill/strataweft-2/scripts/world.js demo --out tour.html
+node skill/strataweft-2/scripts/world.js example ford --out work/story.json
+node skill/strataweft-2/scripts/world.js review work/story.json --out work/review.json --view work/preview.html
 ```
 
-[Generation and verification](skill/strataweft/references/generation.md) · [Research scope](skill/strataweft/references/evidence.md). Try `dispatch` for a different patronage model. Use `procession` for the preserved 1.5 example.
-
-## 1.5 · Offline 3D inspector
-
-Build one HTML file from the repository root. Select the 1.5 example for the two-zone procession walkthrough. Use Open or drag in a saved `scene.json`. The browser and the headless CLI share the same spatial compiler.
+Inspect assumptions, invalid paths and effects. After accepting the review, build a single world.
 
 ```sh
-python skill/strataweft/scripts/viewer.py strataweft-3d.html
+node skill/strataweft-2/scripts/world.js approve work/review.json --out work/design.json
+node skill/strataweft-2/scripts/world.js build work/design.json --out work/world.json --view work/world.html
+node skill/strataweft-2/scripts/world.js check work/world.json
+node skill/strataweft-2/scripts/world.js inspect work/world.json --audit
+node skill/strataweft-2/scripts/world.js inspect work/world.json --why soc.community-copies --site house --phase oath
+node skill/strataweft-2/scripts/world.js catalog --concepts
+node skill/strataweft-2/scripts/world.js catalog --inheritance
 ```
 
-[Walkthrough, controls and data formats](skill/strataweft/references/viewer.md#en). Use 1 to orbit, 2 to fly, 3 to walk. Drain the crypt in States or change a shared design for all its instances in Style.
+For a new story, start with `interview story.txt --out draft.json --en` and `questions draft.json` on the same tool. The first pass uses keyword suggestions. An author or agent resolves intent and records the answers in the draft and its structured source. Follow [the workflow](skill/strataweft-2/references/workflow.md). Review changes with `review revised.json --against work/design.json --out changes.json`. Resolve conflicting edits first. A missing date can remain unknown. Build commands consume approved data. No conversation transcript is required at runtime.
+For a new world use [the claim contract](skill/strataweft-2/references/meaning.md). The initial draft is a provisional lexical reading. Set `source.meaning.readBy` to `agent` after checking the interpretation. A local build uses structured claims without sending the text to a service.
 
-## 1.4 · Object model and registries
 
-In [The Two Cups](skill/strataweft/assets/procession.json) one workshop casts two statues for different sites. Two cabinets share a design. A third has an older case with a replacement door. Change `samples.oak.values.material` in `scene-profile.json` and run `scene ../two-cups --diff` to see the two affected copies. The lock, wear and repair remain local.
+## Optional skill installation
+
+Python 3.10+ standard library suffices for installation and packaging. Run `python install.py codex`, `python install.py claude` or `python install.py both`. Use `--verify` for a read-only comparison. The new name is `strataweft-2`, under `~/.agents/skills` for Codex and `~/.claude/skills` for Claude Code, respecting `CLAUDE_CONFIG_DIR`. Override the parent folders with `--codex-root` and `--claude-root`. A different existing copy is preserved. Invoke `$strataweft-2` or `/strataweft-2` in a new session.
+
+Keep your earlier `strataweft` installation and files for format 1.7. Open those worlds in `strataweft-3d-1.7.html` or build them with that release's `world.py`. The new package is independent. [Comparison landmarks](research/continuity.md) document the earlier route and the facts carried forward.
+
+## Evidence and scope
+
+`catalog --audit` reports 769 observations in ten chapters. The 398 architectural records map to 325 families. Seven original forms cover additional gameplay needs. Related families share spatial operations. A yard, network or open precinct can have no interior. The 15 capability profiles can recur in different periods. Local history, society, terrain and resources qualify their effects. Inspect [evidence roles and limits](skill/strataweft-2/references/sources.md), [buildings](research/architecture.md), [complexes](research/complexes.md), [modern systems](research/modern.md) and [wayfinding](research/wayfinding.md).
+
+This release builds stylized low-poly study scenes. Site placement uses an ordered set of adjoining parcels. Path and shape choices are bounded by the supplied families, ports and rules. A new city layout or new capability may need a further family or rule. The measurements are game design choices. Some are analogies with limited historic evidence. Detailed engineering, combat, automatic conversion of legacy scenes and engine-specific exports remain outside this release.
+
+## Reproduce the checks
 
 ```sh
-python skill/strataweft/scripts/world.py demo ../two-cups procession
-python skill/strataweft/scripts/world.py scene ../two-cups
-python skill/strataweft/scripts/world.py scene ../two-cups --apply
-python skill/strataweft/scripts/world.py scene ../two-cups --check
-python skill/strataweft/scripts/world.py scene ../two-cups --instances variant:cabinet.oak
-python skill/strataweft/scripts/world.py scene ../two-cups --inspect instance:author.old
-python skill/strataweft/scripts/world.py scene ../two-cups --inspect effect:yard.breach
+node tests/verify.js audit.json
+node tools/coverage-report.js audit.json library.html
+python tools/release.py --out local-release
 ```
 
-[Scene model, examples and extensions](skill/strataweft/references/scene.md) · [Profile](skill/strataweft/assets/scene/procession.json). The scene command accepts 1.3 worlds. It preserves `world.json` and writes choices, references and approximate sizes in hero heights to `scene.json`.
+Use a new report name and release directory. The final command includes the checks, unpacks the source into a clean directory, runs the suite there, builds all examples, tests two disposable skill installs and writes ZIPs, SHA-256 values and the report. The source archive includes the underlying survey. In the development tree it is read from the adjacent `docs/research` in the repository root. No 1.7 code or scene is needed. Check the visual results separately in the offline viewer. Programmatic checks cover representative cases and cannot determine how a new player finds the route.
 
-## 1.3 · Story-bearing places, room plans and 3D views
-
-[Planning guide](skill/strataweft/references/planning.md) · [Postal example](skill/strataweft/assets/planning/en.json). Choose the few surviving structures that explain a place. The local catalog offers 120 structures and traces, 50 space types, 30 connection types and six reusable exploration techniques. A full world can keep room plans for only the zones that need them.
-
-```sh
-python skill/strataweft/scripts/world.py demo post postal
-python skill/strataweft/scripts/world.py stock post --apply
-python skill/strataweft/scripts/world.py plan post --profile skill/strataweft/assets/planning/en.json --zone office --apply
-python skill/strataweft/scripts/world.py build post
-```
-
-Open `layout.html` beside the reported world.md. The floor view and the rotating model share one diagram. Select rooms, inspect clues and isolate a level. Room dimensions are estimates in hero heights. A verified graph still needs camera and movement tests in the target engine.
-
-## 1.2 · Interiors and exteriors before maps
-
-Start with [the story and its patrons](skill/strataweft/references/heritage.md). Let Strataweft propose a compact set of functional and cultural details for each place. A reusable library covers 24 place families, mixed uses, local overrides and explicit absences. Compare a temple and a family crypt in the same society.
-
-```text
-python skill/strataweft/scripts/world.py dress skill/strataweft/assets/heritage/en --summary
-python skill/strataweft/scripts/world.py find detail.
-```
-
-For your own editable world, preview with `dress DIR`, set constraints in `heritage`, then run `dress DIR --apply`. Backups protect the original. Use `dress DIR --summary` for a readable brief. This pass can run before the route graph exists.
-
-## Try an atlas
-
-Run the following from the repository root, choosing a fresh folder. The command prefix can also point to the installed scripts/world.py.
-
-```sh
-python skill/strataweft/scripts/world.py demo my-world echo
-python skill/strataweft/scripts/world.py resume my-world
-python skill/strataweft/scripts/world.py stock my-world
-python skill/strataweft/scripts/world.py stock my-world --apply
-python skill/strataweft/scripts/world.py validate my-world
-python skill/strataweft/scripts/world.py build my-world
-python skill/strataweft/scripts/world.py impact my-world events.vow
-python skill/strataweft/scripts/world.py find forge
-```
-
-Other samples are `tide` (Russian, stacked loops) and `postal` (English, social exploration). For an empty draft run `python skill/strataweft/scripts/world.py init another-world --title "My world" --lang en`.
-
-Edit **world.json**. Build prints the latest atlas path. Open world.md there to browse the place-by-era matrix, linked cards, SVG views and a winning path. Snapshots preserve earlier results.
-
-## 1.1 · Objects and quests
-
-After stock and build, open **contents.html** beside world.md. The list, filters and XY projection work offline. Click a × group repeatedly to cycle through nearby points. This read-only view leaves flags unchanged.
-
-Ask the skill to populate a connected map. It uses original site functions, historical evidence, gates and return routes, then offers improvements for each zone. The [placement guide](skill/strataweft/references/placement.md) covers 18 categories. All zone cards preserve empty lists. Each object records its XYZ location, approach, cue, condition, action, reward, effect and origin. Quest stages reuse object IDs.
-
-The stock command previews the first pass. Use --apply to save it with a backup. Supply --slots on the first pass to use known positions. Unmeasured points stay provisional. See the [field contract](skill/strataweft/references/format.md) for the JSON example and verification boundaries. Previously reviewed content is preserved. A project with its own compiler must edit its source and regenerate world.json.
-
-The checker tracks a single run at a time, counts required visits, and detects irreversible traps even when a winning route exists. Costs are Boolean. Large combinations may hit the search limit. Direction, visibility, pacing, implicit history and movement tolerances deserve manual review and blockout tests. No engine or geometry is bundled.
-
-## Develop
-
-Run `python -m unittest discover -s tests -v`. See [Contributing](CONTRIBUTING.md) for extension rules and behavioral checks. [MIT](LICENSE) applies to original code and documentation. Linked third-party works remain with their owners.
+[MIT license](LICENSE) for original material. Publications, games and other referenced works retain their respective rights. Source links describe the evidence and may change.

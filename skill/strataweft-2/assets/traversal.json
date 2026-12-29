@@ -1,0 +1,114 @@
+[
+  {
+    "id": "stride",
+    "ru": "Шаг через промоину",
+    "en": "Washed out path",
+    "gap": 1.18,
+    "jumps": 1,
+    "dashes": 0,
+    "actions": [
+      [
+        "jump",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "double",
+    "ru": "Двойной прыжок к карнизу",
+    "en": "Double jump to the ledge",
+    "gap": 2.91,
+    "jumps": 2,
+    "dashes": 0,
+    "actions": [
+      [
+        "jump",
+        0
+      ],
+      [
+        "jump",
+        0.51
+      ]
+    ]
+  },
+  {
+    "id": "triple",
+    "ru": "Тройной прыжок к восточной террасе",
+    "en": "Triple jump to the east terrace",
+    "gap": 5.03,
+    "jumps": 3,
+    "dashes": 0,
+    "actions": [
+      [
+        "jump",
+        0
+      ],
+      [
+        "jump",
+        0.51
+      ],
+      [
+        "jump",
+        1.02
+      ]
+    ]
+  },
+  {
+    "id": "dash",
+    "ru": "Рывок через щель",
+    "en": "Dash across the cleft",
+    "gap": 1.29,
+    "jumps": 0,
+    "dashes": 1,
+    "actions": [
+      [
+        "dash",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "leap",
+    "ru": "Прыжок и рывок",
+    "en": "Jump and dash",
+    "gap": 3.06,
+    "jumps": 1,
+    "dashes": 1,
+    "actions": [
+      [
+        "jump",
+        0
+      ],
+      [
+        "dash",
+        0.31
+      ]
+    ]
+  },
+  {
+    "id": "chain",
+    "ru": "Оттолкнуться дважды между рывками",
+    "en": "Two jumps and two airborne dashes",
+    "gap": 7.46,
+    "jumps": 2,
+    "dashes": 2,
+    "actions": [
+      [
+        "jump",
+        0
+      ],
+      [
+        "dash",
+        0.12
+      ],
+      [
+        "jump",
+        0.51
+      ],
+      [
+        "dash",
+        0.81
+      ]
+    ]
+  }
+]

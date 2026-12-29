@@ -1,0 +1,158 @@
+{
+  "schema": "strataweft.story/2",
+  "title": "Граница трёх садов",
+  "language": "ru",
+  "seed": 137,
+  "story": "Разные роды спорят о межевом камне. Перед началом жатвы хранитель показывает общине договор. Лист хранится у дальнего берега. Площадь суда бывает закрыта, но к свидетелям можно дойти в обход.",
+  "accounts": [
+    {
+      "id": "pact",
+      "kind": "fact",
+      "text": "После паводка границу участков перечертили дважды."
+    },
+    {
+      "id": "founders",
+      "kind": "legend",
+      "text": "Старейшины говорят, что в первый раз доли разделили трое, и каждый положил на землю свой камень."
+    }
+  ],
+  "cultures": [
+    {
+      "id": "families",
+      "name": "Садовые дворы",
+      "motive": "Проверять долю по свидетельствам соседей.",
+      "properties": {
+        "wall": "plaster",
+        "roof": "tile",
+        "lining": "timber",
+        "emblem": "leaf"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "gather",
+      "name": "Год высокой воды",
+      "horizon": "craft",
+      "culture": "families",
+      "event": "Роды собрались у старой черты."
+    }
+  ],
+  "sites": [
+    {
+      "id": "base",
+      "name": "Общий сад",
+      "terrain": "slope",
+      "height": 3,
+      "region": "Озёрный уступ",
+      "purpose": "Оставить образец плода на пути к суду.",
+      "history": [
+        {
+          "from": "gather",
+          "name": "Сад свидетелей",
+          "purpose": "leisure",
+          "change": "found",
+          "activities": [
+            "garden",
+            "water"
+          ],
+          "patron": "community",
+          "influences": [
+            {
+              "ref": "city.garden",
+              "why": "Зелёная кромка хранит старую границу.",
+              "decision": "adopt"
+            }
+          ],
+          "allowTransfer": true
+        }
+      ],
+      "reserve": [
+        48,
+        42
+      ]
+    },
+    {
+      "id": "bench",
+      "name": "Суд склона",
+      "terrain": "ridge",
+      "height": 6,
+      "region": "Озёрный уступ",
+      "purpose": "Роды участвуют в споре об урожае.",
+      "history": [
+        {
+          "from": "gather",
+          "name": "Камни посредников",
+          "purpose": "council",
+          "change": "found",
+          "activities": [
+            "judgment",
+            "assembly"
+          ],
+          "patron": "community",
+          "institution": "council",
+          "myth": "founders",
+          "influences": [
+            {
+              "ref": "myth.several-stones",
+              "why": "Отдельное место для каждого спорящего рода.",
+              "decision": "adopt"
+            },
+            {
+              "ref": "soc.wayuu",
+              "why": "Участникам нужен третий свидетель для разговора.",
+              "decision": "adopt"
+            }
+          ],
+          "reason": "На разных краях холма показания слышны только у места посредника."
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "name": "Хранилище писем",
+      "terrain": "bank",
+      "height": 0,
+      "region": "Озёрный уступ",
+      "purpose": "Показать, как подтверждается право на сад.",
+      "history": [
+        {
+          "from": "gather",
+          "name": "Дом списков",
+          "purpose": "knowledge",
+          "change": "found",
+          "needs": [
+            "inside",
+            "archive"
+          ],
+          "activities": [
+            "reading",
+            "reserve"
+          ],
+          "patron": "community",
+          "influences": [
+            {
+              "ref": "soc.community-copies",
+              "why": "В хранилище остаётся копия, которую разрешено унести родам.",
+              "decision": "adopt"
+            }
+          ],
+          "reason": "Книга хранит обе прежние границы и печати родов."
+        }
+      ]
+    }
+  ],
+  "player": {
+    "start": "base",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "journey": {
+    "objective": "relic",
+    "destination": "ledger",
+    "approaches": 2,
+    "name": "Сверить лист с оригиналом",
+    "return": true,
+    "reason": "Дойти до хранилища независимо от того, открыт ли суд на гребне."
+  }
+}

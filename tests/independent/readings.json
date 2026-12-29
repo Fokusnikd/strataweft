@@ -1,0 +1,1386 @@
+[
+  {
+    "caseId": "idyll",
+    "title": "Школа над излучиной",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Братство писцов",
+        "motive": "Научить детей письму и сберечь старые книги."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Ныне",
+        "event": "На возвышении за изгибом реки стоит средневековая школа",
+        "horizon": "craft",
+        "culture": "local"
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Школа над излучиной",
+        "region": "Окрестности",
+        "purpose": "На возвышении за изгибом реки стоит средневековая школа",
+        "terrain": "bank",
+        "height": 2,
+        "history": [
+          {
+            "purpose": "knowledge",
+            "name": "Школа над излучиной",
+            "change": "found",
+            "reason": "На возвышении за изгибом реки стоит средневековая школа",
+            "patron": "Братство писцов",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "На возвышении за изгибом реки стоит средневековая школа",
+          "actor": "Братство",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "hill",
+            "river",
+            "school"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "Её держит братство писцов",
+          "actor": "Братство писцов",
+          "role": "rule",
+          "stance": "stated",
+          "tags": [
+            "custody",
+            "writing"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "Наставники дают детям переписывать старые книги",
+          "actor": "Наставники и дети",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "school",
+            "teach",
+            "child",
+            "copy",
+            "manuscript",
+            "writing"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "дубликаты рукописей прячут подальше от двери",
+          "actor": "Наставники",
+          "role": "practice",
+          "stance": "stated",
+          "tags": [
+            "preserve",
+            "duplicate",
+            "manuscript",
+            "secret",
+            "storage"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-5",
+          "site": "place",
+          "quote": "Братство никогда не возило людей через реку",
+          "actor": "Братство",
+          "role": "service",
+          "stance": "denied",
+          "tags": [
+            "river",
+            "crossing"
+          ],
+          "purpose": "transport",
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "riverbank",
+    "title": "Riverside school",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "The sisters",
+        "motive": "Teach pupils and keep copies of books."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Today",
+        "event": "A small medieval town keeps a school beside the river",
+        "horizon": "craft",
+        "culture": "local"
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Riverside school",
+        "region": "Local lands",
+        "purpose": "A small medieval town keeps a school beside the river",
+        "terrain": "bank",
+        "height": 2,
+        "history": [
+          {
+            "purpose": "knowledge",
+            "name": "Riverside school",
+            "change": "found",
+            "reason": "A small medieval town keeps a school beside the river",
+            "patron": "Town",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "A small medieval town keeps a school beside the river",
+          "actor": "Town",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "town",
+            "school",
+            "river",
+            "bank"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "The sisters teach pupils to copy books",
+          "actor": "Sisters and pupils",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "school",
+            "teach",
+            "study",
+            "copy",
+            "manuscript",
+            "writing"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "keep spare copies of the manuscripts",
+          "actor": "Sisters",
+          "role": "practice",
+          "stance": "stated",
+          "tags": [
+            "preserve",
+            "duplicate",
+            "manuscript",
+            "storage"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "There is no ferry",
+          "actor": "Sisters",
+          "role": "service",
+          "stance": "denied",
+          "tags": [
+            "river",
+            "crossing"
+          ],
+          "purpose": "transport",
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "ferry",
+    "title": "Riverside school",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "The sisters",
+        "motive": "Teach pupils and keep copies of books."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Today",
+        "event": "A small medieval town keeps a school beside the river",
+        "horizon": "craft",
+        "culture": "local"
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Riverside school",
+        "region": "Local lands",
+        "purpose": "A small medieval town keeps a school beside the river",
+        "terrain": "bank",
+        "height": 2,
+        "history": [
+          {
+            "purpose": "knowledge",
+            "name": "Riverside school",
+            "change": "found",
+            "reason": "A small medieval town keeps a school beside the river",
+            "patron": "Town",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "A small medieval town keeps a school beside the river",
+          "actor": "Town",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "town",
+            "school",
+            "river",
+            "bank"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "The sisters teach pupils to copy books",
+          "actor": "Sisters and pupils",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "school",
+            "teach",
+            "study",
+            "copy",
+            "manuscript",
+            "writing"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "keep spare copies of the manuscripts",
+          "actor": "Sisters",
+          "role": "practice",
+          "stance": "stated",
+          "tags": [
+            "preserve",
+            "duplicate",
+            "manuscript",
+            "storage"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "They also ferry the finished books across the river",
+          "actor": "Sisters",
+          "role": "service",
+          "stance": "stated",
+          "tags": [
+            "river",
+            "crossing",
+            "manuscript",
+            "cargo"
+          ],
+          "purpose": "transport",
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "hall",
+    "title": "Сход у колодца",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Жители города",
+        "motive": "Разбирать споры открыто."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Ныне",
+        "event": "На площади ремесленного города у старого колодца собирается совет",
+        "horizon": "craft",
+        "culture": "local"
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Сход у колодца",
+        "region": "Окрестности",
+        "purpose": "На площади ремесленного города у старого колодца собирается совет",
+        "terrain": "plain",
+        "height": 3,
+        "history": [
+          {
+            "purpose": "council",
+            "name": "Сход у колодца",
+            "change": "found",
+            "reason": "На площади ремесленного города у старого колодца собирается совет",
+            "patron": "Старейшины",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "На площади ремесленного города у старого колодца собирается совет",
+          "actor": "Совет",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "town",
+            "square",
+            "water"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "На площади ремесленного города у старого колодца собирается совет",
+          "actor": "Совет",
+          "role": "practice",
+          "stance": "stated",
+          "tags": [
+            "assembly",
+            "meeting"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "Любой житель может слушать, как старейшины разрешают споры",
+          "actor": "Старейшины",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "elders",
+            "dispute",
+            "judgment",
+            "assembly",
+            "public"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "Любой житель может слушать",
+          "actor": "Горожане",
+          "role": "access",
+          "stance": "stated",
+          "tags": [
+            "public",
+            "listen"
+          ],
+          "access": "public",
+          "from": "first"
+        },
+        {
+          "id": "claim-5",
+          "site": "place",
+          "quote": "Воду здесь давно не раздают",
+          "actor": "Город",
+          "role": "service",
+          "stance": "denied",
+          "tags": [
+            "water",
+            "supply"
+          ],
+          "purpose": "supply",
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "orchard",
+    "title": "Market on the hillside",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Merchants",
+        "motive": "Trade by a common measure."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Today",
+        "event": "The market stands on a hillside",
+        "horizon": "craft",
+        "culture": "local",
+        "notes": "Assume household crafts as a working baseline. The story does not give a date."
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Market on the hillside",
+        "region": "Local lands",
+        "purpose": "The market stands on a hillside",
+        "terrain": "slope",
+        "height": 5,
+        "history": [
+          {
+            "purpose": "trade",
+            "name": "Market on the hillside",
+            "change": "found",
+            "reason": "The market stands on a hillside",
+            "patron": "Council",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "The market stands on a hillside",
+          "actor": "Merchants",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "hill",
+            "market"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "Each merchant must weigh goods in public",
+          "actor": "Merchants",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "market",
+            "trade",
+            "measure",
+            "public"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "The council checks the scales at dawn",
+          "actor": "Council",
+          "role": "practice",
+          "stance": "stated",
+          "tags": [
+            "measure",
+            "test",
+            "dawn",
+            "authority"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "The traders do not run a school",
+          "actor": "Traders",
+          "role": "service",
+          "stance": "denied",
+          "tags": [
+            "school",
+            "teaching"
+          ],
+          "purpose": "knowledge",
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "shelter",
+    "title": "Камень над могилой",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Местные жители",
+        "motive": "Сохранить предание о голосе предка."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Ныне",
+        "event": "На склоне у склепа стоят три старых дерева",
+        "horizon": "craft",
+        "culture": "local",
+        "notes": "Для предварительной сборки принята эпоха ручного труда. Дата в рассказе не указана."
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Камень над могилой",
+        "region": "Окрестности",
+        "purpose": "На склоне у склепа стоят три старых дерева",
+        "terrain": "slope",
+        "height": 5,
+        "history": [
+          {
+            "purpose": "burial",
+            "name": "Камень над могилой",
+            "change": "found",
+            "reason": "На склоне у склепа стоят три старых дерева",
+            "patron": "Местные жители",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "На склоне у склепа стоят три старых дерева",
+          "actor": "Жители",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "hill",
+            "burial",
+            "tree"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "Местные рассказывают, будто из камня на могиле слышен голос предка",
+          "actor": "Местные",
+          "role": "belief",
+          "stance": "tradition",
+          "tags": [
+            "kin",
+            "death",
+            "stone",
+            "burial",
+            "memory",
+            "listen"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "Никто не умеет оживлять умерших",
+          "actor": "Жители",
+          "role": "skill",
+          "stance": "denied",
+          "tags": [
+            "revive",
+            "death"
+          ],
+          "mode": "make",
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "beds",
+    "title": "Riverside granary",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Villagers",
+        "motive": "Protect the harvest from the next flood."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Today",
+        "event": "After the flood the village built a warehouse on the river bank to store dry grain",
+        "horizon": "craft",
+        "culture": "local",
+        "notes": "Assume household crafts as a working baseline. The story does not give a date."
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Riverside granary",
+        "region": "Local lands",
+        "purpose": "After the flood the village built a warehouse on the river bank to store dry grain",
+        "terrain": "bank",
+        "height": 2,
+        "history": [
+          {
+            "purpose": "store",
+            "name": "Riverside granary",
+            "change": "found",
+            "reason": "After the flood the village built a warehouse on the river bank to store dry grain",
+            "patron": "Village",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "After the flood the village built a warehouse on the river bank to store dry grain",
+          "actor": "Village",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "bank",
+            "river",
+            "village"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "After the flood",
+          "actor": "Villagers",
+          "role": "change",
+          "stance": "stated",
+          "tags": [
+            "flood"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "warehouse on the river bank to store dry grain",
+          "actor": "Village",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "storage",
+            "dry",
+            "grain",
+            "barn"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "A guard admits only people with a pass",
+          "actor": "Guard",
+          "role": "access",
+          "stance": "stated",
+          "tags": [
+            "license",
+            "entry",
+            "restrict"
+          ],
+          "access": "permit",
+          "from": "first"
+        },
+        {
+          "id": "claim-5",
+          "site": "place",
+          "quote": "The river is too dangerous to cross",
+          "actor": "Villagers",
+          "role": "service",
+          "stance": "denied",
+          "tags": [
+            "river",
+            "crossing"
+          ],
+          "purpose": "transport",
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "press",
+    "title": "Школа наборщиков",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Печатники",
+        "motive": "Передавать технику набора подмастерьям."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Ныне",
+        "event": "В пору книгопечатания у городской школы печатники набирают тексты из отдельных литер",
+        "horizon": "print",
+        "culture": "local"
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Школа наборщиков",
+        "region": "Окрестности",
+        "purpose": "В пору книгопечатания у городской школы печатники набирают тексты из отдельных литер",
+        "terrain": "plain",
+        "height": 3,
+        "history": [
+          {
+            "purpose": "knowledge",
+            "name": "Школа наборщиков",
+            "change": "found",
+            "reason": "В пору книгопечатания у городской школы печатники набирают тексты из отдельных литер",
+            "patron": "Цех",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "В пору книгопечатания у городской школы печатники набирают тексты из отдельных литер",
+          "actor": "Цех",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "town",
+            "school"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "печатники набирают тексты из отдельных литер",
+          "actor": "Печатники",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "letter",
+            "movable",
+            "press",
+            "print",
+            "writing"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "Мастера делают новые оттиски книг и учат подмастерьев",
+          "actor": "Мастера",
+          "role": "skill",
+          "stance": "stated",
+          "tags": [
+            "letter",
+            "movable",
+            "press",
+            "print",
+            "copy"
+          ],
+          "mode": "make",
+          "subject": "typesetting",
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "Мастера делают новые оттиски книг и учат подмастерьев",
+          "actor": "Мастера и ученики",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "apprentice",
+            "master",
+            "teach",
+            "school",
+            "print"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-5",
+          "site": "place",
+          "quote": "Школой ведает цех",
+          "actor": "Цех",
+          "role": "rule",
+          "stance": "stated",
+          "tags": [
+            "guild",
+            "school",
+            "custody"
+          ],
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "remnant",
+    "title": "Hill temple",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Keepers and families",
+        "motive": "Pass on the account of the sun."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Today",
+        "event": "A temple stands in the hills",
+        "horizon": "craft",
+        "culture": "local",
+        "notes": "Assume household crafts as a working baseline. The story does not give a date."
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Hill temple",
+        "region": "Local lands",
+        "purpose": "A temple stands in the hills",
+        "terrain": "slope",
+        "height": 5,
+        "history": [
+          {
+            "purpose": "worship",
+            "name": "Hill temple",
+            "change": "found",
+            "reason": "A temple stands in the hills",
+            "patron": "Keepers",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "A temple stands in the hills",
+          "actor": "Keepers",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "hill",
+            "sanctuary"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "The keepers tell children that their god once lifted the sun above the mountains",
+          "actor": "Keepers",
+          "role": "belief",
+          "stance": "tradition",
+          "tags": [
+            "deity",
+            "sun",
+            "sky",
+            "lift",
+            "mountain",
+            "child"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "No one here can build a machine",
+          "actor": "Residents",
+          "role": "skill",
+          "stance": "denied",
+          "tags": [
+            "machine"
+          ],
+          "mode": "make",
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "Families leave offerings in a small shrine",
+          "actor": "Families",
+          "role": "practice",
+          "stance": "stated",
+          "tags": [
+            "kin",
+            "offering",
+            "shrine",
+            "worship"
+          ],
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "furnace",
+    "title": "Семейная кузница",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Семья мастера",
+        "motive": "Научить учеников плавке."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Ныне",
+        "event": "В Средневековье на окраине посёлка работает кузница",
+        "horizon": "craft",
+        "culture": "local"
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Семейная кузница",
+        "region": "Окрестности",
+        "purpose": "В Средневековье на окраине посёлка работает кузница",
+        "terrain": "plain",
+        "height": 3,
+        "history": [
+          {
+            "purpose": "work",
+            "name": "Семейная кузница",
+            "change": "found",
+            "reason": "В Средневековье на окраине посёлка работает кузница",
+            "patron": "Старший мастер",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "В Средневековье на окраине посёлка работает кузница",
+          "actor": "Семья",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "village",
+            "edge"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "В Средневековье на окраине посёлка работает кузница",
+          "actor": "Кузнецы",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "craft",
+            "metal",
+            "furnace"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "Семья умеет плавить металл в печи",
+          "actor": "Семья",
+          "role": "skill",
+          "stance": "stated",
+          "tags": [
+            "metal",
+            "smelt",
+            "furnace",
+            "heat"
+          ],
+          "mode": "make",
+          "subject": "smelting",
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "Ученики перенимают ремесло у старшего мастера",
+          "actor": "Старший мастер",
+          "role": "practice",
+          "stance": "stated",
+          "tags": [
+            "master",
+            "apprentice",
+            "craft",
+            "teach"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-5",
+          "site": "place",
+          "quote": "Рынок в соседней долине сгорел, его так и не восстановили",
+          "actor": "Соседняя долина",
+          "role": "memory",
+          "stance": "stated",
+          "tags": [
+            "market",
+            "fire",
+            "damage",
+            "valley"
+          ],
+          "from": "first"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "permit",
+    "title": "Archive on the hill",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Scribes",
+        "motive": "Give readers access to the collection."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Before the decree",
+        "event": "In an archive on a hill the scribes used to welcome everyone",
+        "horizon": "craft",
+        "culture": "local",
+        "notes": "Assume household crafts as a working baseline. The story does not give a date."
+      },
+      {
+        "id": "decree",
+        "name": "The new decree",
+        "event": "Later a decree reserved the reading room for licensed readers",
+        "horizon": "craft",
+        "culture": "local",
+        "notes": "Assume household crafts as a working baseline. The story does not give a date."
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Archive on the hill",
+        "region": "Local lands",
+        "purpose": "In an archive on a hill the scribes used to welcome everyone",
+        "terrain": "slope",
+        "height": 5,
+        "history": [
+          {
+            "purpose": "knowledge",
+            "name": "Archive on the hill",
+            "change": "found",
+            "reason": "In an archive on a hill the scribes used to welcome everyone",
+            "patron": "Scribes",
+            "from": "first"
+          },
+          {
+            "purpose": "knowledge",
+            "name": "Archive on the hill",
+            "change": "reuse",
+            "reason": "Later a decree reserved the reading room for licensed readers",
+            "patron": "The decree's official",
+            "from": "decree"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "In an archive on a hill the scribes used to welcome everyone",
+          "actor": "Scribes",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "archive",
+            "hill"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "In an archive on a hill the scribes used to welcome everyone",
+          "actor": "Scribes",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "archive",
+            "records",
+            "reading"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "In an archive on a hill the scribes used to welcome everyone",
+          "actor": "Scribes",
+          "role": "access",
+          "stance": "stated",
+          "tags": [
+            "entry",
+            "public"
+          ],
+          "access": "public",
+          "until": "decree",
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "Later a decree reserved the reading room for licensed readers",
+          "actor": "Licensed readers",
+          "role": "access",
+          "stance": "stated",
+          "tags": [
+            "reading",
+            "license",
+            "restrict"
+          ],
+          "access": "permit",
+          "from": "decree"
+        },
+        {
+          "id": "claim-5",
+          "site": "place",
+          "quote": "An official at the entrance now issues permits",
+          "actor": "Official",
+          "role": "activity",
+          "stance": "stated",
+          "tags": [
+            "entry",
+            "license",
+            "office",
+            "authority"
+          ],
+          "from": "decree"
+        }
+      ]
+    }
+  },
+  {
+    "caseId": "voice",
+    "title": "Мастерская на берегу",
+    "cultures": [
+      {
+        "id": "local",
+        "name": "Прибрежные семьи",
+        "motive": "Поручить старую машину хранительнице."
+      }
+    ],
+    "phases": [
+      {
+        "id": "first",
+        "name": "Ныне",
+        "event": "На берегу есть мастерская",
+        "horizon": "craft",
+        "culture": "local",
+        "notes": "Для предварительной сборки принята эпоха ручного труда. Дата в рассказе не указана."
+      }
+    ],
+    "sites": [
+      {
+        "id": "place",
+        "name": "Мастерская на берегу",
+        "region": "Окрестности",
+        "purpose": "На берегу есть мастерская",
+        "terrain": "bank",
+        "height": 2,
+        "history": [
+          {
+            "purpose": "work",
+            "name": "Мастерская на берегу",
+            "change": "found",
+            "reason": "На берегу есть мастерская",
+            "patron": "Хранительница",
+            "from": "first"
+          }
+        ]
+      }
+    ],
+    "meaning": {
+      "version": 1,
+      "readBy": "agent",
+      "facts": [
+        {
+          "id": "claim-1",
+          "site": "place",
+          "quote": "На берегу есть мастерская",
+          "actor": "Жители",
+          "role": "place",
+          "stance": "stated",
+          "tags": [
+            "shore",
+            "sea"
+          ],
+          "from": "first"
+        },
+        {
+          "id": "claim-2",
+          "site": "place",
+          "quote": "В ней хранится древняя машина с медной рамой",
+          "actor": "Хранительница",
+          "role": "skill",
+          "stance": "stated",
+          "tags": [
+            "machine",
+            "copper",
+            "frame"
+          ],
+          "subject": "voice",
+          "mode": "trace",
+          "from": "first"
+        },
+        {
+          "id": "claim-3",
+          "site": "place",
+          "quote": "Семьи считают её голосом моря",
+          "actor": "Семьи",
+          "role": "belief",
+          "stance": "tradition",
+          "tags": [
+            "machine",
+            "sea",
+            "kin",
+            "listen"
+          ],
+          "subject": "voice",
+          "from": "first"
+        },
+        {
+          "id": "claim-4",
+          "site": "place",
+          "quote": "У хранительницы есть право включать её",
+          "actor": "Хранительница",
+          "role": "skill",
+          "stance": "stated",
+          "tags": [
+            "machine"
+          ],
+          "mode": "use",
+          "subject": "voice",
+          "right": true,
+          "from": "first"
+        },
+        {
+          "id": "claim-5",
+          "site": "place",
+          "quote": "никто не умеет её чинить или сделать заново",
+          "actor": "Жители",
+          "role": "skill",
+          "stance": "denied",
+          "tags": [
+            "machine"
+          ],
+          "mode": "repair",
+          "subject": "voice",
+          "from": "first"
+        },
+        {
+          "id": "claim-6",
+          "site": "place",
+          "quote": "никто не умеет её чинить или сделать заново",
+          "actor": "Жители",
+          "role": "skill",
+          "stance": "denied",
+          "tags": [
+            "machine"
+          ],
+          "mode": "make",
+          "subject": "voice",
+          "from": "first"
+        }
+      ]
+    }
+  }
+]

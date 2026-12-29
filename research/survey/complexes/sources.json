@@ -1,0 +1,518 @@
+{
+  "hall.earth": {
+    "publisher": "Historic England",
+    "title": "Earthwork and Timber Castles",
+    "url": "https://historicengland.org.uk/images-books/publications/iha-earthwork-castles/heag202-earthwork-and-timber-castles#page=8",
+    "note_ru": "Разделы 1–3, PDF с. 6–8. Частичная земляная ограда на мысу, насыпи в Олдингеме, деревянные хозяйственные постройки."
+  },
+  "hall.ring": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Viking-Age Ring Fortresses",
+    "url": "https://whc.unesco.org/en/list/1660/",
+    "note_ru": "Brief synthesis и Integrity. Пять памятников, около 970–980 годов, привязка к транспорту, единообразие и разные степени сохранности."
+  },
+  "hall.port": {
+    "publisher": "English Heritage",
+    "title": "History of Portchester Castle",
+    "url": "https://www.english-heritage.org.uk/visit/places/portchester-castle/history-and-stories/history/",
+    "note_ru": "The Roman Fort, нормандская башня, приходская церковь, дворец Ричарда II и надписи французских пленных."
+  },
+  "hall.orford": {
+    "publisher": "Historic England",
+    "title": "Orford Castle",
+    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1030873",
+    "note_ru": "List Entry 1030873, Details. Датировка башни, материал цоколя, многогранник с тремя прямоугольными выступами."
+  },
+  "hall.suffolk": {
+    "publisher": "English Heritage",
+    "title": "History of Orford Castle",
+    "url": "https://www.english-heritage.org.uk/visit/places/orford-castle/history/",
+    "note_ru": "Вступление о целях Генриха II и поздние эпизоды об обмелении порта и ценности башни для судов."
+  },
+  "hall.fram": {
+    "publisher": "Historic England",
+    "title": "Framlingham Castle and Red House",
+    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1030383",
+    "note_ru": "List Entry 1030383, History и Details. Бигоды, ограждение, тринадцать башен, перестройки башен в XV веке и Красный дом."
+  },
+  "hall.work": {
+    "publisher": "English Heritage",
+    "title": "History of Framlingham Castle",
+    "url": "https://www.english-heritage.org.uk/visit/places/framlingham-castle/history/history/",
+    "note_ru": "A castle for the poor. Объяснение завещания, переселения семей и строительства 1729 года."
+  },
+  "hall.marsh": {
+    "publisher": "English Heritage",
+    "title": "Description of Restormel Castle",
+    "url": "https://www.english-heritage.org.uk/visit/places/restormel-castle/history/description/",
+    "note_ru": "A circular castle и описание капеллы. Вид с реки, выступы ворот и капеллы, изменения большого окна."
+  },
+  "hall.becket": {
+    "publisher": "English Heritage",
+    "title": "Thomas Becket, Henry II and Dover Castle",
+    "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/becket-henry-dover-castle",
+    "note_ru": "Последствия визита Людовика VII и строительство 1180-х. Каменная перевязка, заметность с моря, представительская функция башни."
+  },
+  "hall.chepstow": {
+    "publisher": "Cadw",
+    "title": "More about Chepstow Castle",
+    "url": "https://cadw.gov.wales/more-about-chepstow-castle",
+    "note_ru": "Происхождение створок ворот, современные копии и перестройки Уильяма Маршала."
+  },
+  "hall.dol": {
+    "publisher": "Cadw",
+    "title": "Castell Dolbadarn",
+    "url": "https://cadw.gov.wales/visit/places-to-visit/castell-dolbadarn?lang=en",
+    "note_ru": "Вводные абзацы о Лланберисском проходе, вероятном заказчике и контрасте круглой башни с сухой сланцевой кладкой."
+  },
+  "hall.gwynedd": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Castles and Town Walls of King Edward in Gwynedd",
+    "url": "https://whc.unesco.org/en/list/374/",
+    "note_ru": "Критерии (i) и (iii) и сводное описание королевской серии в Северном Уэльсе."
+  },
+  "hall.harlech": {
+    "publisher": "Cadw",
+    "title": "Castell Harlech",
+    "url": "https://cadw.gov.wales/visit/places-to-visit/castell-harlech",
+    "note_ru": "Утёс над нынешними дюнами и снабжение с кораблей при восстании Мадога."
+  },
+  "hall.unfinished": {
+    "publisher": "Cadw",
+    "title": "Beaumaris Castle",
+    "url": "https://cadw.gov.wales/visit/places-to-visit/beaumaris-castle?lang=en",
+    "note_ru": "Абзацы о береговом болоте, причале во рву, нехватке средств и недостроенных башнях."
+  },
+  "hall.royal": {
+    "publisher": "Cadw",
+    "title": "Castell Caernarfon",
+    "url": "https://cadw.gov.wales/visit/places-to-visit/castell-caernarfon?lang=en",
+    "note_ru": "Абзацы о набережной, строительстве города одновременно с крепостью, многоцветной кладке и римской отсылке."
+  },
+  "hall.dam": {
+    "publisher": "Cadw",
+    "title": "Caerphilly Castle",
+    "url": "https://cadw.gov.wales/visit/places-to-visit/caerphilly-castle",
+    "note_ru": "Начало строительства в 1268 году, водная защита и переход к дворцовому использованию с охотничьим парком."
+  },
+  "hall.repair": {
+    "publisher": "Cadw",
+    "title": "More about Caerphilly Castle",
+    "url": "https://cadw.gov.wales/more-about-caerphilly-castle",
+    "note_ru": "Восстановление в XX веке и позднейшие работы с плотинами, озёрами, окнами и кровлями."
+  },
+  "hall.bodiam": {
+    "publisher": "National Trust",
+    "title": "History of Bodiam Castle",
+    "url": "https://www.nationaltrust.org.uk/visit/sussex/bodiam-castle/history-of-bodiam-castle",
+    "note_ru": "История Эдварда Даллингриджа, сочетание ранних огнестрельных бойниц и богатого дома, позднейшие изображения руин."
+  },
+  "hall.bar": {
+    "publisher": "Historic Environment Scotland",
+    "title": "Kisimul Castle · History and stories",
+    "url": "https://www.historicenvironment.scot/visit/all/kisimul-castle/history-and-stories/",
+    "note_ru": "Описание дома вождя Макнилов, службы моряков, источника пресной воды и реставраций XX века."
+  },
+  "hall.dee": {
+    "publisher": "Historic Environment Scotland",
+    "title": "Threave Castle · SM90301",
+    "url": "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CSM90301",
+    "note_ru": "SM90301, Description. Дом Арчибальда Дугласа, замена укреплений после осады 1455 года, заточение французских пленных и восстановление свода после 1913 года."
+  },
+  "hall.gordon": {
+    "publisher": "Historic Environment Scotland",
+    "title": "Huntly Castle · History and stories",
+    "url": "https://www.historicenvironment.scot/visit/all/huntly-castle/history-and-stories/",
+    "note_ru": "От деревянной крепости к дворцу. Земляной холм, судьба хозяйственного двора, гербовое оформление и эркеры."
+  },
+  "hall.blackness": {
+    "publisher": "Historic Environment Scotland",
+    "title": "Blackness Castle · History and stories",
+    "url": "https://www.historicenvironment.scot/visit/all/blackness-castle/history-and-stories/",
+    "note_ru": "From royal castle to prison и A formidable artillery fortification. Береговой силуэт, работы Якова V, повреждения 1650 года."
+  },
+  "hall.malbork": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Castle of the Teutonic Order in Malbork",
+    "url": "https://whc.unesco.org/en/list/847/",
+    "note_ru": "Описание, Brief synthesis и разделы о реставрации. Даты монастыря, перенос резиденции, кирпичная готика, использование документации при послевоенном восстановлении."
+  },
+  "hall.bellinzona": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Three Castles, Defensive Wall and Ramparts of the Market-Town of Bellinzona",
+    "url": "https://whc.unesco.org/en/list/884/",
+    "note_ru": "Описание и Brief synthesis. Связь двух крепостей со стенами, обособленный третий замок, долина Тичино и масштаб работ XV века."
+  },
+  "hall.levant": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Crac des Chevaliers and Qal’at Salah El-Din",
+    "url": "https://whc.unesco.org/en/list/1229/",
+    "note_ru": "Описание и Brief synthesis. Положение двух крепостей на гребнях и разная датировка византийских, франкских и исламских работ."
+  },
+  "hall.rhodes": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Medieval City of Rhodes",
+    "url": "https://whc.unesco.org/en/list/493/",
+    "note_ru": "Brief synthesis. Орденские дома, госпиталь, торговые и благотворительные учреждения, османские изменения и работы на стенах."
+  },
+  "hall.himeji": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Himeji-jo",
+    "url": "https://whc.unesco.org/en/list/661/",
+    "note_ru": "Brief synthesis и критерий (i). Холм, группа главной и связанных с ней башен, дерево, штукатурка, кровли и конец управления владением."
+  },
+  "hall.ryukyu": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu",
+    "url": "https://whc.unesco.org/en/list/972/",
+    "note_ru": "Brief synthesis. Укрепления деревень X–XII веков и усиление владений адзи. Различие между замками и другими частями объекта."
+  },
+  "hall.namhan": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Namhansanseong",
+    "url": "https://whc.unesco.org/en/list/1439/",
+    "note_ru": "Brief synthesis. Ранние остатки, перестройки XVII века, участие монахов, сочетание запасной и провинциальной столицы."
+  },
+  "hall.rajput": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Hill Forts of Rajasthan",
+    "url": "https://whc.unesco.org/en/list/247/",
+    "note_ru": "Brief synthesis, прежде всего отдельные характеристики Читторгарха, Кумбхалгарха, Гагрона и Джайсалмера. Integrity указывает на просачивание воды."
+  },
+  "hall.maratha": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Maratha Military Landscapes of India",
+    "url": "https://whc.unesco.org/en/list/1739/",
+    "note_ru": "Вводная часть, Brief synthesis и критерий (iv). Двенадцать составляющих серии, разные ландшафты, доработки прежних крепостей, значение торговли."
+  },
+  "hall.bahla": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Bahla Fort",
+    "url": "https://whc.unesco.org/en/list/433/",
+    "note_ru": "Brief synthesis. Стены оазиса и собственно форта, период Бану Набхан, мечеть, обработанные земли и снабжение водой."
+  },
+  "hall.bam": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Bam and its Cultural Landscape",
+    "url": "https://whc.unesco.org/en/list/1208/",
+    "note_ru": "Brief synthesis и критерий (iv). Производство тканей, орошение, место резиденции, послойное возведение стен, купола и своды."
+  },
+  "hall.granada": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Alhambra, Generalife and Albayzín, Granada",
+    "url": "https://whc.unesco.org/en/list/314/",
+    "note_ru": "Описание и Brief synthesis. Резиденция Насридов, Хенералифе с огородами, общий вклад орошения."
+  },
+  "hall.redfort": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Red Fort Complex",
+    "url": "https://whc.unesco.org/en/list/231/",
+    "note_ru": "Описание, критерии (iii), (vi) и Integrity. Материал крепости, соседний Салимгарх, канал между павильонами, британское использование и утрата связи с рекой."
+  },
+  "hall.qing": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Imperial Palaces of the Ming and Qing Dynasties in Beijing and Shenyang",
+    "url": "https://whc.unesco.org/en/list/439/",
+    "note_ru": "Описание и Brief synthesis. Сроки работ в Шэньяне, библиотека, традиции жилья и организация восьми знамён, утрата столичного статуса."
+  },
+  "hall.quseir": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Quseir Amra",
+    "url": "https://whc.unesco.org/en/list/327/",
+    "note_ru": "Brief synthesis и критерий (i). Строения при вади, функции гарнизона, зал, баня, сводчатая роспись и связи с местными общинами."
+  },
+  "hall.kilwa": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+    "url": "https://whc.unesco.org/en/list/144/",
+    "note_ru": "Brief synthesis. Килва-Кисивани, морская торговля, состав памятников, коралловая кладка, мечеть, Хусуни-Кубва и португальский форт."
+  },
+  "hall.khami": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Khami Ruins National Monument",
+    "url": "https://whc.unesco.org/en/list/365",
+    "note_ru": "Brief synthesis. Правители Торва, холм, сухая кладка гранита, дома из дага и подпорные стены."
+  },
+  "hall.chanchan": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Chan Chan Archaeological Zone",
+    "url": "https://whc.unesco.org/en/list/366/",
+    "note_ru": "Brief synthesis. Девять ограждённых ансамблей, функции сооружений, производственные участки и связь с крупным орошением."
+  },
+  "hall.stokesay": {
+    "publisher": "English Heritage",
+    "title": "History of Stokesay Castle",
+    "url": "https://www.english-heritage.org.uk/visit/places/stokesay-castle/history-and-stories/history/",
+    "note_ru": "Разделы об основании поместья и Лоренсе из Ладлоу. Сравнить старые башни, позднюю надвратную постройку и датировку окон."
+  },
+  "hall.elcho": {
+    "publisher": "Historic Environment Scotland",
+    "title": "History and stories | Elcho Castle",
+    "url": "https://www.historicenvironment.scot/visit/all/elcho-castle/history-and-stories/",
+    "note_ru": "Вводный рассказ и история семьи Уимс. Назначение второй резиденции, формы малых башен, прекращение проживания и ремонт."
+  },
+  "hall.moreton": {
+    "publisher": "National Trust",
+    "title": "History of Little Moreton Hall",
+    "url": "https://www.nationaltrust.org.uk/visit/cheshire-greater-manchester/little-moreton-hall/history-of-little-moreton-hall",
+    "note_ru": "Разделы о строительстве и осадке. Вероятный способ сборки, поздняя длинная галерея и вставки при ремонте дубовых стоек."
+  },
+  "hall.boarhunt": {
+    "publisher": "Weald & Downland Living Museum",
+    "title": "Hall House from Boarhunt",
+    "url": "https://www.wealddown.co.uk/buildings/hall-house-boarhunt/",
+    "note_ru": "Описание датировки, центральной фермы cruck, копоти и позднего дымохода. Музей обозначает предположительные части реконструкции."
+  },
+  "hall.hangleton": {
+    "publisher": "Weald & Downland Living Museum",
+    "title": "Medieval Building from Hangleton",
+    "url": "https://www.wealddown.co.uk/buildings/medieval-building-hangleton/",
+    "note_ru": "Описание раскопок 1952–1954 годов, угловой подпорки, оценки высоты и музейного объединения признаков двух домов."
+  },
+  "hall.trulli": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "The Trulli of Alberobello",
+    "url": "https://whc.unesco.org/en/list/787/",
+    "note_ru": "Brief synthesis. Хронология, укрытия и постоянные дома, выемка известняка, сухая кладка и формы покрытий."
+  },
+  "hall.southampton": {
+    "publisher": "English Heritage",
+    "title": "Medieval Merchant’s House, Southampton",
+    "url": "https://www.english-heritage.org.uk/visit/places/medieval-merchants-house/",
+    "note_ru": "Вводная история дома. Джон Фортин, Бордо, сочетание жилья и лавки, датировка выбранного реставраторами состояния."
+  },
+  "hall.french-street": {
+    "publisher": "Historic England",
+    "title": "Medieval Merchant’s House, 58 French Street",
+    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1092048",
+    "note_ru": "Охранная запись 1092048, раздел Details. Бутовая кладка, сводчатый подклет, консоль с купеческими знаками и современное покрытие кровли."
+  },
+  "hall.horsham": {
+    "publisher": "Weald & Downland Living Museum",
+    "title": "Medieval Shop from Horsham",
+    "url": "https://www.wealddown.co.uk/buildings/medieval-shop-from-horsham/",
+    "note_ru": "Основания датировки, данные каркаса, гипотеза об аренде, поздние переделки и восполнение утраченной витрины по аналогу из Лингфилда."
+  },
+  "hall.tanners": {
+    "publisher": "Congress- und Tourismus-Zentrale Nürnberg",
+    "title": "Weißgerbergasse (Tanners’ Lane)",
+    "url": "https://tourismus.nuernberg.de/en/discover/places-of-interest/architecture/location/weissgerbergasse/",
+    "note_ru": "Городская справка о Вайсгербергассе. Средневековые кожевники, фахверк, колодцы, сады, современные занятия."
+  },
+  "hall.golden-lane": {
+    "publisher": "Prague Castle",
+    "title": "Golden Lane",
+    "url": "https://www.hrad.cz/en/prague-castle-for-visitors/objects-for-visitors/golden-lane-10334",
+    "note_ru": "Новые укрепления, служивые и ремесленные семьи, дом пушкаря № 13, охрана облика улицы и выставки."
+  },
+  "hall.almshouses": {
+    "publisher": "Visit Bruges",
+    "title": "Godshuizen (Almshouses)",
+    "url": "https://www.visitbruges.be/en/things-to-do/godshuizen-almshouses",
+    "note_ru": "Разделы What is an almshouse?, Who lived in almshouses? и Bruges’ almshouses today. Группы жителей, учредители, облик и современная аренда."
+  },
+  "hall.vicars": {
+    "publisher": "Wells Cathedral",
+    "title": "The Vicars’ Close Project",
+    "url": "https://www.wellscathedral.org.uk/your-cathedral/supporting-the-cathedral/the-vicars-close-project",
+    "note_ru": "История Vicars’ Close. Даты строительства, жильё певчих, общие учреждения, мост и сохранение назначения."
+  },
+  "hall.family-towers": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic Centre of San Gimignano",
+    "url": "https://whc.unesco.org/en/list/550",
+    "note_ru": "Brief synthesis и критерий (iv). Владельцы башен, спорная исходная численность и сопоставление с Флоренцией."
+  },
+  "hall.hadramaut": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Old Walled City of Shibam",
+    "url": "https://whc.unesco.org/en/list/192/",
+    "note_ru": "Brief synthesis. Дома-башни, старшие памятники, наводнение, роль семей, обновление благодаря торговцам и причины разрушения."
+  },
+  "hall.ksar": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Ksar of Ait-Ben-Haddou",
+    "url": "https://whc.unesco.org/en/list/444/",
+    "note_ru": "Brief synthesis. Пределы датировки сохранившихся домов, разница их масштаба, коллективные учреждения и торговые связи."
+  },
+  "hall.harar": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Harar Jugol, the Fortified Historic Town",
+    "url": "https://whc.unesco.org/en/list/1189/",
+    "note_ru": "Brief synthesis. Датировка сложения городской среды, типы домов, индийские купцы и веранды конца XIX века."
+  },
+  "hall.lamu": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Lamu Old Town",
+    "url": "https://whc.unesco.org/en/list/1055/",
+    "note_ru": "Описание и Brief synthesis. Коралл, известь, мангровое дерево, аркады набережной, родственные группы и отделка входов."
+  },
+  "hall.clans": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic Villages of Korea: Hahoe and Yangdong",
+    "url": "https://whc.unesco.org/en/list/1324/",
+    "note_ru": "Brief synthesis. Хахве и Яндон, сроки расширения деревень, среда гор, рек и полей, материалы жилищ и образовательные учреждения."
+  },
+  "hall.mesa": {
+    "publisher": "National Park Service, Mesa Verde National Park",
+    "title": "Cliff Dwellings",
+    "url": "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm",
+    "note_ru": "Разделы Water is Life и Pueblo Profiles, а также описание очагов и хранилищ. Отличие бытовых и общинных сооружений, ограничения ниши."
+  },
+  "hall.meadows": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "L’Anse aux Meadows National Historic Site",
+    "url": "https://whc.unesco.org/en/list/4/",
+    "note_ru": "Brief synthesis и Authenticity. Открытые раскопками постройки, дерево и дёрн, кузница и мастерские, осторожная версия ремонта судов."
+  },
+  "hall.villages": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Villages with Fortified Churches in Transylvania",
+    "url": "https://whc.unesco.org/en/list/596/",
+    "note_ru": "Вводное описание. Сельское хозяйство в поселениях Южной Трансильвании и временной диапазон укреплённых храмов."
+  },
+  "hall.viscri": {
+    "publisher": "Stiftung Kirchenburgen",
+    "title": "Viscri / Deutsch-Weißkirch / Szászfehéregyháza",
+    "url": "https://kirchenburgen.org/en/location/deutsch-weisskirch-viscri/",
+    "note_ru": "Описание строительных этапов. Старая башня, соединение с храмом, усиление ограды и утрата укрепления хора в 1743 году."
+  },
+  "hall.biertan": {
+    "publisher": "Stiftung Kirchenburgen",
+    "title": "Biertan / Birthälm / Berethalom",
+    "url": "https://kirchenburgen.org/en/location/birthaelm-biertan/",
+    "note_ru": "Описание зальной церкви, самостоятельных поясов стен и башен, упразднение деревянного оборонительного верха."
+  },
+  "hall.burgos": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Burgos Cathedral",
+    "url": "https://whc.unesco.org/en/list/316/",
+    "note_ru": "Brief synthesis. Даты начала и завершения, работа международной мастерской, перерыв, ажурные шпили и завершение купола."
+  },
+  "hall.poblet": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Poblet Monastery",
+    "url": "https://whc.unesco.org/en/list/518/",
+    "note_ru": "Brief synthesis. Королевские погребения, укреплённая резиденция, башни разных очертаний, скрипторий и хозяйственные сооружения."
+  },
+  "hall.charterhouse": {
+    "publisher": "English Heritage",
+    "title": "The Life of a Carthusian Monk",
+    "url": "https://www.english-heritage.org.uk/visit/places/mount-grace-priory/history-and-stories/carthusian-life/",
+    "note_ru": "Вводное сравнение образа жизни и фрагменты о водоснабжении, кухне и питании гостей. Указан восстановленный пример кельи."
+  },
+  "hall.solovki": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Cultural and Historic Ensemble of the Solovetsky Islands",
+    "url": "https://whc.unesco.org/en/list/632/",
+    "note_ru": "Brief synthesis. Интервалы строительства, архипелаг, использование валунов, кирпича, железа и отдельное мемориальное наследие лагеря."
+  },
+  "hall.haghpat": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Monasteries of Haghpat and Sanahin",
+    "url": "https://whc.unesco.org/en/list/777/",
+    "note_ru": "Brief synthesis, абзацы об Ахпате. Основание, храм Сурб Ншан, письменность, трапезная, башенная ограда и Каянберд."
+  },
+  "hall.sansa": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Sansa, Buddhist Mountain Monasteries in Korea",
+    "url": "https://whc.unesco.org/en/list/1562/",
+    "note_ru": "Описание и Brief synthesis. Семь горных обителей, общие типы корпусов и сочетание учёбы с самостоятельным хозяйством."
+  },
+  "hall.itsukushima": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Itsukushima Shinto Shrine",
+    "url": "https://whc.unesco.org/en/list/776/",
+    "note_ru": "Brief synthesis, особенно фрагменты о море, горе Мисэн и сохранении стиля при реконструкциях. Датировку отдельных корпусов уточняет местная ассоциация."
+  },
+  "hall.miyajima": {
+    "publisher": "Miyajima Tourist Association",
+    "title": "Itsukushima Shrine",
+    "url": "https://www.miyajima.or.jp/english/spot/spot_itsukushima.html",
+    "note_ru": "Разделы The incredible shrine standing in the sea и описание отдельных зданий. Замена опор, воздействие прилива, даты двух сохранившихся святилищ."
+  },
+  "hall.chola": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Great Living Chola Temples",
+    "url": "https://whc.unesco.org/en/list/250/",
+    "note_ru": "Обзор трёх храмов и Brief synthesis о Танджавуре и Гангайкондачолапураме. Профили виман, ранние посвящения и поздние укрепления."
+  },
+  "hall.kairouan": {
+    "publisher": "AMVPPC, Tunisia",
+    "title": "The Great Mosque of Kairouan",
+    "url": "https://www.patrimoinedetunisie.com.tn/en/monuments/the-great-mosque-of-kairouan/overview/",
+    "note_ru": "Описание хронологии перестроек 771 и 836–841 годов, каменного минарета, ребристого купола и разновременных потолков."
+  },
+  "hall.savannah": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Sudanese style mosques in northern Côte d’Ivoire",
+    "url": "https://whc.unesco.org/en/list/1648/",
+    "note_ru": "Описание, Brief synthesis и критерий (ii). Связи торговцев и местных строителей, облик мечетей, региональный диапазон дат и участие общин в содержании."
+  },
+  "hall.chiloe": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Churches of Chiloé",
+    "url": "https://whc.unesco.org/en/list/971/",
+    "note_ru": "Brief synthesis. Островная миссия, участие общин, ремесло строителей лодок, соединения башен и крыш, выбор возвышений."
+  },
+  "hall.eastbridge": {
+    "publisher": "Eastbridge Hospital, Canterbury",
+    "title": "Explore the Eastbridge Hospital",
+    "url": "https://eastbridgehospital.org.uk/explore/",
+    "note_ru": "Начало Explore The Eastbridge Hospital. Купеческое основание, значение слова hospital, сводчатый подклет, спальные места и история укрепления сводов."
+  },
+  "hall.qalawun": {
+    "publisher": "Ministry of Tourism and Antiquities, Egypt",
+    "title": "Madrasa, Mausaleum, and Bimaristan of al-Mansur Qalawun",
+    "url": "https://egymonuments.gov.eg/monuments/madrasa-mausaleum-and-bimaristan-of-al-mansur-qalawun/",
+    "note_ru": "Основной абзац о комплексе на улице аль-Муизз. Заказчик, четыре учреждения, обработка входов и смена специализации больницы."
+  },
+  "hall.york": {
+    "publisher": "Merchant Adventurers’ Hall, York",
+    "title": "The Hall",
+    "url": "https://merchantshallyork.org/the-hall/",
+    "note_ru": "Разделы Great Hall, Undercroft и Chapel. Купеческая корпорация, деревянный зал, многовековая богадельня и часовня."
+  },
+  "hall.lonja": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "La Lonja de la Seda de Valencia",
+    "url": "https://whc.unesco.org/en/list/782/",
+    "note_ru": "Brief synthesis. Городской заказ, витые колонны, гербы, зубцы, банк и более поздний Морской консулат."
+  },
+  "hall.hammerbeam": {
+    "publisher": "UK Parliament",
+    "title": "The hammer-beam roof",
+    "url": "https://www.parliament.uk/about/living-heritage/building/palace/westminsterhall/architecture/the-hammer-beam-roof-/",
+    "note_ru": "Разделы Chief mason, The roof’s features и Lanterns on the roof. Каменщик и плотник, дубовые фермы, усиление стен и фонари."
+  },
+  "hall.doge": {
+    "publisher": "Fondazione Musei Civici di Venezia, Palazzo Ducale",
+    "title": "Building and history",
+    "url": "https://palazzoducale.visitmuve.it/en/building-and-history/",
+    "note_ru": "Хронология дворца от старого замка к зданию суда и власти, пожары, добавление новых тюрем и библиотека."
+  },
+  "hall.bryggen": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Bryggen",
+    "url": "https://whc.unesco.org/en/list/59/",
+    "note_ru": "Brief synthesis и Integrity. Ганзейская контора, зимнее проживание, деревянные фронтоны, каменные хранилища, пожар 1702 года и позднейшие утраты."
+  },
+  "hall.esfahan": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Meidan Emam, Esfahan",
+    "url": "https://whc.unesco.org/en/list/115/",
+    "note_ru": "Brief Synthesis. Покровительство Аббаса I, лавки, аркады, дворцовый павильон, мечети, связь с базаром и виды использования свободного пространства."
+  },
+  "hall.timurid": {
+    "publisher": "University of Washington, Silk Road Seattle",
+    "title": "Samarkand: Ulugh Beg’s Observatory",
+    "url": "https://depts.washington.edu/silkroad/cities/uz/samarkand/obser.html",
+    "note_ru": "Абзацы о раскопках к северу от Самарканда, свидетельство Бабура и обсуждение реконструкции инструмента. Допускается трактовка как квадранта."
+  },
+  "hall.arc": {
+    "publisher": "Charles Scribner’s Sons, via University of St Andrews",
+    "title": "Ulugh-beg | Complete Dictionary of Scientific Biography",
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Ulugh_Beg.pdf#page=1",
+    "note_ru": "Т. Н. Кары-Ниязов, статья в Complete Dictionary of Scientific Biography, PDF с. 1. Обнаружение в 1908 году, заглублённые стенки с мраморной облицовкой, определение инструмента как секстанта."
+  }
+}

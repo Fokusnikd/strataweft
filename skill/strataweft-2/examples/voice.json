@@ -1,0 +1,257 @@
+{
+  "schema": "strataweft.story/2",
+  "title": "Голос плавильни",
+  "language": "ru",
+  "seed": 273,
+  "story": "Машины выплавляли состав для новых машин. После войны сеть погибла, кузнецы снова правят железо вручную. От огромного цеха осталась одна рабочая гильза, которая до сих пор откликается на голос. Кто способен повторить это чудо?",
+  "accounts": [
+    {
+      "id": "district",
+      "kind": "fact",
+      "text": "Война уничтожила производственную сеть."
+    },
+    {
+      "id": "idol",
+      "kind": "legend",
+      "text": "Люди говорят о спящем в горах мастере, который отвечает смотрителю."
+    }
+  ],
+  "cultures": [
+    {
+      "id": "founders",
+      "name": "Литейное товарищество",
+      "motive": "Поддерживать серию автоматических отливок.",
+      "properties": {
+        "wall": "brick",
+        "roof": "zinc"
+      }
+    },
+    {
+      "id": "carers",
+      "name": "Смотрители",
+      "motive": "Сохранить распределитель и передавать право прикосновения.",
+      "properties": {
+        "wall": "stone",
+        "roof": "slate",
+        "lining": "timber"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "network",
+      "name": "Связанные цеха",
+      "horizon": "network",
+      "culture": "founders",
+      "event": "В мастерской собирают блок управления."
+    },
+    {
+      "id": "break",
+      "name": "День тишины",
+      "horizon": "craft",
+      "culture": "carers",
+      "event": "После войны выгорела линия связи. Прежний цех закрыт."
+    },
+    {
+      "id": "oath",
+      "name": "Новая присяга",
+      "horizon": "craft",
+      "culture": "carers",
+      "event": "На уцелевшем основании собрались хранители пресса."
+    }
+  ],
+  "sites": [
+    {
+      "id": "base",
+      "name": "Плавильня",
+      "terrain": "slope",
+      "height": 3,
+      "region": "Озёрный уступ",
+      "purpose": "Проследить, кто вправе работать с уцелевшей гильзой.",
+      "history": [
+        {
+          "from": "network",
+          "name": "Линия сборки",
+          "purpose": "industry",
+          "change": "found",
+          "activities": [
+            "power",
+            "craft"
+          ],
+          "supply": "network",
+          "patron": "operator",
+          "influences": [
+            {
+              "ref": "tech.robot",
+              "why": "Кран перекладывает отливки из кабины в цех.",
+              "decision": "adopt",
+              "mode": "make"
+            }
+          ]
+        },
+        {
+          "from": "break",
+          "name": "Закрытый периметр",
+          "purpose": "industry",
+          "change": "reuse",
+          "status": "closed",
+          "supply": "none",
+          "survival": "foundation",
+          "patron": "carers",
+          "influences": [
+            {
+              "ref": "tech.robot",
+              "why": "От прежнего ряда осталась неподвижная стрела.",
+              "decision": "adopt",
+              "mode": "trace"
+            }
+          ]
+        },
+        {
+          "from": "oath",
+          "name": "Палата голоса",
+          "purpose": "store",
+          "change": "reuse",
+          "use": "stewardship",
+          "patron": "carers",
+          "needs": [
+            "inside"
+          ],
+          "relatedGroups": [
+            "industry",
+            "storage",
+            "craft"
+          ],
+          "influences": [
+            {
+              "ref": "tech.robot",
+              "why": "Община умеет вызвать ответ автомата.",
+              "decision": "adopt",
+              "mode": "use"
+            },
+            {
+              "ref": "tech.interchange",
+              "why": "Заменяют сломанную ось там, где ещё могут восстанавливать передачи.",
+              "decision": "adopt",
+              "mode": "repair"
+            },
+            {
+              "ref": "tech.prototype",
+              "why": "Ведение производства требует воспроизводимых станков.",
+              "decision": "adopt",
+              "mode": "make"
+            }
+          ],
+          "reason": "Детали уцелели. Новый порядок зависит от переданного ремесла."
+        }
+      ],
+      "entry": [
+        -57,
+        0,
+        3
+      ],
+      "reserve": [
+        48,
+        42
+      ]
+    },
+    {
+      "id": "ford",
+      "name": "Торговый берег",
+      "terrain": "bank",
+      "height": 0,
+      "region": "Озёрный уступ",
+      "purpose": "Сравнить состояние устройства с обычной жизнью у воды.",
+      "history": [
+        {
+          "from": "network",
+          "name": "Навес над весами",
+          "purpose": "trade",
+          "change": "found",
+          "activities": [
+            "trade",
+            "retail"
+          ],
+          "patron": "guild"
+        },
+        {
+          "from": "break",
+          "name": "Место обмена",
+          "purpose": "trade",
+          "change": "restore",
+          "activities": [
+            "trade",
+            "retail"
+          ],
+          "patron": "guild"
+        }
+      ],
+      "entry": [
+        57,
+        0,
+        0
+      ]
+    }
+  ],
+  "player": {
+    "start": "base",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "knowledge": [
+    {
+      "id": "casting",
+      "site": "base",
+      "name": "Отливка по голосу",
+      "purpose": "Разделять способность включить, разобрать и воспроизвести старое устройство.",
+      "skills": [
+        {
+          "from": "network",
+          "group": "founders",
+          "access": true,
+          "operate": true,
+          "understand": true,
+          "service": "full",
+          "produce": true,
+          "teach": true,
+          "right": true
+        },
+        {
+          "from": "break",
+          "group": "carers",
+          "access": false,
+          "operate": false,
+          "understand": false,
+          "service": "none",
+          "produce": false,
+          "teach": false,
+          "right": false
+        },
+        {
+          "from": "oath",
+          "group": "carers",
+          "access": true,
+          "operate": true,
+          "understand": false,
+          "service": "full",
+          "produce": false,
+          "teach": false,
+          "right": true
+        }
+      ]
+    }
+  ],
+  "journey": {
+    "objective": "survey",
+    "destination": "ford",
+    "approaches": 1,
+    "return": true,
+    "name": "Дойти с отливкой до весов",
+    "reason": "Смотрителям нужно проверить меру у нижнего ряда.",
+    "discover": false,
+    "shortcut": false,
+    "order": [
+      "base"
+    ]
+  }
+}

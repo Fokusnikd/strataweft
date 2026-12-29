@@ -1,0 +1,5026 @@
+[
+  {
+    "id": "modern.stairflats",
+    "ru": "Квартиры вокруг общей лестницы",
+    "en": "Walk-up flats around a shared stair",
+    "members": [
+      "modern.tenement"
+    ],
+    "pattern": "tower",
+    "span": [
+      12,
+      16
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "подъезд",
+        "entrance hall"
+      ],
+      [
+        "общая площадка",
+        "shared landing"
+      ],
+      [
+        "кухня",
+        "kitchen"
+      ],
+      [
+        "спальня",
+        "bedroom"
+      ],
+      [
+        "жилая комната",
+        "living room"
+      ]
+    ],
+    "requires": "Несколько семей снимают небольшие квартиры с общей лестницей.",
+    "avoid": "Не переносить историческую тесноту в норматив и не считать всех прежних жильцов одновременными обитателями.",
+    "plan": "Из общего холла расходятся короткие цепочки комнат, с окнами гостиной на улицу или во двор.",
+    "section": "Лестница связывает сходные жилые этажи. Нижний ярус может иметь более высокий торговый фронт.",
+    "inference": "Соседние семьи делят путь до двери квартиры. При смене арендатора перегородки внутри одной цепочки могут меняться независимо.",
+    "sources": [
+      {
+        "title": "National Park Service · Tenement Building at 97 Orchard Street, National Register nomination",
+        "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/92000556_text#page=4",
+        "note": "Описание интерьера в разделе 7. На верхних этажах общий холл, лестница и группы квартир, у части квартир сохранилась исходная последовательность комнат."
+      },
+      {
+        "title": "Tenement Museum · Historical Objects, Appendix, Apartment Floor Plan",
+        "url": "https://www.tenement.org/wp-content/uploads/2019/01/Historical-Objects-Lesson-Plan-High-School.pdf",
+        "note": "Учебное приложение Apartment Floor Plan показывает место лестницы, вход в квартиру и различимые части жилой цепочки. Историю изменений даёт отдельная реестровая запись."
+      }
+    ]
+  },
+  {
+    "id": "modern.estatecourt",
+    "ru": "Жилой периметр с общими службами",
+    "en": "Housing court with shared facilities",
+    "members": [
+      "modern.municipalestate"
+    ],
+    "pattern": "ring",
+    "span": [
+      30,
+      26
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "арка во двор",
+        "courtyard arch"
+      ],
+      [
+        "двор-сад",
+        "garden court"
+      ],
+      [
+        "бытовая служба",
+        "resident services"
+      ],
+      [
+        "жилой подъезд",
+        "residential stair"
+      ],
+      [
+        "площадка встреч",
+        "meeting area"
+      ]
+    ],
+    "requires": "Жильцы нескольких подъездов пользуются садом и общими службами.",
+    "avoid": "Не считать непрерывный уличный фасад одной квартирной секцией или один двор всем кварталом.",
+    "plan": "Арки соединяют улицу и сад. К отдельным подъездам и бытовым службам ведут ответвления дворовой дорожки.",
+    "section": "Ярусы квартир образуют стенки открытого двора. Над проездами возможны жилые перемычки.",
+    "inference": "Большой ансамбль можно продолжать цепочкой дворов, меняя набор служб в каждом.",
+    "sources": [
+      {
+        "title": "Wiener Wohnen · Karl-Marx-Hof",
+        "url": "https://www.wienerwohnen.at/info/hof-informationen/220/Karl-Marx-Hof.html",
+        "note": "Раздел об архитектуре описывает широкие арочные проезды и внутренние дворы с садами и дорожками. Прачечные отнесены к разным лестницам."
+      },
+      {
+        "title": "Sabine Pollak · Wiener Experimente, Wiener Typologien 005, Karl-Marx-Hof",
+        "url": "https://www.wohnbauforschung.at/index.php?id=5446&inc=download#page=40",
+        "note": "В разделе Wiener Typologien, 005, с. 76 показаны линейный ансамбль на ситуационном плане и варианты секций с лестницами."
+      }
+    ]
+  },
+  {
+    "id": "modern.washroom",
+    "ru": "Общая прачечная с местом ожидания",
+    "en": "Shared laundry with waiting area",
+    "members": [
+      "modern.laundry"
+    ],
+    "pattern": "workshop",
+    "span": [
+      12,
+      10
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "приём белья",
+        "laundry drop-off"
+      ],
+      [
+        "зал стирки",
+        "wash room"
+      ],
+      [
+        "сушильный ряд",
+        "drying bay"
+      ],
+      [
+        "место сортировки",
+        "sorting bench"
+      ],
+      [
+        "угол ожидания",
+        "waiting nook"
+      ]
+    ],
+    "requires": "Несколько домохозяйств по очереди пользуются одними и теми же рабочими местами.",
+    "avoid": "Не выделять целый корпус для одной встроенной службы и не выводить число жильцов из числа машин.",
+    "plan": "Вдоль одного плеча находятся рабочие места, у поворота размещён стол, вдоль второго плеча можно ждать и складывать бельё.",
+    "section": "Все операции на одном уровне. Над местами ожидания допустим пониженный потолок.",
+    "inference": "У коммерческой прачечной заимствовано разделение работы и ожидания. В жилом массиве те же места могут распределяться по расписанию.",
+    "sources": [
+      {
+        "title": "stu.dere + Civiurban · Self Service Laundry, ArchDaily",
+        "url": "https://www.archdaily.com/948755/self-service-laundry-stere-plus-civiurban?ad_medium=projects_tab&ad_source=search",
+        "note": "В публикации есть план и поперечный разрез. Авторы разделяют самообслуживание, работу персонала и ожидание."
+      },
+      {
+        "title": "Wiener Wohnen · Karl-Marx-Hof",
+        "url": "https://www.wienerwohnen.at/info/hof-informationen/220/Karl-Marx-Hof.html",
+        "note": "Раздел Waschküchen описывает общие прачечные при жилых секциях и резервирование времени."
+      }
+    ]
+  },
+  {
+    "id": "modern.consultation",
+    "ru": "Амбулаторные кабинеты со световым двором",
+    "en": "Outpatient suites around a light court",
+    "members": [
+      "modern.maternalcentre",
+      "modern.outpatient"
+    ],
+    "pattern": "ring",
+    "span": [
+      16,
+      14
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "вестибюль",
+        "lobby"
+      ],
+      [
+        "место ожидания",
+        "waiting area"
+      ],
+      [
+        "регистратура",
+        "reception desk"
+      ],
+      [
+        "кабинет приёма",
+        "consultation room"
+      ],
+      [
+        "семейная комната",
+        "family room"
+      ]
+    ],
+    "requires": "Семьи приходят на консультации, часть посетителей ждёт вызова.",
+    "avoid": "Не предполагать стационар, отдельную больницу или обязательный двор при одном кабинете.",
+    "plan": "В ожидании виден двор. Несколько кабинетов выходят к общей галерее, дверь кабинета завершает путь посетителя.",
+    "section": "Низкая галерея обходит открытый световой проём. При большой нагрузке ряд кабинетов повторяется этажом выше.",
+    "inference": "Для консультации при жилом доме можно взять одну сторону галереи. Остальные стороны двора могут принадлежать соседям.",
+    "sources": [
+      {
+        "title": "Arquitecnica · Health Center of Ciudad Real, ArchDaily",
+        "url": "https://www.archdaily.com/212809/health-center-of-ciudad-real-arquitecnica",
+        "note": "Архитекторы объясняют, как двор помогает ориентироваться и даёт естественный свет кабинетам и местам ожидания."
+      }
+    ]
+  },
+  {
+    "id": "modern.innerstreet",
+    "ru": "Жилой дом с внутренней улицей",
+    "en": "Housing slab with an internal street",
+    "members": [
+      "modern.verticalhousing"
+    ],
+    "pattern": "tower",
+    "span": [
+      26,
+      12
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "вход под домом",
+        "sheltered entrance"
+      ],
+      [
+        "внутренняя улица",
+        "internal street"
+      ],
+      [
+        "магазин",
+        "shop"
+      ],
+      [
+        "жилая ячейка",
+        "dwelling"
+      ],
+      [
+        "общая терраса",
+        "communal terrace"
+      ]
+    ],
+    "requires": "В одном объёме сосуществуют квартиры и повседневные общественные услуги.",
+    "avoid": "Не дублировать общественный коридор на каждом ярусе двухуровневых квартир.",
+    "plan": "На выбранном уровне продольная улица собирает квартирные входы. Общая торговая часть имеет свой участок улицы.",
+    "section": "Глубокие квартиры могут заходить выше и ниже входного уровня. Над ними располагается открытая терраса.",
+    "inference": "Жилую и торговую улицы можно показывать разными этажами. Период повторения выбирают по устройству квартиры.",
+    "sources": [
+      {
+        "title": "Architecture Classics: Unite d' Habitation / Le Corbusier | ArchDaily",
+        "url": "https://www.archdaily.com/85971/ad-classics-unite-d-habitation-le-corbusier",
+        "note": "План и разрез сопровождаются описанием проходящих через глубину дома квартир и коридоров через несколько этажей."
+      },
+      {
+        "title": "Fondation Le Corbusier · Unité d’habitation de Marseille",
+        "url": "https://www.fondationlecorbusier.fr/oeuvre-architecture/realisations-unite-dhabitation-marseille-france-1945-1952/",
+        "note": "Фонд различает пути к квартирам и торговую улицу в двух уровнях."
+      }
+    ]
+  },
+  {
+    "id": "modern.roofplay",
+    "ru": "Сад и площадка на жилой кровле",
+    "en": "Rooftop kindergarten and play terrace",
+    "members": [
+      "modern.roofkindergarten"
+    ],
+    "pattern": "open",
+    "span": [
+      16,
+      12
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "выход на крышу",
+        "roof landing"
+      ],
+      [
+        "игровая площадка",
+        "play terrace"
+      ],
+      [
+        "кладовая игрушек",
+        "toy store"
+      ],
+      [
+        "тихая группа",
+        "quiet room"
+      ],
+      [
+        "место в тени",
+        "shaded play area"
+      ]
+    ],
+    "requires": "Верхний уровень доступен детям и сопровождающим в течение дня.",
+    "avoid": "Не подменять игровое пространство всей площадью крыши и не считать высоту дома высотой детского помещения.",
+    "plan": "От выхода попадают к групповому помещению и площадке под открытым небом. Тихая часть удалена от активных игр.",
+    "section": "Площадка лежит поверх жилых этажей. Лёгкий навес и закрытая группа выступают над её плоскостью.",
+    "inference": "Показан фрагмент кровли. Детская группа может использовать соседнюю площадку по очереди с другими группами.",
+    "sources": [
+      {
+        "title": "Architecture Classics: Unite d' Habitation / Le Corbusier | ArchDaily",
+        "url": "https://www.archdaily.com/85971/ad-classics-unite-d-habitation-le-corbusier",
+        "note": "В тексте к чертежам на верхней террасе перечислены детский сад, неглубокий бассейн и другие общие занятия. Детальная разбивка площадки условна."
+      }
+    ]
+  },
+  {
+    "id": "modern.districtnodes",
+    "ru": "Жилой район с местными центрами",
+    "en": "Housing district with neighbourhood centres",
+    "members": [
+      "modern.hdbtown",
+      "modern.gamesvillage"
+    ],
+    "pattern": "cluster",
+    "span": [
+      32,
+      28
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "районный подход",
+        "district approach"
+      ],
+      [
+        "местный центр",
+        "neighbourhood centre"
+      ],
+      [
+        "ряд услуг",
+        "service row"
+      ],
+      [
+        "жилой корпус",
+        "housing block"
+      ],
+      [
+        "двор для встреч",
+        "shared court"
+      ]
+    ],
+    "requires": "В пределах пеших маршрутов работает группа жилых корпусов с общими службами.",
+    "avoid": "Не распространять набор служб постоянного района на краткую спортивную смену.",
+    "plan": "Группы домов связаны дорожками с общим центром. У каждой группы остаётся собственная площадка.",
+    "section": "Высокие дома чередуются с низкими службами и открытыми интервалами. Модуль описывает фрагмент района.",
+    "inference": "Повтор корпуса допускает новую плотность обитания после события. Очерёдность заселения и открытие служб могут расходиться.",
+    "sources": [
+      {
+        "title": "World Bank · The Hidden Wealth of Cities, chapter 15",
+        "url": "https://isomer-user-content.by.gov.sg/50/97a0a9eb-3791-48b7-9de3-06d0d1547c97/bc-2020-02-the-hidden-wealth-of-cities-15.pdf",
+        "note": "В главе о Сингапуре описано сочетание городского и соседских центров в новых жилых районах."
+      },
+      {
+        "title": "HDB · Toa Payoh Ascent",
+        "url": "https://assets.hdb.gov.sg/residential/buying-a-flat/finding-a-flat/sales-brochure/25JULBTO_pdf_selection/toa_payoh_ascent.pdf",
+        "note": "В примечаниях HDB допускается завершение жилья до части услуг квартала. Это пример соседства и этапности."
+      },
+      {
+        "title": "National Heritage Board Singapore · Toa Payoh Heritage Trail",
+        "url": "https://www.roots.gov.sg/~/media/Roots/Files/toa-payoh-heritage-trail/toapayohtrail11-brochure.pdf?la=en#page=32",
+        "note": "Раздел 1973 SEAP Games Village прослеживает смену временного размещения спортсменов продажей квартир."
+      },
+      {
+        "title": "Housing & Development Board · Tampines Town Design Guide, Town Scale",
+        "url": "https://www.hdb.gov.sg/-/media/about-us/our-role/plan-and-design-towns/town-design-guides/Tampines-Town-Design-Guide.pdf#page=14",
+        "note": "На районной схеме Tampines отмечены соседские центры и парки, отдельно показан масштаб группы домов. Это сравнительный пример другого района Сингапура."
+      }
+    ]
+  },
+  {
+    "id": "modern.repeatedflats",
+    "ru": "Квартирная секция с общей площадкой",
+    "en": "Repeated apartment stack with shared landing",
+    "members": [
+      "modern.ballotblock"
+    ],
+    "pattern": "tower",
+    "span": [
+      16,
+      14
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "холл этажа",
+        "floor lobby"
+      ],
+      [
+        "площадка соседей",
+        "shared landing"
+      ],
+      [
+        "кухонная ниша",
+        "kitchen alcove"
+      ],
+      [
+        "семейная комната",
+        "family room"
+      ],
+      [
+        "лоджия",
+        "loggia"
+      ]
+    ],
+    "requires": "Сходные по размеру квартиры допускают несколько вариантов внутренней разбивки.",
+    "avoid": "Не выводить план квартиры из способа её распределения и не считать общий сад обязательным для всех домов HDB.",
+    "plan": "На пути от подъёма к своей двери жители выходят на общую площадку. Квартиры занимают участки вдоль наружной стены.",
+    "section": "Секции повторяются над общим низом, расширенная терраса встречается реже жилых этажей.",
+    "inference": "Жеребьёвка относится к заселению. Геометрию задают положение общего подхода и выбор квартирных ячеек.",
+    "sources": [
+      {
+        "title": "SkyVille / WOHA | ArchDaily",
+        "url": "https://www.archdaily.com/800832/skyville-woha",
+        "note": "У авторов есть генплан, описание пути к квартире через общую террасу или рядом с ней и варианты планировки для каждого размера жилья. Это более поздний пространственный аналог."
+      }
+    ]
+  },
+  {
+    "id": "modern.shadefloor",
+    "ru": "Открытый общественный этаж",
+    "en": "Open communal ground floor",
+    "members": [
+      "modern.voiddeck"
+    ],
+    "pattern": "open",
+    "span": [
+      20,
+      12
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "сквозной проход",
+        "through passage"
+      ],
+      [
+        "площадка под домом",
+        "sheltered common area"
+      ],
+      [
+        "хозяйственная ниша",
+        "utility recess"
+      ],
+      [
+        "тихий стол",
+        "quiet table"
+      ],
+      [
+        "полоса скамей",
+        "bench row"
+      ]
+    ],
+    "requires": "Нижний этаж доступен соседям и защищает место встреч от солнца и дождя.",
+    "avoid": "Не застраивать проход торговыми рядами по умолчанию. Формат встречи может меняться каждый день.",
+    "plan": "Сквозная пешеходная полоса проходит вдоль свободной площадки. Между опорами можно расставить столы группами.",
+    "section": "Нижний ярус открыт с нескольких сторон, его потолок образован перекрытием верхнего жилого этажа.",
+    "inference": "Пустой промежуток между опорами способен служить и местом игры, и общей гостиной без постоянных перегородок.",
+    "sources": [
+      {
+        "title": "National Heritage Board Singapore · Community Heritage Series III, Void Decks",
+        "url": "https://www.roots.gov.sg/-/media/Roots/Images/resources/e-books/nhb_ebook_void_decks.pdf",
+        "note": "Обзор описывает открытый низ жилых домов на опорах и сменяющиеся общественные занятия."
+      }
+    ]
+  },
+  {
+    "id": "modern.fieldcinema",
+    "ru": "Передвижной показ на открытой площадке",
+    "en": "Travelling open-air cinema",
+    "members": [
+      "modern.mobilecinema"
+    ],
+    "pattern": "open",
+    "span": [
+      20,
+      24
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "подход к полю",
+        "field approach"
+      ],
+      [
+        "места зрителей",
+        "audience area"
+      ],
+      [
+        "место показа",
+        "projection point"
+      ],
+      [
+        "плоскость экрана",
+        "screen plane"
+      ],
+      [
+        "боковой проход",
+        "side aisle"
+      ]
+    ],
+    "requires": "Одно и то же оборудование обслуживает временные показы на разных площадках.",
+    "avoid": "Не превращать временное занятие поля в постоянный кинотеатр.",
+    "plan": "Места зрителей ориентированы на один край поля. Пешеходная полоса огибает поле зрения.",
+    "section": "Середина остаётся под небом. Экран выделяется над сидящими зрителями лишь на время показа.",
+    "inference": "Исторически засвидетельствовано использование открытого поля. Форма зрительской зоны и положение экрана условны.",
+    "sources": [
+      {
+        "title": "National Heritage Board Singapore · Toa Payoh Heritage Trail",
+        "url": "https://www.roots.gov.sg/~/media/Roots/Files/toa-payoh-heritage-trail/toapayohtrail11-brochure.pdf?la=en#page=35",
+        "note": "Раздел о кино в Тоа-Пайо описывает выездные показы на полях и открытых участках в выходные дни."
+      }
+    ]
+  },
+  {
+    "id": "modern.screenhall",
+    "ru": "Кинозал с районным фойе",
+    "en": "Neighbourhood cinema and foyer",
+    "members": [
+      "modern.districtcinema"
+    ],
+    "pattern": "nave",
+    "span": [
+      16,
+      24
+    ],
+    "rise": 6,
+    "rooms": [
+      [
+        "входной навес",
+        "entrance canopy"
+      ],
+      [
+        "зрительный зал",
+        "auditorium"
+      ],
+      [
+        "буфет",
+        "refreshment counter"
+      ],
+      [
+        "экранная стена",
+        "screen wall"
+      ],
+      [
+        "фойе",
+        "foyer"
+      ]
+    ],
+    "requires": "Публика собирается к началу сеанса и расходится в короткий промежуток времени.",
+    "avoid": "Не переносить число залов крупного мультиплекса в районный кинотеатр.",
+    "plan": "Фойе занимает уличный торец. Основная ось рядов обращена к экрану, боковая полоса ведёт к местам.",
+    "section": "Подъём рядов создаёт переменный объём снизу. Под его высокой частью помещается фрагмент фойе.",
+    "inference": "Из многозальной публикации взято отношение одного зала и фойе. В небольшом здании весь зрительный объём может стоять на земле.",
+    "sources": [
+      {
+        "title": "Gaumont-Pathé Alésia Cinemas / Manuelle Gautrand Architecture | ArchDaily",
+        "url": "https://www.archdaily.com/803906/gaumont-pathe-alesia-cinemas-manuelle-gautrand-architecture",
+        "note": "План нижнего уровня и разрез сопровождают описание ступенчатого потолка фойе под зрительскими рядами."
+      }
+    ]
+  },
+  {
+    "id": "modern.growcourt",
+    "ru": "Жильё с резервом для достройки",
+    "en": "Expandable housing court",
+    "members": [
+      "modern.incremental"
+    ],
+    "pattern": "court",
+    "span": [
+      24,
+      20
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "проход во двор",
+        "court entrance"
+      ],
+      [
+        "общий двор",
+        "shared court"
+      ],
+      [
+        "готовое бытовое ядро",
+        "fitted service bay"
+      ],
+      [
+        "жилая часть",
+        "dwelling"
+      ],
+      [
+        "резерв пристройки",
+        "expansion bay"
+      ]
+    ],
+    "requires": "Семьи достраивают дома в разные сроки в пределах заранее отведённых мест.",
+    "avoid": "Не превращать общую площадку в свободный участок для частной пристройки.",
+    "plan": "Готовые части жилья и незаполненные пролёты образуют края двора. Открытая сторона обращена к улице.",
+    "section": "Первый ярус допускает боковую пристройку. У верхней жилой части собственный резерв, свободный от следующего этажа.",
+    "inference": "В модели промежуточное состояние с пустыми пролётами столь же осмысленно, как застроенный ряд.",
+    "sources": [
+      {
+        "title": "Quinta Monroy / ELEMENTAL | ArchDaily",
+        "url": "https://www.archdaily.com/10775/quinta-monroy-elemental",
+        "note": "Архитекторы объясняют выбор нижнего и верхнего уровней для будущего расширения и промежуточного общего пространства."
+      },
+      {
+        "title": "ELEMENTAL Releases Plans of 4 Housing Projects for Open-Source Use | ArchDaily",
+        "url": "https://www.archdaily.com/785023/elemental-releases-plans-of-4-housing-projects-for-open-source-use",
+        "note": "Издание перечисляет опубликованные ELEMENTAL планы и разрезы четырёх проектов. Здесь учтено описание принципа, чертежи не перенесены."
+      },
+      {
+        "title": "ELEMENTAL · Quinta Monroy, Planta tercer nivel, ArchDaily",
+        "url": "https://www.archdaily.com/10775/quinta-monroy-elemental/57098ac5e58ece29ac000149-quinta-monroy-elemental-planta-tercer-nivel",
+        "note": "Опубликован план одного верхнего уровня. Внутренняя нарезка и размеры с него не снимались."
+      }
+    ]
+  },
+  {
+    "id": "modern.researchatrium",
+    "ru": "Исследовательские этажи вокруг атриума",
+    "en": "Research floors around an atrium",
+    "members": [
+      "modern.innovation"
+    ],
+    "pattern": "tower",
+    "span": [
+      18,
+      18
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "поэтажный холл",
+        "lift lobby"
+      ],
+      [
+        "площадка встреч",
+        "meeting terrace"
+      ],
+      [
+        "проектная кладовая",
+        "project store"
+      ],
+      [
+        "рабочий кабинет",
+        "study"
+      ],
+      [
+        "комната обсуждения",
+        "discussion room"
+      ]
+    ],
+    "requires": "Группам нужно сочетать незапланированные встречи и сосредоточенную работу.",
+    "avoid": "Обзор через атриум не означает общую доступность каждого рабочего кабинета.",
+    "plan": "От открытой середины к внешней стене следуют площадка встреч, небольшие переговорные и места индивидуальной работы.",
+    "section": "Внутренний объём объединяет несколько уровней. Расширенные площадки могут появляться лишь на части из них.",
+    "inference": "Частоту встреч задают общие пути и места остановки. В выбранной схеме атриум крытый.",
+    "sources": [
+      {
+        "title": "Innovation Center UC - Anacleto Angelini / Alejandro Aravena | ELEMENTAL | ArchDaily",
+        "url": "https://www.archdaily.com/549152/innovation-center-uc-anacleto-angelini-alejandro-aravena-elemental?ad_medium=projects_tab&ad_source=search",
+        "note": "Вместе с планом первого уровня проектировщики описывают видимый изнутри атриум, места общения в холлах и поднятые над землёй площади."
+      }
+    ]
+  },
+  {
+    "id": "modern.suspendedroom",
+    "ru": "Подвесная жилая студия",
+    "en": "Suspended residential studio",
+    "members": [
+      "modern.writersretreat"
+    ],
+    "pattern": "gallery",
+    "span": [
+      8,
+      16
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "переход",
+        "access landing"
+      ],
+      [
+        "стол для работы",
+        "writing desk"
+      ],
+      [
+        "кухонный угол",
+        "kitchenette"
+      ],
+      [
+        "спальное место",
+        "sleeping nook"
+      ],
+      [
+        "стол для гостей",
+        "shared table"
+      ]
+    ],
+    "requires": "Небольшое жильё вписано в существующее пространство между опорами большего сооружения.",
+    "avoid": "Не приписывать всей несущей постройке функцию писательского жилья.",
+    "plan": "В вытянутом помещении сменяются места для общения, еды и работы. Спальное место занимает дальний край.",
+    "section": "Жилой объём висит между землёй и высоким навесом. Верхняя конструкция лежит за пределами изображённой ячейки.",
+    "inference": "Последовательность занятий заменяет коридор с изолированными комнатами. Отдельный рабочий угол предложен для резиденции.",
+    "sources": [
+      {
+        "title": "Pritzker Architecture Prize · Alejandro Aravena, Writer’s Cabin, image book",
+        "url": "https://www.pritzkerprize.com/sites/default/files/file_fields/field_files_inline/2016-Pritzker-Prize-Image_Book_0.pdf#page=33",
+        "note": "Подпись Writer’s Cabin объясняет линейную форму между колоннами, цепочку занятий и подвеску под существующим навесом."
+      }
+    ]
+  },
+  {
+    "id": "modern.careterrace",
+    "ru": "Жильё старших над районными службами",
+    "en": "Senior housing above neighbourhood services",
+    "members": [
+      "modern.seniorhousing"
+    ],
+    "pattern": "terrace",
+    "span": [
+      24,
+      20
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "общая площадь",
+        "community plaza"
+      ],
+      [
+        "сад жильцов",
+        "residents’ garden"
+      ],
+      [
+        "служба ухода",
+        "care suite"
+      ],
+      [
+        "квартира",
+        "apartment"
+      ],
+      [
+        "обеденная терраса",
+        "dining terrace"
+      ]
+    ],
+    "requires": "У посетителей районных служб и постоянных жильцов разные распорядки.",
+    "avoid": "Не выводить вместимость квартир из числа мест в общедоступной столовой.",
+    "plan": "Внизу пешеходная площадь переходит в ряд повседневных услуг. Жилые секции обращены к отдельному верхнему саду.",
+    "section": "Общественный низ, уровень кабинетов и озеленённая жилая часть образуют три пояса.",
+    "inference": "Ступени модели делают видимым переход от районной площади к пространству жильцов. Конкретный профиль отступов условен.",
+    "sources": [
+      {
+        "title": "Kampung Admiralty / WOHA | ArchDaily",
+        "url": "https://www.archdaily.com/904646/kampung-admiralty-woha",
+        "note": "План и разрез показывают многослойный комплекс. Авторы различают нижнюю площадь, средний медицинский центр и верхний парк с квартирами."
+      }
+    ]
+  },
+  {
+    "id": "modern.stallcourt",
+    "ru": "Ряды кухонь с общими столами",
+    "en": "Food stalls with shared dining",
+    "members": [
+      "modern.hawker"
+    ],
+    "pattern": "hall",
+    "span": [
+      22,
+      18
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "крытый подход",
+        "covered approach"
+      ],
+      [
+        "общие столы",
+        "shared tables"
+      ],
+      [
+        "место возврата посуды",
+        "tray return"
+      ],
+      [
+        "кухонная ячейка",
+        "cooking stall"
+      ],
+      [
+        "полоса выдачи",
+        "serving aisle"
+      ]
+    ],
+    "requires": "Отдельные продавцы делят площадь обеденного зала с повторным использованием столов.",
+    "avoid": "Не привязывать столики к одному продавцу и не принимать центральную схему за единственно возможную.",
+    "plan": "Небольшие кухни стоят вдоль краёв. Проход для выбора еды и ожидания отделяет прилавки от общих столов.",
+    "section": "Под единым высоким покрытием размещаются более низкие ячейки продавцов. Боковые края могут быть открыты.",
+    "inference": "Для сравнения выбран центральный зал. Из того же набора частей возможны решётка рядов, одна ось или свободная композиция.",
+    "sources": [
+      {
+        "title": "World Bank · The Hidden Wealth of Cities, chapter 15, figure 15.5",
+        "url": "https://isomer-user-content.by.gov.sg/50/97a0a9eb-3791-48b7-9de3-06d0d1547c97/bc-2020-02-the-hidden-wealth-of-cities-15.pdf",
+        "note": "Рисунок 15.5 сопоставляет четыре варианта взаимного расположения торговых мест и обеденных столов."
+      }
+    ]
+  },
+  {
+    "id": "modern.cooktogether",
+    "ru": "Кухня совместного приготовления",
+    "en": "Shared cooking and dining space",
+    "members": [
+      "modern.mealkitchen"
+    ],
+    "pattern": "workshop",
+    "span": [
+      13,
+      11
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "место встречи",
+        "greeting area"
+      ],
+      [
+        "общий рабочий стол",
+        "shared worktable"
+      ],
+      [
+        "мойка",
+        "wash-up area"
+      ],
+      [
+        "место готовки",
+        "cooking area"
+      ],
+      [
+        "обеденный стол",
+        "dining table"
+      ]
+    ],
+    "requires": "Соседи участвуют в приготовлении еды и остаются за столом.",
+    "avoid": "Не сводить участие к очереди у раздачи. Постоянное строительство отдельной столовой необязательно.",
+    "plan": "Короткое плечо объединяет готовку и мойку, длинное связывает общий рабочий стол с местом трапезы.",
+    "section": "Занятия помещаются под одним покрытием. В жилом доме ту же роль может выполнить перекрытие открытого этажа.",
+    "inference": "Взято соседство кухни и трапезы под общей крышей. Расстановка столов и встраивание в жилой дом предложены отдельно.",
+    "sources": [
+      {
+        "title": "Dapur Naga Communal Kitchen and Dining Space / Bamboo U | ArchDaily",
+        "url": "https://www.archdaily.com/1022886/dapur-naga-communal-kitchen-and-dining-space-bamboo-u",
+        "note": "Авторы описывают открытую общую кухню и обеденную площадку под единой кровлей на склоне. Это пространственный аналог другой общины."
+      },
+      {
+        "title": "ateliermob + Colectivo Warehouse · Community Kitchen of Terras da Costa, Floor Plan, ArchDaily",
+        "url": "https://www.archdaily.com/775891/community-kitchen-of-terras-da-costa-ateliermob-plus-projecto-warehouse/56298312e58ece22ae00006f-community-kitchen-of-terras-da-costa-ateliermob-plus-projecto-warehouse-floor-plan",
+        "note": "Опубликованный план другой общественной кухни дополняет описание общей трапезы. Угол между рабочими поверхностями в модели выбран самостоятельно."
+      }
+    ]
+  },
+  {
+    "id": "modern.lightframe",
+    "ru": "Открытый каркасный павильон",
+    "en": "Open space-frame pavilion",
+    "members": [
+      "modern.printednode"
+    ],
+    "pattern": "open",
+    "span": [
+      12,
+      12
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "подход",
+        "approach"
+      ],
+      [
+        "место под сводом",
+        "sheltered space"
+      ],
+      [
+        "место смотрителя",
+        "attendant’s spot"
+      ],
+      [
+        "центр показа",
+        "display centre"
+      ],
+      [
+        "обход по краю",
+        "perimeter walk"
+      ]
+    ],
+    "requires": "Переход через небольшой павильон или осмотр самой конструкции составляет часть выставки.",
+    "avoid": "Не считать изготовление отдельных узлов печатью всего здания и не вводить обязательные стены.",
+    "plan": "Под свободным контуром покрытия можно пройти к центру с нескольких сторон. Вдоль кромки оставлена дорожка.",
+    "section": "Открытый каркас поднимается над серединой и опускается к отдельным опорам.",
+    "inference": "Профиль кровли, маршрут и место дежурного условны. Из исследования взято различие между повторяющимися элементами и их индивидуальными соединениями.",
+    "sources": [
+      {
+        "title": "Urban Redevelopment Authority Singapore · President’s Design Award, AirMesh Pavilion",
+        "url": "https://www.ura.gov.sg/-/media/Corporate/Media-Room/2021/Jun/pr21-22a.pdf#page=6",
+        "note": "Раздел AirMesh Pavilion описывает пространственный каркас из стержней и индивидуальных соединений на открытой возвышенности."
+      }
+    ]
+  },
+  {
+    "id": "modern.shadedclass",
+    "ru": "Классы с теневой площадкой",
+    "en": "Classrooms with a shaded outdoor room",
+    "members": [
+      "modern.climateschool"
+    ],
+    "pattern": "court",
+    "span": [
+      20,
+      16
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "навес у входа",
+        "entrance canopy"
+      ],
+      [
+        "учебный двор",
+        "learning court"
+      ],
+      [
+        "учительская",
+        "staff room"
+      ],
+      [
+        "класс",
+        "classroom"
+      ],
+      [
+        "теневые ступени",
+        "shaded steps"
+      ]
+    ],
+    "requires": "В тёплое время часть занятий проходит на воздухе, рядом есть классы с рассеянным светом.",
+    "avoid": "Не превращать все наружные проходы в закрытые коридоры или форму двора в обязательный климатический рецепт.",
+    "plan": "Группа классов и помещение учителей обращены к общей площадке. Её открытый край ведёт к дворовой дорожке.",
+    "section": "Тихая площадка чуть понижена относительно классов, над помещениями оставлен высокий объём кровли.",
+    "inference": "Набор занятий и разница высот опираются на описание школы. Охват площадки с трёх сторон выбран для модели.",
+    "sources": [
+      {
+        "title": "Kéré Architecture · Dano Secondary School",
+        "url": "https://www.kerearchitecture.com/work/building/dano-secondary-school",
+        "note": "Архитектор описывает классы, отдельную заглублённую площадку в тени и подвесные сводчатые элементы под кровлей."
+      },
+      {
+        "title": "Gando Primary School / Kéré Architecture | ArchDaily",
+        "url": "https://www.archdaily.com/785955/primary-school-in-gando-kere-architecture?ad_medium=top100",
+        "note": "План и разрез другой школы Кере показывают сравнимую задачу укрытия классов. В Гандо архитектор особо выделяет большой свес крыши."
+      }
+    ]
+  },
+  {
+    "id": "modern.floatingclass",
+    "ru": "Модули классов у общей галереи",
+    "en": "Amphibious classrooms along a common walkway",
+    "members": [
+      "modern.amphibiousschool"
+    ],
+    "pattern": "gallery",
+    "span": [
+      12,
+      26
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "переход с берега",
+        "shore landing"
+      ],
+      [
+        "учебная галерея",
+        "classroom walkway"
+      ],
+      [
+        "комната учителя",
+        "teacher’s office"
+      ],
+      [
+        "класс",
+        "classroom"
+      ],
+      [
+        "открытый помост",
+        "open deck"
+      ]
+    ],
+    "requires": "Уровень воды сезонно меняется, школа сохраняет связь между обособленными модулями.",
+    "avoid": "Не смешивать плавучесть в сезон разлива с плаванием между поселениями.",
+    "plan": "Наружная ось связывает отдельные прямоугольные объёмы, открытый помост и места занятий.",
+    "section": "В сухой сезон школа опирается на участок, в высокий сезон поднимается с водой. Число обитаемых ярусов остаётся прежним.",
+    "inference": "Смена состояния воды меняет положение настила относительно берега. Узлы крепления и допустимые перемещения не задаются.",
+    "sources": [
+      {
+        "title": "Archnet > Site > Arcadia Education Project",
+        "url": "https://www.archnet.org/sites/19009",
+        "note": "Каталог описывает независимые соединённые модули, один общий проход, открытый помост и сезонную посадку на грунт."
+      },
+      {
+        "title": "JK AYA · Arcadia Project, Dhaka, Section AA, Classroom Module",
+        "url": "https://aya.jkcement.com/wp-content/uploads/2025/03/April_2018.pdf#page=78",
+        "note": "Лист Section AA (Classroom Module) показывает поднятый настил и отдельную кровлю над учебным пролётом."
+      }
+    ]
+  },
+  {
+    "id": "modern.wardcourts",
+    "ru": "Больничные дворы с водным зеркалом",
+    "en": "Hospital courtyards along a watercourse",
+    "members": [
+      "modern.coastalhospital"
+    ],
+    "pattern": "court",
+    "span": [
+      28,
+      24
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "крытый подход",
+        "covered approach"
+      ],
+      [
+        "лечебный двор",
+        "ward courtyard"
+      ],
+      [
+        "пост ухода",
+        "care station"
+      ],
+      [
+        "палата",
+        "ward"
+      ],
+      [
+        "галерея у воды",
+        "waterside walk"
+      ]
+    ],
+    "requires": "Участок позволяет сочетать дневное посещение, длительное пребывание и сбор дождевой воды.",
+    "avoid": "Не переносить на каждую больницу водоём или единственную форму двора.",
+    "plan": "Невысокие крылья группируются вокруг двора. Вдоль свободной стороны проходит водная полоса, связывающая несколько дворов зрительно.",
+    "section": "Галереи дают затенённый край палатам. Открытое пространство двора и водной полосы ниже уровня кровель.",
+    "inference": "Модуль представляет один двор большой больницы. При повторении меняется направление галереи и характер пребывания.",
+    "sources": [
+      {
+        "title": "Kashef Chowdhury – URBANA · Friendship Hospital Satkhira, ArchDaily",
+        "url": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana?ad_campaign=normal-tag",
+        "note": "С планом первого этажа опубликовано описание последовательности дворов, стационарного и амбулаторного приёма и водного канала."
+      },
+      {
+        "title": "Kashef Chowdhury / URBANA · Friendship Hospital Satkhira, Perspective Section, ArchDaily",
+        "url": "https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana/5d9f2f5e284dd1ca50000055-friendship-hospital-satkhira-kashef-chowdhury-urbana-perspective-section",
+        "note": "Дополнительный источник формы объёмов — опубликованный перспективный разрез. Точные высоты не перенесены."
+      }
+    ]
+  },
+  {
+    "id": "modern.riverclinic",
+    "ru": "Клиника на судне",
+    "en": "River clinic aboard a vessel",
+    "members": [
+      "modern.hospitalbarge"
+    ],
+    "pattern": "gallery",
+    "span": [
+      9,
+      24
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "сходни",
+        "gangway"
+      ],
+      [
+        "место ожидания",
+        "waiting area"
+      ],
+      [
+        "кладовая",
+        "stores"
+      ],
+      [
+        "кабинет приёма",
+        "consultation room"
+      ],
+      [
+        "бортовой проход",
+        "deck passage"
+      ]
+    ],
+    "requires": "Медицинская команда прибывает к разным береговым поселениям, приём идёт во время стоянки.",
+    "avoid": "Не выводить внутреннюю планировку реального судна из его прежнего назначения или общей длины.",
+    "plan": "Предложен продольный проход, связывающий приём и ожидание. На берегу может оставаться часть очереди.",
+    "section": "Низкий ряд помещений размещён на общей палубе. Относительная высота подхода меняется вместе с уровнем реки.",
+    "inference": "Организация подтверждает переоборудование баржи и смену обслуживаемых берегов. Положение кабинета и один используемый ярус гипотетичны.",
+    "sources": [
+      {
+        "title": "Friendship · Mobile Medics",
+        "url": "https://friendship.ngo/mobile-medics/",
+        "note": "Описано превращение речной баржи в плавучую больницу для меняющихся островов и берегов."
+      }
+    ]
+  },
+  {
+    "id": "modern.librarylayers",
+    "ru": "Медиатека с ярусами разной активности",
+    "en": "Library with activity levels",
+    "members": [
+      "modern.medialibrary"
+    ],
+    "pattern": "tower",
+    "span": [
+      24,
+      18
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "внутренняя площадь",
+        "indoor square"
+      ],
+      [
+        "читальный зал",
+        "reading room"
+      ],
+      [
+        "справочная стойка",
+        "information desk"
+      ],
+      [
+        "тихая ниша",
+        "quiet alcove"
+      ],
+      [
+        "событийный зал",
+        "event hall"
+      ]
+    ],
+    "requires": "События, групповая работа и спокойное чтение должны сосуществовать в одном здании.",
+    "avoid": "Не отводить всю библиотеку под хранение фондов и не считать каждый уровень самостоятельным учреждением.",
+    "plan": "Входная площадь продолжается к событийным помещениям. На других ярусах общие пути выходят к студиям и читальным местам.",
+    "section": "Между просторным первым уровнем и верхним залом помещён более плотный ярус малых комнат.",
+    "inference": "Ярус в схеме отражает режим использования. Высоту большого зала можно показать открытым промежутком над соседними малыми помещениями.",
+    "sources": [
+      {
+        "title": "Oodi Helsinki Central Library / ALA Architects | ArchDaily",
+        "url": "https://www.archdaily.com/907675/oodi-helsinki-central-library-ala-architects",
+        "note": "Авторы описывают три разных по характеру уровня и публикуют разрез здания."
+      },
+      {
+        "title": "Floors - Oodi",
+        "url": "https://oodihelsinki.fi/en/facilities/floors/",
+        "note": "Библиотека перечисляет текущие занятия и помещения каждого этажа."
+      }
+    ]
+  },
+  {
+    "id": "modern.soundrooms",
+    "ru": "Студия с несколькими помещениями",
+    "en": "Multi-room recording suite",
+    "members": [
+      "modern.publicstudio"
+    ],
+    "pattern": "workshop",
+    "span": [
+      12,
+      9
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "место встречи",
+        "arrival area"
+      ],
+      [
+        "зал записи",
+        "recording room"
+      ],
+      [
+        "аппаратная",
+        "control room"
+      ],
+      [
+        "голосовая кабина",
+        "vocal booth"
+      ],
+      [
+        "монтажная",
+        "editing room"
+      ]
+    ],
+    "requires": "Группы бронируют совместную запись, работу с голосом или последующий монтаж.",
+    "avoid": "Не превращать соседство студий в гарантированную звукоизоляцию. У небольшого проекта монтажная может быть общей для нескольких групп.",
+    "plan": "Посетитель из небольшого холла попадает в зал или комнату монтажа. Кабина примыкает к рабочей части студии.",
+    "section": "Компактные комнаты вложены в один этаж общественного здания. Верхняя пустота большого зала им не нужна.",
+    "inference": "Состав помещений опубликован библиотекой. Поворот рабочего крыла и взаимное положение комнат выбраны для примера.",
+    "sources": [
+      {
+        "title": "Floors - Oodi",
+        "url": "https://oodihelsinki.fi/en/facilities/floors/",
+        "note": "В перечне второго этажа названы студия с аппаратной и кабиной, отдельная запись речи и монтаж."
+      }
+    ]
+  },
+  {
+    "id": "modern.fabrication",
+    "ru": "Общая мастерская и проверка образцов",
+    "en": "Shared fabrication and prototype studio",
+    "members": [
+      "modern.makerspace",
+      "modern.prototyping"
+    ],
+    "pattern": "workshop",
+    "span": [
+      18,
+      14
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "место выдачи",
+        "check-out counter"
+      ],
+      [
+        "общий верстак",
+        "shared bench"
+      ],
+      [
+        "хранение материалов",
+        "material store"
+      ],
+      [
+        "зона изготовления",
+        "fabrication bay"
+      ],
+      [
+        "стол разбора",
+        "review table"
+      ]
+    ],
+    "requires": "Участники делают небольшие серии или единичные образцы и возвращают их на обсуждение.",
+    "avoid": "Не приравнивать библиотечный доступ по записи к промышленному производству по сменам.",
+    "plan": "Одно крыло занимает свободная рабочая зона, другое служит для изготовления. Стол обсуждения расположен у их стыка.",
+    "section": "Основная мастерская под высокой кровлей допускает перемещение столов. Закрытые ниши вдоль края могут быть ниже.",
+    "inference": "Функция разбора нужна и для учебной работы, и для опытной детали. У корпоративной мастерской её выполняет своя группа.",
+    "sources": [
+      {
+        "title": "David T. Beals III Studio for Art + Technology / Gould Evans | ArchDaily",
+        "url": "https://www.archdaily.com/895999/david-t-beals-iii-studio-for-art-plus-technology-gould-evans",
+        "note": "Опубликованы ситуационный план и описание светлого объёма мастерской рядом с местом показа и разбора работ."
+      },
+      {
+        "title": "Urban Workshop - Oodi",
+        "url": "https://oodihelsinki.fi/en/services/urban-workshop/",
+        "note": "Библиотека указывает условия использования общей мастерской и резервирования оборудования."
+      }
+    ]
+  },
+  {
+    "id": "modern.leasedfloor",
+    "ru": "Арендуемый этаж с кабинетами у окон",
+    "en": "Leased office floor with perimeter rooms",
+    "members": [
+      "modern.officeframe",
+      "modern.professionalblock"
+    ],
+    "pattern": "tower",
+    "span": [
+      18,
+      16
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "поэтажный холл",
+        "floor lobby"
+      ],
+      [
+        "общий коридор",
+        "shared corridor"
+      ],
+      [
+        "место секретаря",
+        "reception desk"
+      ],
+      [
+        "кабинет у окна",
+        "window office"
+      ],
+      [
+        "приёмная",
+        "waiting room"
+      ]
+    ],
+    "requires": "Несколько арендаторов используют один вертикальный подъём и делят этаж на кабинеты.",
+    "avoid": "Не делать большие окна доказательством медицинской функции или металлического каркаса.",
+    "plan": "От общего холла путь расходится к небольшим приёмным. Более длительная работа вынесена к окнам.",
+    "section": "Над первым этажом повторяются ярусы с крупными оконными проёмами. Линии перегородок могут меняться между ярусами.",
+    "inference": "Каркас и дневное освещение известны по разным деловым домам. У выбранной секции состав арендаторов меняется без перестройки фасада.",
+    "sources": [
+      {
+        "title": "Home Insurance Building | Chicago Architecture Center",
+        "url": "https://www.architecture.org/online-resources/buildings-of-chicago/home-insurance-building",
+        "note": "Исторический обзор связывает каркас с возможностями высотного конторского дома."
+      },
+      {
+        "title": "Reliance Building | Chicago Architecture Center",
+        "url": "https://www.architecture.org/online-resources/buildings-of-chicago/reliance-building/",
+        "note": "Центр описывает кабинеты врачей и стоматологов и дневной свет через крупные окна."
+      }
+    ]
+  },
+  {
+    "id": "modern.civicaxes",
+    "ru": "Пересечение городских осей",
+    "en": "Crossing of civic axes",
+    "members": [
+      "modern.plannedcapital"
+    ],
+    "pattern": "open",
+    "span": [
+      32,
+      30
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "городской подход",
+        "city approach"
+      ],
+      [
+        "место пересечения",
+        "central crossing"
+      ],
+      [
+        "полоса городских служб",
+        "civic services"
+      ],
+      [
+        "парадная перспектива",
+        "ceremonial vista"
+      ],
+      [
+        "жилое направление",
+        "residential axis"
+      ]
+    ],
+    "requires": "Разные части проектируемой столицы организованы относительно крупных направлений движения.",
+    "avoid": "Не сводить целую столицу к перекрёстку. Оси не обязаны быть прямыми, перпендикулярными и равной длины.",
+    "plan": "Поперечный путь между жилыми районами встречает направление к представительским зданиям. По сторонам остаются группы учреждений.",
+    "section": "Открытые интервалы над магистральными пространствами позволяют читать ритм окружающих корпусов. Высота относится к одному их ярусу.",
+    "inference": "Модуль показывает пересечение двух городских направлений и открытые промежутки между корпусами. Остальной город остаётся за границами фрагмента.",
+    "sources": [
+      {
+        "title": "Brasilia - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/445/",
+        "note": "ЮНЕСКО выделяет пересечение монументальной и транспортной осей как основу городского замысла."
+      }
+    ]
+  },
+  {
+    "id": "modern.civicforecourt",
+    "ru": "Площадь самостоятельных учреждений",
+    "en": "Square between independent institutions",
+    "members": [
+      "modern.branches"
+    ],
+    "pattern": "open",
+    "span": [
+      28,
+      24
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "подход к площади",
+        "square approach"
+      ],
+      [
+        "парадное поле",
+        "ceremonial ground"
+      ],
+      [
+        "место подготовки",
+        "event staging area"
+      ],
+      [
+        "фон церемонии",
+        "ceremonial backdrop"
+      ],
+      [
+        "боковая терраса",
+        "side terrace"
+      ]
+    ],
+    "requires": "Несколько самостоятельных зданий участвуют в общем представительском ансамбле.",
+    "avoid": "Не соединять внутренние помещения учреждений только потому, что их фасады выходят на одну площадь.",
+    "plan": "Свободное поле позволяет видеть разные фасады с нескольких подходов. Подготовка события остаётся на периферии.",
+    "section": "Пространство открыто до неба. Масштаб задают цоколи и первые ярусы окружающих зданий.",
+    "inference": "Треугольное расположение исходного ансамбля здесь обобщено до нескольких самостоятельных фронтов общего пространства.",
+    "sources": [
+      {
+        "title": "Praça dos Três Poderes representa a essência da República — Senado Notícias",
+        "url": "https://www12.senado.leg.br/noticias/materias/2006/12/29/praca-dos-tres-poderes-representa-a-essencia-da-republica",
+        "note": "Сенат Бразилии описывает три резиденции, окружающие общую площадь, и церемониальную роль ансамбля."
+      }
+    ]
+  },
+  {
+    "id": "modern.pairedchambers",
+    "ru": "Парные залы над общим основанием",
+    "en": "Paired assembly chambers on a shared podium",
+    "members": [
+      "modern.parliament"
+    ],
+    "pattern": "cluster",
+    "span": [
+      30,
+      22
+    ],
+    "rise": 6,
+    "rooms": [
+      [
+        "парадный подход",
+        "ceremonial approach"
+      ],
+      [
+        "общая платформа",
+        "shared podium"
+      ],
+      [
+        "административный корпус",
+        "office block"
+      ],
+      [
+        "зал заседаний",
+        "assembly chamber"
+      ],
+      [
+        "второй зал",
+        "second chamber"
+      ]
+    ],
+    "requires": "Две палаты заседают отдельно, а повседневная работа требует множества меньших помещений.",
+    "avoid": "Не превращать палаты в последовательные проходные комнаты и не выводить число заседаний из числа этажей.",
+    "plan": "Два крупных объёма сопоставлены на общем основании. Небольшие рабочие помещения сгруппированы в отдельной части.",
+    "section": "Невысокая платформа поддерживает высокие залы со своими покрытиями, рядом выделяется вертикальная группа кабинетов.",
+    "inference": "Для двух видов работы приняты разные пропорции. Источники по-разному указывают этажность башен, конкретное число не используется.",
+    "sources": [
+      {
+        "title": "Architecture Classics: National Congress / Oscar Niemeyer | ArchDaily",
+        "url": "https://www.archdaily.com/773568/ad-classics-national-congress-oscar-niemeyer",
+        "note": "Публикация содержит план, описание двух залов и отделённых от них башен с кабинетами."
+      },
+      {
+        "title": "Praça dos Três Poderes representa a essência da República — Senado Notícias",
+        "url": "https://www12.senado.leg.br/noticias/materias/2006/12/29/praca-dos-tres-poderes-representa-a-essencia-da-republica",
+        "note": "Официальное описание также различает объёмы палат и административные башни."
+      }
+    ]
+  },
+  {
+    "id": "modern.justiceatrium",
+    "ru": "Судебное учреждение с общим холлом",
+    "en": "Court building with a public hall",
+    "members": [
+      "modern.supremecourt"
+    ],
+    "pattern": "hall",
+    "span": [
+      22,
+      18
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "парадная дверь",
+        "main entrance"
+      ],
+      [
+        "светлый холл",
+        "daylit hall"
+      ],
+      [
+        "справочная стойка",
+        "information desk"
+      ],
+      [
+        "зал слушаний",
+        "hearing room"
+      ],
+      [
+        "место ожидания",
+        "waiting area"
+      ]
+    ],
+    "requires": "Публичное ожидание, слушания и повседневная канцелярская работа занимают разные объёмы.",
+    "avoid": "Не предполагать, что каждое слушание открыто для всех, и не воспроизводить внутреннее устройство конкретного суда.",
+    "plan": "Общий холл служит местом ориентации между крыльями с помещениями разного размера.",
+    "section": "Высокая середина даёт свет месту ожидания. Вдоль края размещается один или несколько обычных этажей.",
+    "inference": "Принцип связи через светлый холл заимствован из примера расширения здания суда в другой стране. Ранг учреждения не определяет план.",
+    "sources": [
+      {
+        "title": "US Courthouse / Thomas Phifer and Partners | ArchDaily",
+        "url": "https://www.archdaily.com/81250/us-courthouse-thomas-phifer",
+        "note": "Архитекторы сопровождают план описанием светлого атриума между старым и новым корпусами, с залами и местами ожидания."
+      }
+    ]
+  },
+  {
+    "id": "modern.receptionfront",
+    "ru": "Представительское здание с парадным фронтом",
+    "en": "Ceremonial frontage and working offices",
+    "members": [
+      "modern.executivepalace"
+    ],
+    "pattern": "gallery",
+    "span": [
+      24,
+      16
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "парадный порог",
+        "ceremonial threshold"
+      ],
+      [
+        "приёмный зал",
+        "reception hall"
+      ],
+      [
+        "подготовка приёма",
+        "event preparation"
+      ],
+      [
+        "рабочий кабинет",
+        "office"
+      ],
+      [
+        "боковая галерея",
+        "side gallery"
+      ]
+    ],
+    "requires": "Периодические церемонии происходят у здания, постоянно занятого административной работой.",
+    "avoid": "Не принимать рабочую резиденцию за постоянное жильё и не реконструировать реальный служебный маршрут.",
+    "plan": "Передняя анфилада объединяет крупные помещения для приёмов, повторяемые рабочие комнаты могут занимать боковой корпус.",
+    "section": "Выраженный горизонтальный фронт и поднятое покрытие придают масштаб приёму. Рабочие ярусы могут быть ниже.",
+    "inference": "Из источников взято различие парадного фасада и дополнительных корпусов. Анфилада представляет авторский способ разместить публичную функцию.",
+    "sources": [
+      {
+        "title": "Guia Roteiros Brasília · Palácio do Planalto",
+        "url": "https://biblioteca.cl.df.gov.br/dspace/bitstream/123456789/633/1/Guia-Roteiros-Brasilia-Portugues_.pdf#page=44",
+        "note": "В путеводителе Бразилиа у дворца выделены основной объём, пристройки и связь архитектуры главного фасада с церемониалом."
+      },
+      {
+        "title": "Praça dos Três Poderes representa a essência da República — Senado Notícias",
+        "url": "https://www12.senado.leg.br/noticias/materias/2006/12/29/praca-dos-tres-poderes-representa-a-essencia-da-republica",
+        "note": "Указана представительская функция резиденции исполнительной власти в дни официальных церемоний."
+      }
+    ]
+  },
+  {
+    "id": "modern.stagepodium",
+    "ru": "Зрелищные залы на общей террасе",
+    "en": "Performance halls on a shared terrace",
+    "members": [
+      "modern.performingarts"
+    ],
+    "pattern": "cluster",
+    "span": [
+      30,
+      24
+    ],
+    "rise": 7,
+    "rooms": [
+      [
+        "пешеходный подъём",
+        "pedestrian ascent"
+      ],
+      [
+        "общая терраса",
+        "shared terrace"
+      ],
+      [
+        "место подготовки",
+        "rehearsal room"
+      ],
+      [
+        "главный зал",
+        "main auditorium"
+      ],
+      [
+        "камерный зал",
+        "recital hall"
+      ]
+    ],
+    "requires": "Несколько представлений могут начинаться в разное время в соседних залах.",
+    "avoid": "Не объединять независимые зрительные объёмы под обязательной общей кровлей.",
+    "plan": "Одна платформа формирует зону встречи. К собственным фойе двух залов можно пройти с разных участков террасы.",
+    "section": "Над единым основанием читаются отдельные высокие покрытия. Открытая терраса проходит между ними.",
+    "inference": "Вместимость программ может меняться независимо. Деление залов на большой и камерный служит вариантом для модели.",
+    "sources": [
+      {
+        "title": "Sydney Opera House - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/166/",
+        "note": "Описание ЮНЕСКО различает группы оболочек, два основных зала и ресторан на платформе с пешеходными террасами."
+      },
+      {
+        "title": "ARM Architecture · Sydney Opera House Concert Hall Renewal, Plan Level 2, ArchDaily",
+        "url": "https://www.archdaily.com/1006331/sydney-opera-house-concert-hall-renewal-arm-architecture/64f22fedfc8104191703b4fc-sydney-opera-house-concert-hall-renewal-arm-architecture-plan-level-2",
+        "note": "План одного уровня при обновлении концертного зала относится к отдельной части ансамбля. Устройство всей платформы описано ЮНЕСКО."
+      }
+    ]
+  },
+  {
+    "id": "modern.carvedmuseum",
+    "ru": "Музей с атриумом в прежнем хранилище",
+    "en": "Museum with a carved industrial atrium",
+    "members": [
+      "modern.silogallery"
+    ],
+    "pattern": "tower",
+    "span": [
+      18,
+      18
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "входная галерея",
+        "entrance gallery"
+      ],
+      [
+        "вырезанный атриум",
+        "carved atrium"
+      ],
+      [
+        "подготовка экспонатов",
+        "exhibit preparation"
+      ],
+      [
+        "камерная экспозиция",
+        "intimate gallery"
+      ],
+      [
+        "обходная галерея",
+        "balcony gallery"
+      ]
+    ],
+    "requires": "Прежний промышленный объём сохраняет признаки повторявшихся ячеек после смены назначения.",
+    "avoid": "Не считать весь объём старого склада полезной площадью музея или свободным для прохода.",
+    "plan": "Внутри группы прежних ёмкостей освобождено общее пространство. Сохранившиеся края задают разную глубину выставочных залов.",
+    "section": "Просвет атриума объединяет ярусы и открывает вид на обрезанные старые формы. Полы располагаются по его краям.",
+    "inference": "Одну часть промышленного следа можно оставить видимой, другую приспособить для экспозиции. Конструктивная возможность вмешательства не рассчитывается.",
+    "sources": [
+      {
+        "title": "Architecture Tour - Zeitz MOCAA",
+        "url": "https://zeitzmocaa.museum/audio-tour/afrisam-architecture-tour/",
+        "note": "Музей объясняет превращение зернохранилища и образ зерна как основу вырезанного атриума."
+      },
+      {
+        "title": "Heatherwick Studio · Zeitz MOCAA, plans and sections AA and BB",
+        "url": "https://cdn.ca.emap.com/wp-content/uploads/sites/12/2018/01/zeitzmocaabyheatherwickstudiodrawings_263163386.pdf",
+        "note": "На планах нескольких этажей обозначен атриум. В разрезах AA и BB видно, как большой вырез соседствует с повторяющимися уровнями."
+      }
+    ]
+  },
+  {
+    "id": "modern.freightdeck",
+    "ru": "Грузовая эстакада между предприятиями",
+    "en": "Elevated freight link between workplaces",
+    "members": [
+      "modern.elevatedfreight"
+    ],
+    "pattern": "linear",
+    "span": [
+      10,
+      30
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "начало пролёта",
+        "span approach"
+      ],
+      [
+        "поднятый путь",
+        "elevated track"
+      ],
+      [
+        "рабочая площадка",
+        "work platform"
+      ],
+      [
+        "складской ярус",
+        "warehouse level"
+      ],
+      [
+        "примыкание цеха",
+        "factory frontage"
+      ]
+    ],
+    "requires": "Перемещение грузов связано с верхними этажами соседних предприятий.",
+    "avoid": "Не считать каждый пролёт станцией или непрерывным крытым складом.",
+    "plan": "Протяжённый путь получает локальные расширения там, где с ним соседствуют здания-получатели.",
+    "section": "Улица остаётся ниже. Рабочая отметка эстакады соотносится с верхним уровнем склада.",
+    "inference": "Один модуль передаёт только соседство пути и получателя. Продолжение линии выходит за его края.",
+    "sources": [
+      {
+        "title": "Friends of the High Line · High Line Fact Sheet",
+        "url": "https://assets.thehighline.org/pdf/high_line_fact_sheet.pdf#page=1",
+        "note": "Историческая справка прослеживает подъём железной дороги и доставку товаров к верхним этажам фабрик и складов."
+      }
+    ]
+  },
+  {
+    "id": "modern.viaductwalk",
+    "ru": "Парк на линейной конструкции",
+    "en": "Linear park on a former viaduct",
+    "members": [
+      "modern.viaductpark"
+    ],
+    "pattern": "linear",
+    "span": [
+      10,
+      30
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "подъём в парк",
+        "park ascent"
+      ],
+      [
+        "прогулочная полоса",
+        "promenade"
+      ],
+      [
+        "место ухода за садом",
+        "gardening bay"
+      ],
+      [
+        "тихая скамья",
+        "quiet bench"
+      ],
+      [
+        "видовой карман",
+        "overlook"
+      ]
+    ],
+    "requires": "Грузовую линию вывели из эксплуатации, а её непрерывное основание пригодилось пешеходам.",
+    "avoid": "Не считать действующий грузовой путь частью прогулочной тропы.",
+    "plan": "Дорожка делит вытянутую полосу с посадками. Участки остановки расширяют её, местами след рельсов остаётся в саду.",
+    "section": "Над старым основанием отдельный настил может поднять людей на высоту крон. Нижний уличный уровень сохраняется.",
+    "inference": "При том же поперечном размере, что у грузовой линии, точками притяжения становятся виды и места отдыха.",
+    "sources": [
+      {
+        "title": "Friends of the High Line · High Line Fact Sheet",
+        "url": "https://assets.thehighline.org/pdf/high_line_fact_sheet.pdf#page=1",
+        "note": "Справка описывает посадки, сиденья и интеграцию возвращённых рельсов в цветники."
+      },
+      {
+        "title": "Part Two of the High Line Opens / Field Operations + DS+R | ArchDaily",
+        "url": "https://www.archdaily.com/141990/141990",
+        "note": "Описание второй очереди и подпись к снимку выделяют дополнительный подъём прогулочной дорожки между кронами."
+      }
+    ]
+  },
+  {
+    "id": "modern.flatpack",
+    "ru": "Разборная семейная хижина",
+    "en": "Demountable family shelter",
+    "members": [
+      "modern.reliefhouse"
+    ],
+    "pattern": "hall",
+    "span": [
+      8,
+      9
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "крыльцо",
+        "porch"
+      ],
+      [
+        "семейное место",
+        "family area"
+      ],
+      [
+        "место для вещей",
+        "belongings shelf"
+      ],
+      [
+        "спальное место",
+        "sleeping nook"
+      ],
+      [
+        "скамья у стены",
+        "wall bench"
+      ]
+    ],
+    "requires": "Одной семье нужно небольшое отдельное укрытие на ограниченный срок.",
+    "avoid": "Не превращать названия пяти занятий в пять изолированных комнат.",
+    "plan": "Центр оставлен семье, вдоль стен помещаются спальное место, полка и скамья. Подход выделен перед порогом.",
+    "section": "Компактные стены несут лёгкое покрытие. Верх помещения единый для всей семьи.",
+    "inference": "Места внутри хижины показаны как варианты использования одного помещения. Комплект можно повторять на нескольких участках.",
+    "sources": [
+      {
+        "title": "Paper Log House - Kobe - Shigeru Ban",
+        "url": "https://shigerubanarchitects.com/works/paper-tubes/paper-log-house-kobe/",
+        "note": "Автор описывает временное жильё с разборными стенами и лёгкой мембранной крышей, рассчитанное на последующий демонтаж."
+      }
+    ]
+  },
+  {
+    "id": "modern.gatheringoval",
+    "ru": "Разборный зал с внутренним обходом",
+    "en": "Demountable gathering hall with an ambulatory",
+    "members": [
+      "modern.paperchurch"
+    ],
+    "pattern": "hall",
+    "span": [
+      15,
+      20
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "широкий порог",
+        "wide entrance"
+      ],
+      [
+        "зал общины",
+        "community hall"
+      ],
+      [
+        "место хранения",
+        "storage bay"
+      ],
+      [
+        "место обряда",
+        "ceremonial place"
+      ],
+      [
+        "обход",
+        "ambulatory"
+      ]
+    ],
+    "requires": "Община использует один переносимый объём для собраний и богослужения.",
+    "avoid": "Не привязывать схему к обязательной обрядовой ориентации или постоянной алтарной преграде.",
+    "plan": "Внутренняя линия опор отделяет центральное собрание от периферийного прохода. У входа промежуток можно расширить.",
+    "section": "Внешняя оболочка и внутренний ряд опор образуют единый ярус. Под общей кровлей читаются середина и обход.",
+    "inference": "В модели достаточно широкого центра и узкой полосы вокруг него. Овальный контур исходного примера можно передать сменой ширины прохода.",
+    "sources": [
+      {
+        "title": "Paper Church Kobe - Architect Magazine",
+        "url": "https://www.architectmagazine.com/project-gallery/paper-church-kobe/",
+        "note": "Описаны внутренний овал опор, прямоугольная оболочка и проход между ними."
+      },
+      {
+        "title": "Paper Church - Kobe - Shigeru Ban",
+        "url": "https://shigerubanarchitects.com/works/cultural/paper-church-kobe/",
+        "note": "Архитектор подтверждает общинное и культовое использование, разборку и последующий перенос."
+      }
+    ]
+  },
+  {
+    "id": "modern.screenedhall",
+    "ru": "Семейные отсеки внутри общего зала",
+    "en": "Family bays in a collective shelter",
+    "members": [
+      "modern.evacuation"
+    ],
+    "pattern": "hall",
+    "span": [
+      24,
+      22
+    ],
+    "rise": 6,
+    "rooms": [
+      [
+        "место встречи",
+        "arrival area"
+      ],
+      [
+        "общий проход",
+        "main aisle"
+      ],
+      [
+        "пункт выдачи",
+        "supply desk"
+      ],
+      [
+        "семейный отсек",
+        "family bay"
+      ],
+      [
+        "место отдыха",
+        "rest area"
+      ]
+    ],
+    "requires": "Существующий большой зал временно принимает несколько семей.",
+    "avoid": "Не изображать лёгкие перегородки как отдельные дома или полноценную изоляцию.",
+    "plan": "Параллельные ряды семейных отсеков делят площадь с проходами и общей зоной. В свободном торце можно организовать выдачу вещей.",
+    "section": "Низкие перегородки остаются открыты сверху. Высокое покрытие исходного зала сохраняется над всеми отсеками.",
+    "inference": "При следующем использовании зала временную сетку можно убрать целиком, оставив прежний объём.",
+    "sources": [
+      {
+        "title": "Shigeru Ban Architects · Paper Partition System 4, West Japan flooding",
+        "url": "https://shigerubanarchitects.com/works/paper-tubes/%E9%81%BF%E9%9B%A3%E6%89%80%E7%94%A8%E7%B0%A1%E6%98%93%E9%96%93%E4%BB%95%E5%88%87%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%94%EF%BC%88pps4%EF%BC%89%EF%BC%8D%E8%A5%BF%E6%97%A5%E6%9C%AC%E8%B1%AA/?print-posts=pdf#page=1",
+        "note": "Фотография переоборудованного спортивного зала показывает ряды прямоугольных тканевых отсеков под общим покрытием."
+      }
+    ]
+  },
+  {
+    "id": "modern.classrow",
+    "ru": "Сборный ряд временных классов",
+    "en": "Temporary classroom row",
+    "members": [
+      "modern.reliefschool"
+    ],
+    "pattern": "gallery",
+    "span": [
+      12,
+      24
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "крытый вход",
+        "covered entrance"
+      ],
+      [
+        "общая галерея",
+        "common walkway"
+      ],
+      [
+        "место учителей",
+        "teachers’ area"
+      ],
+      [
+        "класс",
+        "classroom"
+      ],
+      [
+        "полоса перемен",
+        "break area"
+      ]
+    ],
+    "requires": "Учебные группы возвращаются по мере восстановления основного здания.",
+    "avoid": "Не рассчитывать на постоянные капитальные переходы между всеми временными корпусами.",
+    "plan": "Классы получают собственные двери на общий продольный путь. Перемены могут проходить на расширениях пути.",
+    "section": "Соседние невысокие классы закрыты повторяемыми секциями крыши. Проход можно оставить наружным.",
+    "inference": "Источник подтверждает временные классы из повторно используемого материала. Линейная группировка и галерея служат проектным вариантом.",
+    "sources": [
+      {
+        "title": "Paper Temporary School / Chengdu Hualin Elementary School - Shigeru Ban",
+        "url": "https://shigerubanarchitects.com/works/cultural/paper-temporary-school-chengdu-hualin-elementary-school/",
+        "note": "Проектировщики описывают временные учебные корпуса на период восстановления школы и участие добровольцев."
+      }
+    ]
+  },
+  {
+    "id": "modern.exposhell",
+    "ru": "Выставочная оболочка на срок события",
+    "en": "Temporary exhibition shell",
+    "members": [
+      "modern.expopavilion"
+    ],
+    "pattern": "nave",
+    "span": [
+      20,
+      28
+    ],
+    "rise": 7,
+    "rooms": [
+      [
+        "выставочный порог",
+        "exhibition threshold"
+      ],
+      [
+        "общий пролёт",
+        "exhibition span"
+      ],
+      [
+        "место сборки",
+        "setup area"
+      ],
+      [
+        "главный экспонат",
+        "featured exhibit"
+      ],
+      [
+        "боковая экспозиция",
+        "side display"
+      ]
+    ],
+    "requires": "Крупное событие требует свободного выставочного объёма с ограниченным сроком работы.",
+    "avoid": "Не считать всякую временную постройку тесной и низкой.",
+    "plan": "Направление движения задаёт длинный выставочный пролёт, отдельные стенды формируют короткие боковые маршруты.",
+    "section": "Единая оболочка накрывает высокий центр и более низкие края. Стенды заканчиваются под общим сводом.",
+    "inference": "Состав экспозиции меняется независимо от оболочки. Сведения о сетчатой конструкции не задают допустимый пролёт модели.",
+    "sources": [
+      {
+        "title": "Pritzker Architecture Prize · Shigeru Ban, biography",
+        "url": "https://www.pritzkerprize.com/laureates/2014",
+        "note": "В биографии лауреата назван крупный выставочный павильон Японии с сетчатой оболочкой из бумажных труб."
+      },
+      {
+        "title": "Journal of the International Association for Shell and Spatial Structures · Japan Pavilion case study, figure 3",
+        "url": "https://purehost.bath.ac.uk/ws/files/200798961/AsPublished.pdf#page=9",
+        "note": "В § 4, рис. 3, опубликован план протяжённой решётчатой оболочки. Последующие расчётные варианты статьи не приписаны построенному павильону."
+      }
+    ]
+  },
+  {
+    "id": "modern.travellingaisle",
+    "ru": "Передвижная выставочная галерея",
+    "en": "Travelling exhibition aisle",
+    "members": [
+      "modern.travellingmuseum"
+    ],
+    "pattern": "gallery",
+    "span": [
+      14,
+      30
+    ],
+    "rise": 6,
+    "rooms": [
+      [
+        "начало осмотра",
+        "entry bay"
+      ],
+      [
+        "ось экспозиции",
+        "exhibition axis"
+      ],
+      [
+        "место распаковки",
+        "unpacking bay"
+      ],
+      [
+        "конечный зал",
+        "end gallery"
+      ],
+      [
+        "боковая ниша",
+        "side recess"
+      ]
+    ],
+    "requires": "Выставка переезжает между площадками и может использовать доступные на месте стандартные объёмы.",
+    "avoid": "Не считать все контейнеры частью перевозимой коллекции или доступными для посетителей комнатами.",
+    "plan": "Продольная галерея лежит между двумя повторяемыми краями. Добавление пролётов удлиняет маршрут осмотра.",
+    "section": "Боковые модули можно ставить ярусами. Отдельные внутренние ряды опор несут общее лёгкое покрытие.",
+    "inference": "Уезжает экспозиция, а часть стен следующего здания может быть собрана из других местных модулей.",
+    "sources": [
+      {
+        "title": "Nomadic Museum - New York - Shigeru Ban",
+        "url": "https://shigerubanarchitects.com/works/cultural/nomadic-museum/",
+        "note": "Автор указывает две полосы арендованных контейнеров по сторонам галереи и мембранное покрытие на опорах."
+      },
+      {
+        "title": "AD Classics: Nomadic Museum / Shigeru Ban Architects | ArchDaily",
+        "url": "https://www.archdaily.com/777307/ad-classics-nomadic-museum-shigeru-ban-architects",
+        "note": "Ситуационный план и разрез относятся к остановке в Санта-Монике. Они дают пример изменения композиции при переносе, отдельный от Нью-Йорка."
+      }
+    ]
+  },
+  {
+    "id": "modern.hillsidearchive",
+    "ru": "Медиаархив в склоне",
+    "en": "Hillside media archive",
+    "members": [
+      "modern.mediaarchive"
+    ],
+    "pattern": "vault",
+    "span": [
+      24,
+      20
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "светлая галерея",
+        "daylit arcade"
+      ],
+      [
+        "место разбора",
+        "processing area"
+      ],
+      [
+        "мастерская сохранения",
+        "conservation studio"
+      ],
+      [
+        "ячейка хранения",
+        "archive cell"
+      ],
+      [
+        "комната просмотра",
+        "viewing room"
+      ]
+    ],
+    "requires": "Коллекцию сохраняют и описывают, а копии или материалы изучают отдельно.",
+    "avoid": "Не приравнивать подземное расположение к обязательному условию хранения или весь архив к публичной экспозиции.",
+    "plan": "Вдоль наружного края сосредоточены рабочие места. Глубина склона отдана повторяемым ячейкам хранения.",
+    "section": "Земля поднимается над большей частью помещений, у открытого фасада дневной свет попадает в мастерские.",
+    "inference": "Склон и ячейки засвидетельствованы в разных архивах. Предложен один совмещённый фрагмент.",
+    "sources": [
+      {
+        "title": "Campus Features - The Packard Campus - A/V Conservation (Library of Congress)",
+        "url": "https://wwws.loc.gov/avconservation/packard/features.html",
+        "note": "Библиотека Конгресса описывает заглублённый кампус, дерновые крыши и освещённые помещения у открытой к склону аркады."
+      },
+      {
+        "title": "BFI Acetate & Nitrate Film Stores / Edward Cullinan Architects | ArchDaily",
+        "url": "https://www.archdaily.com/166262/bfi-acetate-nitrate-film-stores-edward-cullinan-architects",
+        "note": "Публикация с ситуационным планом киноархива BFI описывает повторение отдельных ячеек хранения."
+      }
+    ]
+  },
+  {
+    "id": "modern.railpodium",
+    "ru": "Застройка над станцией и рядом с ней",
+    "en": "Station podium development",
+    "members": [
+      "modern.railproperty"
+    ],
+    "pattern": "terrace",
+    "span": [
+      28,
+      24
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "подход от улицы",
+        "street approach"
+      ],
+      [
+        "площадь на основании",
+        "podium plaza"
+      ],
+      [
+        "ряд повседневных услуг",
+        "local services"
+      ],
+      [
+        "жилой корпус",
+        "housing block"
+      ],
+      [
+        "деловой корпус",
+        "office block"
+      ]
+    ],
+    "requires": "Площадки над транспортным сооружением и рядом с ним используются для нескольких функций.",
+    "avoid": "Не выводить реальное пятно застройки из площади всех этажей и не считать всю застройку принадлежащей одному оператору.",
+    "plan": "Общая площадка связывает обращённые к ней самостоятельные здания. Часть фронта занята услугами для пассажиров и жителей.",
+    "section": "Над транспортным уровнем или сбоку появляется более широкий цоколь. Корпуса выше него могут иметь разную высоту.",
+    "inference": "Права на развитие территории допускают несколько схем. Выбрана единая терраса у основания более высоких зданий.",
+    "sources": [
+      {
+        "title": "World Bank PPP Resource Center · Hong Kong Mass Transit Railway case study",
+        "url": "https://ppp.worldbank.org/maximizing-revenue-funding-infrastructure",
+        "note": "Пример Гонконга различает застройку над станциями и депо и прилегающие земли."
+      },
+      {
+        "title": "MTR > Airport Express stations",
+        "url": "https://www.mtr.com.hk/en/customer/services/aestations_kln.html",
+        "note": "Оператор перечисляет жилые, гостиничные, торговые и деловые функции у одной станции."
+      }
+    ]
+  },
+  {
+    "id": "modern.transfergallery",
+    "ru": "Торговая галерея пересадки",
+    "en": "Interchange shopping arcade",
+    "members": [
+      "modern.stationmall"
+    ],
+    "pattern": "gallery",
+    "span": [
+      14,
+      28
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "связь со станцией",
+        "station link"
+      ],
+      [
+        "общая галерея",
+        "shopping arcade"
+      ],
+      [
+        "служба посетителей",
+        "visitor desk"
+      ],
+      [
+        "магазин",
+        "shop unit"
+      ],
+      [
+        "место трапезы",
+        "dining area"
+      ]
+    ],
+    "requires": "Путь через общественную часть пересадочного узла поддерживает торговлю и питание.",
+    "avoid": "Не приравнивать суммарную площадь торгового центра к ширине пассажирского пути.",
+    "plan": "У проходной галереи открываются короткие фронты магазинов. Для еды и долгих остановок оставлены расширения у края.",
+    "section": "Общие пути могут располагаться на нескольких этажах, на отдельном ярусе возможен выход к пешеходному мосту.",
+    "inference": "Выбрана одна торговая улица внутри более крупного комплекса. Магазины не обязаны занимать весь пересадочный путь.",
+    "sources": [
+      {
+        "title": "MTR > Airport Express stations",
+        "url": "https://www.mtr.com.hk/en/customer/services/aestations_kln.html",
+        "note": "Оператор подтверждает встроенную торговую галерею у станции."
+      },
+      {
+        "title": "MTR > Shopping Malls",
+        "url": "https://www.mtr.com.hk/en/corporate/properties/mtrshopping_centres.html",
+        "note": "В карточке ELEMENTS отдельно упомянуты магазины, зона питания у остекления и пешеходный мост."
+      }
+    ]
+  },
+  {
+    "id": "modern.transitlink",
+    "ru": "Участок пассажирской линии",
+    "en": "Passenger link between interchange nodes",
+    "members": [
+      "modern.brt",
+      "modern.peoplemover"
+    ],
+    "pattern": "linear",
+    "span": [
+      10,
+      32
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "подход к остановке",
+        "stop approach"
+      ],
+      [
+        "полоса движения",
+        "transit corridor"
+      ],
+      [
+        "место информации",
+        "information point"
+      ],
+      [
+        "узел пересадки",
+        "transfer node"
+      ],
+      [
+        "подводящая связь",
+        "feeder link"
+      ]
+    ],
+    "requires": "Крупные узлы соединены регулярно повторяемой перевозкой пассажиров.",
+    "avoid": "Не переносить автобусные подвозящие маршруты на внутреннюю железную дорогу аэропорта.",
+    "plan": "Путь связывает соседние узлы. К одному из них могут примыкать пешеходные переходы и линии иного масштаба.",
+    "section": "Основной путь может идти по земле или на отдельном уровне. Подъём отражается только в месте пересадки.",
+    "inference": "Общее свойство двух примеров состоит в чередовании перегонов и узлов. Вид транспорта, число остановок и высота выбираются отдельно.",
+    "sources": [
+      {
+        "title": "ITDP · The BRT Planning Guide, 25.2 Basic Concepts",
+        "url": "https://brtguide.itdp.org/branch/master/guide/brt-stations/basic-concepts",
+        "note": "Схема на рис. 25.2 отличает коридоры, регулярные остановки, места пересадки и подвозящие линии."
+      },
+      {
+        "title": "Transfer Between Terminals & Jewel | Changi Airport",
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/transferring-between-terminals-jewel.html",
+        "note": "Аэропорт различает межтерминальный поезд, пешеходные связи и автобусные пересадки."
+      }
+    ]
+  },
+  {
+    "id": "modern.boardingstrip",
+    "ru": "Посадочная платформа вдоль коридора",
+    "en": "Boarding platform along a busway",
+    "members": [
+      "modern.brtstation"
+    ],
+    "pattern": "linear",
+    "span": [
+      8,
+      20
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "подход к платформе",
+        "platform approach"
+      ],
+      [
+        "полоса ожидания",
+        "waiting strip"
+      ],
+      [
+        "место расписания",
+        "timetable area"
+      ],
+      [
+        "край посадки",
+        "boarding edge"
+      ],
+      [
+        "сквозная полоса",
+        "through route"
+      ]
+    ],
+    "requires": "В одном месте встречаются проходящие, ожидающие и выходящие пассажиры.",
+    "avoid": "Не превращать отдельную остановку в конечную станцию всего маршрута.",
+    "plan": "Узкая площадка вытянута вдоль движения. Места ожидания соседствуют с полосой, по которой можно пройти дальше.",
+    "section": "Низкий настил и навес образуют один читаемый ярус. Подход может быть в одном уровне с улицей.",
+    "inference": "Вместимость определяется длиной используемого края и свободной площадью для людей. Схема не задаёт транспортные габариты.",
+    "sources": [
+      {
+        "title": "ITDP · The BRT Planning Guide, 25.2 Basic Concepts",
+        "url": "https://brtguide.itdp.org/branch/master/guide/brt-stations/basic-concepts",
+        "note": "Рисунок 25.1 и перечень элементов станции различают подход, платформу, ожидание, проход и место посадки."
+      },
+      {
+        "title": "TransMilenio Bus Rapid Transit (BRT) system | Public Private Partnership",
+        "url": "https://ppp.worldbank.org/library/transmilenio-bus-rapid-transit-brt-system",
+        "note": "Краткое описание системы подтверждает наличие станций вдоль обособленных автобусных полос."
+      }
+    ]
+  },
+  {
+    "id": "modern.bicyclefloors",
+    "ru": "Хранение велосипедов под площадью",
+    "en": "Bicycle parking beneath a square",
+    "members": [
+      "modern.cycleparking"
+    ],
+    "pattern": "vault",
+    "span": [
+      24,
+      20
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "въезд",
+        "cycle entrance"
+      ],
+      [
+        "распределительный проезд",
+        "distribution aisle"
+      ],
+      [
+        "пост помощи",
+        "help point"
+      ],
+      [
+        "ряд стоек",
+        "rack row"
+      ],
+      [
+        "выход к площади",
+        "square exit"
+      ]
+    ],
+    "requires": "Длительное хранение большого числа велосипедов совмещено с пешеходным пространством сверху.",
+    "avoid": "Расположение под площадью не всегда означает глубокую подземную постройку.",
+    "plan": "Широкий путь распределяет людей по повторяющимся рядам. В световых разрывах находятся выходы к площади.",
+    "section": "Несколько низких уровней скрыты под приподнятой площадью. Световые проёмы продолжаются через ярусы.",
+    "inference": "Здесь подземный рисунок обозначает застройку под общественной поверхностью. Уровень естественного грунта может отличаться.",
+    "sources": [
+      {
+        "title": "Bicycle Parking / Ector Hoogstad Architecten | ArchDaily",
+        "url": "https://www.archdaily.com/920287/bicycle-parking-ector-hoogstad-architecten?ad_campaign=normal-tag",
+        "note": "Опубликован ситуационный план. В тексте описаны многоуровневая стоянка под площадью и световые атриумы у лестниц."
+      }
+    ]
+  },
+  {
+    "id": "modern.terminalgroup",
+    "ru": "Группа пассажирских терминалов",
+    "en": "Passenger terminal group",
+    "members": [
+      "modern.multiterminal"
+    ],
+    "pattern": "cluster",
+    "span": [
+      32,
+      28
+    ],
+    "rise": 6,
+    "rooms": [
+      [
+        "городской подход",
+        "city approach"
+      ],
+      [
+        "общий зал",
+        "concourse"
+      ],
+      [
+        "справочная",
+        "information desk"
+      ],
+      [
+        "пассажирский павильон",
+        "passenger pavilion"
+      ],
+      [
+        "переход между корпусами",
+        "interterminal link"
+      ]
+    ],
+    "requires": "Самостоятельные здания обслуживают пассажиров и связаны пешеходными или транспортными переходами.",
+    "avoid": "Не использовать схему для ориентации в реальном аэропорту, оценки времени пересадки или доступа.",
+    "plan": "Повторяемые общественные залы соединяются переходами. Дальняя группа корпусов может зависеть от отдельной линии связи.",
+    "section": "У каждого зала свой высокий объём, между зданиями остаются открытые промежутки с более низкими переходами.",
+    "inference": "Представлен общественный фрагмент группы зданий. Источник определяет виды связи, а взаимное положение залов предложено для модели.",
+    "sources": [
+      {
+        "title": "Transfer Between Terminals & Jewel | Changi Airport",
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/transferring-between-terminals-jewel.html",
+        "note": "Оператор описывает разные способы перемещения между терминальными корпусами."
+      },
+      {
+        "title": "Estudio Lamela + Rogers Stirk Harbour and Partners · Madrid-Barajas Terminal 4, ArchDaily",
+        "url": "https://www.archdaily.com/805964/MADRID-BARAJAS-AIRPORT-TERMINAL-4-ESTUDIO-LAMELA-PLUS-RICHARD-ROGERS-PARTNERSHIP",
+        "note": "Архитектурная публикация приводит другой пример распределения программы терминала между несколькими зданиями."
+      }
+    ]
+  },
+  {
+    "id": "modern.gardenmall",
+    "ru": "Торговые уровни вокруг крытого сада",
+    "en": "Retail levels around a covered garden",
+    "members": [
+      "modern.airportcentre"
+    ],
+    "pattern": "hall",
+    "span": [
+      30,
+      28
+    ],
+    "rise": 6,
+    "rooms": [
+      [
+        "входная галерея",
+        "arrival gallery"
+      ],
+      [
+        "общий атриум",
+        "central atrium"
+      ],
+      [
+        "служба посетителей",
+        "visitor services"
+      ],
+      [
+        "торговая ячейка",
+        "shop unit"
+      ],
+      [
+        "видовая галерея",
+        "viewing gallery"
+      ]
+    ],
+    "requires": "Городские посетители и пассажиры пользуются одним общественным пространством.",
+    "avoid": "Не считать крытый атриум открытым двором и не заполнять его центральный просвет дополнительным этажом.",
+    "plan": "Вокруг светлого пространства проходят торговые галереи. От них к саду ведут отдельные визуальные и пешеходные раскрытия.",
+    "section": "Крупное общее покрытие охватывает несколько обитаемых ярусов. Проём сохраняется на всех этажах.",
+    "inference": "В модели зал передаёт общий объём с торговыми краями. Сад внутри можно описывать отдельно как террасированное место.",
+    "sources": [
+      {
+        "title": "Jewel Changi Airport / Safdie Architects | ArchDaily",
+        "url": "https://www.archdaily.com/915688/jewel-changi-airport-safdie-architects",
+        "note": "Архитекторы описывают общественный комплекс с многоуровневой торговлей вокруг сада под общим покрытием."
+      }
+    ]
+  },
+  {
+    "id": "modern.indoorhillside",
+    "ru": "Сад на внутренних террасах",
+    "en": "Terraced indoor garden",
+    "members": [
+      "modern.indoorforest"
+    ],
+    "pattern": "terrace",
+    "span": [
+      22,
+      22
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "начало тропы",
+        "trailhead"
+      ],
+      [
+        "садовая терраса",
+        "garden terrace"
+      ],
+      [
+        "ниша садовника",
+        "gardener’s recess"
+      ],
+      [
+        "тихая площадка",
+        "quiet platform"
+      ],
+      [
+        "обзорный поворот",
+        "scenic bend"
+      ]
+    ],
+    "requires": "Крупный крытый объём позволяет разместить посадки и прогулки на нескольких высотах.",
+    "avoid": "Не суммировать площадь склона и объём свободного воздуха как полноценно застроенные этажи.",
+    "plan": "Тропа огибает посадки, местами отходит к местам отдыха и возвращается к центральному пространству.",
+    "section": "Соседние террасы поднимаются относительно друг друга. Внутри общего покрытия сохраняется пространство для крон.",
+    "inference": "Этот фрагмент описывает сад внутри более крупного здания. Верхняя оболочка принадлежит основному объёму.",
+    "sources": [
+      {
+        "title": "Jewel Changi Airport / Safdie Architects | ArchDaily",
+        "url": "https://www.archdaily.com/915688/jewel-changi-airport-safdie-architects",
+        "note": "В описании Forest Valley названы ярусный сад, прогулочные пути и места отдыха под куполообразным покрытием."
+      }
+    ]
+  },
+  {
+    "id": "modern.shortstay",
+    "ru": "Короткое пребывание в гостиничном блоке",
+    "en": "Short-stay hotel wing",
+    "members": [
+      "modern.layoverhotel"
+    ],
+    "pattern": "gallery",
+    "span": [
+      12,
+      22
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "стойка размещения",
+        "reception"
+      ],
+      [
+        "поэтажный проход",
+        "guest corridor"
+      ],
+      [
+        "бельевая",
+        "linen room"
+      ],
+      [
+        "номер для отдыха",
+        "guest room"
+      ],
+      [
+        "душевая",
+        "shower room"
+      ]
+    ],
+    "requires": "Гости занимают небольшие номера на разные сроки между поездками.",
+    "avoid": "Не относить каждую гостиницу аэропорта к транзитной зоне и не считать число номеров суточной вместимостью.",
+    "plan": "Короткий ряд номеров выходит к общему проходу. Для части гостей достаточно отдельного места освежиться.",
+    "section": "Малые помещения могут занимать один обычный ярус большого общественного здания без собственной кровли.",
+    "inference": "Оператор подтверждает краткое размещение и душ. Положение служебных ниш, повторение номеров и общий коридор авторские.",
+    "sources": [
+      {
+        "title": "Jewel Changi Airport · Fact Sheet, April 2026",
+        "url": "https://www.changiairport.com/content/dam/jca-project/media/Jewel%20Changi%20Airport%20Fact%20Sheet%20%28Apr%202026%29.pdf#page=1",
+        "note": "В справке о гостинице при общественном комплексе отдельно названы короткая остановка и возможность принять душ."
+      },
+      {
+        "title": "Changi Airport Transit Hotels - Singapore Airport Stays",
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/transit-hotels.html",
+        "note": "Оператор относит гостиницу в Jewel к общедоступной части комплекса."
+      }
+    ]
+  },
+  {
+    "id": "modern.parcelhall",
+    "ru": "Зал сортировки отправлений",
+    "en": "Parcel handling hall",
+    "members": [
+      "modern.airmail"
+    ],
+    "pattern": "nave",
+    "span": [
+      20,
+      28
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "место приёма",
+        "receiving bay"
+      ],
+      [
+        "зал сортировки",
+        "sorting hall"
+      ],
+      [
+        "рабочий офис",
+        "operations office"
+      ],
+      [
+        "зона сборки партии",
+        "dispatch staging"
+      ],
+      [
+        "место передачи",
+        "handover bay"
+      ]
+    ],
+    "requires": "Много мелких отправлений группируют для дальнейшей совместной перевозки.",
+    "avoid": "Не приравнивать склад длительного хранения к краткому накоплению партий.",
+    "plan": "В едином просторном зале выделяются места приёма и формирования партий. Низкие рабочие комнаты примыкают сбоку.",
+    "section": "Крупный пролёт соседствует с обычным офисным ярусом. У края можно предусмотреть крытую площадку.",
+    "inference": "Назначение подтверждено авиационным оператором. Объём зала с офисной пристройкой взят у выставочного центра обработки грузов.",
+    "sources": [
+      {
+        "title": "Express & e-commerce handling - SATS",
+        "url": "https://www.sats.com.sg/services/air-cargo/cargo-specialised/cargo-express-ecom",
+        "note": "Оператор описывает сортировку товаров электронной торговли и экспресс-отправлений."
+      },
+      {
+        "title": "Cargocenter Frankfurt / Kölling Architekten | ArchDaily",
+        "url": "https://www.archdaily.com/342923/cargocenter-frankfurt-kolling-architekten",
+        "note": "Разрез и текст архитекторов сопоставляют приёмно-распределительный зал выставочного комплекса с его административной пристройкой."
+      }
+    ]
+  },
+  {
+    "id": "modern.coldtransfer",
+    "ru": "Холодильные камеры при перевалке",
+    "en": "Cold rooms at a transfer hub",
+    "members": [
+      "modern.aircool",
+      "modern.foodcoldstore"
+    ],
+    "pattern": "workshop",
+    "span": [
+      22,
+      18
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "крытый приём",
+        "covered receiving area"
+      ],
+      [
+        "площадка перевалки",
+        "transfer floor"
+      ],
+      [
+        "офис смены",
+        "shift office"
+      ],
+      [
+        "камера хранения",
+        "cold room"
+      ],
+      [
+        "временное накопление",
+        "staging bay"
+      ]
+    ],
+    "requires": "Между транспортными плечами груз остаётся в помещениях с различными условиями хранения.",
+    "avoid": "Не назначать всей грузовой территории режим одной камеры и не предполагать обязательную переработку продуктов.",
+    "plan": "Фронт приёма примыкает к общему рабочему пространству. Набор камер занимает второе плечо здания.",
+    "section": "Крупные объёмы хранения находятся на основном уровне, меньшие рабочие комнаты могут занимать надстройку у края.",
+    "inference": "При быстром транзите возрастает доля свободной площадки. При сезонном запасе увеличивается число камер. Технические режимы не моделируются.",
+    "sources": [
+      {
+        "title": "Fresh&Frozen Logistics Facility | IPA - Architecture and more",
+        "url": "https://www.ip-arch.com/en/projects/logistics-and-warehouse-fresh-frozen",
+        "note": "Архитекторы описывают камеры для разных категорий продовольствия, погрузочный фронт и верхний этаж для персонала."
+      },
+      {
+        "title": "dnata · Singapore, cargo services",
+        "url": "https://www.dnata.com/en/english/global-network/singapore/",
+        "note": "Авиационный оператор подтверждает специальную обработку грузов с контролем температуры. Внутренний план этого объекта не используется."
+      }
+    ]
+  },
+  {
+    "id": "modern.quayyard",
+    "ru": "Причал и поле перевалки грузов",
+    "en": "Quay and cargo transfer yard",
+    "members": [
+      "modern.containerterminal",
+      "modern.bulkterminal"
+    ],
+    "pattern": "open",
+    "span": [
+      32,
+      24
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "береговой подход",
+        "landside approach"
+      ],
+      [
+        "грузовая площадка",
+        "cargo yard"
+      ],
+      [
+        "служебный павильон",
+        "service pavilion"
+      ],
+      [
+        "место накопления",
+        "holding area"
+      ],
+      [
+        "причальный край",
+        "quayside"
+      ]
+    ],
+    "requires": "Партии перемещаются между водным и наземным транспортом с возможной временной задержкой.",
+    "avoid": "Не заменять навалочные грузы одинаковыми контейнерными ячейками. Некоторые партии передают напрямую между судами.",
+    "plan": "У вытянутого берега находятся рабочие полосы и более глубокое поле накопления. Для отдельных грузов меняются форма и деление поля.",
+    "section": "Основной объём лежит под небом. Высота складируемого материала может меняться при постоянной отметке берегового края.",
+    "inference": "Совмещены только берег, перевалка и дальнейшая отправка. Контейнеры допускают повторяемую сетку, навалочный груз может занять общий участок.",
+    "sources": [
+      {
+        "title": "Terminals | Port of Rotterdam",
+        "url": "https://www.portofrotterdam.com/en/logistics/storage-and-transhipment/terminals",
+        "note": "Порт перечисляет терминалы разных грузов и связи с морскими, внутренними водными, железнодорожными и дорожными перевозками."
+      },
+      {
+        "title": "Dry bulk | Port of Rotterdam",
+        "url": "https://www.portofrotterdam.com/en/logistics/cargo/dry-bulk",
+        "note": "Для сухих грузов отдельно названы хранение, перегрузка между судами и связь с внутренними районами."
+      }
+    ]
+  },
+  {
+    "id": "modern.emptyyard",
+    "ru": "Двор порожних контейнеров с мастерской",
+    "en": "Empty container yard with a workshop",
+    "members": [
+      "modern.containerdepot"
+    ],
+    "pattern": "open",
+    "span": [
+      26,
+      22
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "место возврата",
+        "return bay"
+      ],
+      [
+        "открытый запас",
+        "empty container yard"
+      ],
+      [
+        "место очистки",
+        "cleaning bay"
+      ],
+      [
+        "мастерская ремонта",
+        "repair shed"
+      ],
+      [
+        "место выдачи",
+        "release bay"
+      ]
+    ],
+    "requires": "Многооборотную тару временно хранят между выдачами. Часть единиц требует обслуживания.",
+    "avoid": "Не считать каждое депо грузовым причалом или каждый контейнер обязательным предметом ремонта.",
+    "plan": "Обширное поле хранения соседствует с малым рабочим краем. Для временных партий можно менять долю свободного места.",
+    "section": "Повторяющиеся объёмы на открытой площадке образуют переменный силуэт. Крыша нужна лишь у части рабочих мест.",
+    "inference": "Порядок мест и соотношение ширины поля и мастерской условны. Основанием служит совместное существование хранения и обслуживания.",
+    "sources": [
+      {
+        "title": "Container depots | Port of Rotterdam",
+        "url": "https://www.portofrotterdam.com/en/logistics/storage-and-transhipment/container-depots",
+        "note": "В перечне услуг депо порожней тары названы временное хранение, очистка, осмотр и ремонт."
+      }
+    ]
+  },
+  {
+    "id": "modern.partsbay",
+    "ru": "Участок сборки узлов",
+    "en": "Component assembly bay",
+    "members": [
+      "modern.componentline",
+      "modern.motorplant",
+      "modern.batterypack"
+    ],
+    "pattern": "workshop",
+    "span": [
+      18,
+      14
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "приём деталей",
+        "parts receiving"
+      ],
+      [
+        "ряд сборки",
+        "assembly row"
+      ],
+      [
+        "кладовая деталей",
+        "parts store"
+      ],
+      [
+        "стол проверки",
+        "inspection bench"
+      ],
+      [
+        "место готовых узлов",
+        "completed units bay"
+      ]
+    ],
+    "requires": "Отдельная группа последовательно собирает повторяющиеся изделия для дальнейшей работы в другом месте.",
+    "avoid": "Не выводить производство отдельных деталей из факта сборки узла и не предполагать обязательный конвейер.",
+    "plan": "Ряд рабочих мест соседствует с участком подготовки. На короткой стороне можно временно разместить готовые изделия.",
+    "section": "Повторяемые места помещены на общий уровень. Высокий свободный пролёт всего здания им необязателен.",
+    "inference": "Исторический пример подтверждает ручную передачу изделия. Современные примеры подтверждают отдельность площадок. Их фактическое оборудование и планировка не переносятся.",
+    "sources": [
+      {
+        "title": "The Henry Ford · Magneto Assembly at the Ford Highland Park Plant, 1913",
+        "url": "https://www.thehenryford.org/collections/explore/artifact/31264",
+        "note": "В подписи к музейному снимку рабочие вручную передают изделие дальше вдоль ряда."
+      },
+      {
+        "title": "Ford F-150 Lightning Truck | Articles | Ford Motor Company",
+        "url": "https://corporate.ford.com/articles/products/f-150-lightning/",
+        "note": "В сообщении различены отдельные предприятия сборки приводов и тяговых батарей."
+      }
+    ]
+  },
+  {
+    "id": "modern.assemblyspan",
+    "ru": "Перестраиваемый сборочный пролёт",
+    "en": "Adaptable final assembly hall",
+    "members": [
+      "modern.finalassembly",
+      "modern.evfactory"
+    ],
+    "pattern": "nave",
+    "span": [
+      22,
+      32
+    ],
+    "rise": 6,
+    "rooms": [
+      [
+        "приём комплектов",
+        "assembly intake"
+      ],
+      [
+        "сборочный пролёт",
+        "assembly span"
+      ],
+      [
+        "зона подготовки",
+        "preparation bay"
+      ],
+      [
+        "итоговый пост",
+        "completion bay"
+      ],
+      [
+        "поперечный проход",
+        "cross aisle"
+      ]
+    ],
+    "requires": "Крупное изделие последовательно занимает несколько рабочих мест в одном объёме.",
+    "avoid": "Не закреплять в полу обязательную непрерывную линию для всех эпох и способов производства.",
+    "plan": "Длинная полоса связывает повторяемые рабочие места. В более свободном варианте отдельные группы столов и площадок можно переставлять.",
+    "section": "Высокий объём сборки сопоставлен с низкой полосой подготовки. Повторение пролётов позволяет расширять здание в ширину.",
+    "inference": "Историческая последовательность работ, современная подвижность и свободное сечение цеха взяты из разных наблюдений.",
+    "sources": [
+      {
+        "title": "The Henry Ford · Ford Model T Assembly Line at the Highland Park Plant, 1915",
+        "url": "https://www.thehenryford.org/collections/explore/artifact/156416",
+        "note": "Описание снимка фиксирует последовательное объединение узлов в готовый автомобиль."
+      },
+      {
+        "title": "Production Hall Hettingen / Barkow Leibinger + Regine Leibinger | ArchDaily",
+        "url": "https://www.archdaily.com/461530/production-hall-hettingen-barkow-leibinger-frank-barkow-regine-leibinger",
+        "note": "Разрезы и текст о производственном корпусе поясняют повторяемые пролёты, боковые функции и верхний свет."
+      },
+      {
+        "title": "Ford F-150 Lightning Truck | Articles | Ford Motor Company",
+        "url": "https://corporate.ford.com/articles/products/f-150-lightning/",
+        "note": "Ford указывает перенос изделий между рабочими местами без традиционной встроенной в пол линии."
+      }
+    ]
+  },
+  {
+    "id": "modern.worksgrounds",
+    "ru": "Группа взаимосвязанных производств",
+    "en": "Integrated industrial grounds",
+    "members": [
+      "modern.integratedworks"
+    ],
+    "pattern": "cluster",
+    "span": [
+      32,
+      28
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "подход к предприятиям",
+        "works approach"
+      ],
+      [
+        "общий двор",
+        "works yard"
+      ],
+      [
+        "склад поставок",
+        "supply store"
+      ],
+      [
+        "корпус сборки",
+        "assembly building"
+      ],
+      [
+        "смежный завод",
+        "adjacent plant"
+      ]
+    ],
+    "requires": "В нескольких самостоятельных зданиях выполняют разные части большого заказа.",
+    "avoid": "Не принимать интеграцию за полную автономность от внешних поставщиков.",
+    "plan": "Производственные корпуса сгруппированы вокруг общего пространства передачи партий. Один корпус можно выделить в самостоятельное предприятие.",
+    "section": "Пролёты, крыши и высоты разных производств меняются независимо. Двор остаётся открытым.",
+    "inference": "Фрагмент передаёт соседство этапов. Расстояния, размещение реальных цехов и пути перевозок за рамкой примера.",
+    "sources": [
+      {
+        "title": "The Henry Ford · Ford Rouge Factory History and Timeline",
+        "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rouge-factory-tour-history-and-timeline",
+        "note": "Исторический обзор показывает постепенное добавление к комплексу отдельных отраслей и предприятий."
+      }
+    ]
+  },
+  {
+    "id": "modern.materialspan",
+    "ru": "Продольный корпус обработки материалов",
+    "en": "Long industrial processing shed",
+    "members": [
+      "modern.automotiveglass",
+      "modern.steelrolling"
+    ],
+    "pattern": "nave",
+    "span": [
+      18,
+      30
+    ],
+    "rise": 6,
+    "rooms": [
+      [
+        "приёмная площадка",
+        "receiving apron"
+      ],
+      [
+        "длинный пролёт",
+        "long production bay"
+      ],
+      [
+        "боковая мастерская",
+        "side workshop"
+      ],
+      [
+        "рабочая зона",
+        "processing area"
+      ],
+      [
+        "место передачи",
+        "transfer bay"
+      ]
+    ],
+    "requires": "Работа с крупными партиями материала занимает отдельный корпус внутри большого предприятия.",
+    "avoid": "Не смешивать стекольное и прокатное производство. Общий признак ограничен характером промышленного объёма.",
+    "plan": "Протяжённое свободное поле соседствует с узкими участками обслуживания. Ещё один ряд пролётов может продолжить корпус в сторону.",
+    "section": "Высокая кровля перекрывает основное поле, свет поступает через крупные верхние или боковые проёмы.",
+    "inference": "При смене деятельности каркас способен сохранить масштаб, хотя освещение и разбивка изменятся. Для прокатного передела это аналогия с большепролётным цехом.",
+    "sources": [
+      {
+        "title": "The Henry Ford · House of Glass",
+        "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2016/05/25/house-of-glass",
+        "note": "Музей описывает каркас, крупные окна и превращения стекольного корпуса в склад и затем место разработки образцов."
+      },
+      {
+        "title": "Ford Rouge Factory History and Timeline | The Henry Ford",
+        "url": "https://www.thehenryford.org/collections/explore/popular-research-topics/ford-rouge-factory-tour-history-and-timeline",
+        "note": "В хронологии предприятия отдельно отмечено включение металлургии и проката."
+      },
+      {
+        "title": "Werkspoor Factory / Zecc Architecten | ArchDaily",
+        "url": "https://www.archdaily.com/948850/werkspoor-factory-zecc-architecten",
+        "note": "Публикация с планами переустройства конкретизирует масштаб унаследованного длинного цеха металлоконструкций. Текущая нарезка относится к новой функции."
+      }
+    ]
+  },
+  {
+    "id": "modern.precisionfloor",
+    "ru": "Производственный зал с выделенной рабочей средой",
+    "en": "Specialised manufacturing floor",
+    "members": [
+      "modern.waferfab",
+      "modern.backendfab",
+      "modern.toolmaker"
+    ],
+    "pattern": "hall",
+    "span": [
+      22,
+      20
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "рабочий вестибюль",
+        "staff lobby"
+      ],
+      [
+        "производственный зал",
+        "production hall"
+      ],
+      [
+        "вспомогательная комната",
+        "support room"
+      ],
+      [
+        "рабочая ячейка",
+        "work cell"
+      ],
+      [
+        "зона обсуждения",
+        "review area"
+      ]
+    ],
+    "requires": "Часть производственной площади объединяет специализированные рабочие места и отделена от обычных помещений.",
+    "avoid": "Не приравнивать выпуск оборудования к изготовлению пластин или испытанию микросхем. Не выводить условия среды из общей площади.",
+    "plan": "Схема показывает большой зал и полосу малых соседних помещений без размещения оборудования.",
+    "section": "Рабочая часть выделена как единый объём. Боковые комнаты могут лежать на одном уровне или образовать отдельный ярус.",
+    "inference": "Варианты различаются предметом работы и долей вспомогательных площадей. Условное соседство не описывает реальные технологические связи.",
+    "sources": [
+      {
+        "title": "ASML · How microchips are made",
+        "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+        "note": "Отраслевое описание различает фабрику в целом и специально организованную среду для работы с пластинами."
+      },
+      {
+        "title": "TSMC Announces the Opening of Advanced Backend Fab 6, Marking a Milestone in the Expansion of 3DFabric™ System Integration Technology",
+        "url": "https://pr.tsmc.com/english/news/3033",
+        "note": "Производитель описывает совмещение корпусирования и проверки в одной фабрике."
+      },
+      {
+        "title": "Manufacturing – Teams | Careers at ASML",
+        "url": "https://www.asml.com/en/careers/teams/manufacturing",
+        "note": "Поставщик сообщает об отдельных производственных площадках сборки и испытания оборудования в чистых помещениях."
+      }
+    ]
+  },
+  {
+    "id": "modern.separatesites",
+    "ru": "Площадки распределённого производства",
+    "en": "Distributed manufacturing sites",
+    "members": [
+      "modern.fabnetwork"
+    ],
+    "pattern": "cluster",
+    "span": [
+      30,
+      22
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "место поступления",
+        "receiving area"
+      ],
+      [
+        "группа предприятий",
+        "site group"
+      ],
+      [
+        "общая служба",
+        "shared service"
+      ],
+      [
+        "специализированный корпус",
+        "specialist building"
+      ],
+      [
+        "связанный участок",
+        "related site"
+      ]
+    ],
+    "requires": "Программа выпуска разделена между несколькими площадками с разными ролями.",
+    "avoid": "Не изображать договорную связь как короткий пешеходный маршрут между соседями.",
+    "plan": "Внутри одного условного участка сгруппировано несколько объёмов. Другие площадки обозначены отдельно, за разрывом масштаба.",
+    "section": "Высота относится к одному корпусу. Между разными площадками не задан непрерывный уровень земли или перекрытие.",
+    "inference": "Соседство в этом рисунке логическое. Для городской сцены достаточно одного фрагмента, остальные относятся к внешним связям.",
+    "sources": [
+      {
+        "title": "How Many Manufacturing Fabs Does Intel Have?",
+        "url": "https://www.intel.com/content/www/us/en/support/articles/000089875/programs/intel-corporation.html",
+        "note": "Intel отдельно перечисляет места изготовления пластин, сборки и проверки. Число предприятий отличается от числа площадок."
+      }
+    ]
+  },
+  {
+    "id": "modern.corporatecourts",
+    "ru": "Корпоративный кампус с общим центром",
+    "en": "Corporate research and production campus",
+    "members": [
+      "modern.researchfactory"
+    ],
+    "pattern": "cluster",
+    "span": [
+      30,
+      24
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "входная площадь",
+        "arrival plaza"
+      ],
+      [
+        "место встреч",
+        "common forum"
+      ],
+      [
+        "центр поддержки",
+        "support centre"
+      ],
+      [
+        "исследовательский корпус",
+        "research building"
+      ],
+      [
+        "производственный корпус",
+        "production wing"
+      ]
+    ],
+    "requires": "Исследователи, производственные группы и сотрудники поддержки регулярно встречаются на одной территории.",
+    "avoid": "Не считать весь кампус фабрикой или всю его площадь открытой городской площадью.",
+    "plan": "Группа рабочих зданий обращена к общему месту встреч. Крупный производственный объём может примыкать отдельным краем.",
+    "section": "Невысокие общественные пространства связывают многоярусные офисы и крупные рабочие корпуса.",
+    "inference": "Мотив площади опирается на офисную часть кампуса. Отношение к производственному корпусу предложено условно.",
+    "sources": [
+      {
+        "title": "ASML Headquarters - Veldhoven, Netherlands | ASML",
+        "url": "https://www.asml.com/en/company/about-asml/locations/veldhoven",
+        "note": "Компания перечисляет исследования, производство, штаб-квартиру и поддержку на одном кампусе."
+      },
+      {
+        "title": "De ASML campus in Veldhoven | ASML",
+        "url": "https://www.asml.com/en/asml-dichtbij/campus",
+        "note": "В описании группы офисов указана центральная площадь для встреч и совместной работы."
+      }
+    ]
+  },
+  {
+    "id": "modern.quotaexchange",
+    "ru": "Обмен ресурсами между раздельными площадками",
+    "en": "Resource exchange across separate sites",
+    "members": [
+      "modern.waterexchange"
+    ],
+    "pattern": "cluster",
+    "span": [
+      24,
+      18
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "местный подход",
+        "local approach"
+      ],
+      [
+        "районная площадка",
+        "local site"
+      ],
+      [
+        "место учёта",
+        "records office"
+      ],
+      [
+        "местный потребитель",
+        "local user"
+      ],
+      [
+        "удалённый участник",
+        "remote participant"
+      ]
+    ],
+    "requires": "Стороны согласуют равноценные объёмы в разных районах в пределах существующего снабжения.",
+    "avoid": "Не прокладывать воображаемый прямой водовод лишь на основании договора обмена.",
+    "plan": "Локально показана площадка с ближайшим потребителем. Второй участник вынесен за разрыв масштаба, совместность выражена учётом.",
+    "section": "Для отдельных участков допустимы независимые высоты поверхности. Общее сечение сети здесь не определено.",
+    "inference": "Основанием связи служит зачёт объёмов. Комната учёта лишь обозначает договорную работу, которая может вестись удалённо.",
+    "sources": [
+      {
+        "title": "TSMC · Annual Report 2025, Water Resource Management",
+        "url": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20Annual%20Report.E.pdf#page=85",
+        "note": "Раздел Water Resource Management описывает местное использование восстановленной воды и получение равной квоты водоснабжения в другом районе вместо длинного водовода."
+      }
+    ]
+  },
+  {
+    "id": "modern.watervisitors",
+    "ru": "Выставка и занятия о городской воде",
+    "en": "Water education and visitor gallery",
+    "members": [
+      "modern.watereducation"
+    ],
+    "pattern": "gallery",
+    "span": [
+      14,
+      20
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "место сбора",
+        "group meeting point"
+      ],
+      [
+        "выставочная галерея",
+        "exhibition gallery"
+      ],
+      [
+        "место преподавателя",
+        "educator’s desk"
+      ],
+      [
+        "учебная комната",
+        "learning room"
+      ],
+      [
+        "место наблюдения",
+        "viewing area"
+      ]
+    ],
+    "requires": "Организованные группы изучают работу городских служб по экспозиции и на занятиях.",
+    "avoid": "Посещение учебного центра не означает права прохода в производственные помещения.",
+    "plan": "Вдоль пути группы чередуются экспозиция и места остановки. Для занятий с преподавателем можно отойти в боковое помещение.",
+    "section": "Общий ярус допускает вид из галереи в соседний высокий объём или на учебный макет.",
+    "inference": "Использованы бывший образовательный центр и пример зрительной связи с закрытой частью другого учреждения. Посещение предприятия необязательно.",
+    "sources": [
+      {
+        "title": "NEWater Visitor Centre to close on 31 July 2024 | PUB, Singapore's National Water Agency",
+        "url": "https://www.pub.gov.sg/Resources/News-Room/PressReleases/2024/06/NEWater-Visitor-Centre-to-close-on-31-July-2024",
+        "note": "В сообщении о закрытии центра в 2024 году перечислены экскурсии, экспонаты и занятия рядом с заводом."
+      },
+      {
+        "title": "Solrødgård Water Treatment Plant / Henning Larsen | ArchDaily",
+        "url": "https://www.archdaily.com/923853/solrodgard-water-treatment-plant-henning-larsen",
+        "note": "План, разрез и пояснение архитекторов показывают возможность наблюдать работу через остекление из общественной части."
+      }
+    ]
+  },
+  {
+    "id": "modern.buriedline",
+    "ru": "Подземная линия с боковыми ветвями",
+    "en": "Buried collector with branches",
+    "members": [
+      "modern.deepcollector"
+    ],
+    "pattern": "linear",
+    "span": [
+      10,
+      32
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "начало фрагмента",
+        "segment start"
+      ],
+      [
+        "главная линия",
+        "trunk line"
+      ],
+      [
+        "служебная отметка",
+        "service marker"
+      ],
+      [
+        "низовая точка",
+        "lower endpoint"
+      ],
+      [
+        "боковое примыкание",
+        "branch junction"
+      ]
+    ],
+    "requires": "Местные ветви подключаются к протяжённой самотечной линии.",
+    "avoid": "Не превращать обозначенные роли в подземные комнаты для людей или определять глубину и уклон по пропорциям схемы.",
+    "plan": "Длинное направление принимает более короткие боковые линии. Конечное предприятие можно показать отдельной площадкой.",
+    "section": "Оболочка грунта сохраняется сверху, относительная высота линии понижается вдоль участка. Поверхность может иметь иной профиль.",
+    "inference": "Высота модуля относится к изображаемой полосе рельефа. Реальный профиль и инженерные параметры не реконструируются.",
+    "sources": [
+      {
+        "title": "Deep Tunnel Sewerage System | PUB, Singapore's National Water Agency",
+        "url": "https://www.pub.gov.sg/Professionals/Requirements/Used-Water/DTSS",
+        "note": "Оператор выделяет глубокую самотечную магистраль, подводящие коллекторы и самостоятельные площадки очистки."
+      }
+    ]
+  },
+  {
+    "id": "modern.watercover",
+    "ru": "Крытое предприятие городской воды",
+    "en": "Covered urban water facility",
+    "members": [
+      "modern.reclamation",
+      "modern.industrialwater",
+      "modern.desalination"
+    ],
+    "pattern": "vault",
+    "span": [
+      26,
+      22
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "внешняя площадка",
+        "outer forecourt"
+      ],
+      [
+        "крытый рабочий объём",
+        "covered work hall"
+      ],
+      [
+        "служба площадки",
+        "site office"
+      ],
+      [
+        "закрытая часть",
+        "enclosed area"
+      ],
+      [
+        "озеленённая поверхность",
+        "planted surface"
+      ]
+    ],
+    "requires": "Крупному коммунальному предприятию отводят ограниченную землю. Верхняя поверхность может иметь дополнительное назначение.",
+    "avoid": "Не смешивать очистку стоков, повторное использование и опреснение. Заглубление и общедоступный верх у каждого объекта требуют своего обоснования.",
+    "plan": "Один или несколько крупных объёмов скрыты под общим покрытием. Меньшее административное помещение получает выход к внешнему краю.",
+    "section": "В варианте для плотной застройки часть корпуса находится под рельефом или приподнятым садом. У обычного надземного здания этот приём можно опустить.",
+    "inference": "Это один вариант пространственного совмещения для разных функций. Восстановленная вода может доочищаться на соседней площадке, не совпадающей со всем комплексом.",
+    "sources": [
+      {
+        "title": "Solrødgård Water Treatment Plant / Henning Larsen | ArchDaily",
+        "url": "https://www.archdaily.com/923853/solrodgard-water-treatment-plant-henning-larsen",
+        "note": "На плане и разрезе показана ландшафтная кровля над очистными сооружениями и проход с видом на закрытые объёмы."
+      },
+      {
+        "title": "Keppel and PUB officially open Keppel Marina East Desalination Plant | PUB, Singapore's National Water Agency",
+        "url": "https://www.pub.gov.sg/Resources/News-Room/PressReleases/2021/02/OfficialOpeningofKMEDP",
+        "note": "Сингапурский оператор приводит пример опреснения под отдельной озеленённой общественной поверхностью."
+      },
+      {
+        "title": "NEWater Visitor Centre to close on 31 July 2024 | PUB, Singapore's National Water Agency",
+        "url": "https://www.pub.gov.sg/Resources/News-Room/PressReleases/2024/06/NEWater-Visitor-Centre-to-close-on-31-July-2024",
+        "note": "В сообщении различены завод повторного использования воды и площадка её первичной регенерации."
+      }
+    ]
+  },
+  {
+    "id": "modern.waterfrontpark",
+    "ru": "Общественный край водохранилища",
+    "en": "Reservoir edge and recreation grounds",
+    "members": [
+      "modern.citybarrage"
+    ],
+    "pattern": "open",
+    "span": [
+      28,
+      18
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "подход к воде",
+        "waterside approach"
+      ],
+      [
+        "общая лужайка",
+        "public lawn"
+      ],
+      [
+        "павильон посетителей",
+        "visitor pavilion"
+      ],
+      [
+        "видовая площадка",
+        "viewpoint"
+      ],
+      [
+        "береговая прогулка",
+        "shore walk"
+      ]
+    ],
+    "requires": "Городское водохранилище имеет выделенный участок для общественного отдыха.",
+    "avoid": "Не изображать всю береговую линию или сооружения управления водой как прогулочный парк.",
+    "plan": "Пешеходный путь связывает небольшой павильон и открытую площадку с видом на воду. Остальная береговая полоса продолжается дальше.",
+    "section": "Часть лужайки может лежать на приподнятой зелёной кровле. Вода остаётся самостоятельной нижней плоскостью.",
+    "inference": "В модель взято общественное использование берега. Устройство плотины и её служебные пространства за пределами примера.",
+    "sources": [
+      {
+        "title": "Marina Barrage | PUB, Singapore's National Water Agency",
+        "url": "https://www.pub.gov.sg/Public/Places-of-Interest/Marina-Barrage/",
+        "note": "PUB описывает рекреационное значение водохранилища и озеленённую крышу для пикников и запуска воздушных змеев."
+      }
+    ]
+  },
+  {
+    "id": "modern.solarfield",
+    "ru": "Открытое поле солнечных модулей",
+    "en": "Open solar array",
+    "members": [
+      "modern.floatingsolar",
+      "modern.solarstorage"
+    ],
+    "pattern": "open",
+    "span": [
+      30,
+      24
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "край участка",
+        "site edge"
+      ],
+      [
+        "поле модулей",
+        "array field"
+      ],
+      [
+        "служебное место",
+        "service area"
+      ],
+      [
+        "группа панелей",
+        "panel group"
+      ],
+      [
+        "открытый промежуток",
+        "open gap"
+      ]
+    ],
+    "requires": "Большая открытая поверхность доступна для повторяемых групп модулей.",
+    "avoid": "Не считать занятую воду занятой землёй и не предполагать наличие накопителя по рисунку панелей.",
+    "plan": "Повторяемые поля отделены свободными промежутками. В одном варианте соседний участок выделен под самостоятельный объём накопления.",
+    "section": "Для плавучего варианта основанием служит поверхность воды, для наземного — рельеф земли. Объём над ними невелик относительно ширины поля.",
+    "inference": "Показаны только основание и ритм групп. Аккумуляторное хранение засвидетельствовано в наземном примере, его размер не выводится из рисунка.",
+    "sources": [
+      {
+        "title": "Sembcorp and PUB officially open the Sembcorp Tengeh Floating Solar Farm | PUB, Singapore's National Water Agency",
+        "url": "https://www.pub.gov.sg/Resources/News-Room/PressReleases/2021/07/SEMBCORP-AND-PUB-OFFICIALLY-OPEN-THE-SEMBCORP-TENGEH-FLOATING-SOLAR-FARM",
+        "note": "Сингапурское агентство описывает плавучее поле панелей на части водохранилища."
+      },
+      {
+        "title": "Success Story—Improving the Interconnection for Solar Energy and Battery Storage | Department of Energy",
+        "url": "https://www.energy.gov/cmei/systems/articles/success-story-improving-interconnection-solar-energy-and-battery-storage",
+        "note": "Подпись к фото Министерства энергетики США подтверждает соседство опытного наземного поля и накопителя."
+      }
+    ]
+  },
+  {
+    "id": "modern.gradedworks",
+    "ru": "Промышленный корпус переменной высоты",
+    "en": "Industrial hall with a graded roofline",
+    "members": [
+      "modern.wasteenergy"
+    ],
+    "pattern": "nave",
+    "span": [
+      22,
+      30
+    ],
+    "rise": 7,
+    "rooms": [
+      [
+        "рабочая площадь",
+        "works forecourt"
+      ],
+      [
+        "главный пролёт",
+        "main span"
+      ],
+      [
+        "административная полоса",
+        "office strip"
+      ],
+      [
+        "высокий объём",
+        "tall bay"
+      ],
+      [
+        "низкое крыло",
+        "low wing"
+      ]
+    ],
+    "requires": "У городской промышленности есть несколько соседних объёмов с разной потребностью в высоте.",
+    "avoid": "Не приписывать каждой станции рекреационную кровлю и не восстанавливать по силуэту устройство предприятия.",
+    "plan": "Большой корпус собран из участков неодинаковой глубины. Повседневные офисные комнаты занимают меньшую боковую полосу.",
+    "section": "Переход от высокого участка к низкому можно объединить непрерывным наклонным силуэтом.",
+    "inference": "Архитектурная форма связывает разные высоты. Энергетическое назначение само по себе такую форму не определяет.",
+    "sources": [
+      {
+        "title": "CopenHill | Bjarke Ingels Group",
+        "url": "https://big.dk/projects/copenhill-2391",
+        "note": "В схемах PROGRAM и FACADE авторы описывают переход от больших высот к меньшим и различают рабочий зал и административные помещения."
+      },
+      {
+        "title": "About ARC - waste management in Copenhagen",
+        "url": "https://a-r-c.dk/english/",
+        "note": "Оператор указывает городскую энергетическую функцию и дополнительное рекреационное использование."
+      }
+    ]
+  },
+  {
+    "id": "modern.roofslope",
+    "ru": "Искусственный склон на промышленном корпусе",
+    "en": "Recreational slope on an industrial roof",
+    "members": [
+      "modern.recreationplant"
+    ],
+    "pattern": "terrace",
+    "span": [
+      18,
+      30
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "подход к склону",
+        "slope approach"
+      ],
+      [
+        "открытый спуск",
+        "ski slope"
+      ],
+      [
+        "место проката",
+        "rental counter"
+      ],
+      [
+        "верхняя площадка",
+        "upper landing"
+      ],
+      [
+        "боковой видовой путь",
+        "lookout walk"
+      ]
+    ],
+    "requires": "Протяжённая кровля разной высоты отведена под самостоятельные занятия посетителей.",
+    "avoid": "Не принимать все внутренние помещения под склоном за спортивные и не выводить допустимый уклон из числа ярусов.",
+    "plan": "Вытянутый участок спуска имеет собственные места остановки. На краю можно разместить параллельную обзорную прогулку.",
+    "section": "Ярусы передают перепад высоты условно. Реальный наклонный маршрут непрерывен и опирается на объём другого назначения.",
+    "inference": "Общественный верх и промышленный низ можно описывать раздельно в пределах одного здания. Прокат и боковой путь предложены дополнительно.",
+    "sources": [
+      {
+        "title": "CopenHill | Bjarke Ingels Group",
+        "url": "https://big.dk/projects/copenhill-2391",
+        "note": "Схемы ALPINE SKIING и THREE PISTS поясняют использование крыши как поверхности со спусками разного наклона."
+      }
+    ]
+  },
+  {
+    "id": "modern.computingfloor",
+    "ru": "Вычислительный корпус и рабочие помещения",
+    "en": "Computing building and staff spaces",
+    "members": [
+      "modern.owneddata",
+      "modern.cloud",
+      "modern.colocation",
+      "modern.physicsdata",
+      "modern.researchhpc"
+    ],
+    "pattern": "hall",
+    "span": [
+      22,
+      18
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "рабочий вестибюль",
+        "staff lobby"
+      ],
+      [
+        "вычислительный зал",
+        "computing hall"
+      ],
+      [
+        "место обслуживания",
+        "service area"
+      ],
+      [
+        "отдельная секция",
+        "dedicated bay"
+      ],
+      [
+        "комната группы",
+        "team room"
+      ]
+    ],
+    "requires": "Организации нужна общая площадь под вычисления, объём которой может расти отдельными секциями.",
+    "avoid": "Не угадывать владельца по облику здания. Число заказчиков, приложений и научных задач не равно числу помещений.",
+    "plan": "Обобщённый крупный объём сопоставлен с меньшими рабочими помещениями. Внутреннее оборудование и служебные маршруты не показаны.",
+    "section": "Оболочка может объединять несколько рядовых уровней. Границы секций могут быть независимы от рисунка фасада.",
+    "inference": "Собственные, арендуемые и научные площади допускают сходный силуэт. В научном комплексе хранение и расчёты могут относиться к разным площадкам, а тепло использоваться на месте.",
+    "sources": [
+      {
+        "title": "What is a Data Center? - Cloud Data Center Explained - AWS",
+        "url": "https://aws.amazon.com/what-is/data-center/",
+        "note": "Обзор различает владение площадкой, размещение чужого оборудования и предоставление облачной услуги."
+      },
+      {
+        "title": "Data Center ETH Zurich / Penzel Valier | ArchDaily",
+        "url": "https://www.archdaily.com/1186404/data-center-eth-zurich-penzel-valier",
+        "note": "С аксонометрическим разрезом опубликовано описание крыльев университетского центра. Взято только соотношение крупных объёмов."
+      },
+      {
+        "title": "A new data centre at CERN – Home | CERN",
+        "url": "https://home.cern/new-data-centre-cern/",
+        "note": "CERN различает новое место вычислений и существующее основное хранилище."
+      },
+      {
+        "title": "High-Performance Computing Data Center Heat Capture and Reuse | Computational Science | NLR",
+        "url": "https://www.nlr.gov/computational-science/waste-heat-energy-reuse",
+        "note": "Национальная лаборатория называет местные способы использования тепла в офисах и во дворе."
+      }
+    ]
+  },
+  {
+    "id": "modern.campusaddition",
+    "ru": "Расширяемый кампус вычислений",
+    "en": "Expandable computing campus",
+    "members": [
+      "modern.datacampus",
+      "modern.colddata",
+      "modern.milldata"
+    ],
+    "pattern": "cluster",
+    "span": [
+      30,
+      24
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "край участка",
+        "site frontage"
+      ],
+      [
+        "группа корпусов",
+        "building group"
+      ],
+      [
+        "общие службы",
+        "common services"
+      ],
+      [
+        "корпус хранения",
+        "storage building"
+      ],
+      [
+        "следующая очередь",
+        "future phase"
+      ]
+    ],
+    "requires": "Дополнительную функцию можно разместить в новом корпусе или в части освоенной промышленной территории.",
+    "avoid": "Покупка промышленной площадки не доказывает сохранения всех старых корпусов. Архив редкого обращения не требует собственного здания в каждом случае.",
+    "plan": "К одному крупному объёму добавляют другой, оставляя промежутки и часть земли под следующую очередь. Архив можно показать отдельным пятном.",
+    "section": "Соседние корпуса могут различаться высотой и временем сооружения. Унаследованный промышленный масштаб допустимо сохранить при новой оболочке.",
+    "inference": "Сопоставлены расширение, добавление хранения и повторное освоение земли. Эти варианты необязательно происходят одновременно.",
+    "sources": [
+      {
+        "title": "ZUR3 Data Center / Gruner&Friends | ArchDaily",
+        "url": "https://www.archdaily.com/1020733/zur3-data-center-gruner-and-friends",
+        "note": "Публикация содержит план кровли и описание нового объёма как части растущего кампуса. Использован только масштаб корпуса."
+      },
+      {
+        "title": "Meta Announces New Expansion to Altoona Campus + New Hardhat in Hand Graduates - Meta Data Centers",
+        "url": "https://datacenters.atmeta.com/2021/12/meta-announces-new-expansion-to-altoona-campus-new-hardhat-in-hand-graduates/",
+        "note": "Оператор сообщает о планируемом расширении площадки двумя зданиями."
+      },
+      {
+        "title": "Under the hood: Facebook’s cold storage system - Engineering at Meta",
+        "url": "https://engineering.fb.com/2015/05/04/core-infra/under-the-hood-facebook-s-cold-storage-system/",
+        "note": "Описано выделение долговременного хранения внутри уже существующих комплексов."
+      },
+      {
+        "title": "Hamina, Finland – Google Data Center Location",
+        "url": "https://datacenters.google/locations/hamina-finland/",
+        "note": "Хронология отмечает покупку бумажного комбината и соседней территории."
+      }
+    ]
+  },
+  {
+    "id": "modern.heatneighbour",
+    "ru": "Соседство источника и получателей тепла",
+    "en": "Heat reuse across neighbouring sites",
+    "members": [
+      "modern.heatexport"
+    ],
+    "pattern": "linear",
+    "span": [
+      10,
+      22
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "край предприятия",
+        "site edge"
+      ],
+      [
+        "место передачи",
+        "transfer point"
+      ],
+      [
+        "служба учёта",
+        "metering office"
+      ],
+      [
+        "здание-получатель",
+        "receiving building"
+      ],
+      [
+        "районное продолжение",
+        "district link"
+      ]
+    ],
+    "requires": "Вырабатываемое тепло имеет потребителей за пределами исходного здания.",
+    "avoid": "Не принимать факт обмена за подтверждение конкретного пути и не считать заявленный будущий охват измеренным результатом.",
+    "plan": "Показана условная связь границы предприятия с внешним потребителем. Середина обозначает функцию передачи и может не иметь собственного здания.",
+    "section": "Разрез передаёт раздельность объёмов источника и получателя. Глубина или высота трассы не задаётся.",
+    "inference": "Для местного использования достаточно соседних помещений. При внешнем получателе тот же смысловой переход выходит за пределы участка.",
+    "sources": [
+      {
+        "title": "Hamina, Finland – Google Data Center Location",
+        "url": "https://datacenters.google/locations/hamina-finland/",
+        "note": "Оператор выделяет проект использования тепла за территорией вычислительной площадки."
+      },
+      {
+        "title": "High-Performance Computing Data Center Heat Capture and Reuse | Computational Science | NLR",
+        "url": "https://www.nlr.gov/computational-science/waste-heat-energy-reuse",
+        "note": "Для сравнения приведены способы использования тепла внутри научного комплекса."
+      }
+    ]
+  },
+  {
+    "id": "modern.hostedservice",
+    "ru": "Встроенное место цифровой службы",
+    "en": "Hosted digital service space",
+    "members": [
+      "modern.exchange",
+      "modern.edgecache"
+    ],
+    "pattern": "workshop",
+    "span": [
+      9,
+      8
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "общий холл",
+        "shared lobby"
+      ],
+      [
+        "рабочая зона",
+        "work area"
+      ],
+      [
+        "место поддержки",
+        "support desk"
+      ],
+      [
+        "выделенная часть",
+        "allocated space"
+      ],
+      [
+        "соседняя служба",
+        "neighbouring service"
+      ]
+    ],
+    "requires": "Несколько организаций или функций пользуются общей принимающей площадкой.",
+    "avoid": "Не считать обмен трафиком и выдачу местной копии одинаковой услугой. Название сервиса не доказывает отдельного здания.",
+    "plan": "В небольшом фрагменте рабочего этажа выделены места различных пользователей. Положение каждой службы относительно остальных условно.",
+    "section": "Вставка занимает часть здания и может не проявляться на его фасаде или силуэте.",
+    "inference": "Площадь здесь иллюстрирует размещение услуги. Количество партнёров обмена и число копий не задают метраж или число комнат.",
+    "sources": [
+      {
+        "title": "Internet Society · Anchoring the African Internet Ecosystem, Executive Summary",
+        "url": "https://www.internetsociety.org/wp-content/uploads/2020/06/Anchoring-the-African-Internet-Ecosystem-Lessons-from-Kenya-and-Nigeria.pdf",
+        "note": "В обзоре для Кении и Нигерии отдельно описаны точки обмена и размещение копий контента у местных пользователей сети."
+      },
+      {
+        "title": "What is a Data Center? - Cloud Data Center Explained - AWS",
+        "url": "https://aws.amazon.com/what-is/data-center/",
+        "note": "Раздел о совместном размещении подтверждает аренду части общей площадки."
+      }
+    ]
+  },
+  {
+    "id": "modern.sciencepartners",
+    "ru": "Объединение вычислительных площадок",
+    "en": "Federated research computing sites",
+    "members": [
+      "modern.sciencegrid"
+    ],
+    "pattern": "cluster",
+    "span": [
+      24,
+      20
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "местная группа",
+        "local team"
+      ],
+      [
+        "центр участника",
+        "member centre"
+      ],
+      [
+        "служба сотрудничества",
+        "collaboration office"
+      ],
+      [
+        "место анализа",
+        "analysis space"
+      ],
+      [
+        "партнёрский центр",
+        "partner site"
+      ]
+    ],
+    "requires": "Несколько независимых площадок делят задачи хранения, распределения и анализа научных данных.",
+    "avoid": "Не приравнивать протяжённость сотрудничества к длине здания. Географическое соседство участников необязательно.",
+    "plan": "Один узел можно представить обычным научным корпусом. Соседний рисунок партнёра отделён условным интервалом и означает другое место.",
+    "section": "Единой высотной отметки у удалённых площадок нет. В пределах фрагмента показан рядовой рабочий уровень.",
+    "inference": "Несколько пятен позволяют сравнить участников, география сети остаётся условной. Конкретные каналы связи не показаны.",
+    "sources": [
+      {
+        "title": "The Worldwide LHC Computing Grid (WLCG) – Home | CERN",
+        "url": "https://home.cern/science/computing/grid/",
+        "note": "CERN описывает участие многих самостоятельных площадок в общей работе с данными экспериментов."
+      }
+    ]
+  },
+  {
+    "id": "modern.submergedunit",
+    "ru": "Необитаемый погружаемый модуль",
+    "en": "Unoccupied subsea module",
+    "members": [
+      "modern.subsea"
+    ],
+    "pattern": "open",
+    "span": [
+      12,
+      18
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "граница фрагмента",
+        "site edge"
+      ],
+      [
+        "погружённый модуль",
+        "submerged unit"
+      ],
+      [
+        "место наблюдения",
+        "observation area"
+      ],
+      [
+        "внутренний объём",
+        "internal volume"
+      ],
+      [
+        "свободная поверхность дна",
+        "open seabed"
+      ]
+    ],
+    "requires": "Испытывается отдельный погружаемый объект с возможностью последующего подъёма.",
+    "avoid": "Не добавлять жилые комнаты, доступные человеку коридоры или сеть постоянно действующих объектов на основании одного опыта.",
+    "plan": "Один вытянутый предмет лежит на свободном участке дна. Место наблюдения — условная точка вне предмета.",
+    "section": "Над корпусом находится толща воды. Указанная высота описывает габарит модуля в модели, без глубины погружения.",
+    "inference": "Открытый рисунок относится к окружающему дну. Пять названий обозначают части сцены, вход человека не подразумевается.",
+    "sources": [
+      {
+        "title": "Microsoft · Project Natick, Northern Isles trial",
+        "url": "https://news.microsoft.com/source/features/sustainability/project-natick-underwater-datacenter/",
+        "note": "Сообщение об испытании описывает размер порядка грузового контейнера, размещение на дне и последующий подъём."
+      }
+    ]
+  },
+  {
+    "id": "modern.winterpair",
+    "ru": "Два корпуса зимовки с переходом",
+    "en": "Paired wintering buildings",
+    "members": [
+      "modern.winterstation"
+    ],
+    "pattern": "cluster",
+    "span": [
+      24,
+      16
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "крытый переход",
+        "enclosed walkway"
+      ],
+      [
+        "общая гостиная",
+        "common room"
+      ],
+      [
+        "мастерская",
+        "workshop"
+      ],
+      [
+        "спальная каюта",
+        "sleeping cabin"
+      ],
+      [
+        "лаборатория",
+        "laboratory"
+      ]
+    ],
+    "requires": "Одна группа живёт и работает на удалённой станции круглый год. Отдых и общение требуют разного акустического режима.",
+    "avoid": "Не делать все полярные станции двухбашенными и не считать межсезонную автономность результатом одной планировки.",
+    "plan": "Связанные крытым переходом корпуса делят шумные и тихие занятия. Спальни и спокойная научная работа соседствуют, мастерские находятся в другой группе.",
+    "section": "Внутри каждого корпуса есть несколько обычных уровней. Переход связывает их на отдельной отметке.",
+    "inference": "Модуль даёт возможность показать длительное соседство групп с разным распорядком. Упрощённый переход не воспроизводит маршрут реальной базы.",
+    "sources": [
+      {
+        "title": "European Space Agency · Concordia floor plan",
+        "url": "https://www.esa.int/media/concordia-floor-plan",
+        "note": "Публикация ESA с планом прямо называет две башни, крытую связь и разделение шумных и тихих занятий."
+      }
+    ]
+  },
+  {
+    "id": "modern.movingbase",
+    "ru": "Перемещаемый ряд жилых и рабочих модулей",
+    "en": "Relocatable station modules",
+    "members": [
+      "modern.mobilestation"
+    ],
+    "pattern": "gallery",
+    "span": [
+      12,
+      30
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "переход в секцию",
+        "module link"
+      ],
+      [
+        "общий модуль",
+        "social module"
+      ],
+      [
+        "место снабжения",
+        "supply bay"
+      ],
+      [
+        "жилая секция",
+        "living module"
+      ],
+      [
+        "научная секция",
+        "research module"
+      ]
+    ],
+    "requires": "Отдельные части удалённой базы можно перемещать и собирать заново при изменении площадки.",
+    "avoid": "Не предполагать одновременное перемещение всего комплекса или постоянное скольжение станции.",
+    "plan": "Короткие связи стягивают повторяемые секции в продольный ряд. Расширение в середине служит местом совместного отдыха и еды.",
+    "section": "Над снежной поверхностью оставлен открытый промежуток. Общая секция может занимать два яруса вместо одного.",
+    "inference": "Последовательность секций меняется при повторной сборке. Отдельность модулей важнее внутренней разбивки каждого из них.",
+    "sources": [
+      {
+        "title": "Halley VI British Antarctic Research Station | Hugh Broughton Architects",
+        "url": "https://hbarchitects.co.uk/projects/halley-vi-british-antarctic-research-station",
+        "note": "Архитекторы описывают линейное расположение сменных модулей на лыжах и отдельный увеличенный общественный объём."
+      }
+    ]
+  },
+  {
+    "id": "modern.standalonefieldlab",
+    "ru": "Вынесенная полевая обсерватория",
+    "en": "Detached field observatory",
+    "members": [
+      "modern.airlab"
+    ],
+    "pattern": "open",
+    "span": [
+      18,
+      16
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "подход по снегу",
+        "snow approach"
+      ],
+      [
+        "малый павильон",
+        "field hut"
+      ],
+      [
+        "служебная ниша",
+        "service recess"
+      ],
+      [
+        "место наблюдений",
+        "observation area"
+      ],
+      [
+        "свободный участок",
+        "open ground"
+      ]
+    ],
+    "requires": "Повседневная работа основной базы способна исказить наблюдения за окружающей средой.",
+    "avoid": "Не считать незастроенное пространство пустующим участком и не назначать универсальное удаление от станции.",
+    "plan": "Главную часть фрагмента составляет открытая поверхность. Небольшой рабочий павильон расположен отдельно от основной застройки.",
+    "section": "Павильон низкий, вокруг остаётся свободное пространство над поверхностью снега. Соседняя станция вне данного фрагмента.",
+    "inference": "Назначение определяет соотношение малого здания и большого открытого поля. Оборудование не размещено.",
+    "sources": [
+      {
+        "title": "Clean Air Sector Laboratory (CASLab) - British Antarctic Survey",
+        "url": "https://www.bas.ac.uk/polar-operations/sites-and-facilities/facility/halley/clean-air-sector-laboratory-caslab/",
+        "note": "Британская антарктическая служба объясняет удаление обсерватории влиянием базы на воздух. План дан без масштаба, внутреннее устройство здесь не перенесено."
+      }
+    ]
+  },
+  {
+    "id": "modern.greenhousepair",
+    "ru": "Двухмодульная теплица на платформе",
+    "en": "Paired greenhouse units on a platform",
+    "members": [
+      "modern.polargreenhouse"
+    ],
+    "pattern": "gallery",
+    "span": [
+      9,
+      18
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "подход к настилу",
+        "deck approach"
+      ],
+      [
+        "рабочий проход",
+        "work aisle"
+      ],
+      [
+        "место подготовки",
+        "preparation area"
+      ],
+      [
+        "зона выращивания",
+        "growing area"
+      ],
+      [
+        "торцевая площадка",
+        "end platform"
+      ]
+    ],
+    "requires": "Компактный экспериментальный объект дополняет снабжение удалённой станции.",
+    "avoid": "Не принимать контейнерную теплицу за отдельную самодостаточную ферму или доказательство полной автономности базы.",
+    "plan": "Два небольших объёма объединены площадкой. Для примера подготовка отделена от основной рабочей зоны.",
+    "section": "Один низкий уровень поднят на общем настиле над окружающей поверхностью.",
+    "inference": "Документированы число модулей и платформа. Ориентация модулей и распределение мест между ними заданы условно.",
+    "sources": [
+      {
+        "title": "EDEN ISS · Design Overview",
+        "url": "https://www.dlr.de/en/irs/research-transfer/missions-and-projects/eden-iss",
+        "note": "Раздел Design Overview описывает два стандартных контейнера на наружной платформе."
+      }
+    ]
+  },
+  {
+    "id": "modern.underwaterhabitat",
+    "ru": "Обитаемая подводная лаборатория",
+    "en": "Crewed underwater laboratory",
+    "members": [
+      "modern.aquanaut"
+    ],
+    "pattern": "gallery",
+    "span": [
+      9,
+      18
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "входная зона",
+        "arrival area"
+      ],
+      [
+        "общее место экипажа",
+        "crew area"
+      ],
+      [
+        "бытовой угол",
+        "domestic nook"
+      ],
+      [
+        "спальные места",
+        "bunks"
+      ],
+      [
+        "исследовательское место",
+        "research space"
+      ]
+    ],
+    "requires": "Небольшая группа временно делит жилое и рабочее пространство внутри погружённого объёма.",
+    "avoid": "Не смешивать погружённую смену со всей командой опыта. Эта схема не предназначена для проектирования погружений или оборудования.",
+    "plan": "В одном вытянутом корпусе соседствуют условные зоны работы, общего пребывания и отдыха. Надводная поддержка остаётся отдельной.",
+    "section": "Корпус расположен на основании под водой. Внутренняя высота и глубина погружения представляют разные измерения.",
+    "inference": "Форма и сочетание функций следуют университетскому описанию. Последовательность функциональных мест условна.",
+    "sources": [
+      {
+        "title": "Florida International University · Aquarius Reef Base, Facilities and Vessels",
+        "url": "https://environment.fiu.edu/aquarius/working-with-aquarius/facilities-vessels/",
+        "note": "План и сопровождающее описание университета относят жильё и научную работу к одному корпусу на платформе."
+      },
+      {
+        "title": "NEEMO 18 Aquanauts Complete Underwater Mission - NASA",
+        "url": "https://www.nasa.gov/missions/analog-field-testing/neemo-18-aquanauts-complete-underwater-mission/",
+        "note": "Участники миссии отдельно упоминают команду в подводном модуле и поддержку с поверхности."
+      }
+    ]
+  },
+  {
+    "id": "modern.analoguehouse",
+    "ru": "Имитатор длительной экспедиции",
+    "en": "Long-duration expedition analogue",
+    "members": [
+      "modern.marshabitat"
+    ],
+    "pattern": "gallery",
+    "span": [
+      12,
+      21
+    ],
+    "rise": 3,
+    "rooms": [
+      [
+        "место встречи",
+        "entry area"
+      ],
+      [
+        "общая гостиная",
+        "shared living room"
+      ],
+      [
+        "место приготовления еды",
+        "food preparation"
+      ],
+      [
+        "личная комната",
+        "private quarters"
+      ],
+      [
+        "рабочая зона",
+        "work area"
+      ]
+    ],
+    "requires": "Участники наземного опыта длительно живут и работают в ограниченном объёме.",
+    "avoid": "Не переносить результаты опыта в готовый проект внеземного жилья.",
+    "plan": "Личные комнаты занимают один конец, места работы другой. Общее пространство между ними позволяет разделять режим дня и ночи.",
+    "section": "Изменение высоты под арочным покрытием разграничивает меньшие и общие части без дополнительного этажа.",
+    "inference": "Распределение приватности даёт последовательность занятий в модели. Физическая пригодность оболочки для другой среды не рассматривается.",
+    "sources": [
+      {
+        "title": "BIG, NASA, and ICON Reveal 3D-Printed Research Habitats for Mars | ArchDaily",
+        "url": "https://www.archdaily.com/966349/big-nasa-and-icon-reveal-3d-printed-research-habitats-for-mars",
+        "note": "В описании проекта названы частные помещения и рабочие места на разных концах с общей серединой и переменными высотами."
+      },
+      {
+        "title": "Voyagers of Mars: The First CHAPEA Crew’s Yearlong Journey - NASA",
+        "url": "https://www.nasa.gov/missions/voyagers-of-mars-the-first-chapea-crews-yearlong-journey/",
+        "note": "NASA описывает завершённую длительную имитацию с участниками в наземном экспериментальном жилье."
+      }
+    ]
+  },
+  {
+    "id": "modern.opticalgroup",
+    "ru": "Группа оптических павильонов",
+    "en": "Optical observatory group",
+    "members": [
+      "modern.opticalarray"
+    ],
+    "pattern": "cluster",
+    "span": [
+      30,
+      26
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "общий подход",
+        "common approach"
+      ],
+      [
+        "наблюдательное плато",
+        "observing plateau"
+      ],
+      [
+        "место команды",
+        "team facility"
+      ],
+      [
+        "главный павильон",
+        "main enclosure"
+      ],
+      [
+        "дополнительная установка",
+        "auxiliary unit"
+      ]
+    ],
+    "requires": "Одна программа наблюдений использует несколько самостоятельных инструментов.",
+    "avoid": "Не объединять все телескопы под одной крышей и не считать число приборов числом отдельных учреждений.",
+    "plan": "На открытой поверхности стоят обособленные павильоны с промежутками для дополнительных малых объёмов.",
+    "section": "Над общей отметкой выступают разные силуэты корпусов. Покрытия между соседними приборами нет.",
+    "inference": "Возможность общей работы отделена от физического объединения. Конкретное положение инструментов не задано.",
+    "sources": [
+      {
+        "title": "Very Large Telescope | ESO",
+        "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/",
+        "note": "ESO различает крупные телескопы с отдельными зданиями и передвижные вспомогательные инструменты, допускающие совместную работу."
+      }
+    ]
+  },
+  {
+    "id": "modern.movingdome",
+    "ru": "Обсерватория с подвижным верхом",
+    "en": "Observatory with a moving enclosure",
+    "members": [
+      "modern.telescopebuilding"
+    ],
+    "pattern": "tower",
+    "span": [
+      14,
+      14
+    ],
+    "rise": 6,
+    "rooms": [
+      [
+        "нижний порог",
+        "lower entrance"
+      ],
+      [
+        "инструментальный зал",
+        "instrument hall"
+      ],
+      [
+        "ниша обслуживания",
+        "service recess"
+      ],
+      [
+        "место телескопа",
+        "telescope position"
+      ],
+      [
+        "краевая площадка",
+        "perimeter platform"
+      ]
+    ],
+    "requires": "Оболочка здания учитывает изменяемое направление наблюдения.",
+    "avoid": "Не превращать всю высоту в одинаковые этажи и не требовать полусферический купол для любого оптического инструмента.",
+    "plan": "Условный центр оставлен прибору, по краю расположен узкий пояс вспомогательных мест.",
+    "section": "Нижний объём поддерживает высокий свободный зал. Подвижная верхняя оболочка может иметь иной контур, чем основание.",
+    "inference": "Компактное вращающееся здание и вариант с подвижным куполом описаны отдельно. Модель соединяет только общие черты.",
+    "sources": [
+      {
+        "title": "Very Large Telescope | ESO",
+        "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/",
+        "note": "ESO прямо описывает синхронное вращение компактных зданий с основными телескопами VLT."
+      },
+      {
+        "title": "Dome | ELT | ESO",
+        "url": "https://elt.eso.org/telescope/dome/",
+        "note": "Для ELT обсерватория отдельно описывает проект вращающейся верхней части купола."
+      }
+    ]
+  },
+  {
+    "id": "modern.gardenlodge",
+    "ru": "Гостиница смен с крытым садом",
+    "en": "Shift workers’ lodge with an indoor garden",
+    "members": [
+      "modern.scientificlodge"
+    ],
+    "pattern": "vault",
+    "span": [
+      22,
+      18
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "подход со склона",
+        "hillside approach"
+      ],
+      [
+        "внутренний сад",
+        "indoor garden"
+      ],
+      [
+        "столовая",
+        "dining room"
+      ],
+      [
+        "спальный номер",
+        "guest room"
+      ],
+      [
+        "галерея отдыха",
+        "lounge gallery"
+      ]
+    ],
+    "requires": "Сменные группы работают в удалённом месте и нуждаются в отдыхе в защищённой среде.",
+    "avoid": "Не переносить пустынное решение в любую гостиницу. Количество спальных мест зависит от сменности персонала.",
+    "plan": "Два жилых крыла образуют угол, а общий сад становится местом встречи. Номера сгруппированы в более тихих концах.",
+    "section": "Часть здания скрыта в склоне. Над садом раскрыт высокий крытый объём, над номерами повторяются меньшие уровни.",
+    "inference": "Г-образное заглубление и сад документированы. Выбор мест для комнат и характер подхода авторские.",
+    "sources": [
+      {
+        "title": "Architecture at ESO | ESO",
+        "url": "https://www.eso.org/public/about-eso/architecture/",
+        "note": "В разделе Residencia обсерватория описывает заглублённое Г-образное здание и купол над внутренним садом."
+      },
+      {
+        "title": "Oasis in the Desert | ESO",
+        "url": "https://www.eso.org/public/images/potw2025a/",
+        "note": "Описание условий проживания перечисляет спальни, питание и укрывающий от пустынного климата сад."
+      }
+    ]
+  },
+  {
+    "id": "modern.dishfield",
+    "ru": "Открытое поле радиоантенн",
+    "en": "Open radio telescope array",
+    "members": [
+      "modern.radioarray"
+    ],
+    "pattern": "open",
+    "span": [
+      32,
+      28
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "край плато",
+        "plateau edge"
+      ],
+      [
+        "антенное поле",
+        "antenna field"
+      ],
+      [
+        "место команды",
+        "team area"
+      ],
+      [
+        "отдельная установка",
+        "individual antenna"
+      ],
+      [
+        "открытый промежуток",
+        "clear interval"
+      ]
+    ],
+    "requires": "Множество самостоятельных инструментов участвуют в одних наблюдениях.",
+    "avoid": "Не объединять антенны общей кровлей и не восстанавливать их географию по условному рисунку.",
+    "plan": "Разнесённые пятна установок занимают часть открытого поля. Промежутки входят в композицию наравне с предметами.",
+    "section": "Отдельные силуэты поднимаются над поверхностью. Размер поля не выражается высотой или числом этажей вспомогательного здания.",
+    "inference": "Показана небольшая выборка повторяемых элементов. Изображённые интервалы и число элементов не описывают научные характеристики.",
+    "sources": [
+      {
+        "title": "How ALMA Works | ALMA Observatory",
+        "url": "https://www.almaobservatory.org/en/about-alma/how-alma-works/",
+        "note": "Обсерватория объясняет совместную работу разнесённых антенн как единого научного инструмента."
+      },
+      {
+        "title": "ALMA celebrates 10 years of science | ALMA Observatory",
+        "url": "https://www.almaobservatory.org/en/announcements/alma-celebrates-10-years-of-science/",
+        "note": "Исторический обзор различает первоначальный и позднейший состав поля на высокогорном плато."
+      }
+    ]
+  },
+  {
+    "id": "modern.domevisit",
+    "ru": "Купольный зал и выставочный подъём",
+    "en": "Planetarium dome and rising exhibition walk",
+    "members": [
+      "modern.planetarium"
+    ],
+    "pattern": "terrace",
+    "span": [
+      20,
+      20
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "площадка сбора",
+        "group foyer"
+      ],
+      [
+        "зал под куполом",
+        "dome theatre"
+      ],
+      [
+        "стойка ведущего",
+        "presenter’s desk"
+      ],
+      [
+        "место зрителя",
+        "audience seat"
+      ],
+      [
+        "выставочный подъём",
+        "exhibition ramp"
+      ]
+    ],
+    "requires": "Группа знакомится с выставкой свободно, а на показ собирается к назначенному времени.",
+    "avoid": "Не требовать соседства обсерватории с планетарием. Демонстрационный купол не равнозначен подвижной оболочке телескопа.",
+    "plan": "От общего фойе можно перейти в компактный зрительный зал либо на протяжённый выставочный маршрут.",
+    "section": "Над зрителями раскрывается проекционный купол. У выставочного пути своя линия подъёма и возвращения.",
+    "inference": "Ступенями передана смена уровней на плавном маршруте. Время прохождения выставки не обязано совпадать с сеансом.",
+    "sources": [
+      {
+        "title": "ESO Supernova · Planetarium",
+        "url": "https://supernova.eso.org/about/planetarium/?lang=en",
+        "note": "ESO описывает зрительский зал с наклонным проекционным куполом."
+      },
+      {
+        "title": "Exhibition Area — ESO Supernova",
+        "url": "https://supernova.eso.org/your-event/exhibition/?lang=en",
+        "note": "Раздел выставки описывает движение по спирали между уровнями и возвращение вниз."
+      }
+    ]
+  },
+  {
+    "id": "modern.verticalbay",
+    "ru": "Пролёт для высокой вертикальной сборки",
+    "en": "Tall vertical assembly bay",
+    "members": [
+      "modern.assemblyhall"
+    ],
+    "pattern": "tower",
+    "span": [
+      20,
+      20
+    ],
+    "rise": 7,
+    "rooms": [
+      [
+        "входной торец",
+        "entry end"
+      ],
+      [
+        "высокий пролёт",
+        "high bay"
+      ],
+      [
+        "мастерская",
+        "workshop"
+      ],
+      [
+        "место сборки",
+        "assembly position"
+      ],
+      [
+        "боковая площадка",
+        "side platform"
+      ]
+    ],
+    "requires": "Основное изделие занимает значительную высоту в собранном положении.",
+    "avoid": "Не заполнять середину сплошными этажами и не связывать схему с конкретным изделием, его подготовкой или маршрутами.",
+    "plan": "В центре оставлено большое рабочее пятно, менее высокие занятия занимают край объёма.",
+    "section": "Несколько условных ярусов читаются по бокам единого высокого просвета. Общая высота намного больше высоты рабочего яруса.",
+    "inference": "Башенный рисунок выбран ради вертикальной непрерывности. Точный размер здания и устройство оснастки исключены.",
+    "sources": [
+      {
+        "title": "Vehicle Assembly Building - NASA",
+        "url": "https://www.nasa.gov/kennedy/partnerships/vehicleassemblybuilding/",
+        "note": "NASA обозначает вертикальную сборку как назначение большого корпуса и выделяет высокие пролёты."
+      }
+    ]
+  },
+  {
+    "id": "modern.missiongallery",
+    "ru": "Командный зал с наблюдательской галереей",
+    "en": "Operations room with a viewing gallery",
+    "members": [
+      "modern.flightcontrol"
+    ],
+    "pattern": "hall",
+    "span": [
+      18,
+      16
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "вестибюль",
+        "lobby"
+      ],
+      [
+        "зал команды",
+        "team room"
+      ],
+      [
+        "комната подготовки",
+        "preparation room"
+      ],
+      [
+        "рабочее место",
+        "workstation"
+      ],
+      [
+        "галерея посетителей",
+        "visitor gallery"
+      ]
+    ],
+    "requires": "Совместную работу команды демонстрируют приглашённым гостям или посетителям исторического музея.",
+    "avoid": "Не считать исторический музей действующим рабочим центром и не переносить устройство конкретного центра управления.",
+    "plan": "Главная зрительная связь соединяет помещение группы с отдельной зоной наблюдения. Отдельно предусмотрено небольшое место подготовки.",
+    "section": "Обзор возможен с приподнятых мест через прозрачную границу. Большая высота здания необязательна.",
+    "inference": "Для музейного этапа предметы рабочего зала становятся частью экспозиции. Иллюстрируется видимость, без действующих систем и процедур.",
+    "sources": [
+      {
+        "title": "Apollo Mission Control Center Restoration - NASA",
+        "url": "https://www.nasa.gov/johnson/history/apollo-mcc-restoration/",
+        "note": "Рассказ о реставрации в разделе Visitors Viewing Area описывает отделённое остеклением место для гостей и последующие музейные посещения."
+      }
+    ]
+  },
+  {
+    "id": "modern.distantstations",
+    "ru": "Разнесённые комплексы дальней связи",
+    "en": "Geographically distributed communication sites",
+    "members": [
+      "modern.groundnetwork"
+    ],
+    "pattern": "cluster",
+    "span": [
+      28,
+      22
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "край площадки",
+        "site boundary"
+      ],
+      [
+        "местная группа антенн",
+        "local antenna group"
+      ],
+      [
+        "служебный павильон",
+        "service pavilion"
+      ],
+      [
+        "отдельный инструмент",
+        "single instrument"
+      ],
+      [
+        "дальняя площадка",
+        "distant site"
+      ]
+    ],
+    "requires": "Общая научная программа опирается на площадки в разных частях мира.",
+    "avoid": "Не заменять распределённую сеть одним большим полем и не считать интервалы модели реальными расстояниями.",
+    "plan": "Несколько установок образуют один локальный ансамбль. Следующий кластер означает другое место, без нарисованной между ними дороги.",
+    "section": "Каждая площадка имеет собственный горизонт. Высоты сопоставимы только внутри одного участка модели.",
+    "inference": "Различаются повтор установки на поле и повтор целого комплекса в другом регионе. География и режим работы исключены.",
+    "sources": [
+      {
+        "title": "Where is the DSN Located? - NASA",
+        "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/dsn-complexes/",
+        "note": "NASA различает несколько самостоятельных комплексов и несколько крупных антенн на каждой площадке."
+      },
+      {
+        "title": "Chapter 18: Deep Space Network - NASA Science",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter18-1/",
+        "note": "Учебный обзор объясняет географическое разделение комплексов дальней связи."
+      }
+    ]
+  },
+  {
+    "id": "modern.orbitgroup",
+    "ru": "Станция из связанных обитаемых объёмов",
+    "en": "Connected orbital habitat modules",
+    "members": [
+      "modern.orbitalstation"
+    ],
+    "pattern": "cluster",
+    "span": [
+      24,
+      20
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "переход",
+        "connector"
+      ],
+      [
+        "узловой объём",
+        "junction module"
+      ],
+      [
+        "бытовая секция",
+        "habitation section"
+      ],
+      [
+        "место отдыха",
+        "sleeping space"
+      ],
+      [
+        "лаборатория",
+        "laboratory"
+      ]
+    ],
+    "requires": "Общий обитаемый комплекс пополняется модулями разного назначения.",
+    "avoid": "Не предполагать постоянную вертикаль, городской двор или обычную лестницу в орбитальной среде.",
+    "plan": "Узловые части связывают несколько самостоятельных объёмов. Рабочие и жилые занятия можно показать в разных ветвях.",
+    "section": "Проекция условно выбрана для сравнения толщины модулей. Интервалы между корпусами относятся к внешней среде.",
+    "inference": "Ярус обозначает поперечный размер. Модель не задаёт ориентацию экипажа, действительные соединения или порядок сборки.",
+    "sources": [
+      {
+        "title": "What Is the International Space Station? - NASA",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-international-space-station/",
+        "note": "В обзоре NASA отдельно названы жилые, исследовательские и связывающие узловые модули."
+      },
+      {
+        "title": "International Space Station Facts and Figures - NASA",
+        "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+        "note": "Справка NASA сообщает о доставке крупных частей станции серией сборочных полётов."
+      }
+    ]
+  },
+  {
+    "id": "modern.orbitroom",
+    "ru": "Научный модуль внутри орбитальной станции",
+    "en": "Laboratory within an orbital station",
+    "members": [
+      "modern.orbitallab"
+    ],
+    "pattern": "gallery",
+    "span": [
+      8,
+      12
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "стык с соседним объёмом",
+        "module connection"
+      ],
+      [
+        "общее место работы",
+        "shared work area"
+      ],
+      [
+        "место хранения",
+        "storage space"
+      ],
+      [
+        "исследовательская ячейка",
+        "experiment bay"
+      ],
+      [
+        "соседний пост",
+        "adjacent workspace"
+      ]
+    ],
+    "requires": "Обитаемая станция предоставляет малому научному объёму общие бытовые функции.",
+    "avoid": "Не добавлять в каждую лабораторию автономное жильё и не трактовать стенки модуля как земные пол и потолок.",
+    "plan": "В продольном объёме есть свободная середина и компактные повторяемые участки для работы. Эти участки не образуют ряд комнат.",
+    "section": "Поперечник оболочки ограничивает доступный объём. Выбор верха в изображении условен.",
+    "inference": "Осевая схема относится к одному модулю. Участие наземных исследователей не создаёт дополнительных помещений внутри него.",
+    "sources": [
+      {
+        "title": "Inside the Columbus laboratory",
+        "url": "https://www.esa.int/articles/inside-the-columbus-laboratory",
+        "note": "ESA описывает цилиндрический объём с компактными местами для нескольких экспериментов."
+      },
+      {
+        "title": "Columbus Laboratory Module - NASA",
+        "url": "https://www.nasa.gov/international-space-station/columbus-laboratory-module/",
+        "note": "NASA показывает лабораторию как присоединённую часть станции."
+      }
+    ]
+  },
+  {
+    "id": "modern.broadcastwork",
+    "ru": "Редакция и студии в одном здании",
+    "en": "Newsroom and broadcast studios",
+    "members": [
+      "modern.broadcast"
+    ],
+    "pattern": "hall",
+    "span": [
+      22,
+      18
+    ],
+    "rise": 4,
+    "rooms": [
+      [
+        "вестибюль",
+        "lobby"
+      ],
+      [
+        "редакционный зал",
+        "newsroom"
+      ],
+      [
+        "монтажная",
+        "editing room"
+      ],
+      [
+        "студия эфира",
+        "broadcast studio"
+      ],
+      [
+        "комната обсуждения",
+        "briefing room"
+      ]
+    ],
+    "requires": "Общая редакция и несколько групп записи работают в разном ритме в течение дня.",
+    "avoid": "Не переносить позднейший открытый зал в первоначальный исторический интерьер и не выводить охват вещания из размера здания.",
+    "plan": "Крупное рабочее поле соседствует с малыми студиями и комнатами подготовки. Короткая общая галерея даёт место для встречи групп.",
+    "section": "Рабочему залу можно передать свет через высокий проём. Студии остаются отдельными объёмами рядом с ним.",
+    "inference": "Совмещение офисов и студий известно по историческому зданию. Пространственную связь с открытой редакцией иллюстрирует более поздний проект.",
+    "sources": [
+      {
+        "title": "Broadcasting House, Non Civil Parish - 1265570 | Historic England",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1265570",
+        "note": "Реестровая запись различает офисы, студии и историческую отделку здания BBC."
+      },
+      {
+        "title": "BBC New Broadcasting House / HOK & MacCormac Jamieson Prichard + Sheppard Robson | ArchDaily",
+        "url": "https://www.archdaily.com/391150/bbc-new-broadcasting-house",
+        "note": "Проект сопровождается диаграммой. Авторы описывают общий зал редакции и соседство небольших студий в обновлённом комплексе."
+      }
+    ]
+  },
+  {
+    "id": "modern.lookoutmast",
+    "ru": "Башня с общественным обзорным ярусом",
+    "en": "Broadcast tower with an observation level",
+    "members": [
+      "modern.broadcasttower"
+    ],
+    "pattern": "tower",
+    "span": [
+      12,
+      12
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "нижний вестибюль",
+        "base lobby"
+      ],
+      [
+        "обзорный ярус",
+        "observation level"
+      ],
+      [
+        "помещение персонала",
+        "staff room"
+      ],
+      [
+        "верхний объём",
+        "upper volume"
+      ],
+      [
+        "панорамное кафе",
+        "panoramic café"
+      ]
+    ],
+    "requires": "Высотная постройка связи получила отдельную общественную функцию.",
+    "avoid": "Не считать всю высоту башни стопкой полноценных посещаемых этажей или обзорную площадку обязательной частью каждой мачты.",
+    "plan": "Внизу расположен компактный общий объём. На выделенной высоте площадка расширяется к краям ради обзора.",
+    "section": "Между основанием и обитаемым расширением оставлен высокий участок ствола без повторяемых зрительских площадок.",
+    "inference": "Габарит в плане задаёт расширенный ярус. Указанный шаг относится к людям на нём, без расчёта высоты мачты.",
+    "sources": [
+      {
+        "title": "History | CN Tower",
+        "url": "https://www.cntower.ca/history",
+        "note": "История башни связывает её создание с радиовещанием и отдельно описывает верхний объём с обзорными площадками и рестораном."
+      }
+    ]
+  },
+  {
+    "id": "modern.venuepark",
+    "ru": "Спортивный парк после крупных соревнований",
+    "en": "Sports park after a major event",
+    "members": [
+      "modern.gamespark"
+    ],
+    "pattern": "cluster",
+    "span": [
+      32,
+      28
+    ],
+    "rise": 5,
+    "rooms": [
+      [
+        "вход в парк",
+        "park entrance"
+      ],
+      [
+        "открытая площадь",
+        "open plaza"
+      ],
+      [
+        "служба мероприятий",
+        "event services"
+      ],
+      [
+        "постоянная арена",
+        "permanent venue"
+      ],
+      [
+        "районный спортивный центр",
+        "community sports centre"
+      ]
+    ],
+    "requires": "Несколько площадок работают по разному расписанию и продолжают принимать посетителей после большого события.",
+    "avoid": "Не считать всю территорию застроенной аренами или время соревнований постоянной нагрузкой.",
+    "plan": "Общественные дорожки связывают отдельные спортивные сооружения и свободные места встреч. Жильё бывшей деревни может принадлежать соседнему району.",
+    "section": "Отдельные широкие кровли разделены открытыми интервалами. Низкая районная постройка может возникнуть у края парка.",
+    "inference": "Длительный режим парка определяют оставшиеся площадки и местные маршруты. Временные расширения можно убрать, сохранив сеть прогулок.",
+    "sources": [
+      {
+        "title": "Celebrating a Memorable ten years for the Park | Queen Elizabeth Olympic Park",
+        "url": "https://www.queenelizabetholympicpark.co.uk/our-stories/celebrating-memorable-ten-years-park",
+        "note": "Оператор перечисляет действующие после Игр постоянные арены и жильё на месте спортивной деревни."
+      },
+      {
+        "title": "Lee Valley Hockey and Tennis Centre / Stanton Williams | ArchDaily",
+        "url": "https://www.archdaily.com/518441/lee-valley-hockey-and-tennis-centre-stanton-williams",
+        "note": "В описании переустройства части парка спортивный центр после соревнований выступает как один из входов в ансамбль."
+      }
+    ]
+  },
+  {
+    "id": "modern.trackbowl",
+    "ru": "Крытый трек с используемой серединой",
+    "en": "Indoor cycling track with a usable infield",
+    "members": [
+      "modern.velodrome"
+    ],
+    "pattern": "hall",
+    "span": [
+      26,
+      32
+    ],
+    "rise": 7,
+    "rooms": [
+      [
+        "зрительный вход",
+        "spectator entrance"
+      ],
+      [
+        "площадка внутри трека",
+        "infield"
+      ],
+      [
+        "место подготовки",
+        "preparation area"
+      ],
+      [
+        "велотрек",
+        "cycling track"
+      ],
+      [
+        "боковые трибуны",
+        "spectator stands"
+      ]
+    ],
+    "requires": "Замкнутая дорожка окружает полезную середину, а общее покрытие допускает разные программы.",
+    "avoid": "Не делать внутреннее поле открытым двором. Выставка и тренировка не обязательно доступны одновременно.",
+    "plan": "Вытянутая петля трека окружает свободное поле. Зрители и дополнительные мероприятия занимают отдельные полосы у края.",
+    "section": "Наклонные участки трека и трибун лежат под общей широкопролётной кровлей. Над полем сохраняется свободный объём.",
+    "inference": "В модели зал передаёт непрерывность крыши, а петля задаётся ролью трека. Возможность использовать середину подтверждена разными площадками.",
+    "sources": [
+      {
+        "title": "London 2012 Velodrome – Sport – Hopkins Architects",
+        "url": "https://www.hopkins.co.uk/projects/sport/london-2012-velodrome/",
+        "note": "Авторы лондонского велодрома изначально различали ежедневное и событийное использование здания и описывают общую кровлю."
+      },
+      {
+        "title": "Lee Valley VeloPark | Queen Elizabeth Olympic Park",
+        "url": "https://www.queenelizabetholympicpark.co.uk/venues/lee-valley-velopark",
+        "note": "Оператор указывает возможность проводить выставки и встречи, включая использование центра трека."
+      },
+      {
+        "title": "Anna Meares Velodrome / Cox Architecture | ArchDaily",
+        "url": "https://www.archdaily.com/878979/anna-meares-velodrome-cox-architecture",
+        "note": "В австралийском примере опубликован план покрытия и описана многоцелевая площадка в центре дорожки."
+      }
+    ]
+  },
+  {
+    "id": "modern.poolstands",
+    "ru": "Бассейны с временным зрительским расширением",
+    "en": "Aquatic hall with temporary seating wings",
+    "members": [
+      "modern.aquaticscentre"
+    ],
+    "pattern": "nave",
+    "span": [
+      26,
+      32
+    ],
+    "rise": 7,
+    "rooms": [
+      [
+        "зрительское фойе",
+        "spectator foyer"
+      ],
+      [
+        "зал бассейнов",
+        "pool hall"
+      ],
+      [
+        "раздевалки",
+        "changing rooms"
+      ],
+      [
+        "чаша бассейна",
+        "pool basin"
+      ],
+      [
+        "боковая трибуна",
+        "side stand"
+      ]
+    ],
+    "requires": "Обычное использование бассейна и редкие соревнования требуют разного числа зрительских мест.",
+    "avoid": "Не уменьшать чашу вслед за снятием временных трибун и не считать всю событийную вместимость постоянной.",
+    "plan": "В центре широкого пролёта находится продольная водная поверхность. Зрительские полосы по бокам можно временно расширить.",
+    "section": "Чаша уходит ниже обходной площадки, над ней остаётся высокий зал. Временные места поднимаются ступенями сбоку.",
+    "inference": "Сравниваются два состояния одной постройки. В поперечном разрезе меняются края зала, а основной объём для воды сохраняется.",
+    "sources": [
+      {
+        "title": "The Concrete Centre · Aquatics Centre, London",
+        "url": "https://www.concretecentre.com/Case-Studies/Aquatics-Centre%2C-London.aspx",
+        "note": "В описании различены чаши, постоянный зал под волнообразной крышей и временные зрительские места по обеим сторонам."
+      },
+      {
+        "title": "Zaha Hadid Architects · London Aquatics Centre, Cross Section (Legacy Mode), ArchDaily",
+        "url": "https://www.archdaily.com/161116/london-aquatics-centre-for-2012-summer-olympics-zaha-hadid-architects/5015551128ba0d02f0000de2-london-aquatics-centre-for-2012-summer-olympics-zaha-hadid-architects-cross-section-legacy-mode",
+        "note": "Опубликован поперечный разрез для последующего использования. Привязка к режиму после Игр следует из подписи к чертежу."
+      }
+    ]
+  }
+]

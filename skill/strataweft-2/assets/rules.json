@@ -1,0 +1,476 @@
+[
+  {
+    "id": "repair.open",
+    "version": 1,
+    "when": {
+      "purpose": "repair",
+      "rights": "school",
+      "teach": true
+    },
+    "target": "access",
+    "set": {
+      "desk": "school",
+      "admission": "open"
+    },
+    "source": [
+      "soc.masterwork"
+    ],
+    "reason": "Ученик наблюдает операцию и получает образец перед входом.",
+    "except": "Не создавать учебный класс там, где никто не может учить."
+  },
+  {
+    "id": "repair.house",
+    "version": 1,
+    "when": {
+      "purpose": "repair",
+      "rights": "monopoly"
+    },
+    "target": "access",
+    "set": {
+      "desk": "permit",
+      "admission": "token"
+    },
+    "source": [
+      "soc.murano"
+    ],
+    "reason": "Дом ограничил доступ к ремеслу. Перед мастерской нужны выдача допуска и распознаваемый знак.",
+    "except": "Контроль ремесла не даёт дому права закрывать улицу. Физическая решётка — вымышленное следствие."
+  },
+  {
+    "id": "water.convey",
+    "version": 1,
+    "when": {
+      "system": "gravity",
+      "connected": true,
+      "head": true
+    },
+    "target": "supply",
+    "set": {
+      "flow": "running"
+    },
+    "source": [
+      "tech.qanat"
+    ],
+    "reason": "Источник выше приёмника, подвод цел. Нужен видимый отвод вниз.",
+    "except": "Действующий аппарат сам по себе не доказывает подачу."
+  },
+  {
+    "id": "water.loss",
+    "version": 1,
+    "when": {
+      "system": "gravity",
+      "connected": false
+    },
+    "target": "supply",
+    "set": {
+      "flow": "dry"
+    },
+    "source": [
+      "tech.distributed_flow"
+    ],
+    "reason": "Питание прервано. Сохраняем канавку, налёт и корпус.",
+    "except": "Не менять доступ мастеров при изменении воды."
+  },
+  {
+    "id": "time.common",
+    "version": 1,
+    "when": {
+      "institution": "measure",
+      "resource": "seasonal"
+    },
+    "target": "institution",
+    "set": {
+      "office": "sun",
+      "space": "open"
+    },
+    "source": [
+      "soc.aflaj"
+    ],
+    "reason": "У долей есть длительность. На открытой площадке ставят меру времени со шкалой.",
+    "except": "Не подменять местный порядок выдачи общим культом."
+  },
+  {
+    "id": "care.shared",
+    "version": 1,
+    "when": {
+      "institution": "maintenance",
+      "resource": "seasonal"
+    },
+    "target": "institution",
+    "set": {
+      "office": "meeting",
+      "space": "terrace"
+    },
+    "source": [
+      "soc.subak"
+    ],
+    "reason": "Совместная очистка требует точки сбора над каскадом и подхода к каждому уступу.",
+    "except": "Участники нужны именно для совместного ухода, не всякая терраса общинная."
+  },
+  {
+    "id": "witness.water",
+    "version": 1,
+    "when": {
+      "institution": "court",
+      "resource": "seasonal"
+    },
+    "target": "institution",
+    "set": {
+      "office": "hearing",
+      "space": "court"
+    },
+    "source": [
+      "soc.irrigators"
+    ],
+    "reason": "Спор о подаче слушают в присутствии сторон. Развести ожидание, место свидетелей и судей.",
+    "except": "Общая вода сама по себе не учреждает суд."
+  },
+  {
+    "id": "fabric.fill",
+    "version": 1,
+    "when": {
+      "change": "fill",
+      "previous": true
+    },
+    "target": "fabric",
+    "set": {
+      "remnant": "filled"
+    },
+    "source": [
+      "layer.buried"
+    ],
+    "reason": "Засыпанные стены служат основанием, вход утрачен.",
+    "except": "Без предшественника засыпать нечего."
+  },
+  {
+    "id": "fabric.clear",
+    "version": 1,
+    "when": {
+      "change": "clear",
+      "previous": true
+    },
+    "target": "fabric",
+    "set": {
+      "remnant": "rock"
+    },
+    "source": [
+      "layer.erase_late"
+    ],
+    "reason": "Разобранный до породы участок хранит только след разбора.",
+    "except": "Нельзя автоматически вернуть нижний зал. Полная расчистка здесь задана автором."
+  },
+  {
+    "id": "fabric.reopen",
+    "version": 1,
+    "when": {
+      "change": "reopen",
+      "buried": true
+    },
+    "target": "fabric",
+    "set": {
+      "remnant": "braced"
+    },
+    "source": [
+      "layer.reopen"
+    ],
+    "reason": "Позднее раскрытие оплачено новыми подпорками. Появляется отдельный спуск.",
+    "except": "Сначала требуется сохранённый объём, засыпанный в прошлом."
+  },
+  {
+    "id": "fabric.over",
+    "version": 1,
+    "when": {
+      "change": "over",
+      "previous": true
+    },
+    "target": "fabric",
+    "set": {
+      "remnant": "under"
+    },
+    "source": [
+      "layer.floors"
+    ],
+    "reason": "Новая отметка поднимает пол. У подножия сохраняется старый ход.",
+    "except": "Отдельно обосновать высоту и доступ."
+  },
+  {
+    "id": "fabric.patch",
+    "version": 1,
+    "when": {
+      "change": "reuse",
+      "previous": true
+    },
+    "target": "fabric",
+    "set": {
+      "remnant": "joins"
+    },
+    "source": [
+      "layer.patches"
+    ],
+    "reason": "Оставить в новой кладке стык с предшественником.",
+    "except": "Положение следа зависит от уцелевшей границы."
+  },
+  {
+    "id": "vow.path",
+    "version": 1,
+    "when": {
+      "belief": "procession",
+      "public": true,
+      "symbol": "bowl"
+    },
+    "target": "public",
+    "set": {
+      "emblem": "bowl",
+      "approach": "paired",
+      "clearAxis": true
+    },
+    "source": [
+      "rite.holy-week"
+    ],
+    "reason": "Участникам нужен свободный центр и узнаваемые парные метки на пути.",
+    "except": "Символ чаш нужен только при явном выборе мотива. Само шествие чаш не предполагает."
+  },
+  {
+    "id": "vow.scale",
+    "version": 1,
+    "when": {
+      "patron": "order",
+      "purpose": "worship"
+    },
+    "target": "structure",
+    "set": {
+      "investment": 1.18,
+      "spire": true
+    },
+    "source": [
+      "rite.public-cathedral"
+    ],
+    "reason": "Орден выделил ресурсы на высокий ориентир и протяжённый зал.",
+    "except": "Не переносить размер на каждое жилище или малую часовню."
+  },
+  {
+    "id": "route.slope",
+    "version": 1,
+    "when": {
+      "terrain": "slope"
+    },
+    "target": "street",
+    "set": {
+      "alignment": "contour",
+      "edge": "retaining"
+    },
+    "source": [
+      "city.valley"
+    ],
+    "reason": "Путь держится горизонтали, на бровке нужна опорная стенка.",
+    "except": "Без перепада высот подпорка не нужна."
+  },
+  {
+    "id": "route.bank",
+    "version": 1,
+    "when": {
+      "terrain": "bank"
+    },
+    "target": "street",
+    "set": {
+      "alignment": "bank",
+      "edge": "quay"
+    },
+    "source": [
+      "city.split_port"
+    ],
+    "reason": "Линия движения следует мокрой кромке. Оставить уступ для обслуживания.",
+    "except": "Для сухого плато причал потребует другой причины."
+  },
+  {
+    "id": "roof.snow",
+    "version": 1,
+    "when": {
+      "climate": "snow",
+      "roofable": true
+    },
+    "target": "structure",
+    "set": {
+      "pitch": 1.15,
+      "overhang": 0.8
+    },
+    "source": [
+      "tech.frame"
+    ],
+    "reason": "Обильный снег и местные стропила подсказывают крутую кровлю.",
+    "except": "Предложение для игрового силуэта. Не применять к открытым дворам, сетям и сплошным сводам."
+  },
+  {
+    "id": "roof.heat",
+    "version": 1,
+    "when": {
+      "climate": "arid",
+      "roofable": true
+    },
+    "target": "structure",
+    "set": {
+      "pitch": 0.19,
+      "overhang": 0.95,
+      "screen": true
+    },
+    "source": [
+      "mat.screen_turn"
+    ],
+    "reason": "Сухая жара усиливает роль тени и экранов вдоль порога.",
+    "except": "Только для подходящей кровли. Экран не указывает на веру."
+  },
+  {
+    "id": "guild.sign",
+    "version": 1,
+    "when": {
+      "craft": "measures"
+    },
+    "target": "objects",
+    "set": {
+      "emblem": "stamp",
+      "tool": "gauge"
+    },
+    "source": [
+      "mat.stamp"
+    ],
+    "reason": "Цех клеймит эталон и детали. Повторить знак на местах проверки.",
+    "except": "Личный износ и позднюю дверцу оставить экземпляру."
+  },
+  {
+    "id": "testimony.old",
+    "version": 1,
+    "when": {
+      "myth": "lost-makers",
+      "witness": true
+    },
+    "target": "evidence",
+    "set": {
+      "trace": "underlay"
+    },
+    "source": [
+      "myth.forgotten-makers"
+    ],
+    "reason": "Рассказ упускает изготовителя. На обороте сохраняется свидетельство более ранней работы.",
+    "except": "Не придумывать дату и не объявлять легенду фактом."
+  },
+  {
+    "id": "vow.walk",
+    "version": 1,
+    "when": {
+      "belief": "procession",
+      "public": true
+    },
+    "target": "street",
+    "set": {
+      "clearAxis": true
+    },
+    "source": [
+      "rite.holy-week"
+    ],
+    "reason": "Свободная полоса связывает общие остановки.",
+    "except": "Частный домашний обряд не требует улицы для процессии."
+  },
+  {
+    "id": "keep.old",
+    "version": 1,
+    "when": {
+      "setting": "perimeter",
+      "terrain": "plain"
+    },
+    "target": "complex",
+    "set": {
+      "fort": "perimeter"
+    },
+    "source": [
+      "hall.inherited-fort"
+    ],
+    "reason": "Прежняя граница оставляет незастроенную плац-площадь и сквозные ворота.",
+    "except": "Без сохранённого внешнего рубежа не восстанавливать оборону по умолчанию."
+  },
+  {
+    "id": "keep.corner",
+    "version": 1,
+    "when": {
+      "setting": "inherited",
+      "previous": true
+    },
+    "target": "complex",
+    "set": {
+      "fort": "corner"
+    },
+    "source": [
+      "hall.inherited-fort"
+    ],
+    "reason": "Сохранить наружную стену. Службы и компактный донжон занимают только угол.",
+    "except": "Нет предшественника — не приписывать древнее происхождение."
+  },
+  {
+    "id": "keep.guest",
+    "version": 1,
+    "when": {
+      "setting": "ceremony",
+      "purpose": "defence"
+    },
+    "target": "complex",
+    "set": {
+      "fort": "audience",
+      "investment": 1.32
+    },
+    "source": [
+      "hall.guest-keep"
+    ],
+    "reason": "Верхняя приёмная и парадная лестница для посольства. Снабжение приходит со стороны двора.",
+    "except": "При отсутствии программы приёма не требовать двух аудиенций."
+  },
+  {
+    "id": "keep.ridge",
+    "version": 1,
+    "when": {
+      "setting": "crest",
+      "terrain": "ridge"
+    },
+    "target": "complex",
+    "set": {
+      "fort": "round"
+    },
+    "source": [
+      "hall.circular-palace"
+    ],
+    "reason": "Кольцо жилых мест повторяет вершину. После перестройки боковая комната выступает за пределы кольца.",
+    "except": "Для другого рельефа нужна самостоятельная причина кольца."
+  },
+  {
+    "id": "keep.wharf",
+    "version": 1,
+    "when": {
+      "setting": "dock",
+      "terrain": "marsh"
+    },
+    "target": "complex",
+    "set": {
+      "fort": "jetty"
+    },
+    "source": [
+      "hall.unfinished-marsh"
+    ],
+    "reason": "Сначала строители завели материалы к стоянке барж.",
+    "except": "Без связи с водой причал необоснован."
+  },
+  {
+    "id": "keep.stop",
+    "version": 1,
+    "when": {
+      "setting": "cutoff",
+      "status": "unfinished"
+    },
+    "target": "complex",
+    "set": {
+      "fort": "unfinished"
+    },
+    "source": [
+      "hall.unfinished-marsh"
+    ],
+    "reason": "Два двора снабжаются с воды. Заказ прекратился до завершения кладки.",
+    "except": "Не приписывать недострой разрушению."
+  }
+]

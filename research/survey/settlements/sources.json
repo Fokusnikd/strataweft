@@ -1,0 +1,212 @@
+{
+  "city.ridge": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Old and New Towns of Edinburgh",
+    "url": "https://whc.unesco.org/en/list/728",
+    "note_ru": "Устройство гребня между замком и дворцом, система боковых ходов и переход через долину.",
+    "access": "page_excerpt"
+  },
+  "city.alley": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Hanseatic City of Lübeck",
+    "url": "https://whc.unesco.org/en/list/272",
+    "note_ru": "Buden и Gänge, мастерские на участках богатых домов и проходы к ним.",
+    "access": "page_excerpt"
+  },
+  "city.portico": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "The Porticoes of Bologna",
+    "url": "https://whc.unesco.org/en/list/1650",
+    "note_ru": "Частное владение и общественное пользование. Двенадцать частей объекта не представляют единую непрерывную галерею.",
+    "access": "page_excerpt"
+  },
+  "city.fire": {
+    "publisher": "London Museum",
+    "title": "The Great Fire of London",
+    "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/",
+    "note_ru": "How was London rebuilt after the Great Fire? Проекты новой сетки, согласование с владельцами и прежние основания.",
+    "access": "page_excerpt"
+  },
+  "city.tulou": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Fujian Tulou",
+    "url": "https://whc.unesco.org/en/list/1113/",
+    "note_ru": "Репертуар форм, общий открытый двор, оборона и количество семейных групп в составе памятника.",
+    "access": "page_excerpt"
+  },
+  "city.pol": {
+    "publisher": "UNESCO Urban Heritage Atlas",
+    "title": "Historic City of Ahmadabad",
+    "url": "https://whc.unesco.org/en/urban-heritage-atlas/ahmedabad",
+    "note_ru": "Описание pur, pol и khadki и городских домов с дворами.",
+    "access": "page_excerpt"
+  },
+  "city.jaipur": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Jaipur City, Rajasthan",
+    "url": "https://whc.unesco.org/en/list/1605",
+    "note_ru": "Торговая роль города, регулярная сетка и традиционное зонирование. По приглашению правителя в городе должны были поселиться несколько торговцев.",
+    "access": "page_excerpt"
+  },
+  "city.dholavira": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Dholavira: a Harappan City",
+    "url": "https://whc.unesco.org/en/list/1645/",
+    "note_ru": "Выбор места на острове Кхадир, доступ к сырью и следы управления водой.",
+    "access": "page_excerpt"
+  },
+  "city.hoi": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Hoi An Ancient Town",
+    "url": "https://whc.unesco.org/en/list/948/",
+    "note_ru": "Открытый рынок, причал, дома, святыни и узкие пешеходные улицы.",
+    "access": "page_excerpt"
+  },
+  "city.mzab": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "M’Zab Valley",
+    "url": "https://whc.unesco.org/en/list/188/",
+    "note_ru": "Пять укреплённых поселений, организованных вокруг общественно значимого центра.",
+    "access": "page_excerpt"
+  },
+  "city.valletta": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "City of Valletta",
+    "url": "https://whc.unesco.org/en/list/131/",
+    "note_ru": "Сохранившийся рисунок улиц и основные площади при утрате некоторых памятников.",
+    "access": "page_excerpt"
+  },
+  "city.cut": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Rock-Hewn Churches, Lalibela",
+    "url": "https://whc.unesco.org/en/list/18/",
+    "note_ru": "Выборка скалы, церемониальные проходы, дренаж и отличие ближайших домов.",
+    "access": "page_excerpt"
+  },
+  "city.lineage": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic Villages of Korea: Hahoe and Yangdong",
+    "url": "https://whc.unesco.org/en/list/1324",
+    "note_ru": "Положение деревень относительно гор, рек и полей. Состав домов и статус семей.",
+    "access": "page_excerpt"
+  },
+  "city.port": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Lamu Old Town",
+    "url": "https://whc.unesco.org/en/list/1055",
+    "note_ru": "Пояснение к сетке улиц, формам землевладения и культурным контактам.",
+    "access": "page_excerpt"
+  },
+  "city.caernarfon": {
+    "publisher": "Cadw",
+    "title": "Caernarfon Waterfront: Understanding Urban Character",
+    "url": "https://cadw.gov.wales/sites/default/files/2019-05/Caernarfon%20Waterfront-%20Understanding%20Urban%20Character_0.pdf#page=20",
+    "note_ru": "В очерке города описано деление регулярной сетки главной улицей и тремя пересечениями. См. пояснение к топографии раннего города.",
+    "access": "page_excerpt"
+  },
+  "city.salvador": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic Centre of Salvador de Bahia",
+    "url": "https://whc.unesco.org/en/list/309/",
+    "note_ru": "Критерий iv, раздельные роли нижнего порта и верхнего города.",
+    "access": "page_excerpt"
+  },
+  "city.guanajuato": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic Town of Guanajuato and Adjacent Mines",
+    "url": "https://whc.unesco.org/en/list/482/",
+    "note_ru": "Отклонение от регулярной сетки в узкой долине горнопромышленного города.",
+    "access": "page_excerpt"
+  },
+  "city.queretaro": {
+    "publisher": "UNESCO Urban Heritage Atlas",
+    "title": "Historic Monuments Zone of Querétaro",
+    "url": "https://whc.unesco.org/en/urban-heritage-atlas/queretaro/",
+    "note_ru": "Историческая граница прямолинейной и извилистой частей города, проход центральной оси.",
+    "access": "page_excerpt"
+  },
+  "city.cusco": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "City of Cuzco",
+    "url": "https://whc.unesco.org/pg.cfm?cid=31&id_site=273&l=en",
+    "note_ru": "Каменная основа и последующее возведение новых зданий, сохранение прежней городской структуры.",
+    "access": "page_excerpt"
+  },
+  "city.indus": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Archaeological Ruins at Moenjodaro",
+    "url": "https://whc.unesco.org/en/list/138/",
+    "note_ru": "Улицы нижнего города, водоотвод и позднейшая ступа на более ранних развалинах.",
+    "access": "page_excerpt"
+  },
+  "city.taos": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Taos Pueblo",
+    "url": "https://whc.unesco.org/pg.cfm?cid=31&id_site=492",
+    "note_ru": "Жилища из сырца, образующие ступенчатые террасы. Описание живого поселения.",
+    "access": "page_excerpt"
+  },
+  "city.djenne": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Old Towns of Djenné",
+    "url": "https://whc.unesco.org/en/list/116/",
+    "note_ru": "Во вводном описании холмы toguere связаны с защитой от сезонного разлива.",
+    "access": "page_excerpt"
+  },
+  "city.bergen": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Bryggen",
+    "url": "https://whc.unesco.org/en/list/59/",
+    "note_ru": "Описание дворов, задних каменных хранилищ и поздних противопожарных изменений.",
+    "access": "page_excerpt"
+  },
+  "city.manhattan": {
+    "publisher": "Museum of the City of New York",
+    "title": "The Greatest Grid, Interactive 1811 Plan",
+    "url": "https://thegreatestgrid.mcny.org/interactive-1811-plan",
+    "note_ru": "Комментарий к геопривязанному плану 1811 года, направление авеню.",
+    "access": "page_excerpt"
+  },
+  "city.capital": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Brasilia",
+    "url": "https://whc.unesco.org/en/list/445/",
+    "note_ru": "Различение четырёх масштабов Лусио Косты и соответствующих им функций.",
+    "access": "page_excerpt"
+  },
+  "city.sectors": {
+    "publisher": "Chandigarh Administration",
+    "title": "Chandigarh Master Plan 2031, Traffic and Transportation",
+    "url": "https://www.chandigarh.gov.in/sites/default/files/documents/traffic.pdf#page=4",
+    "note_ru": "Раздел 12.3 о назначениях улиц и путей разных категорий, особенно V4 и V7.",
+    "access": "indexed_excerpt"
+  },
+  "city.corner": {
+    "publisher": "Barcelona City Council, Barcelona Metròpolis",
+    "title": "The Eixample is a Process",
+    "url": "https://www.barcelona.cat/metropolis/en/contents/the-eixample-process",
+    "note_ru": "Обсуждение перекрёстка как общественного пространства. Интерпретация, не атрибуция первоначального замысла.",
+    "access": "page_excerpt"
+  },
+  "city.light": {
+    "publisher": "Kyoto City Tourism Association",
+    "title": "Discover Kyoto Through Its Beautiful Gardens",
+    "url": "https://kyoto.travel/en/travel-inspiration/kyoto-garden-guide/",
+    "note_ru": "Раздел о tsuboniwa в длинных домах machiya, свет и движение воздуха.",
+    "access": "page_excerpt"
+  },
+  "city.shop": {
+    "publisher": "Urban Redevelopment Authority, Singapore",
+    "title": "Understanding the Shophouse",
+    "url": "https://www.ura.gov.sg/conservation/conservation-resources/understanding-the-shophouse/",
+    "note_ru": "Описание компонентов торгового дома и преемственности отделки галереи и стены.",
+    "access": "page_excerpt"
+  },
+  "city.garden": {
+    "publisher": "Historic England",
+    "title": "English Garden Cities",
+    "url": "https://historicengland.org.uk/images-books/publications/english-garden-cities-introduction/english-garden-cities/#page=30",
+    "note_ru": "См. рисунок 14 и оценку Летчуэрта, PDF с. 30–32. В описании сказано о функциональных зонах, сельскохозяйственном поясе и отступлениях от первоначальных намерений.",
+    "access": "page_excerpt"
+  }
+}

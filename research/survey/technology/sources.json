@@ -1,0 +1,471 @@
+{
+  "tech.stone": {
+    "publisher": "Smithsonian Institution",
+    "title": "Stone Tools",
+    "url": "https://humanorigins.si.edu/evidence/behavior/stone-tools",
+    "note_ru": "Раздел про наборы олдованских орудий. Отбойники, ядра и отщепы рассматриваются совместно.",
+    "access": "page_excerpt"
+  },
+  "tech.fire": {
+    "publisher": "Smithsonian Institution",
+    "title": "Fire-Altered Stone Tools",
+    "url": "https://humanorigins.si.edu/evidence/behavior/hearths-shelters/fire-altered-stone-tools",
+    "note_ru": "Участок Гешер-Бенот-Яаков. Обожжённые отходы изготовления орудий, семена и древесина указывают на очаги.",
+    "access": "page_excerpt"
+  },
+  "tech.farm": {
+    "publisher": "Smithsonian Institution",
+    "title": "Humans Change the World",
+    "url": "https://humanorigins.si.edu/human-characteristics/humans-change-world",
+    "note_ru": "Раздел об управлении размножением растений и животных и изменении ландшафта. Это обзор, без единой даты перехода.",
+    "access": "page_excerpt"
+  },
+  "tech.wood": {
+    "publisher": "Barham и соавт., Nature",
+    "title": "Evidence for the earliest structural use of wood at least 476,000 years ago",
+    "url": "https://www.nature.com/articles/s41586-023-06557-9",
+    "note_ru": "Резюме и анализ деревянных находок BLB5. Влажность отложений существенна для сохранности.",
+    "access": "indexed_excerpt"
+  },
+  "tech.megalith": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Göbekli Tepe",
+    "url": "https://whc.unesco.org/en/list/1572/",
+    "note_ru": "Описание времени и застройщиков монументальных ограждений в докерамическом неолите.",
+    "access": "page_excerpt"
+  },
+  "tech.grain": {
+    "publisher": "Kuijt & Finlayson, PNAS",
+    "title": "Evidence for food storage and predomestication granaries 11,000 years ago in the Jordan Valley",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2700141/",
+    "note_ru": "Статья про специально возведённые хранилища Дхра. Отделяет хранение от одомашнивания.",
+    "access": "indexed_excerpt"
+  },
+  "tech.roofs": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Neolithic Site of Çatalhöyük",
+    "url": "https://whc.unesco.org/en/list/1405",
+    "note_ru": "Описание плотной группировки и доступа в жилища с кровли.",
+    "access": "page_excerpt"
+  },
+  "tech.coil": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Jōmon Culture",
+    "url": "https://www.metmuseum.org/essays/jomon-culture-ca-10500-ca-300-b-c",
+    "note_ru": "В разделе о горшках описана ручная лепка последовательными жгутами.",
+    "access": "page_excerpt"
+  },
+  "tech.account": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Cuneiform tablet with entries concerning malt and barley groats",
+    "url": "https://www.metmuseum.org/art/collection/search/327385",
+    "note_ru": "Карточка ранней учётной таблички. Выдача зерна храмом отмечена как вероятная интерпретация.",
+    "access": "page_excerpt"
+  },
+  "tech.platform": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Ur: The Ziggurat",
+    "url": "https://www.metmuseum.org/de/essays/ur-the-ziggurat",
+    "note_ru": "В начале статьи выделены сырцовые платформы позднего IV тысячелетия и гипотеза об их назначении.",
+    "access": "page_excerpt"
+  },
+  "tech.copper": {
+    "publisher": "Great Orme Mines",
+    "title": "Teachers’ Resource, the opencast",
+    "url": "https://www.greatormemines.info/wp-content/uploads/2023/03/Teachers-resource-FINAL.pdf#page=8",
+    "note_ru": "Раздел маршрута про открытые выработки и выходы медной руды.",
+    "access": "indexed_excerpt"
+  },
+  "tech.ship": {
+    "publisher": "Institute of Nautical Archaeology",
+    "title": "Uluburun Late Bronze Age Shipwreck Excavation",
+    "url": "https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/",
+    "note_ru": "Груз оловянных и медных слитков на одном судне, характеристика позднебронзового обмена.",
+    "access": "page_excerpt"
+  },
+  "tech.mold": {
+    "publisher": "Smithsonian National Museum of Asian Art",
+    "title": "Animals in Ancient Chinese Bronzes",
+    "url": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/lesson-plans/animals-in-ancient-chinese-bronzes/",
+    "note_ru": "Описание разъёмной глиняной формы, её разрушения после отливки и следов стыков.",
+    "access": "indexed_excerpt"
+  },
+  "tech.iron": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Ancient Ferrous Metallurgy Sites of Burkina Faso",
+    "url": "https://whc.unesco.org/en/list/1602",
+    "note_ru": "Горны, шахты и следы обитания на пяти участках. Разные масштабы выпуска.",
+    "access": "page_excerpt"
+  },
+  "tech.wheel": {
+    "publisher": "Museum and Galleries of Ljubljana",
+    "title": "Replica of the oldest wooden wheel with an axle",
+    "url": "https://mgml.si/en/city-museum/news/667/replica-of-the-oldest-wooden-wheel-with-an-axle-for-the-winner-of-the-26th-tour-of-slovenia/",
+    "note_ru": "Музейное описание оригинала, материалы колеса и оси, версия о повозке.",
+    "access": "page_excerpt"
+  },
+  "tech.rim": {
+    "publisher": "Amgueddfa Cymru – Museum Wales",
+    "title": "Iron Age iron tyre",
+    "url": "https://museum.wales/collections/online/object/fb855aab-0243-3455-8f55-669c2c5b9ac9/Iron-Age-iron-tyre/",
+    "note_ru": "Запись Iron Age iron tyre, описание трёх видимых сварных швов. Надёжность или пробег не измерены.",
+    "access": "indexed_excerpt"
+  },
+  "tech.qanat": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "The Persian Qanat",
+    "url": "https://whc.unesco.org/en/list/1506",
+    "note_ru": "Описание безнапорного подвода из водоносного горизонта через подземные каналы.",
+    "access": "page_excerpt"
+  },
+  "tech.mill": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Shushtar Historical Hydraulic System",
+    "url": "https://whc.unesco.org/en/list/1315/",
+    "note_ru": "Канал Гаргар, тоннели, снабжение города, мельниц и полей.",
+    "access": "page_excerpt"
+  },
+  "tech.arch": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Pont du Gard (Roman Aqueduct)",
+    "url": "https://whc.unesco.org/en/list/344/",
+    "note_ru": "Масштаб всего водовода в сопоставлении с мостом через долину, число ярусов и высота.",
+    "access": "page_excerpt"
+  },
+  "tech.appia": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Via Appia. Regina Viarum",
+    "url": "https://whc.unesco.org/en/list/1708",
+    "note_ru": "Вводное описание дорожного комплекса и связанных гидротехнических сооружений.",
+    "access": "page_excerpt"
+  },
+  "tech.andes": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Qhapaq Ñan, Andean Road System",
+    "url": "https://whc.unesco.org/en/list/1459",
+    "note_ru": "Соединение разных природных поясов и включение частей прежней инфраструктуры.",
+    "access": "page_excerpt"
+  },
+  "tech.concrete": {
+    "publisher": "MIT News",
+    "title": "Riddle solved: Why was Roman concrete so durable?",
+    "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+    "note_ru": "Обзор исследования с примерами долгоживущих конструкций, включая купол Пантеона. Интерпретации механизмов долговечности обсуждаются в научной литературе.",
+    "access": "page_excerpt"
+  },
+  "tech.liao": {
+    "publisher": "Госкомиссия КНР, предварительный список Центра всемирного наследия ЮНЕСКО",
+    "title": "Wooden Structures of Liao Dynasty",
+    "url": "https://whc.unesco.org/en/tentativelists/5803/",
+    "note_ru": "Обоснование заявки, сравнение двух деревянных памятников Ляо. Это предварительный список.",
+    "access": "page_excerpt"
+  },
+  "tech.vault": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Gothic Art",
+    "url": "https://www.metmuseum.org/essays/gothic-art",
+    "note_ru": "Абзацы о стрельчатой арке, высоте, остеклении и переносе форм в другие ремёсла.",
+    "access": "page_excerpt"
+  },
+  "tech.florence": {
+    "publisher": "Opera di Santa Maria del Fiore",
+    "title": "Brunelleschi Dome",
+    "url": "https://duomo.firenze.it/en/40/dome",
+    "note_ru": "Размеры и строение двух оболочек. Внешний диаметр отличается от внутреннего.",
+    "access": "page_excerpt"
+  },
+  "tech.jikji": {
+    "publisher": "UNESCO Memory of the World",
+    "title": "Jikji, second volume",
+    "url": "https://www.unesco.org/en/memory-world/baegun-hwasang-chorok-buljo-jikji-simche-yojeol-volii-second-volume-anthology-great-buddhist-priests",
+    "note_ru": "Место, дата и техника печати сохранившегося тома.",
+    "access": "page_excerpt"
+  },
+  "tech.blocks": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Haeinsa Temple Janggyeong Panjeon",
+    "url": "https://whc.unesco.org/en/list/737",
+    "note_ru": "Деревянные печатные доски и более поздние здания с естественным режимом сохранения.",
+    "access": "page_excerpt"
+  },
+  "tech.compartment": {
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "title": "Watertight-bulkhead technology of Chinese junks",
+    "url": "https://ich.unesco.org/en/USL/watertight-bulkhead-technology-of-chinese-junks-00321?USL=00321",
+    "note_ru": "Введение о водонепроницаемых отсеках и строительстве судна.",
+    "access": "indexed_excerpt"
+  },
+  "tech.wayfinding": {
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "title": "Carolinian wayfinding and canoe making",
+    "url": "https://ich.unesco.org/en/RL/carolinian-wayfinding-and-canoe-making-01735",
+    "note_ru": "Сведения о строительстве и навигации, внешние острова штата Яп.",
+    "access": "indexed_excerpt"
+  },
+  "tech.polder": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Mill Network at Kinderdijk-Elshout",
+    "url": "https://whc.unesco.org/en/list/818",
+    "note_ru": "Критерий ii, состав системы осушения, сохранившиеся здания координирующего органа.",
+    "access": "page_excerpt"
+  },
+  "tech.observatory": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "The Jantar Mantar, Jaipur",
+    "url": "https://whc.unesco.org/en/list/1338",
+    "note_ru": "Фиксированные инструменты и княжеское покровительство.",
+    "access": "page_excerpt"
+  },
+  "tech.time": {
+    "publisher": "Royal Museums Greenwich",
+    "title": "H3",
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-79141",
+    "note_ru": "Описание морских часов Гаррисона H3 и неудовлетворительной стабильности.",
+    "access": "page_excerpt"
+  },
+  "tech.jacquard": {
+    "publisher": "Science Museum Group",
+    "title": "Coventry City of Culture 2021: Unravelling a history",
+    "url": "https://blog.sciencemuseum.org.uk/coventry-city-of-culture-2021-unravelling-a-history/",
+    "note_ru": "Ковентри, роль программирующей головки и участие домохозяйств в работе.",
+    "access": "page_excerpt"
+  },
+  "tech.yazd": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Historic City of Yazd",
+    "url": "https://whc.unesco.org/en/list/1544/",
+    "note_ru": "Водоснабжение, земляная застройка и обеспечение общественных сооружений пожертвованными активами.",
+    "access": "page_excerpt"
+  },
+  "tech.mills": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Derwent Valley Mills",
+    "url": "https://whc.unesco.org/en/list/1030",
+    "note_ru": "Критерии о типах производственных зданий, концентрации труда и жилье вдоль долины.",
+    "access": "page_excerpt"
+  },
+  "tech.engine": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Cornwall and West Devon Mining Landscape",
+    "url": "https://whc.unesco.org/en/list/1215/",
+    "note_ru": "Перечень компонентов ландшафта и описание движения паровой техники с миграцией рабочих.",
+    "access": "page_excerpt"
+  },
+  "tech.coke": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Ironbridge Gorge",
+    "url": "https://whc.unesco.org/en/list/371",
+    "note_ru": "Критерий i. Изменение топлива в Колбрукдейле и возведение моста в 1779 году.",
+    "access": "page_excerpt"
+  },
+  "tech.frame": {
+    "publisher": "US National Park Service, National Register nomination",
+    "title": "West Loop – LaSalle Street Historic District",
+    "url": "https://npgallery.nps.gov/GetAsset/d489a6ed-fbcc-41b5-8804-7351b2bbb6a4#page=63",
+    "note_ru": "Раздел о раннем многоэтажном строительстве и чикагской школе, лист PDF 63. Приведён набор взаимодействующих факторов.",
+    "access": "indexed_excerpt"
+  },
+  "tech.rail": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Semmering Railway",
+    "url": "https://whc.unesco.org/en/list/785",
+    "note_ru": "Протяжённость высокогорной дороги, тоннели, виадуки и дальнейшие последствия для застройки.",
+    "access": "page_excerpt"
+  },
+  "tech.sewer": {
+    "publisher": "Institution of Civil Engineers",
+    "title": "London Sewer System",
+    "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/london-sewer-system",
+    "note_ru": "Описание насосных станций в разных частях города и подхода к нагрузке.",
+    "access": "page_excerpt"
+  },
+  "tech.telegraph": {
+    "publisher": "Smithsonian National Museum of American History",
+    "title": "Smithsonian Commemorates 150th Anniversary of Transatlantic Cable",
+    "url": "https://americanhistory.si.edu/press/releases/smithsonian-commemorates-150th-anniversary-transatlantic-cable",
+    "note_ru": "Период неудач и успех предприятия в 1866 году.",
+    "access": "indexed_excerpt"
+  },
+  "tech.electric": {
+    "publisher": "US Department of Energy",
+    "title": "Appendix: Electricity System Overview",
+    "url": "https://www.energy.gov/documents/appendix-electricity-system-overviewpdf-1#page=10",
+    "note_ru": "Обзор истории электрических сетей. В примере для Ниагары и Буффало указано расстояние передачи.",
+    "access": "indexed_excerpt"
+  },
+  "tech.interchange": {
+    "publisher": "The Henry Ford",
+    "title": "The Henry Ford’s Ingersoll Milling Machine and Mass Production at Highland Park",
+    "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2020/04/25/the-henry-ford-s-ingersoll-milling-machine-and-mass-production-at-highland-park",
+    "note_ru": "Машины Highland Park, предельные отклонения и взаимозаменяемость деталей.",
+    "access": "page_excerpt"
+  },
+  "tech.cold": {
+    "publisher": "American Society of Mechanical Engineers",
+    "title": "Thermo King C Refrigeration Unit",
+    "url": "https://www.asme.org/about-asme/engineering-history/landmarks/192-thermo-king-c-refrigeration-unit",
+    "note_ru": "Исторический объект 192. Появление автомобильных установок в 1938 году и перевозки скоропортящихся продуктов.",
+    "access": "page_excerpt"
+  },
+  "tech.light": {
+    "publisher": "US Department of Energy",
+    "title": "9 Notable Facts About the World’s First Nuclear Power Plant, EBR-I",
+    "url": "https://www.energy.gov/ne/articles/9-notable-facts-about-worlds-first-nuclear-power-plant-ebr-i",
+    "note_ru": "Пример начальной демонстрации на четырёх лампах и последующего питания всего объекта.",
+    "access": "page_excerpt"
+  },
+  "tech.nc": {
+    "publisher": "NIST, Special Publication 967",
+    "title": "Automating the Future",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication967.pdf#page=13",
+    "note_ru": "Вводная история станков с числовым управлением. Приведена демонстрация MIT в сентябре 1952 года.",
+    "access": "indexed_excerpt"
+  },
+  "tech.robot": {
+    "publisher": "International Federation of Robotics",
+    "title": "Robot History",
+    "url": "https://ifr.org/robot-history",
+    "note_ru": "Историческая хроника, Япония, 1974 год. Сварка рам мотоциклов и сенсорные операции. Отраслевой источник.",
+    "access": "page_excerpt"
+  },
+  "tech.fab": {
+    "publisher": "ASML",
+    "title": "How microchips are made",
+    "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+    "note_ru": "Обзор стадий изготовления. Различать среду предприятия, роботов и отдельную литографическую машину. Источник изготовителя.",
+    "access": "page_excerpt"
+  },
+  "tech.web": {
+    "publisher": "CERN",
+    "title": "A short history of the Web",
+    "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web",
+    "note_ru": "Описание первого сервера, ссылок, раннего клиента и ограничений по совместимости.",
+    "access": "page_excerpt"
+  },
+  "tech.dc_power": {
+    "publisher": "US Department of Energy",
+    "title": "Vision and Roadmap: Routing Telecom and Data Centers Toward Efficient Energy Use",
+    "url": "https://www1.eere.energy.gov/manufacturing/datacenters/pdfs/vision_and_roadmap.pdf#page=25",
+    "note_ru": "Раздел B, «Power Supply Chain», PDF с. 25. В перечне указаны внешняя сеть, резерв, местная выработка, распределение и блоки питания отдельных стоек и устройств.",
+    "access": "page_excerpt"
+  },
+  "tech.dc": {
+    "publisher": "CERN",
+    "title": "A new data centre at CERN",
+    "url": "https://home.cern/new-data-centre-cern/",
+    "note_ru": "Сообщение к открытию в 2024 году. Отдельно приведены размер объекта и число центров международной сети на эту дату.",
+    "access": "page_excerpt"
+  },
+  "tech.campus": {
+    "publisher": "Meta Data Centers",
+    "title": "Our Prineville Data Center is growing again!",
+    "url": "https://datacenters.atmeta.com/2021/03/facebooks-prineville-data-center-is-growing-again/",
+    "note_ru": "Анонс оператора от 18 марта 2021 года. Будущий кампус после расширения, не замер площади участка.",
+    "access": "page_excerpt"
+  },
+  "tech.sat": {
+    "publisher": "US National Coordination Office for Space-Based PNT",
+    "title": "GPS",
+    "url": "https://www.gps.gov/gps",
+    "note_ru": "Вводное объяснение трёх сегментов глобальной системы позиционирования.",
+    "access": "page_excerpt"
+  },
+  "tech.probe": {
+    "publisher": "NASA Jet Propulsion Laboratory",
+    "title": "NASA’s Voyager 1 Resumes Sending Engineering Updates to Earth",
+    "url": "https://science.nasa.gov/blogs/voyager/2024/04/22/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/",
+    "note_ru": "Описание восстановленной инженерной телеметрии 22 апреля 2024 года. Не приравнивать приём команд к ответу или ответ к работе всех приборов.",
+    "access": "page_excerpt"
+  },
+  "tech.water": {
+    "publisher": "NASA",
+    "title": "NASA’s 2023 Space Station Achievements",
+    "url": "https://www.nasa.gov/missions/station/iss-research/nasas-2023-space-station-achievements/",
+    "note_ru": "Итоги 2023 года, результат относится к собранной воде американского сегмента.",
+    "access": "page_excerpt"
+  },
+  "tech.print": {
+    "publisher": "European Space Agency",
+    "title": "ESA 3D prints first metal part on the International Space Station",
+    "url": "https://www.esa.int/media-advisories/news-media/media/media-advisories/n-49-2024-esa-3d-prints-first-metal-part-on-the-international-space-station",
+    "note_ru": "Уведомление 49-2024. Экспериментальное изготовление и запланированная наземная проверка образцов.",
+    "access": "page_excerpt"
+  },
+  "tech.coexist": {
+    "publisher": "National Museum of Ireland",
+    "title": "The Irish Bronze Age",
+    "url": "https://microsites.museum.ie/bronzeagehandlingbox/bronze-age.html",
+    "note_ru": "Локальная периодизация ранней металлообработки и упоминание погребального инвентаря из кремня или металла.",
+    "access": "page_excerpt"
+  },
+  "tech.smith": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "The Age of Iron in West Africa",
+    "url": "https://www.metmuseum.org/it/essays/the-age-of-iron-in-west-africa",
+    "note_ru": "В абзацах об отдельных западноафриканских обществах описаны престиж труда и ритуальная роль кузницы.",
+    "access": "page_excerpt"
+  },
+  "tech.joinery": {
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "title": "Chinese traditional architectural craftsmanship for timber-framed structures",
+    "url": "https://ich.unesco.org/en/RL/les-savoir-faire-lies-a-l-architecture-traditionnelle-chinoise-pour-les-structures-a-ossature-en-bois-00223",
+    "note_ru": "Вводные абзацы о соединениях и устном и практическом обучении. Индексированное описание.",
+    "access": "indexed_excerpt"
+  },
+  "tech.earthen": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Old Walled City of Shibam",
+    "url": "https://whc.unesco.org/en/list/192",
+    "note_ru": "Роль плотной высокой застройки из сырцового кирпича в пойме.",
+    "access": "page_excerpt"
+  },
+  "tech.repair": {
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "title": "Traditional skills, techniques and knowledge for the conservation and transmission of wooden architecture in Japan",
+    "url": "https://ich.unesco.org/en/RL/traditional-skills-techniques-and-knowledge-for-the-conservation-and-transmission-of-wooden-architecture-in-japan-02293?RL=02293",
+    "note_ru": "В перечень навыков включено и получение сырья. Индексированное описание.",
+    "access": "indexed_excerpt"
+  },
+  "tech.paper": {
+    "publisher": "UNESCO Patrimoine culturel immatériel",
+    "title": "Les techniques artisanales traditionnelles de fabrication du papier Xuan",
+    "url": "https://ich.unesco.org/fr/RL/les-techniques-artisanales-traditionnelles-de-fabrication-du-papier-xuan-00201?RL=00201",
+    "note_ru": "Состав бумаги и характеристика ручной техники. Индексированное описание, запись 00201.",
+    "access": "indexed_excerpt"
+  },
+  "tech.shop": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Plantin-Moretus House-Workshops-Museum Complex",
+    "url": "https://whc.unesco.org/en/list/1185",
+    "note_ru": "Описание сохранившегося оборудования, шрифтового производства, библиотеки и делового архива.",
+    "access": "page_excerpt"
+  },
+  "tech.brine": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "From the Great Saltworks of Salins-les-Bains to the Royal Saltworks of Arc-et-Senans",
+    "url": "https://whc.unesco.org/en/list/203",
+    "note_ru": "Критерий iv и описание связи между местом добычи рассола и королевской солеварней. Протяжённость трубопровода 21 км.",
+    "access": "page_excerpt"
+  },
+  "tech.terraces": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Cultural Landscape of Honghe Hani Rice Terraces",
+    "url": "https://whc.unesco.org/en/list/1111",
+    "note_ru": "Рельеф, согласование земледелия с распределением воды и общественными институтами.",
+    "access": "page_excerpt"
+  },
+  "tech.fishing": {
+    "publisher": "UNESCO World Heritage Centre",
+    "title": "Budj Bim Cultural Landscape",
+    "url": "https://whc.unesco.org/en/list/1577/",
+    "note_ru": "Использование лавового рельефа в рыбном хозяйстве народа гундитмара.",
+    "access": "page_excerpt"
+  },
+  "tech.lime": {
+    "publisher": "UNESCO Patrimonio cultural inmaterial",
+    "title": "Revitalización del saber tradicional de la cal artesanal en Morón de la Frontera",
+    "url": "https://ich.unesco.org/es/BSP/revitalizacin-del-saber-tradicional-de-la-cal-artesanal-en-morn-de-la-frontera-sevilla-andaluca-00511",
+    "note_ru": "Утрата практики, ассоциация и музей, участвующий в её возобновлении. Индексированное описание, запись 00511.",
+    "access": "indexed_excerpt"
+  }
+}

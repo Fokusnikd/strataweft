@@ -1,0 +1,136 @@
+{
+  "schema": "strataweft.story/2",
+  "title": "The Weights of Glass",
+  "language": "en",
+  "seed": 58,
+  "story": "After the quarry closed, ferry crews brought its glass weights up to the market. Each spring the council compares them with the worn master before opening the pass.",
+  "accounts": [
+    {
+      "id": "glass",
+      "kind": "fact",
+      "text": "An old set of glass weights survived in the store."
+    },
+    {
+      "id": "date",
+      "kind": "unknown",
+      "text": "The year of the first crossing is unknown."
+    },
+    {
+      "id": "rumour",
+      "kind": "legend",
+      "from": "charter",
+      "text": "A true weight rings once at the first thaw."
+    }
+  ],
+  "cultures": [
+    {
+      "id": "cutters",
+      "name": "Quarry guild",
+      "motive": "Keep tools and gauges under cover."
+    },
+    {
+      "id": "crews",
+      "name": "Ferry crews",
+      "motive": "Make the measure visible from the road.",
+      "properties": {
+        "lining": "oak",
+        "emblem": "ring"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "sheds",
+      "name": "The weighing shed",
+      "horizon": "industry",
+      "culture": "cutters",
+      "event": "The guild stamps a standard for each load."
+    },
+    {
+      "id": "charter",
+      "name": "The ferry charter",
+      "horizon": "craft",
+      "culture": "crews",
+      "event": "The road opens for the spring meeting."
+    }
+  ],
+  "sites": [
+    {
+      "id": "pass",
+      "name": "The quarry pass",
+      "region": "North quarry",
+      "height": 3,
+      "terrain": "slope",
+      "cave": true,
+      "climate": "snow",
+      "purpose": "Inspect the standard and follow the road to the weighing yard.",
+      "history": [
+        {
+          "from": "sheds",
+          "name": "Measure store",
+          "purpose": "store",
+          "type": "form.archive",
+          "change": "found",
+          "craft": "measures"
+        },
+        {
+          "from": "charter",
+          "name": "Weigh house",
+          "purpose": "store",
+          "type": "form.archive",
+          "change": "reuse",
+          "reason": "The loading threshold survives as an open registry."
+        }
+      ]
+    },
+    {
+      "id": "bank",
+      "name": "Ferry landing",
+      "region": "North quarry",
+      "height": 0,
+      "terrain": "bank",
+      "purpose": "Hear a dispute about the master weight.",
+      "history": [
+        {
+          "from": "charter",
+          "name": "River court",
+          "purpose": "council",
+          "change": "found",
+          "institution": "court",
+          "resource": "seasonal",
+          "reason": "The landing provides a place for both crews to assemble."
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": "verify",
+      "kind": "trace",
+      "name": "Glass weight",
+      "site": "pass",
+      "from": "charter",
+      "anchor": "heart",
+      "hint": "Read the two nicks at the scale.",
+      "reward": "A cast mark, not a miracle, identified the master.",
+      "reason": "The witness can compare the mark before a hearing.",
+      "requires": []
+    }
+  ],
+  "links": [
+    {
+      "id": "wharf",
+      "name": "The carriers’ bridge",
+      "kind": "bridge",
+      "from": "charter",
+      "a": "pass",
+      "b": "bank",
+      "reason": "Both crews cross from the shed to the court."
+    }
+  ],
+  "player": {
+    "start": "pass",
+    "jumps": 1,
+    "dashes": 0
+  }
+}

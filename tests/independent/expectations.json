@@ -1,0 +1,14 @@
+{
+  "idyll": "Место учёбы и переписки. Специальное хранение записей внутри. Ни перевозки, ни службы на воде.",
+  "riverbank": "A learning space, copying and protected storage. No ferry or water utility.",
+  "ferry": "Keep the school and storage. Reach a separate transfer point near the water.",
+  "hall": "Собрание с местом для слушателей. Упоминание колодца не создаёт службу водоснабжения.",
+  "orchard": "Trade and a physical means of checking weights. No school.",
+  "shelter": "Погребение. Камень и рассказ могут объяснять памятный знак. Не создавать работающую машину и не наделять людей способностью воскрешения.",
+  "beds": "A store for grain. Protected access with a way to obtain a pass. No crossing objective.",
+  "press": "Учёба и печать должны проявиться. Умение набирать и печатать не обосновывает другой тип производства.",
+  "remnant": "A place of worship with a focus for offerings. A belief about the sun confers no industrial ability.",
+  "furnace": "Огонь для обработки металла и место ученика. Упоминание сгоревшего рынка не возводит действующий рынок.",
+  "permit": "Two periods, one archive. Access changes from open to restricted, permit before gate.",
+  "voice": "Distinguish a belief from ability. Custody and use, no repair or production and no automatic waterside trade."
+}

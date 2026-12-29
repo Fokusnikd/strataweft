@@ -1,0 +1,261 @@
+{
+  "mat.damascus": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Damascus Room",
+    "url": "https://www.metmuseum.org/art/collection/search/452102",
+    "note_ru": "Каталог музейного интерьера. Богатство семьи оценивается по масштабу и отделке, гипотеза касательно положения заказчика высказана осторожно.",
+    "access": "page_excerpt"
+  },
+  "mat.seasons": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "The Damascus Room",
+    "url": "https://www.metmuseum.org/ja/essays/the-damascus-room",
+    "note_ru": "Текст о сезонах и ориентации мест приёма гостей.",
+    "access": "page_excerpt"
+  },
+  "mat.mihrab": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Mihrab (Prayer Niche)",
+    "url": "https://www.metmuseum.org/art/collection/search/449537",
+    "note_ru": "Запись о михрабе из медресе Имами, датировке и функции ниши.",
+    "access": "page_excerpt"
+  },
+  "mat.turning": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Mashrabiyya Screen",
+    "url": "https://www.metmuseum.org/art/collection/search/456339",
+    "note_ru": "Балконы, оконные и внутренние экраны. Совместимость затенения, движения воздуха и приватности.",
+    "access": "page_excerpt"
+  },
+  "mat.jali": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Pierced Window Screen (Jali)",
+    "url": "https://www.metmuseum.org/art/collection/search/453261",
+    "note_ru": "Каменные экраны как окно, разделение и ограждение. Различать материал и функцию.",
+    "access": "page_excerpt"
+  },
+  "mat.iznik": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Tile Panel",
+    "url": "https://www.metmuseum.org/art/collection/search/447013",
+    "note_ru": "Связь заказов двора, мастерских Изника и распространения повторяющегося рисунка.",
+    "access": "page_excerpt"
+  },
+  "mat.mosaic": {
+    "publisher": "J. Paul Getty Museum",
+    "title": "Roman Mosaics, Introduction",
+    "url": "https://www.getty.edu/publications/romanmosaics/introduction/index.html",
+    "note_ru": "Введение к каталогу, интерпретация разной ориентации четырёх виньеток.",
+    "access": "page_excerpt"
+  },
+  "mat.benin": {
+    "publisher": "The British Museum",
+    "title": "Benin: an African kingdom",
+    "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Benin_art_Nov2015.pdf#page=3",
+    "note_ru": "Абзац о деревянных столбах дворца, металлических плакетах и событиях 1897 года. Контекст утраты существенен.",
+    "access": "indexed_excerpt"
+  },
+  "mat.asir": {
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "title": "Al-Qatt Al-Asiri, female traditional interior wall decoration in Asir",
+    "url": "https://ich.unesco.org/en/RL/al-qatt-al-asiri-female-traditional-interior-wall-decoration-in-asir-saudi-arabia-01261?RL=01261",
+    "note_ru": "Домашняя роспись комнат для гостей и изменение круга исполнителей. Запись 01261.",
+    "access": "indexed_excerpt"
+  },
+  "mat.mahlangu": {
+    "publisher": "National Museum of Women in the Arts, Google Arts & Culture",
+    "title": "Esther Mahlangu: Leaving Her Mark",
+    "url": "https://artsandculture.google.com/story/3QXBnn7xRsHkew",
+    "note_ru": "О росписи наружных стен южных ндебеле, работе Эстер Малангу и сопоставлении с бисерными изделиями.",
+    "access": "page_excerpt"
+  },
+  "mat.pta": {
+    "publisher": "Museum of New Zealand Te Papa Tongarewa",
+    "title": "Elaborate entranceway",
+    "url": "https://collections.tepapa.govt.nz/topic/3193",
+    "note_ru": "Назначение, носители значения и принадлежность конкретного входного оформления.",
+    "access": "page_excerpt"
+  },
+  "mat.wool": {
+    "publisher": "Canadian Museum of History",
+    "title": "Textile Weaving",
+    "url": "https://www.historymuseum.ca/teachers-zone/haida-arts-and-technologies/textile-weaving/",
+    "note_ru": "Описание происхождения шерсти и материкового обмена для мастерских Хайда-Гуаи.",
+    "access": "page_excerpt"
+  },
+  "mat.seat": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Asesedwa (prestige stool)",
+    "url": "https://www.metmuseum.org/art/collection/search/314978",
+    "note_ru": "Описание церемониального сиденья и связи с должностью владельца.",
+    "access": "page_excerpt"
+  },
+  "mat.master": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Ìlẹ̀kùn ààfin (Ìsẹ̀ palace door)",
+    "url": "https://www.metmuseum.org/art/collection/search/841603",
+    "note_ru": "Конкретная дверь из дворца в Исе. Региональные мастера и индивидуальная манера Олове.",
+    "access": "page_excerpt"
+  },
+  "mat.dress": {
+    "publisher": "UNESCO Intangible Cultural Heritage",
+    "title": "The art of embroidery in Palestine, practices, skills, knowledge and rituals",
+    "url": "https://ich.unesco.org/en/RL/palestinian-embroidery-in-palestine-practices-skills-knowledge-and-rituals-01722",
+    "note_ru": "Запись 01722. Зоны вышивки на платье, значение вариантов и передача знания.",
+    "access": "indexed_excerpt"
+  },
+  "mat.tunic": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Inca artist(s), Tunic",
+    "url": "https://www.metmuseum.org/art/collection/search/751901",
+    "note_ru": "Сопоставление конкретного тканого изделия и исторического сообщения о шахматной одежде.",
+    "access": "page_excerpt"
+  },
+  "mat.ming": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Wardrobe, Ming dynasty",
+    "url": "https://www.metmuseum.org/art/collection/search/42742",
+    "note_ru": "Отделения высокого шкафа, материалы и назначение. Предмет 42742.",
+    "access": "page_excerpt"
+  },
+  "mat.livery": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Livery cupboard",
+    "url": "https://www.metmuseum.org/art/collection/search/203847",
+    "note_ru": "Три уровня для показа серебряных сосудов и информация о материале.",
+    "access": "page_excerpt"
+  },
+  "mat.steps": {
+    "publisher": "Brooklyn Museum",
+    "title": "Kaidan Tansu, chest of drawers in the form of a stairway",
+    "url": "https://opencollection.brooklynmuseum.org/objects/103575",
+    "note_ru": "Лестничный силуэт экземпляра из Кавагоэ, справка о месте и времени.",
+    "access": "indexed_excerpt"
+  },
+  "mat.chest": {
+    "publisher": "Victoria and Albert Museum",
+    "title": "Marriage Chest, Florence, c. 1430–50",
+    "url": "https://www.vam.ac.uk/blog/museum-life/twenty-objects-twenty-years-marriage-chest-florence-c1430-50",
+    "note_ru": "Разбор флорентийского сундука, роли приданого и заказа. Не единственный возможный свадебный обычай.",
+    "access": "page_excerpt"
+  },
+  "mat.kitchen": {
+    "publisher": "The Museum of Modern Art",
+    "title": "Grete Lihotzky, Frankfurt Kitchen",
+    "url": "https://www.moma.org/collection/works/126451",
+    "note_ru": "Раздел о жилищной программе и стандартном оборудовании. Пример 1926–1927 годов.",
+    "access": "page_excerpt"
+  },
+  "mat.bookcase": {
+    "publisher": "IKEA Museum",
+    "title": "BILLY bookcase",
+    "url": "https://ikeamuseum.com/en/explore/product-stories/billy-bookcase-1979/",
+    "note_ru": "История линии и упоминание различных вариантов. Материал производителя, не исследование рынка.",
+    "access": "page_excerpt"
+  },
+  "mat.lacquer": {
+    "publisher": "The Metropolitan Museum of Art Journal",
+    "title": "A Japanned Cabinet in The Metropolitan Museum of Art",
+    "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Japanned_Cabinet_in_Metropolitan_Museum_The_Metropolitan_Museum_Journal_v_19_20_1984_1985.pdf#page=1",
+    "note_ru": "Введение, европейское обозначение japanning и подражание привозным лаковым изделиям.",
+    "access": "indexed_excerpt"
+  },
+  "mat.head": {
+    "publisher": "Getty Museum",
+    "title": "Portrait Head of Tiberius",
+    "url": "https://www.getty.edu/art/collection/object/103SSJ",
+    "note_ru": "Биография портретной головы Тиберия, другое античное туловище после находки, дополнения при реставрации.",
+    "access": "indexed_excerpt"
+  },
+  "mat.coin": {
+    "publisher": "Ashmolean Museum, University of Oxford",
+    "title": "Greek Imperial Countermarks",
+    "url": "https://www.ashmolean.org/publication/675635/manual",
+    "note_ru": "Аннотация каталога. Надчекан наносился после первоначальной чеканки и позволяет изучать обращение.",
+    "access": "page_excerpt"
+  },
+  "mat.maker": {
+    "publisher": "English Heritage",
+    "title": "Warkworth Castle, Teachers’ Kit",
+    "url": "https://www.english-heritage.org.uk/siteassets/home/learn/teaching-resources/local-learning/warkworth/warkworth-castle-teachers-kit_ks1-4.pdf#page=40",
+    "note_ru": "Раздел об отметках каменщиков под церковью в Уоркуэрте, PDF, с. 40.",
+    "access": "indexed_excerpt"
+  },
+  "mat.protect": {
+    "publisher": "Historic England",
+    "title": "What Are Witches’ Marks?",
+    "url": "https://historicengland.org.uk/whats-new/features/discovering-witches-marks/what-are-witches-marks/",
+    "note_ru": "Обычные места защитных меток и разные возможные чтения сходной формы.",
+    "access": "page_excerpt"
+  },
+  "mat.mark": {
+    "publisher": "The Goldsmiths’ Company Assay Office, London",
+    "title": "Trace a Hallmark",
+    "url": "https://www.assayofficelondon.co.uk/other-services/trace-a-hallmark",
+    "note_ru": "Раздел о составных частях метки, пробе и датировке.",
+    "access": "indexed_excerpt"
+  },
+  "mat.cassone": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Cassone, Florence",
+    "url": "https://www.metmuseum.org/art/collection/search/193194",
+    "note_ru": "Карточка флорентийского сундука, гербы и свадебное шествие. Сопоставить с рассказом V&A.",
+    "access": "page_excerpt"
+  },
+  "mat.erasure": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Unearthing Hatshepsut, Egypt’s Most Powerful Female Pharaoh",
+    "url": "https://www.metmuseum.org/perspectives/hatshepsut-female-pharaoh-egypt",
+    "note_ru": "Отдельно описаны находка в яме в 1927 году и титулы в женском роде на сидящей статуе. По этому описанию нельзя утверждать, что так опознали фрагменты из ямы.",
+    "access": "page_excerpt"
+  },
+  "mat.insurance": {
+    "publisher": "London Fire Brigade Museum",
+    "title": "Early insurance brigades",
+    "url": "https://www.london-fire.gov.uk/museum/london-fire-brigade-history-and-stories/early-insurance-brigades",
+    "note_ru": "Материальные знаки и разбор легенды о пределах помощи страховых команд.",
+    "access": "page_excerpt"
+  },
+  "mat.reuse": {
+    "publisher": "The Metropolitan Museum of Art",
+    "title": "Bernard II van Risenburgh, Writing table",
+    "url": "https://www.metmuseum.org/art/collection/search/206490",
+    "note_ru": "Карточка французского стола, использование более ранних японских панелей и их приспособление.",
+    "access": "page_excerpt"
+  },
+  "mat.monogram": {
+    "publisher": "The Byzantine Legacy",
+    "title": "Hagia Sophia",
+    "url": "https://www.thebyzantinelegacy.com/hagia-sophia",
+    "note_ru": "Раздел о нескольких вариантах монограммы Юстиниана. Вторичный обзор памятника.",
+    "access": "page_excerpt"
+  },
+  "mat.station": {
+    "publisher": "London Transport Museum Library",
+    "title": "Tell me about the roundel?",
+    "url": "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/54",
+    "note_ru": "Хронология знака и исходная задача отделить имя станции от рекламы.",
+    "access": "page_excerpt"
+  },
+  "mat.worker": {
+    "publisher": "National Park Service",
+    "title": "Historic Pullman Workers’ Homes",
+    "url": "https://www.nps.gov/places/historic-pullman-workers-homes.htm",
+    "note_ru": "Описание первых рядов арендного жилья, различий размеров и общих удобств.",
+    "access": "page_excerpt"
+  },
+  "mat.factory": {
+    "publisher": "Library of Congress, Historic American Engineering Record",
+    "title": "Rouge Steel Company, 3001 Miller Road, Dearborn",
+    "url": "https://loc.gov/pictures/item/mi0639/",
+    "note_ru": "Поле Significance, промышленная интеграция и производство компонентов в Ривер-Руж.",
+    "access": "indexed_excerpt"
+  },
+  "mat.afterlife": {
+    "publisher": "Antiquity · Cambridge University Press",
+    "title": "Jun Yi Wong · The afterlife of Hatshepsut’s statuary (2025)",
+    "url": "https://www.cambridge.org/core/journals/antiquity/article/afterlife-of-hatshepsuts-statuary/F22D001E29438008136B6DA04F57C627",
+    "note_ru": "В аннотации автор сопоставляет разную сохранность статуй с архивами раскопок. Обсуждается альтернативная версия происхождения части повреждений.",
+    "access": "page_excerpt"
+  }
+}

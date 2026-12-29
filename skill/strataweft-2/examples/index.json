@@ -1,0 +1,112 @@
+[
+  {
+    "id": "cups",
+    "story": "cups",
+    "label": "Дорога двух чаш"
+  },
+  {
+    "id": "river",
+    "story": "river",
+    "label": "Горло реки · общая школа"
+  },
+  {
+    "id": "permit",
+    "story": "river",
+    "label": "Горло реки · монополия",
+    "patch": {
+      "path": "sites.0.history.2.rights",
+      "value": "monopoly"
+    }
+  },
+  {
+    "id": "dry",
+    "story": "river",
+    "label": "Горло реки · без воды",
+    "patch": {
+      "path": "machine.connected",
+      "value": false
+    }
+  },
+  {
+    "id": "valley",
+    "story": "valley",
+    "label": "Берег мерщиков"
+  },
+  {
+    "id": "gardens",
+    "story": "valley",
+    "label": "Сады согласия",
+    "patch": {
+      "path": "sites.0.history.0.institution",
+      "value": "maintenance"
+    }
+  },
+  {
+    "id": "court",
+    "story": "valley",
+    "label": "Суд у воды",
+    "patch": {
+      "path": "sites.0.history.0.institution",
+      "value": "court"
+    }
+  },
+  {
+    "id": "enclosure",
+    "story": "enclosure",
+    "label": "Замок в старой ограде"
+  },
+  {
+    "id": "embassy",
+    "story": "embassy",
+    "label": "Палаты для гостя"
+  },
+  {
+    "id": "ridge",
+    "story": "ridge",
+    "label": "Двор над переправой"
+  },
+  {
+    "id": "marsh",
+    "story": "marsh",
+    "label": "Прерванное кольцо"
+  },
+  {
+    "id": "quarry",
+    "story": "quarry.en",
+    "label": "The Weights of Glass · EN"
+  },
+  {
+    "id": "salt",
+    "story": "salt",
+    "label": "Соль на кровле"
+  },
+  {
+    "id": "voice",
+    "story": "voice",
+    "label": "Голос плавильни · мастерская"
+  },
+  {
+    "id": "relic",
+    "story": "voice",
+    "label": "Голос плавильни · право запуска",
+    "patch": {
+      "path": "knowledge.0.skills.2.service",
+      "value": "none"
+    }
+  },
+  {
+    "id": "orchards",
+    "story": "orchards",
+    "label": "Граница трёх садов"
+  },
+  {
+    "id": "ford",
+    "story": "ford",
+    "label": "Архив Соляной излучины"
+  },
+  {
+    "id": "bell",
+    "story": "bell",
+    "label": "The bell that still rings"
+  }
+]

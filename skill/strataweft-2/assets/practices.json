@@ -1,0 +1,1857 @@
+{
+  "readings": {
+    "tech.knapping": "artisan",
+    "tech.coiling": "artisan",
+    "tech.prototype": "artisan",
+    "tech.hearth": "hearth",
+    "tech.smelting": "hearth",
+    "tech.brine": "hearth",
+    "tech.joint": "brace",
+    "tech.concrete": "brace",
+    "tech.frame": "brace",
+    "tech.mortise": "brace",
+    "tech.lime": "brace",
+    "tech.assembly": "assembly",
+    "tech.storage": "grain",
+    "tech.husbandry": "drive",
+    "tech.rooftop": "raised",
+    "tech.platform": "raised",
+    "tech.tower_earth": "raised",
+    "tech.account": "ledger",
+    "tech.fund": "ledger",
+    "tech.extraction": "mine",
+    "tech.coke": "mine",
+    "tech.alloy_trade": "exchange",
+    "tech.continental_routes": "exchange",
+    "tech.casting": "works",
+    "tech.factory": "works",
+    "tech.steam": "works",
+    "tech.mixed_tools": "toolset",
+    "tech.interchange": "standard",
+    "tech.prestige": "authority",
+    "tech.cart": "freight",
+    "tech.rim": "freight",
+    "tech.road_network": "freight",
+    "tech.mountain_rail": "freight",
+    "tech.watertight": "harbor",
+    "tech.wayfinding": "signal",
+    "tech.instrument": "signal",
+    "tech.qanat": "spring",
+    "tech.aqueduct": "spring",
+    "tech.distributed_flow": "shareWater",
+    "tech.aquaculture": "shareWater",
+    "tech.polder": "pumping",
+    "tech.terraces": "terrace",
+    "tech.vault": "vault",
+    "tech.shell": "vault",
+    "tech.supply_craft": "yard",
+    "tech.blockprint": "print",
+    "tech.movable_type": "print",
+    "tech.paper": "print",
+    "tech.plantin": "print",
+    "tech.programmable": "machine",
+    "tech.numerical": "machine",
+    "tech.robot": "machine",
+    "tech.fabrication": "machine",
+    "tech.steel_tower": "truss",
+    "tech.interceptor": "duct",
+    "tech.remote_power": "duct",
+    "tech.pilot_power": "duct",
+    "tech.cable": "wire",
+    "tech.web": "wire",
+    "tech.cold": "cold",
+    "tech.supply": "relay",
+    "tech.distributed": "relay",
+    "tech.data_centre": "compute",
+    "tech.campus": "compute",
+    "tech.navigation": "sky",
+    "tech.telemetry": "sky",
+    "tech.water_loop": "cycle",
+    "tech.orbital_print": "receiving",
+    "layer.buried": "foundation",
+    "layer.floors": "foundation",
+    "layer.mound": "foundation",
+    "layer.street": "spine",
+    "layer.reopen": "openCut",
+    "layer.tunnel": "openCut",
+    "layer.patches": "mend",
+    "layer.courts": "curtilage",
+    "layer.inset": "inset",
+    "layer.enclave": "inset",
+    "layer.subtraction": "carve",
+    "layer.erase_late": "scour",
+    "layer.spolia": "salvage",
+    "layer.ossuary": "ossuary",
+    "layer.grid": "grid",
+    "layer.wet": "pond",
+    "layer.memorial": "witness",
+    "layer.port": "harbor",
+    "layer.relocate": "exile",
+    "layer.cyclic": "cycle",
+    "layer.bridge": "cycle",
+    "layer.surface": "cycle",
+    "layer.anastylosis": "restore",
+    "layer.modern": "restore",
+    "layer.craft": "restore",
+    "layer.archive": "ledger",
+    "layer.join": "relay",
+    "layer.cascade": "relay",
+    "layer.islands": "raised",
+    "city.spine": "spine",
+    "city.valley": "terrace",
+    "city.terrace": "terrace",
+    "city.subtractive": "carve",
+    "city.outlook": "signal",
+    "city.split_port": "harbor",
+    "city.mine": "mine",
+    "city.grid": "grid",
+    "city.tradinggrid": "grid",
+    "city.concentric": "ring",
+    "city.dual": "assembly",
+    "city.island": "raised",
+    "city.mounds": "raised",
+    "city.capital": "authority",
+    "city.garden": "garden",
+    "city.yard_work": "yard",
+    "city.backstore": "yard",
+    "city.shared_edge": "porch",
+    "city.nested": "screen",
+    "city.mobility": "freight",
+    "city.plots": "inset",
+    "city.enduring": "foundation",
+    "city.mantle": "mend",
+    "city.intersection": "exchange",
+    "city.merchant": "exchange",
+    "city.interwoven": "exchange",
+    "city.edge": "exchange",
+    "city.clan": "kin",
+    "city.inner_light": "well",
+    "city.seasonal": "pond",
+    "city.drain": "duct",
+    "soc.gada": "assembly",
+    "soc.recall": "assembly",
+    "soc.kgotla": "assembly",
+    "soc.business-elders": "assembly",
+    "soc.jurors": "justice",
+    "soc.wayuu": "justice",
+    "soc.irrigators": "justice",
+    "soc.aflaj": "shareWater",
+    "soc.subak": "shareWater",
+    "soc.foggara": "shareWater",
+    "soc.siida": "commons",
+    "soc.jeju": "commons",
+    "soc.traps": "commons",
+    "soc.budj-bim": "commons",
+    "soc.kimjang": "kin",
+    "soc.whangai": "kin",
+    "soc.marriage-record": "kin",
+    "soc.tokens": "kin",
+    "soc.bridge-renewal": "cycle",
+    "soc.pasto": "artisan",
+    "soc.violin": "artisan",
+    "soc.canoe": "artisan",
+    "soc.publisher": "print",
+    "soc.wooden-type": "print",
+    "soc.cherokee-press": "print",
+    "soc.boardinghouse": "dorm",
+    "soc.pullman": "dorm",
+    "soc.grain-strike": "witness",
+    "soc.mita": "witness",
+    "soc.winter-count": "witness",
+    "soc.name-return": "witness",
+    "soc.boarding-schools": "witness",
+    "soc.paper-families": "witness",
+    "soc.mess-halls": "witness",
+    "soc.edir": "trust",
+    "soc.rosca": "trust",
+    "soc.protected-savings": "trust",
+    "soc.sewa": "trust",
+    "soc.anand": "trust",
+    "soc.public-grants": "trust",
+    "soc.lost-passbook": "ledger",
+    "soc.kanesh": "ledger",
+    "soc.linear-b": "ledger",
+    "soc.akan-weights": "measure",
+    "soc.pyx": "measure",
+    "soc.kula": "exchange",
+    "soc.hawkers": "exchange",
+    "soc.taquile": "weave",
+    "soc.barkcloth": "weave",
+    "soc.igun": "guild",
+    "soc.masterwork": "guild",
+    "soc.law-rock": "oath",
+    "soc.chaski": "relay",
+    "soc.qing-exams": "teach",
+    "soc.nushu": "teach",
+    "soc.kohanga": "teach",
+    "soc.lukasa": "custody",
+    "soc.sosso-bala": "custody",
+    "soc.limited-role": "custody",
+    "soc.murano": "guard",
+    "soc.passes": "guard",
+    "soc.community-copies": "archive",
+    "soc.timbuktu": "archive",
+    "soc.lunar-tapes": "archive",
+    "soc.seed-backup": "grain",
+    "soc.camel-care": "caravan",
+    "myth.unfinished-separation": "split",
+    "myth.first-branches": "split",
+    "myth.division-of-grief": "split",
+    "myth.two-salmon-rivers": "split",
+    "myth.guest-overflow": "guest",
+    "myth.invited-out": "guest",
+    "myth.hospitality-return": "guest",
+    "myth.dry-bestowal": "spring",
+    "myth.narrow-outlet": "spring",
+    "myth.living-sea": "harbor",
+    "myth.lake-farewell": "harbor",
+    "myth.rising-bay": "harbor",
+    "myth.unequal-lights": "signal",
+    "myth.withheld-daylight": "signal",
+    "myth.unseen-daughter": "screen",
+    "myth.silent-shell": "screen",
+    "myth.near-sight": "screen",
+    "myth.contested-bearer": "fire",
+    "myth.spent-fire": "fire",
+    "myth.floating-peels": "hint",
+    "myth.silent-condition": "hint",
+    "myth.missing-feature": "hint",
+    "myth.reserve-name": "archive",
+    "myth.names-in-replies": "archive",
+    "myth.broken-wisdom": "teach",
+    "myth.foster-counsel": "teach",
+    "myth.boat-of-skills": "relay",
+    "myth.delayed-return": "relay",
+    "myth.restored-tree": "garden",
+    "myth.sky-aftercare": "garden",
+    "myth.stayed-sacrifice": "oath",
+    "myth.pursuit-oath": "oath",
+    "myth.one-exception": "oath",
+    "myth.renewed-fetters": "guard",
+    "myth.earths-weight": "brace",
+    "myth.divided-year": "season",
+    "myth.seasonal-suit": "season",
+    "myth.wet-witnesses": "witness",
+    "myth.unsigned-justice": "witness",
+    "myth.several-stones": "witness",
+    "myth.missing-share": "measure",
+    "myth.unfair-gifts": "measure",
+    "myth.serpent-gift": "trust",
+    "myth.mouse-ransom": "trust",
+    "myth.dispersed-prosperity": "trust",
+    "myth.grain-and-mountain": "grain",
+    "myth.winter-selection": "grain",
+    "myth.cost-of-survival": "refuge",
+    "myth.separate-survivals": "refuge",
+    "myth.wall-listener": "hint",
+    "myth.lost-negation": "hint",
+    "myth.fish-in-care": "pond",
+    "myth.market-exile": "exile",
+    "myth.departing-fortune": "exile",
+    "myth.rejected-founder": "exile",
+    "myth.short-bridge": "crossing",
+    "myth.unlifted-plough": "yard",
+    "myth.two-returns": "return",
+    "myth.patient-bird": "return",
+    "myth.silent-returnees": "return",
+    "myth.heavy-speech": "ledger",
+    "myth.forgotten-makers": "ledger",
+    "myth.stone-ending": "stone",
+    "myth.substitute": "ossuary",
+    "myth.walk-with-death": "descent",
+    "myth.waiting-at-yomi": "descent",
+    "rite.individual-prayer": "still",
+    "rite.silence": "still",
+    "rite.bahai-fast": "still",
+    "rite.deferred-fast": "season",
+    "rite.guin-calendar": "season",
+    "rite.pilgrimage-capacity": "caravan",
+    "rite.kumbh": "caravan",
+    "rite.credencial": "caravan",
+    "rite.thaddeus": "caravan",
+    "rite.lumbini": "caravan",
+    "rite.maasai-transition": "kin",
+    "rite.ie-samoa": "kin",
+    "rite.home-altar": "shrine",
+    "rite.kamidana": "shrine",
+    "rite.lares": "shrine",
+    "rite.visiting-deities": "shrine",
+    "rite.mezuzah": "threshold",
+    "rite.eruv": "threshold",
+    "rite.mazu": "harbor",
+    "rite.sikh-book": "custody",
+    "rite.jain-hall": "custody",
+    "rite.murti": "custody",
+    "rite.holy-sepulchre": "custody",
+    "rite.langar": "commons",
+    "rite.iftar": "commons",
+    "rite.qibla": "orient",
+    "rite.printed-icon": "print",
+    "rite.restoration": "restore",
+    "rite.djenne": "restore",
+    "rite.chola": "procession",
+    "rite.travelling-relic": "procession",
+    "rite.zapopan": "procession",
+    "rite.mahmal": "procession",
+    "rite.float-teams": "procession",
+    "rite.holy-week": "procession",
+    "rite.egungun": "procession",
+    "rite.oath-object": "oath",
+    "rite.mandala": "disperse",
+    "rite.ise-renewal": "cycle",
+    "rite.hisaka": "witness",
+    "rite.standing-figure": "stone",
+    "rite.no-photography": "screen",
+    "rite.living-marae": "assembly",
+    "rite.minyan": "assembly",
+    "rite.andes-council": "assembly",
+    "rite.first-reading": "teach",
+    "rite.ramaka": "refuge",
+    "rite.repatriation": "return",
+    "rite.returning-dead": "return",
+    "rite.potlatch-return": "return",
+    "rite.public-cathedral": "authority",
+    "rite.bodhi-tree": "garden",
+    "rite.amida-letter": "archive",
+    "rite.timbuktu": "archive",
+    "rite.kathina": "trust",
+    "rite.fast-offering": "trust",
+    "rite.waqf": "trust",
+    "rite.thanks": "trust",
+    "rite.tithe-maps": "ledger",
+    "rite.pilgrim-badge": "guild",
+    "rite.timkat": "spring",
+    "rite.wosana": "spring",
+    "rite.lanterns": "fire",
+    "rite.bandi": "fire",
+    "rite.perneb": "ossuary",
+    "rite.personal-funeral": "ossuary",
+    "rite.anzac": "witness",
+    "rite.tangihanga": "witness",
+    "rite.sacred-sites": "witness",
+    "rite.yahrzeit": "still",
+    "rite.sema": "ring",
+    "rite.nan-pach": "grain",
+    "rite.no-oath": "justice",
+    "rite.affirmation": "justice",
+    "rite.civil-marriage": "justice",
+    "rite.guideparents": "kin",
+    "rite.unattended": "hint",
+    "mat.reception": "guest",
+    "mat.floor_view": "guest",
+    "mat.guest_wall": "guest",
+    "mat.orientation": "orient",
+    "mat.screen_turn": "screen",
+    "mat.screen_stone": "screen",
+    "mat.storefront": "porch",
+    "mat.protect": "threshold",
+    "mat.court_tiles": "authority",
+    "mat.palace": "authority",
+    "mat.outer_wall": "authority",
+    "mat.workshop": "artisan",
+    "mat.work_housing": "dorm",
+    "mat.import": "exchange",
+    "mat.imitate": "salvage",
+    "mat.reassembly": "salvage",
+    "mat.inlay": "weave",
+    "mat.dress": "weave",
+    "mat.livery": "weave",
+    "mat.network": "relay",
+    "mat.corporate": "ledger",
+    "mat.office": "ledger",
+    "mat.erase": "scour",
+    "mat.cipher": "hint",
+    "mat.stamp": "guild",
+    "mat.mason": "guild",
+    "mat.banker": "trust",
+    "mat.policy": "guard",
+    "mat.wardrobe": "archive",
+    "mat.display": "shrine",
+    "mat.stepped": "raised",
+    "mat.marriage": "kin",
+    "mat.housingkit": "standard",
+    "mat.series": "standard"
+  },
+  "approaches": [
+    {
+      "id": "artisan",
+      "ru": "Разделить сырьё и готовую работу",
+      "en": "Separate stock and finished work",
+      "target": "room",
+      "mark": "bench",
+      "prefer": [
+        "workshop",
+        "nave"
+      ],
+      "groups": [
+        "craft",
+        "industry"
+      ],
+      "set": {
+        "service": "yard",
+        "bay": 2.6
+      }
+    },
+    {
+      "id": "hearth",
+      "ru": "Вывести жар через высокий проём",
+      "en": "Vent heat above the work area",
+      "target": "room",
+      "mark": "flame",
+      "prefer": [
+        "workshop",
+        "hall"
+      ],
+      "groups": [
+        "craft",
+        "industry"
+      ],
+      "set": {
+        "light": "clerestory"
+      }
+    },
+    {
+      "id": "brace",
+      "ru": "Усилить пролёты связями",
+      "en": "Brace spans",
+      "target": "wall",
+      "mark": "arch",
+      "prefer": [
+        "hall",
+        "nave"
+      ],
+      "groups": [
+        "housing",
+        "storage"
+      ],
+      "set": {
+        "support": "brace",
+        "bay": 2.55
+      }
+    },
+    {
+      "id": "assembly",
+      "ru": "Оставить общую площадку",
+      "en": "Keep a common meeting ground",
+      "target": "court",
+      "mark": "seats",
+      "prefer": [
+        "court",
+        "ring"
+      ],
+      "groups": [
+        "civic"
+      ],
+      "set": {
+        "clearAxis": true
+      }
+    },
+    {
+      "id": "grain",
+      "ru": "Поднять запасы над сырой землёй",
+      "en": "Keep stores off wet soil",
+      "target": "interior",
+      "mark": "crate",
+      "prefer": [
+        "gallery",
+        "nave"
+      ],
+      "groups": [
+        "storage",
+        "food"
+      ],
+      "set": {
+        "threshold": "loading",
+        "service": "yard"
+      }
+    },
+    {
+      "id": "raised",
+      "ru": "Обособить верхний уровень",
+      "en": "Emphasise the upper floor",
+      "target": "building",
+      "mark": "steps",
+      "prefer": [
+        "terrace",
+        "tower"
+      ],
+      "groups": [
+        "housing",
+        "civic"
+      ],
+      "set": {
+        "levels": 2,
+        "support": "post"
+      }
+    },
+    {
+      "id": "ledger",
+      "ru": "Отвести место для проверки записей",
+      "en": "Provide a records desk",
+      "target": "interior",
+      "mark": "desk",
+      "prefer": [
+        "gallery",
+        "hall"
+      ],
+      "groups": [
+        "knowledge",
+        "trade"
+      ],
+      "set": {
+        "light": "well"
+      }
+    },
+    {
+      "id": "mine",
+      "ru": "Сохранить двор для подъёма груза",
+      "en": "Reserve a hoisting yard",
+      "target": "yard",
+      "mark": "hoist",
+      "prefer": [
+        "tower",
+        "cluster"
+      ],
+      "groups": [
+        "industry"
+      ],
+      "set": {
+        "service": "yard",
+        "support": "truss"
+      }
+    },
+    {
+      "id": "exchange",
+      "ru": "Вывести прилавки к общему пути",
+      "en": "Open a stall on a shared street",
+      "target": "street",
+      "mark": "awning",
+      "prefer": [
+        "gallery",
+        "ring"
+      ],
+      "groups": [
+        "trade"
+      ],
+      "set": {
+        "alignment": "shared",
+        "threshold": "arcade"
+      }
+    },
+    {
+      "id": "works",
+      "ru": "Развести подвоз и выдачу",
+      "en": "Separate delivery and dispatch",
+      "target": "building",
+      "mark": "hoist",
+      "prefer": [
+        "workshop",
+        "nave"
+      ],
+      "groups": [
+        "industry"
+      ],
+      "set": {
+        "service": "bay",
+        "threshold": "loading",
+        "bay": 4.9
+      }
+    },
+    {
+      "id": "salvage",
+      "ru": "Показать вторичное использование",
+      "en": "Show reused fabric",
+      "target": "wall",
+      "mark": "patch",
+      "prefer": [
+        "cluster",
+        "hall"
+      ],
+      "groups": [
+        "craft"
+      ],
+      "set": {
+        "lining": "timber"
+      }
+    },
+    {
+      "id": "authority",
+      "ru": "Выделить парадную сторону",
+      "en": "Give priority to the public front",
+      "target": "facade",
+      "mark": "crest",
+      "prefer": [
+        "tower",
+        "cross"
+      ],
+      "groups": [
+        "lordship",
+        "civic"
+      ],
+      "set": {
+        "investment": 1.22,
+        "threshold": "portico"
+      }
+    },
+    {
+      "id": "freight",
+      "ru": "Сохранить полосу для подвоза",
+      "en": "Keep a wide freight approach",
+      "target": "street",
+      "mark": "wheel",
+      "prefer": [
+        "linear",
+        "nave"
+      ],
+      "groups": [
+        "transport",
+        "storage"
+      ],
+      "set": {
+        "streetWidth": 4.7,
+        "alignment": "freight",
+        "service": "bay"
+      }
+    },
+    {
+      "id": "harbor",
+      "ru": "Обратить службу к воде",
+      "en": "Face deliveries toward the water",
+      "target": "street",
+      "mark": "jetty",
+      "prefer": [
+        "terrace",
+        "gallery"
+      ],
+      "groups": [
+        "waterfront",
+        "transport"
+      ],
+      "set": {
+        "alignment": "bank",
+        "service": "yard"
+      }
+    },
+    {
+      "id": "signal",
+      "ru": "Поставить видимый издалека знак",
+      "en": "Provide a long-distance marker",
+      "target": "lookout",
+      "mark": "mast",
+      "prefer": [
+        "tower",
+        "open"
+      ],
+      "groups": [
+        "communication"
+      ],
+      "set": {
+        "spire": true
+      }
+    },
+    {
+      "id": "spring",
+      "ru": "Отметить место получения воды",
+      "en": "Mark the collection point",
+      "target": "court",
+      "mark": "basin",
+      "prefer": [
+        "terrace",
+        "vault"
+      ],
+      "groups": [
+        "water"
+      ],
+      "set": {
+        "alignment": "contour"
+      }
+    },
+    {
+      "id": "shareWater",
+      "ru": "Отделить выдачу от учёта воды",
+      "en": "Separate measuring from distribution",
+      "target": "court",
+      "mark": "channel",
+      "prefer": [
+        "court",
+        "terrace"
+      ],
+      "groups": [
+        "water",
+        "civic"
+      ],
+      "set": {
+        "threshold": "arcade"
+      }
+    },
+    {
+      "id": "terrace",
+      "ru": "Повернуть подход вдоль горизонтали",
+      "en": "Follow the contour",
+      "target": "street",
+      "mark": "steps",
+      "prefer": [
+        "terrace"
+      ],
+      "groups": [
+        "food"
+      ],
+      "set": {
+        "alignment": "contour"
+      }
+    },
+    {
+      "id": "vault",
+      "ru": "Перекрыть большой пролёт",
+      "en": "Cover a clear span",
+      "target": "building",
+      "mark": "arch",
+      "prefer": [
+        "vault",
+        "hall"
+      ],
+      "groups": [
+        "storage"
+      ],
+      "set": {
+        "support": "shell",
+        "light": "well",
+        "bay": 5.2
+      }
+    },
+    {
+      "id": "yard",
+      "ru": "Вынести работу в служебный двор",
+      "en": "Use the work yard",
+      "target": "yard",
+      "mark": "bench",
+      "prefer": [
+        "court",
+        "cluster"
+      ],
+      "groups": [
+        "craft",
+        "food"
+      ],
+      "set": {
+        "service": "yard",
+        "alignment": "yard"
+      }
+    },
+    {
+      "id": "print",
+      "ru": "Разместить матрицы рядом с оттисками",
+      "en": "Keep plates by their prints",
+      "target": "interior",
+      "mark": "press",
+      "prefer": [
+        "workshop",
+        "hall"
+      ],
+      "groups": [
+        "knowledge"
+      ],
+      "set": {
+        "light": "clerestory",
+        "service": "side"
+      }
+    },
+    {
+      "id": "machine",
+      "ru": "Разделить рабочие ячейки",
+      "en": "Separate work cells",
+      "target": "room",
+      "mark": "rack",
+      "prefer": [
+        "workshop",
+        "nave"
+      ],
+      "groups": [
+        "industry"
+      ],
+      "set": {
+        "bay": 4.6,
+        "service": "bay",
+        "support": "truss"
+      }
+    },
+    {
+      "id": "truss",
+      "ru": "Перекрыть ряд стальными фермами",
+      "en": "Span the bay with steel trusses",
+      "target": "building",
+      "mark": "truss",
+      "prefer": [
+        "nave",
+        "hall"
+      ],
+      "groups": [
+        "industry"
+      ],
+      "set": {
+        "support": "truss",
+        "bay": 5.8
+      }
+    },
+    {
+      "id": "duct",
+      "ru": "Свести подачу к коллектору",
+      "en": "Bring services to a manifold",
+      "target": "yard",
+      "mark": "pipe",
+      "prefer": [
+        "linear",
+        "vault"
+      ],
+      "groups": [
+        "energy",
+        "water"
+      ],
+      "set": {
+        "service": "remote"
+      }
+    },
+    {
+      "id": "wire",
+      "ru": "Защитить узел связи",
+      "en": "Protect a connection point",
+      "target": "facade",
+      "mark": "mast",
+      "prefer": [
+        "tower",
+        "hall"
+      ],
+      "groups": [
+        "communication"
+      ],
+      "set": {
+        "opening": "band",
+        "service": "remote"
+      }
+    },
+    {
+      "id": "cold",
+      "ru": "Создать буфер перед охлаждаемым объёмом",
+      "en": "Buffer a cooled space",
+      "target": "threshold",
+      "mark": "screen",
+      "prefer": [
+        "vault",
+        "hall"
+      ],
+      "groups": [
+        "storage"
+      ],
+      "set": {
+        "threshold": "airlock",
+        "opening": "slit"
+      }
+    },
+    {
+      "id": "relay",
+      "ru": "Связать точки передачи",
+      "en": "Mark a handover between nodes",
+      "target": "street",
+      "mark": "desk",
+      "prefer": [
+        "linear",
+        "cluster"
+      ],
+      "groups": [
+        "communication",
+        "transport"
+      ],
+      "set": {
+        "alignment": "spine",
+        "service": "remote"
+      }
+    },
+    {
+      "id": "compute",
+      "ru": "Развести вычисления и обслуживание",
+      "en": "Separate processing from service",
+      "target": "interior",
+      "mark": "rack",
+      "prefer": [
+        "hall",
+        "cluster"
+      ],
+      "groups": [
+        "science",
+        "communication"
+      ],
+      "set": {
+        "service": "screened",
+        "threshold": "airlock",
+        "light": "strip"
+      }
+    },
+    {
+      "id": "sky",
+      "ru": "Освободить верхний обзор",
+      "en": "Preserve a clear sky view",
+      "target": "lookout",
+      "mark": "dial",
+      "prefer": [
+        "tower",
+        "open"
+      ],
+      "groups": [
+        "science"
+      ],
+      "set": {
+        "light": "atrium"
+      }
+    },
+    {
+      "id": "cycle",
+      "ru": "Оставить узел доступным для замены",
+      "en": "Leave access for recurring replacement",
+      "target": "yard",
+      "mark": "wheel",
+      "prefer": [
+        "cluster",
+        "ring"
+      ],
+      "groups": [
+        "craft"
+      ],
+      "set": {
+        "service": "side"
+      }
+    },
+    {
+      "id": "foundation",
+      "ru": "Оставить читаемую границу основания",
+      "en": "Expose a foundation line",
+      "target": "ground",
+      "mark": "plinth",
+      "prefer": [
+        "vault",
+        "terrace"
+      ],
+      "groups": [
+        "earthwork"
+      ],
+      "set": {
+        "lining": "stone"
+      }
+    },
+    {
+      "id": "spine",
+      "ru": "Собрать движение на главном ходе",
+      "en": "Focus movement along a spine",
+      "target": "street",
+      "mark": "posts",
+      "prefer": [
+        "linear",
+        "gallery"
+      ],
+      "groups": [
+        "transport"
+      ],
+      "set": {
+        "alignment": "spine",
+        "streetWidth": 3.6
+      }
+    },
+    {
+      "id": "openCut",
+      "ru": "Отметить раскрытый срез",
+      "en": "Mark a revealed cut",
+      "target": "ground",
+      "mark": "steps",
+      "prefer": [
+        "vault"
+      ],
+      "groups": [
+        "earthwork"
+      ],
+      "set": {
+        "support": "brace"
+      }
+    },
+    {
+      "id": "mend",
+      "ru": "Оставить видимую заплату",
+      "en": "Keep the repair visible",
+      "target": "wall",
+      "mark": "patch",
+      "prefer": [
+        "court"
+      ],
+      "groups": [
+        "housing"
+      ],
+      "set": {
+        "lining": "timber"
+      }
+    },
+    {
+      "id": "inset",
+      "ru": "Выделить позднюю вставку",
+      "en": "Distinguish later infill",
+      "target": "wall",
+      "mark": "screen",
+      "prefer": [
+        "ring",
+        "court"
+      ],
+      "groups": [
+        "housing"
+      ],
+      "set": {
+        "service": "side"
+      }
+    },
+    {
+      "id": "carve",
+      "ru": "Увести свет в глубину выработки",
+      "en": "Bring daylight into a cutting",
+      "target": "opening",
+      "mark": "well",
+      "prefer": [
+        "vault",
+        "terrace"
+      ],
+      "groups": [
+        "sanctuary"
+      ],
+      "set": {
+        "light": "well"
+      }
+    },
+    {
+      "id": "scour",
+      "ru": "Показать снятый верхний слой",
+      "en": "Reveal the stripped surface",
+      "target": "ground",
+      "mark": "plinth",
+      "prefer": [
+        "open"
+      ],
+      "groups": [
+        "earthwork"
+      ],
+      "set": {
+        "threshold": "flush"
+      }
+    },
+    {
+      "id": "ossuary",
+      "ru": "Отделить место хранения останков",
+      "en": "Set aside a repository of remains",
+      "target": "interior",
+      "mark": "niche",
+      "prefer": [
+        "vault"
+      ],
+      "groups": [
+        "burial"
+      ],
+      "set": {
+        "opening": "slit",
+        "light": "lamp"
+      }
+    },
+    {
+      "id": "grid",
+      "ru": "Согласовать выходы с разбивкой улиц",
+      "en": "Align thresholds to a street grid",
+      "target": "street",
+      "mark": "posts",
+      "prefer": [
+        "ring",
+        "linear"
+      ],
+      "groups": [
+        "civic"
+      ],
+      "set": {
+        "alignment": "grid",
+        "streetWidth": 3.4
+      }
+    },
+    {
+      "id": "pond",
+      "ru": "Сохранить мокрую кромку",
+      "en": "Retain a wet edge",
+      "target": "ground",
+      "mark": "basin",
+      "prefer": [
+        "open",
+        "terrace"
+      ],
+      "groups": [
+        "water"
+      ],
+      "set": {
+        "alignment": "bank"
+      }
+    },
+    {
+      "id": "witness",
+      "ru": "Оставить доступное свидетельство",
+      "en": "Leave a publicly readable trace",
+      "target": "court",
+      "mark": "stone",
+      "prefer": [
+        "court",
+        "hall"
+      ],
+      "groups": [
+        "civic"
+      ],
+      "set": {
+        "threshold": "porch"
+      }
+    },
+    {
+      "id": "exile",
+      "ru": "Обозначить место ухода",
+      "en": "Mark a former departure point",
+      "target": "street",
+      "mark": "posts",
+      "prefer": [
+        "gallery",
+        "linear"
+      ],
+      "groups": [
+        "transport"
+      ],
+      "set": {
+        "alignment": "foot"
+      }
+    },
+    {
+      "id": "restore",
+      "ru": "Различить новые и старые детали",
+      "en": "Distinguish repaired members",
+      "target": "wall",
+      "mark": "patch",
+      "prefer": [
+        "hall"
+      ],
+      "groups": [
+        "craft"
+      ],
+      "set": {
+        "support": "brace"
+      }
+    },
+    {
+      "id": "ring",
+      "ru": "Сохранить обход вокруг центра",
+      "en": "Keep a circuit around the centre",
+      "target": "court",
+      "mark": "posts",
+      "prefer": [
+        "ring"
+      ],
+      "groups": [
+        "civic"
+      ],
+      "set": {
+        "alignment": "ring"
+      }
+    },
+    {
+      "id": "garden",
+      "ru": "Развести посадки и подход",
+      "en": "Set planting back from the approach",
+      "target": "court",
+      "mark": "garden",
+      "prefer": [
+        "court",
+        "cluster"
+      ],
+      "groups": [
+        "leisure"
+      ],
+      "set": {
+        "alignment": "court"
+      }
+    },
+    {
+      "id": "porch",
+      "ru": "Укрыть общую границу с улицей",
+      "en": "Shelter the shared street edge",
+      "target": "threshold",
+      "mark": "awning",
+      "prefer": [
+        "gallery"
+      ],
+      "groups": [
+        "trade"
+      ],
+      "set": {
+        "threshold": "arcade",
+        "overhang": 1.08
+      }
+    },
+    {
+      "id": "screen",
+      "ru": "Разорвать прямой взгляд от двери",
+      "en": "Interrupt views across the threshold",
+      "target": "threshold",
+      "mark": "screen",
+      "prefer": [
+        "ring",
+        "court"
+      ],
+      "groups": [
+        "housing"
+      ],
+      "set": {
+        "screen": true,
+        "service": "screened"
+      }
+    },
+    {
+      "id": "kin",
+      "ru": "Собрать дома вокруг общей службы",
+      "en": "Cluster households around a shared service",
+      "target": "court",
+      "mark": "hearth",
+      "prefer": [
+        "cluster",
+        "court"
+      ],
+      "groups": [
+        "household",
+        "housing"
+      ],
+      "set": {
+        "alignment": "court"
+      }
+    },
+    {
+      "id": "well",
+      "ru": "Впустить свет из двора",
+      "en": "Light the interior from a yard",
+      "target": "opening",
+      "mark": "well",
+      "prefer": [
+        "court",
+        "ring"
+      ],
+      "groups": [
+        "housing"
+      ],
+      "set": {
+        "light": "well"
+      }
+    },
+    {
+      "id": "justice",
+      "ru": "Дать место слушателям и свидетелям",
+      "en": "Provide seats for witnesses",
+      "target": "court",
+      "mark": "seats",
+      "prefer": [
+        "court",
+        "hall"
+      ],
+      "groups": [
+        "civic"
+      ],
+      "set": {
+        "threshold": "portico",
+        "clearAxis": true
+      }
+    },
+    {
+      "id": "commons",
+      "ru": "Отвести место для общей раздачи",
+      "en": "Provide a distribution counter",
+      "target": "court",
+      "mark": "table",
+      "prefer": [
+        "hall",
+        "court"
+      ],
+      "groups": [
+        "care",
+        "food"
+      ],
+      "set": {
+        "threshold": "arcade"
+      }
+    },
+    {
+      "id": "dorm",
+      "ru": "Выделить бытовую часть при работе",
+      "en": "Distinguish living space at work",
+      "target": "interior",
+      "mark": "bunks",
+      "prefer": [
+        "gallery",
+        "cluster"
+      ],
+      "groups": [
+        "household",
+        "care"
+      ],
+      "set": {
+        "light": "well"
+      }
+    },
+    {
+      "id": "trust",
+      "ru": "Отделить выдачу от хранения",
+      "en": "Separate disbursement from reserves",
+      "target": "room",
+      "mark": "chest",
+      "prefer": [
+        "court",
+        "gallery"
+      ],
+      "groups": [
+        "trade"
+      ],
+      "set": {
+        "service": "screened"
+      }
+    },
+    {
+      "id": "measure",
+      "ru": "Проверять меру на виду",
+      "en": "Display the public standard",
+      "target": "court",
+      "mark": "balance",
+      "prefer": [
+        "hall",
+        "gallery"
+      ],
+      "groups": [
+        "trade"
+      ],
+      "set": {
+        "threshold": "porch"
+      }
+    },
+    {
+      "id": "weave",
+      "ru": "Выставить образец работы",
+      "en": "Display a specimen of work",
+      "target": "wall",
+      "mark": "cloth",
+      "prefer": [
+        "workshop",
+        "hall"
+      ],
+      "groups": [
+        "craft"
+      ],
+      "set": {
+        "emblem": "weave"
+      }
+    },
+    {
+      "id": "guild",
+      "ru": "Показать клеймо мастерской",
+      "en": "Display a maker’s stamp",
+      "target": "interior",
+      "mark": "stamp",
+      "prefer": [
+        "workshop"
+      ],
+      "groups": [
+        "craft"
+      ],
+      "set": {
+        "emblem": "stamp"
+      }
+    },
+    {
+      "id": "oath",
+      "ru": "Выделить место публичного обязательства",
+      "en": "Mark the public pledge",
+      "target": "court",
+      "mark": "stone",
+      "prefer": [
+        "court"
+      ],
+      "groups": [
+        "civic"
+      ],
+      "set": {
+        "clearAxis": true
+      }
+    },
+    {
+      "id": "teach",
+      "ru": "Поставить образец у учебной скамьи",
+      "en": "Set a sample by a teaching bench",
+      "target": "room",
+      "mark": "bench",
+      "prefer": [
+        "hall",
+        "court"
+      ],
+      "groups": [
+        "education",
+        "knowledge"
+      ],
+      "set": {
+        "light": "clerestory"
+      }
+    },
+    {
+      "id": "custody",
+      "ru": "Закрыть прямой доступ к реликвии",
+      "en": "Mark the custodian’s boundary",
+      "target": "interior",
+      "mark": "niche",
+      "prefer": [
+        "vault",
+        "gallery"
+      ],
+      "groups": [
+        "ritual",
+        "sanctuary"
+      ],
+      "set": {
+        "screen": true
+      }
+    },
+    {
+      "id": "guard",
+      "ru": "Отделить пост допуска",
+      "en": "Separate an admission post",
+      "target": "threshold",
+      "mark": "grille",
+      "prefer": [
+        "gallery",
+        "tower"
+      ],
+      "groups": [
+        "stronghold"
+      ],
+      "set": {
+        "threshold": "lock"
+      }
+    },
+    {
+      "id": "archive",
+      "ru": "Убрать записи от открытого прохода",
+      "en": "Keep records off the public way",
+      "target": "interior",
+      "mark": "shelf",
+      "prefer": [
+        "gallery",
+        "vault"
+      ],
+      "groups": [
+        "knowledge"
+      ],
+      "set": {
+        "opening": "slit",
+        "service": "side"
+      }
+    },
+    {
+      "id": "caravan",
+      "ru": "Дать место для привала",
+      "en": "Provide a place to rest",
+      "target": "street",
+      "mark": "seats",
+      "prefer": [
+        "court",
+        "gallery"
+      ],
+      "groups": [
+        "transport"
+      ],
+      "set": {
+        "threshold": "arcade"
+      }
+    },
+    {
+      "id": "split",
+      "ru": "Обозначить развилку",
+      "en": "Mark a fork",
+      "target": "street",
+      "mark": "posts",
+      "prefer": [
+        "cluster"
+      ],
+      "groups": [
+        "transport"
+      ],
+      "set": {
+        "alignment": "radial"
+      }
+    },
+    {
+      "id": "guest",
+      "ru": "Дать приют до частного порога",
+      "en": "Make a guest shelter before private space",
+      "target": "threshold",
+      "mark": "table",
+      "prefer": [
+        "court",
+        "hall"
+      ],
+      "groups": [
+        "care"
+      ],
+      "set": {
+        "threshold": "porch"
+      }
+    },
+    {
+      "id": "fire",
+      "ru": "Сохранить огонь у общего порога",
+      "en": "Keep a light at the shared threshold",
+      "target": "threshold",
+      "mark": "flame",
+      "prefer": [
+        "hall"
+      ],
+      "groups": [
+        "craft"
+      ],
+      "set": {
+        "light": "fire"
+      }
+    },
+    {
+      "id": "hint",
+      "ru": "Оставить след без прямого объяснения",
+      "en": "Leave an indirect trace",
+      "target": "wall",
+      "mark": "stamp",
+      "prefer": [
+        "gallery"
+      ],
+      "groups": [
+        "knowledge"
+      ],
+      "set": {
+        "emblem": "mark"
+      }
+    },
+    {
+      "id": "season",
+      "ru": "Отметить время собрания",
+      "en": "Mark a recurring gathering",
+      "target": "court",
+      "mark": "dial",
+      "prefer": [
+        "open",
+        "court"
+      ],
+      "groups": [
+        "civic"
+      ],
+      "set": {
+        "alignment": "court"
+      }
+    },
+    {
+      "id": "refuge",
+      "ru": "Отвести защищённое место",
+      "en": "Set aside a refuge",
+      "target": "interior",
+      "mark": "bunks",
+      "prefer": [
+        "vault",
+        "tower"
+      ],
+      "groups": [
+        "care"
+      ],
+      "set": {
+        "opening": "slit"
+      }
+    },
+    {
+      "id": "crossing",
+      "ru": "Подчеркнуть переход",
+      "en": "Mark a crossing",
+      "target": "street",
+      "mark": "arch",
+      "prefer": [
+        "linear"
+      ],
+      "groups": [
+        "transport"
+      ],
+      "set": {
+        "alignment": "spine"
+      }
+    },
+    {
+      "id": "return",
+      "ru": "Сохранить знак обратного пути",
+      "en": "Provide a return marker",
+      "target": "street",
+      "mark": "mast",
+      "prefer": [
+        "ring",
+        "gallery"
+      ],
+      "groups": [
+        "transport"
+      ],
+      "set": {
+        "alignment": "ring"
+      }
+    },
+    {
+      "id": "stone",
+      "ru": "Поставить памятный камень",
+      "en": "Set up a memorial stone",
+      "target": "court",
+      "mark": "stone",
+      "prefer": [
+        "open"
+      ],
+      "groups": [
+        "burial"
+      ],
+      "set": {
+        "emblem": "stone"
+      }
+    },
+    {
+      "id": "descent",
+      "ru": "Отметить спуск в закрытое место",
+      "en": "Identify a descent into seclusion",
+      "target": "threshold",
+      "mark": "steps",
+      "prefer": [
+        "vault"
+      ],
+      "groups": [
+        "burial"
+      ],
+      "set": {
+        "opening": "arch"
+      }
+    },
+    {
+      "id": "still",
+      "ru": "Выделить место тишины",
+      "en": "Reserve a quiet place",
+      "target": "interior",
+      "mark": "mat",
+      "prefer": [
+        "hall",
+        "vault"
+      ],
+      "groups": [
+        "ritual"
+      ],
+      "set": {
+        "screen": true
+      }
+    },
+    {
+      "id": "shrine",
+      "ru": "Отвести нишу для памятного предмета",
+      "en": "Reserve a commemorative niche",
+      "target": "interior",
+      "mark": "niche",
+      "prefer": [
+        "hall",
+        "cross"
+      ],
+      "groups": [
+        "ritual"
+      ],
+      "set": {
+        "light": "lamp"
+      }
+    },
+    {
+      "id": "threshold",
+      "ru": "Отметить переход из общего в личное",
+      "en": "Mark the private threshold",
+      "target": "threshold",
+      "mark": "posts",
+      "prefer": [
+        "gallery"
+      ],
+      "groups": [
+        "housing"
+      ],
+      "set": {
+        "threshold": "porch"
+      }
+    },
+    {
+      "id": "orient",
+      "ru": "Подчеркнуть направление взгляда",
+      "en": "Give a shared facing direction",
+      "target": "room",
+      "mark": "mat",
+      "prefer": [
+        "nave",
+        "hall"
+      ],
+      "groups": [
+        "ritual"
+      ],
+      "set": {
+        "alignment": "axial"
+      }
+    },
+    {
+      "id": "procession",
+      "ru": "Сохранить открытый путь шествия",
+      "en": "Leave a processional way",
+      "target": "street",
+      "mark": "crest",
+      "prefer": [
+        "cross",
+        "nave"
+      ],
+      "groups": [
+        "ritual",
+        "sanctuary"
+      ],
+      "set": {
+        "clearAxis": true,
+        "alignment": "axial",
+        "streetWidth": 4
+      }
+    },
+    {
+      "id": "standard",
+      "ru": "Отметить взаимозаменяемые детали общим клеймом",
+      "en": "Identify compatible parts by a shared mark",
+      "target": "interior",
+      "mark": "stamp",
+      "prefer": [
+        "workshop",
+        "hall"
+      ],
+      "groups": [
+        "craft",
+        "industry",
+        "housing"
+      ],
+      "set": {
+        "emblem": "stamp",
+        "service": "side"
+      }
+    },
+    {
+      "id": "drive",
+      "ru": "Свести дворовые пути к проходу для перегонки",
+      "en": "Let yard paths converge on a drove gate",
+      "target": "street",
+      "mark": "posts",
+      "prefer": [
+        "cluster",
+        "court"
+      ],
+      "groups": [
+        "food",
+        "housing",
+        "storage"
+      ],
+      "set": {
+        "alignment": "yard",
+        "opening": "bay",
+        "streetWidth": 4.4
+      }
+    },
+    {
+      "id": "toolset",
+      "ru": "Сохранить инструменты разного времени у верстака",
+      "en": "Keep tools from different periods together",
+      "target": "room",
+      "mark": "bench",
+      "prefer": [
+        "workshop"
+      ],
+      "groups": [
+        "craft",
+        "industry"
+      ],
+      "set": {
+        "service": "yard",
+        "light": "well"
+      }
+    },
+    {
+      "id": "receiving",
+      "ru": "Отделить выдачу изделий от приёмки",
+      "en": "Separate receiving from release",
+      "target": "interior",
+      "mark": "shelf",
+      "prefer": [
+        "workshop",
+        "gallery"
+      ],
+      "groups": [
+        "industry",
+        "craft",
+        "science"
+      ],
+      "set": {
+        "service": "side",
+        "threshold": "loading"
+      }
+    },
+    {
+      "id": "pumping",
+      "ru": "Показать бок о бок разные способы осушения",
+      "en": "Retain evidence of successive drainage methods",
+      "target": "yard",
+      "mark": "channel",
+      "prefer": [
+        "cluster",
+        "workshop"
+      ],
+      "groups": [
+        "water",
+        "industry",
+        "food"
+      ],
+      "set": {
+        "alignment": "bank",
+        "service": "side"
+      }
+    },
+    {
+      "id": "curtilage",
+      "ru": "Подчинить новый двор прежней ограде",
+      "en": "Re-use the earlier boundary for a new court",
+      "target": "court",
+      "mark": "posts",
+      "prefer": [
+        "court",
+        "ring"
+      ],
+      "groups": [
+        "housing"
+      ],
+      "set": {
+        "alignment": "court",
+        "screen": true
+      }
+    },
+    {
+      "id": "disperse",
+      "ru": "Освободить площадь по завершении обряда",
+      "en": "Clear the ritual ground at the end of the ceremony",
+      "target": "court",
+      "mark": "basin",
+      "prefer": [
+        "court"
+      ],
+      "groups": [
+        "ritual",
+        "sanctuary"
+      ],
+      "set": {
+        "clearAxis": true,
+        "alignment": "shared"
+      }
+    }
+  ]
+}

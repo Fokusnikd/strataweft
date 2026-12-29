@@ -1,0 +1,484 @@
+{
+  "cups": {
+    "input": "8846e45aeb715b30feb5c2e4ca44a4b8da39e99f621e364ed2637524c463c815",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "forge",
+        "digest": "af122b9f1132d3e71ad403b14d621bb980ceae62180afd1ab9481721c359ed49"
+      },
+      {
+        "phase": "closure",
+        "digest": "fd2e865c61fa3e771ded593e37ccbc6a023cbaff66141e795131dcdebc62d183"
+      },
+      {
+        "phase": "vow",
+        "digest": "9411cfb5e918d696f2597ddb8208db159bba65088bff47d6182b24b26f611c58"
+      },
+      {
+        "phase": "shrine",
+        "digest": "cdb30f9b44509fd29e7bb602bdcf5c6b3c0f986681d4b6e5ae6f66bef6c44fee"
+      },
+      {
+        "phase": "court",
+        "digest": "36bca8d241000212915949b1cf1c1887999e68bdd5065b3c058116043fdc3203"
+      },
+      {
+        "phase": "breach",
+        "digest": "010da6af3a0cffa03e051e134c9709c568a2f2b0e2d3c03f4304d87c4cbb7113"
+      }
+    ],
+    "direct": [
+      "arch.dualwater",
+      "arch.foundry",
+      "arch.hypogeum",
+      "hall.resumed-cathedral",
+      "layer.inset",
+      "layer.spolia",
+      "myth.walk-with-death",
+      "rite.standing-figure",
+      "rite.travelling-relic",
+      "tech.casting",
+      "tech.distributed_flow"
+    ],
+    "source": [
+      "arch.steppedroad",
+      "city.split_port",
+      "city.valley",
+      "layer.floors",
+      "layer.patches",
+      "mat.stamp",
+      "myth.forgotten-makers",
+      "rite.holy-week",
+      "rite.public-cathedral",
+      "tech.coke",
+      "tech.factory",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.steam",
+      "tech.vault"
+    ]
+  },
+  "river": {
+    "input": "319b1ca11f37f4cde900486babab2eaac6dc5e58f7a6e30e9708d746110af1aa",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "grid",
+        "digest": "cd0679f42cecb47202b70e07ccb6c0e4002b0f68062404fa67aae40a7b33a14e"
+      },
+      {
+        "phase": "ruin",
+        "digest": "905767a247b1ae896274288317c17fe9bb5195aad80dbbefba898b7a90903082"
+      },
+      {
+        "phase": "now",
+        "digest": "e8afa2424fca4d9dec84822b33a6de7399c388c868a27db0cd7eb452387f86a4"
+      }
+    ],
+    "direct": [
+      "arch.pumptower",
+      "arch.watermill",
+      "modern.waterexchange"
+    ],
+    "source": [
+      "city.split_port",
+      "city.valley",
+      "layer.patches",
+      "mat.stamp",
+      "soc.masterwork",
+      "tech.data_centre",
+      "tech.distributed",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.qanat",
+      "tech.vault",
+      "tech.web"
+    ]
+  },
+  "permit": {
+    "input": "415b9d6edc68fc818467f94403f98174f414df414791c19ec2d31f8c9c9edb7e",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "grid",
+        "digest": "cd0679f42cecb47202b70e07ccb6c0e4002b0f68062404fa67aae40a7b33a14e"
+      },
+      {
+        "phase": "ruin",
+        "digest": "905767a247b1ae896274288317c17fe9bb5195aad80dbbefba898b7a90903082"
+      },
+      {
+        "phase": "now",
+        "digest": "afa95542c88a205cbb6220464bda47c6da0aa63e127cf8ec4f2323f5375098c2"
+      }
+    ],
+    "direct": [
+      "arch.pumptower",
+      "arch.watermill",
+      "modern.waterexchange"
+    ],
+    "source": [
+      "city.split_port",
+      "city.valley",
+      "layer.patches",
+      "mat.stamp",
+      "soc.murano",
+      "tech.data_centre",
+      "tech.distributed",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.qanat",
+      "tech.vault",
+      "tech.web"
+    ]
+  },
+  "dry": {
+    "input": "921dd06da576d6dd85814e85f7820acb2df50399aea1253d4eb095e7917f7794",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "grid",
+        "digest": "cf1678910b986ef1c54df4b9e2f1a153c21424097f0865cb5c061396ac35da7e"
+      },
+      {
+        "phase": "ruin",
+        "digest": "70f449521ee66cc9c9d2c7fdeb5a6084e6e66d15ef3bfb5c03f2d96d5dc4838d"
+      },
+      {
+        "phase": "now",
+        "digest": "a5f35c79150885738a4cffb6a5314db8dbb892dd354fbe40c5f22a80d1b23d83"
+      }
+    ],
+    "direct": [
+      "arch.pumptower",
+      "arch.watermill",
+      "modern.waterexchange"
+    ],
+    "source": [
+      "city.split_port",
+      "city.valley",
+      "layer.patches",
+      "mat.stamp",
+      "soc.masterwork",
+      "tech.data_centre",
+      "tech.distributed",
+      "tech.distributed_flow",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault",
+      "tech.web"
+    ]
+  },
+  "valley": {
+    "input": "63fbe5feab7511ef8ad8a13957ebd4b4743b04bb4d089b0c0556ed669f963d4e",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "law",
+        "digest": "3a092240708ce587ec133ef16c8c040dd5a93a52893fb2a0ad6eb49e359ceb89"
+      }
+    ],
+    "direct": [],
+    "source": [
+      "city.split_port",
+      "mat.screen_turn",
+      "soc.aflaj",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault"
+    ]
+  },
+  "gardens": {
+    "input": "cb77e66c7d1b2ee6bba0cf1b0bde87a245e52f959b2282f17159932f45b3ae48",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "law",
+        "digest": "1f06695c4f7525545fa23123a83e9581429934dd399d47a0b2161d2364562c20"
+      }
+    ],
+    "direct": [],
+    "source": [
+      "city.split_port",
+      "mat.screen_turn",
+      "soc.subak",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault"
+    ]
+  },
+  "court": {
+    "input": "128fdc4ef42a4af30dcf042b192006f68769bcc83d3ad1a6f11ddd1392efd9e4",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "law",
+        "digest": "d4c8def13f99af18ecb43c6e55ecc1a347a69ee39a5a606bfdec3f0503299383"
+      }
+    ],
+    "direct": [],
+    "source": [
+      "city.split_port",
+      "mat.screen_turn",
+      "soc.irrigators",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault"
+    ]
+  },
+  "enclosure": {
+    "input": "4bb7a326ffd7a19ed7e4a8105f1e736a9f258d95a45b3b772375e431e4e8490e",
+    "sites": 1,
+    "views": [
+      {
+        "phase": "first",
+        "digest": "cef3cf2a3f42fd2cb719f31d259b1e062f8c3f2c96c08f54d17ca805160b07c9"
+      },
+      {
+        "phase": "court",
+        "digest": "92c8919b169f3783ccbc3f451f0292c585b6b72ef881e9ab715bedb4637aafc2"
+      }
+    ],
+    "direct": [
+      "hall.inherited-fort"
+    ],
+    "source": [
+      "layer.patches",
+      "tech.concrete",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.qanat",
+      "tech.road_network",
+      "tech.vault"
+    ]
+  },
+  "embassy": {
+    "input": "2b7d71d753dad868cc10cd79f9c0f0e24d7f95e30d15a2cd17e0cdccecdef7b8",
+    "sites": 1,
+    "views": [
+      {
+        "phase": "court",
+        "digest": "66ef0f18ebb334840d395bbfaa926ea93e5efd4088c779b685d10a5ff348c298"
+      }
+    ],
+    "direct": [
+      "hall.guest-keep"
+    ],
+    "source": [
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault"
+    ]
+  },
+  "ridge": {
+    "input": "7bc8e98204df20d252302f65dfa1fe0f362180372747ecb3c5eebfcee85fb9a1",
+    "sites": 1,
+    "views": [
+      {
+        "phase": "first",
+        "digest": "b4600a80d92812515d6c79532fb86b1d5452bf8d9d2e15dd0b466c8ceefd5963"
+      },
+      {
+        "phase": "court",
+        "digest": "a6d465faa6608001577a26fec2e0cc11f3c7d61565acfaaa24aea75d81a38867"
+      }
+    ],
+    "direct": [
+      "hall.circular-palace"
+    ],
+    "source": [
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault"
+    ]
+  },
+  "marsh": {
+    "input": "d45373c1ff784e36d00a550604108255e86ab8fd3d80d7938274d1cd69e75632",
+    "sites": 1,
+    "views": [
+      {
+        "phase": "first",
+        "digest": "48444ab6ca697da4009d5af733f9a8adecefe854659388f7ba0983059509441d"
+      },
+      {
+        "phase": "court",
+        "digest": "11166d3d65c07cbe1b620ca94313d28da7264d7d2d0448eedb0736a65aa85cd5"
+      }
+    ],
+    "direct": [
+      "hall.unfinished-marsh"
+    ],
+    "source": [
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault"
+    ]
+  },
+  "quarry": {
+    "input": "465515166514ce8a066d14bfb5475a755e55866ce175076fd565f8a5d12b52ac",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "sheds",
+        "digest": "6ff5fc9a1fb04a5001a18e837eb13e6dd20d683618b3ceccfceb3471b0bf550c"
+      },
+      {
+        "phase": "charter",
+        "digest": "9bcf86e21ef4bb94d9d25ce2bd993d1677e8b9604badcfecd03ba89e2124579e"
+      }
+    ],
+    "direct": [],
+    "source": [
+      "city.split_port",
+      "city.valley",
+      "layer.patches",
+      "mat.stamp",
+      "soc.irrigators",
+      "tech.coke",
+      "tech.factory",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.steam",
+      "tech.vault"
+    ]
+  },
+  "salt": {
+    "input": "0c1872e5abdd619e121c1669416d960cbe42c7b0258dd78b5fa9c5f18e13827a",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "gift",
+        "digest": "17e2725ced53ac7b0ccf7ac378fa0821225adf70e6c08c6e0dfb8a47f65b5dc5"
+      },
+      {
+        "phase": "ration",
+        "digest": "c4355d603ec14839fa06e5ed448036a2f8a9921930e99d50b92ae30c0a70d146"
+      }
+    ],
+    "direct": [
+      "arch.marae",
+      "rite.travelling-relic",
+      "soc.kgotla",
+      "tech.storage"
+    ],
+    "source": [
+      "city.split_port",
+      "layer.patches",
+      "rite.holy-week",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault"
+    ]
+  },
+  "voice": {
+    "input": "d6a9b9b4baa39554b2e85a0649b7d2eafd31e112613a8a91e0ac99a5150a504b",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "network",
+        "digest": "9d52c71a873358e7e89464fd3323d5cbc1b9ce0860d557359e2d799035609558"
+      },
+      {
+        "phase": "break",
+        "digest": "1c7e1a6535bcd580ba84bca1f5e2cc424fff151393c9db4cbf3e6bc6ab11b4e1"
+      },
+      {
+        "phase": "oath",
+        "digest": "01912e5636832fbdd03cb2d600ad33a17da924cbb782fd7ec93d6665f2ca0a53"
+      }
+    ],
+    "direct": [
+      "modern.motorplant",
+      "modern.stationmall",
+      "tech.interchange",
+      "tech.robot"
+    ],
+    "source": [
+      "city.split_port",
+      "city.valley",
+      "layer.patches",
+      "tech.data_centre",
+      "tech.distributed",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault",
+      "tech.web"
+    ]
+  },
+  "relic": {
+    "input": "932ca2cd5551cbff24b09eef5bb4132d1f0b6d9afb369ac387b48888a96a4f7c",
+    "sites": 2,
+    "views": [
+      {
+        "phase": "network",
+        "digest": "9d52c71a873358e7e89464fd3323d5cbc1b9ce0860d557359e2d799035609558"
+      },
+      {
+        "phase": "break",
+        "digest": "1c7e1a6535bcd580ba84bca1f5e2cc424fff151393c9db4cbf3e6bc6ab11b4e1"
+      },
+      {
+        "phase": "oath",
+        "digest": "657b31af689fa97be4aaeb9d9a074a0ba94aa99d0cf56143441d0c14da460b18"
+      }
+    ],
+    "direct": [
+      "modern.motorplant",
+      "modern.stationmall",
+      "tech.robot"
+    ],
+    "source": [
+      "city.split_port",
+      "city.valley",
+      "layer.patches",
+      "tech.data_centre",
+      "tech.distributed",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault",
+      "tech.web"
+    ]
+  },
+  "orchards": {
+    "input": "4d1920327d2f3523ff8ba3f129e303a99447c78225a61d5946ce0a212cc9b57b",
+    "sites": 3,
+    "views": [
+      {
+        "phase": "gather",
+        "digest": "1b3c88af3fdb5ee76a8ab6b2437a3fde71a42a233dc887c740a8ec67decc4659"
+      }
+    ],
+    "direct": [
+      "arch.irrigatedgarden",
+      "arch.townhall",
+      "city.garden",
+      "myth.several-stones",
+      "soc.community-copies",
+      "soc.wayuu"
+    ],
+    "source": [
+      "city.split_port",
+      "city.valley",
+      "tech.frame",
+      "tech.lime",
+      "tech.mortise",
+      "tech.vault"
+    ]
+  }
+}

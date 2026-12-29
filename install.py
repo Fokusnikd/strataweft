@@ -1,134 +1,87 @@
-"""Install a complete snapshot without touching agent configuration."""
+"""Install one additional Strataweft 2 skill. Standard library only."""
+from __future__ import annotations
+
 import argparse
 import hashlib
 import os
-import sys
 from pathlib import Path
-from tempfile import TemporaryDirectory
+import shutil
+import sys
+import tempfile
 
-HERE = Path(__file__).resolve().parent
-SKILL = HERE/"skill"/"strataweft"
-PREVIOUS = {"24d37c4a8192b7980c1872a5f15cc355995d2ee88c307f0f5894c0a012ba31e9":"1.0.0",
-            "7fa3ff7abfd04c306a4574fcf2aadab5c87f09ce1b0d0f727098093ee826aab1":"1.1.0",
-            "073e7b7f36162aed0867d33c42869a590549f39a01f8027f363deb43f0adc95d":"1.2.0",
-            "45d83a1b7054321ddd0ca4f03728994bc0e1881195f7ee95339bdffdb7534d37":"1.3.0",
-            "549b8e1df6569e6ea801f2022ee05103d42573134d7d83903f22332b198f2fab":"1.4.0",
-            "b33f73ea686a99e335ecd4f35f66e7fadaa5ec71f00ae4f636ea082e3dbfd897":"1.5.0-rc1",
-            "9022a27e58796754cf5a07395919563af4daafd9a5f1c8983132a00dc227be4e":"1.5.0",
-            "39dcf6d69823333300ce62f4e52a06cb0844ce85c48c2880994c5758f03c9755":"1.6.0"}
+NAME = "strataweft-2"
+SOURCE = Path(__file__).resolve().parent / "skill" / NAME
+SKIP = {"__pycache__", ".DS_Store", "node_modules"}
 
 
-def digest(data):
-    blob = b"".join(k.encode()+b"\0"+hashlib.sha256(v).digest() for k,v in sorted(data.items()))
-    return hashlib.sha256(blob).hexdigest()
-
-
-def snapshot(folder):
-    files = {}
-    for p in folder.rglob("*"):
-        if p.is_symlink() or getattr(p,"is_junction",lambda:False)():
-            raise ValueError(f"refusing linked file or directory {p}")
-        if p.is_file() and not (p.suffix==".pyc" and p.parent.name=="__pycache__"):
-            files[p.relative_to(folder).as_posix()] = p.read_bytes()
-    return files
-
-
-def payload():
-    files = {"LICENSE": (HERE/"LICENSE").read_bytes()}
-    for p in SKILL.rglob("*"):
-        if p.is_symlink():
-            raise ValueError(f"unexpected symlink {p}")
-        if p.is_file() and p.suffix in (".md",".py",".json",".yaml",".html",".js",".css"):
-            files[p.relative_to(SKILL).as_posix()] = p.read_bytes()
-    for name in ("SKILL.md","scripts/world.py","references/format.md","references/placement.md",
-                 "scripts/contents.py","scripts/stock.py","scripts/contents.html",
-                 "scripts/setting.py","scripts/motifs.py","references/heritage.md",
-                 "scripts/patterns.py","scripts/planning.py","scripts/layouts.py",
-                 "scripts/wings.py","scripts/layout.html","references/planning.md",
-                 "scripts/scene.py","scripts/scene_catalog.py","scripts/scene_space.py",
-                 "scripts/inheritance.py","scripts/registry.py","scripts/furnish.py",
-                 "assets/procession.json","assets/scene/procession.json",
-                 "assets/scene/echo.json","references/scene.md","scripts/spatial.js",
-                 "scripts/viewer.py","viewer/index.html","viewer/index.css",
-                 "viewer/raster.js","viewer/atelier.js","viewer/app.js","references/viewer.md",
-                 "scripts/design.py","scripts/land.js","scripts/proof.js","assets/evidence.json",
-                 "assets/design/procession.json","assets/design/dispatch.json","assets/design/course.json",
-                 "viewer/cards.js","viewer/terrain.js","references/generation.md","references/evidence.md",
-                 "scripts/library_data.py","scripts/catalog_index.py","scripts/knowledge.py","scripts/showcase.py",
-                 "scripts/interview.py","scripts/interview_cli.py","scripts/staging.py","scripts/foundation.py",
-                 "assets/knowledge/meridian.json","assets/knowledge/recipes.json","assets/knowledge/roles.json",
-                 "assets/knowledge/templates.json","assets/knowledge/sources.json","assets/knowledge/profiles.json",
-                 "references/knowledge.md"):
-        if name not in files:
-            raise ValueError(f"missing {name}")
-    return files
-
-
-def install(dirs, verify=False, update=False):
-    data = payload()
-    pending = {}
-    if update and verify:
-        raise ValueError("choose --update or --verify")
-    for dst in dirs:
-        if dst.is_symlink() or getattr(dst,"is_junction",lambda:False)():
-            raise ValueError(f"refusing symlink destination {dst}")
-        if not dst.exists():
-            if verify:
-                raise ValueError(f"missing {dst}")
-            pending[dst] = None
+def files(folder: Path) -> dict[str, str]:
+    result = {}
+    if folder.is_symlink():
+        raise ValueError(f"Symbolic link at skill root / Ссылка вместо каталога {folder}")
+    for path in sorted(folder.rglob("*")):
+        rel = path.relative_to(folder)
+        if any(part in SKIP for part in rel.parts) or path.suffix == ".pyc":
             continue
-        current=snapshot(dst)
-        if current==data:
-            continue
-        old = digest(current)
-        if not update or old not in PREVIOUS or dst.name!="strataweft":
-            raise ValueError(f"different files at {dst}, preserve local edits before installing")
-        pending[dst]=old
-    for dst,old in pending.items():
-        dst.parent.mkdir(parents=True,exist_ok=True)
-        with TemporaryDirectory(dir=dst.parent) as temp:
-            src = Path(temp)/"strataweft"
-            for p,v in data.items():
-                f = src/p
-                f.parent.mkdir(parents=True,exist_ok=True)
-                f.write_bytes(v)
-            if snapshot(src)!=data:
-                raise ValueError("staging failed")
-            if old is None:
-                src.rename(dst)
-                continue
-            vault = dst.parent.parent/"strataweft-backups"
-            if vault.is_symlink() or getattr(vault,"is_junction",lambda:False)():
-                raise ValueError(f"refusing linked backup folder {vault}")
-            vault.mkdir(exist_ok=True)
-            backup = vault/(PREVIOUS[old]+"-"+Path(temp).name)
-            if backup.exists() or digest(snapshot(dst))!=old:
-                raise ValueError(f"changed while updating {dst}")
-            dst.rename(backup)
-            try:
-                src.rename(dst)
-            except OSError:
-                if not dst.exists():
-                    backup.rename(dst)
-                raise
-            print(f"Previous installation: {backup}")
-    for dst in dirs:
-        for p,v in data.items():
-            if (dst/p).read_bytes()!=v:
-                raise ValueError(f"verification failed for {dst/p}")
-        print(f"OK {len(data)} files: {dst}")
+        if path.is_symlink():
+            raise ValueError(f"Unexpected symbolic link / Ссылка в комплекте {rel}")
+        if path.is_file():
+            result[rel.as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
+    return result
+
+
+def install(roots: list[Path], verify: bool = False) -> None:
+    manifest = files(SOURCE)
+    for name in ("SKILL.md", "LICENSE", "scripts/world.js", "viewer/index.html",
+                 "agents/openai.yaml", "assets/evidence.json", "examples/cups.json"):
+        if name not in manifest:
+            raise ValueError(f"Incomplete distribution / Неполный комплект {name}")
+    pending = []
+    targets = list(dict.fromkeys(r.expanduser().resolve() / NAME for r in roots))
+    for target in targets:
+        if SOURCE in target.parents or target in SOURCE.parents:
+            raise ValueError(f"Target overlaps the package / Каталоги пересекаются {target}")
+        if target.is_symlink() or (target.exists() and not target.is_dir()):
+            raise ValueError(f"Occupied path / Путь уже занят {target}")
+        if target.exists():
+            live = files(target)
+            stale = sorted(key for key in set(live) | set(manifest) if live.get(key) != manifest.get(key))
+            if stale:
+                raise ValueError(f"Existing skill differs. Files preserved / Копия отличается. Файлы сохранены {target} {stale[:4]}")
+        elif verify:
+            raise ValueError(f"Missing installation / Нет установки {target}")
+        else:
+            pending.append(target)
+    for target in pending:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(prefix=".strataweft-", dir=target.parent) as stage:
+            tmp = Path(stage) / NAME
+            shutil.copytree(SOURCE, tmp, ignore=shutil.ignore_patterns(*SKIP, "*.pyc"))
+            if files(tmp) != manifest or target.exists() or target.is_symlink():
+                raise ValueError(f"Install conflict / Конфликт установки {target}")
+            tmp.rename(target)
+    for target in targets:
+        if files(target) != manifest:
+            raise ValueError(f"Copy verification failed / Ошибка копирования {target}")
+        print(f"Verified / Проверено {target} ({len(manifest)})")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("target", choices=("codex", "claude", "both"))
+    parser.add_argument("--codex-root", type=Path, default=Path.home() / ".agents" / "skills",
+                        help="Parent directory of the new skill / каталог навыков")
+    parser.add_argument("--claude-root", type=Path, default=Path(os.getenv("CLAUDE_CONFIG_DIR") or Path.home() / ".claude") / "skills",
+                        help="Parent directory of the new skill / каталог навыков")
+    parser.add_argument("--verify", action="store_true", help="Read only / Только проверка")
+    args = parser.parse_args()
+    roots = {"codex": args.codex_root, "claude": args.claude_root}
+    try:
+        install(list(roots.values()) if args.target == "both" else [roots[args.target]], args.verify)
+    except (OSError, ValueError) as exc:
+        print(exc, file=sys.stderr)
+        return 2
+    return 0
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("target",choices=["codex","claude","both"])
-    mode=parser.add_mutually_exclusive_group()
-    mode.add_argument("--verify",action="store_true")
-    mode.add_argument("--update",action="store_true",help="upgrade a known unmodified release with a backup")
-    args = parser.parse_args()
-    paths = {"codex":Path.home()/".agents"/"skills"/"strataweft",
-             "claude":Path(os.getenv("CLAUDE_CONFIG_DIR") or Path.home()/".claude")/"skills"/"strataweft"}
-    try:
-        install(list(paths.values()) if args.target=="both" else [paths[args.target]],args.verify,args.update)
-    except (OSError,ValueError) as e:
-        sys.exit(str(e))
+    raise SystemExit(main())

@@ -1,0 +1,188 @@
+{
+  "schema": "strataweft.story/2",
+  "title": "Горло реки",
+  "language": "ru",
+  "seed": 513,
+  "story": "После войны княжество научилось заново ковать петли и растачивать втулки. У скального истока продолжает работать древний водораспределитель. Когда гудит бронзовая пасть, внизу наполняется чаша. За её голосом из соседних сёл приходят как к чуду.",
+  "accounts": [
+    {
+      "id": "miracle",
+      "kind": "legend",
+      "text": "Вода отзывается на голос горы."
+    },
+    {
+      "id": "limits",
+      "kind": "fact",
+      "text": "Мастера меняют втулки, но ни один не умеет заново изготовить распределитель."
+    },
+    {
+      "id": "date",
+      "kind": "unknown",
+      "text": "Даты войны, первого пуска и гибели сети утрачены."
+    },
+    {
+      "id": "repair",
+      "kind": "decision",
+      "text": "Правило доступа относится к ремонту. Дорога к водопою общая."
+    }
+  ],
+  "cultures": [
+    {
+      "id": "builders",
+      "name": "Служба напора",
+      "motive": "Держать постоянный напор на границе ветвей.",
+      "properties": {
+        "emblem": "node"
+      }
+    },
+    {
+      "id": "ferrymen",
+      "name": "Княжество перевозчиков",
+      "motive": "Сохранить чистый водопой у дороги.",
+      "properties": {
+        "roof": "tile",
+        "lining": "oak"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "grid",
+      "name": "Работает старая сеть",
+      "horizon": "network",
+      "culture": "builders",
+      "event": "Смонтирован тяжёлый корпус под скалой."
+    },
+    {
+      "id": "ruin",
+      "name": "Разрыв сети",
+      "horizon": "craft",
+      "culture": "ferrymen",
+      "event": "Война отрезала заводы и стёрла архив. Исток уцелел."
+    },
+    {
+      "id": "now",
+      "name": "Княжество у переправы",
+      "horizon": "craft",
+      "culture": "ferrymen",
+      "event": "Вокруг крана выросла мастерская. Появился порядок ремонта."
+    }
+  ],
+  "sites": [
+    {
+      "id": "spring",
+      "name": "Исток у скалы",
+      "region": "Северная теснина",
+      "terrain": "slope",
+      "height": 4,
+      "climate": "rain",
+      "purpose": "Войти к распределителю и вернуться на дорогу.",
+      "history": [
+        {
+          "from": "grid",
+          "purpose": "repair",
+          "name": "Узел подачи",
+          "change": "found"
+        },
+        {
+          "from": "ruin",
+          "purpose": "repair",
+          "name": "Уцелевший коллектор",
+          "change": "reuse",
+          "status": "closed"
+        },
+        {
+          "from": "now",
+          "purpose": "repair",
+          "name": "Дом смотрителя",
+          "change": "reuse",
+          "rights": "school",
+          "belief": "wonder",
+          "craft": "measures",
+          "patron": "community"
+        }
+      ]
+    },
+    {
+      "id": "basin",
+      "name": "Общая чаша",
+      "region": "Северная теснина",
+      "terrain": "bank",
+      "height": 0,
+      "purpose": "Проверить подачу на нижней дороге.",
+      "history": [
+        {
+          "from": "grid",
+          "purpose": "supply",
+          "name": "Сборная чаша",
+          "change": "found"
+        },
+        {
+          "from": "now",
+          "purpose": "supply",
+          "name": "Нижний водопой",
+          "change": "reuse",
+          "patron": "community"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "track",
+      "a": "spring",
+      "b": "basin",
+      "name": "Тропа перевозчиков",
+      "kind": "road",
+      "from": "grid",
+      "reason": "По дороге к водопою могут идти все."
+    }
+  ],
+  "machine": {
+    "id": "regulator",
+    "site": "spring",
+    "from": "grid",
+    "out": "basin",
+    "name": "Распределитель напора",
+    "source": 8,
+    "intake": 4,
+    "outlet": 0,
+    "connected": true,
+    "owner": "builders",
+    "skills": [
+      {
+        "from": "grid",
+        "group": "builders",
+        "access": true,
+        "operate": true,
+        "understand": true,
+        "service": "full",
+        "produce": true,
+        "teach": true,
+        "right": true
+      },
+      {
+        "from": "ruin",
+        "group": "ferrymen",
+        "access": true,
+        "operate": true,
+        "understand": false,
+        "service": "parts",
+        "produce": false,
+        "teach": true,
+        "right": true
+      }
+    ]
+  },
+  "player": {
+    "start": "spring",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "rejected": [
+    {
+      "option": "Назначить водохранилище храмом",
+      "reason": "Удивление жителей не учреждает храмовый культ."
+    }
+  ]
+}

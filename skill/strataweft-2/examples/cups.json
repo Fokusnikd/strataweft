@@ -1,0 +1,486 @@
+{
+  "schema": "strataweft.story/2",
+  "language": "ru",
+  "title": "Дорога двух чаш",
+  "seed": 37,
+  "story": "Верхний город провожает воду двумя чашами. Процессия идёт от храма вниз, к могилам хранителей. После прорыва река затопила старый ход, а городской водосбор остался сух. Найди затвор у погребального двора, осуши ход и верни воду городу.",
+  "accounts": [
+    {
+      "id": "sisters",
+      "kind": "legend",
+      "from": "vow",
+      "text": "Две сестры поднялись на холм, неся в бронзовых чашах первый дождь."
+    },
+    {
+      "id": "prior",
+      "kind": "fact",
+      "from": "vow",
+      "text": "Старый отвод существовал до обряда. Под облицовкой сохранились насечки одной мастерской."
+    },
+    {
+      "id": "channelDate",
+      "kind": "unknown",
+      "text": "Когда именно вырубили первое русло, неизвестно. Состояние канала в год основания цеха не установлено."
+    },
+    {
+      "id": "stones",
+      "kind": "reconstruction",
+      "from": "vow",
+      "text": "На первом шествии уже видны обе тропы. Места первых остановок и форма моста — реконструкция."
+    },
+    {
+      "id": "marks",
+      "kind": "decision",
+      "from": "vow",
+      "text": "Две фигуры отлиты по одному образцу. У нижней откололась рука."
+    },
+    {
+      "id": "fall",
+      "kind": "fact",
+      "from": "breach",
+      "text": "Вода размыла глиняную пробку. Нижний ход усыпальницы затоплен. Ниже по течению стоит пустой городской водосбор."
+    }
+  ],
+  "cultures": [
+    {
+      "id": "guild",
+      "name": "Литейщики",
+      "motive": "Сберечь каждую меру воды. Ставят клеймо на каждом эталоне.",
+      "properties": {
+        "lining": "iron",
+        "wall": "brick",
+        "roof": "zinc"
+      }
+    },
+    {
+      "id": "order",
+      "name": "Хранители чаш",
+      "motive": "Связать две общины одним шествием и сохранить путь к могилам.",
+      "properties": {
+        "wall": "stone",
+        "lining": "timber",
+        "roof": "slate",
+        "emblem": "bowl"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "forge",
+      "year": 45,
+      "name": "Век машин · литейная",
+      "horizon": "industry",
+      "culture": "guild",
+      "event": "Литейщики собирают клапаны. В стенку металла врезают клеймо меры."
+    },
+    {
+      "id": "closure",
+      "year": 88,
+      "name": "Век машин · последняя плавка",
+      "horizon": "industry",
+      "culture": "guild",
+      "event": "Вода остудила печь. Цех закрыт. Уцелевшие шкафы переносят на верхний склад."
+    },
+    {
+      "id": "vow",
+      "year": 148,
+      "name": "Век двух чаш · первое шествие",
+      "horizon": "craft",
+      "culture": "order",
+      "event": "Обет объединил общины. Две статуи посвятили сёстрам."
+    },
+    {
+      "id": "shrine",
+      "year": 151,
+      "name": "Век двух чаш · освящение",
+      "horizon": "craft",
+      "culture": "order",
+      "event": "На старом основании поставлен храм. Шкафы перенесли со склада, повреждённую дверцу заменили."
+    },
+    {
+      "id": "court",
+      "year": 157,
+      "name": "Век двух чаш · погребальный двор",
+      "horizon": "craft",
+      "culture": "order",
+      "event": "У нижнего выхода устроили усыпальницу и сухой ход к маховику."
+    },
+    {
+      "id": "breach",
+      "year": 229,
+      "name": "После прорыва",
+      "horizon": "craft",
+      "culture": "order",
+      "event": "Глиняная пробка вымыта. Нижняя галерея затоплена, водосбор опустел."
+    }
+  ],
+  "sites": [
+    {
+      "id": "city",
+      "name": "Верхний город",
+      "region": "Долина водосбора",
+      "terrain": "slope",
+      "height": 4,
+      "climate": "rain",
+      "purpose": "Сравнить знак сестёр с клеймом за деревянной дверцей. Выйти к началу шествия.",
+      "history": [
+        {
+          "from": "forge",
+          "purpose": "work",
+          "name": "Цех сборки клапанов",
+          "change": "found",
+          "craft": "measures",
+          "patron": "guild",
+          "reason": "Рудный груз разгружали у печи над склоном. Отсюда шли сменные клапаны.",
+          "activities": [
+            "metal",
+            "craft"
+          ],
+          "influences": [
+            {
+              "ref": "tech.casting",
+              "decision": "adopt",
+              "why": "Мастера отливают детали клапанов в одной мастерской.",
+              "mode": "make"
+            }
+          ]
+        },
+        {
+          "from": "closure",
+          "purpose": "store",
+          "name": "Верхний склад",
+          "change": "reuse",
+          "craft": "measures",
+          "reason": "Закрытая печь и запасная крытая часть приютили уцелевшие изделия.",
+          "activities": [
+            "reserve",
+            "reuse"
+          ],
+          "needs": [
+            "inside"
+          ],
+          "influences": [
+            {
+              "ref": "layer.spolia",
+              "decision": "adopt",
+              "why": "После остановки печи её огнеупорные плиты положили в порог склада."
+            }
+          ]
+        },
+        {
+          "from": "shrine",
+          "purpose": "worship",
+          "name": "Храм верхней чаши",
+          "change": "over",
+          "belief": "procession",
+          "symbol": "bowl",
+          "patron": "order",
+          "myth": "lost-makers",
+          "witness": true,
+          "reason": "Место выдачи меры превратилось в начало шествия. На старой кладке вырос широкий зал с боковым обходом.",
+          "activities": [
+            "procession",
+            "vow"
+          ],
+          "needs": [
+            "inside",
+            "procession"
+          ],
+          "influences": [
+            {
+              "ref": "rite.travelling-relic",
+              "decision": "adopt",
+              "why": "Между чашами несут один мерный сосуд. Хранители расчищают место для носилок."
+            },
+            {
+              "ref": "layer.inset",
+              "decision": "adopt",
+              "why": "В толще нового храма сохраняют кромку старого склада."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yard",
+      "name": "Погост у воды",
+      "region": "Долина водосбора",
+      "terrain": "bank",
+      "height": 0,
+      "climate": "rain",
+      "purpose": "Посетить погребальный двор и спуститься к действующему впуску.",
+      "history": [
+        {
+          "from": "vow",
+          "purpose": "supply",
+          "name": "Ключ у подножия",
+          "change": "found",
+          "patron": "community",
+          "reason": "У двух отстойников сходятся жители обеих общин.",
+          "confidence": "reconstruction",
+          "activities": [
+            "water",
+            "share"
+          ],
+          "influences": [
+            {
+              "ref": "tech.distributed_flow",
+              "decision": "adopt",
+              "why": "У ключа ещё могут отводить воду по очереди.",
+              "mode": "use"
+            }
+          ]
+        },
+        {
+          "from": "court",
+          "purpose": "burial",
+          "name": "Погребальный двор",
+          "change": "reuse",
+          "belief": "procession",
+          "symbol": "bowl",
+          "patron": "community",
+          "myth": "lost-makers",
+          "witness": true,
+          "reason": "Две общины хранят память у водосброса. Ступени к нижнему ходу остались частью усыпальницы.",
+          "activities": [
+            "burial",
+            "water"
+          ],
+          "needs": [
+            "inside"
+          ],
+          "influences": [
+            {
+              "ref": "myth.walk-with-death",
+              "decision": "adopt",
+              "why": "По словам хранителей, ушедшие ещё раз спускаются к воде. Позднее у спуска оставляют знаки пути."
+            },
+            {
+              "ref": "rite.standing-figure",
+              "decision": "adopt",
+              "why": "Родня ставит здесь памятную плиту рядом с местом общего спуска."
+            }
+          ]
+        },
+        {
+          "from": "breach",
+          "purpose": "burial",
+          "name": "Погребальный двор",
+          "change": "restore",
+          "status": "flooded",
+          "belief": "procession",
+          "symbol": "bowl",
+          "patron": "community",
+          "myth": "lost-makers",
+          "witness": true,
+          "reason": "После прорыва над старой линией воды нарастили насыпь. Под ней остался впуск.",
+          "activities": [
+            "burial",
+            "water"
+          ],
+          "needs": [
+            "inside"
+          ],
+          "influences": [
+            {
+              "ref": "myth.walk-with-death",
+              "decision": "adopt",
+              "why": "По словам хранителей, ушедшие ещё раз спускаются к воде. Позднее у спуска оставляют знаки пути."
+            },
+            {
+              "ref": "rite.standing-figure",
+              "decision": "adopt",
+              "why": "Родня ставит здесь памятную плиту рядом с местом общего спуска."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "id": "oak",
+      "kind": "cabinet",
+      "name": "Створчатый шкаф",
+      "material": "oak",
+      "motif": "rim",
+      "creator": "guild",
+      "components": {
+        "container": {
+          "slots": 3
+        }
+      }
+    },
+    {
+      "id": "works",
+      "kind": "cabinet",
+      "name": "Шкаф литейщиков",
+      "material": "iron",
+      "motif": "stamp",
+      "creator": "guild",
+      "components": {
+        "container": {
+          "slots": 6
+        }
+      }
+    },
+    {
+      "id": "sister",
+      "kind": "statue",
+      "name": "Сестра с чашей",
+      "material": "bronze",
+      "motif": "bowl",
+      "creator": "order",
+      "components": {
+        "landmark": {
+          "pair": true
+        }
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "left",
+      "sample": "oak",
+      "name": "Шкаф хранителя",
+      "components": {
+        "lock": {
+          "initial": "locked"
+        }
+      },
+      "history": [
+        {
+          "from": "forge",
+          "site": "city",
+          "slot": "heart",
+          "reason": "Из мастерской сборки клапанов."
+        },
+        {
+          "from": "closure",
+          "site": "city",
+          "slot": "heart",
+          "reason": "Спасён при остановке печи. На верхнем складе."
+        },
+        {
+          "from": "shrine",
+          "site": "city",
+          "slot": "heart",
+          "culture": "order",
+          "reason": "Перенесли в храм из верхнего склада."
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "sample": "oak",
+      "name": "Дежурный шкаф",
+      "condition": "worn",
+      "history": [
+        {
+          "from": "forge",
+          "site": "city",
+          "slot": "entry",
+          "reason": "Из мастерской сборки клапанов."
+        },
+        {
+          "from": "closure",
+          "site": "city",
+          "slot": "entry",
+          "reason": "Спасён при остановке печи. На верхнем складе."
+        },
+        {
+          "from": "shrine",
+          "site": "city",
+          "slot": "entry",
+          "culture": "order",
+          "reason": "Перенесли в храм из верхнего склада."
+        }
+      ]
+    },
+    {
+      "id": "old",
+      "sample": "works",
+      "name": "Старый шкаф с клеймом",
+      "history": [
+        {
+          "from": "forge",
+          "site": "city",
+          "slot": "inner",
+          "reason": "Из мастерской сборки клапанов."
+        },
+        {
+          "from": "closure",
+          "site": "city",
+          "slot": "inner",
+          "reason": "Спасён при остановке печи. На верхнем складе."
+        },
+        {
+          "from": "shrine",
+          "site": "city",
+          "slot": "inner",
+          "culture": "order",
+          "reason": "Из верхнего склада в храм. Взамен утраченной железной поставлена деревянная дверца.",
+          "repair": {
+            "door": "timber"
+          }
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "sample": "sister",
+      "name": "Сестра на холме",
+      "history": [
+        {
+          "from": "vow",
+          "site": "city",
+          "slot": "square",
+          "reason": "Мастерская отлила парные статуи для первой процессии."
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "sample": "sister",
+      "name": "Сестра у воды",
+      "history": [
+        {
+          "from": "vow",
+          "site": "yard",
+          "slot": "square",
+          "reason": "Мастерская отлила парные статуи для первой процессии."
+        },
+        {
+          "from": "breach",
+          "site": "yard",
+          "slot": "square",
+          "condition": "damaged",
+          "reason": "Обломком облицовки отбита левая рука."
+        }
+      ]
+    }
+  ],
+  "player": {
+    "start": "city",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "rejected": [
+    {
+      "option": "Обязательное получение шаблона",
+      "reason": "Путь через русло должен оставаться самостоятельным."
+    },
+    {
+      "option": "Датировать старый канал 45 годом",
+      "reason": "Источники дают только нижнюю границу возраста."
+    }
+  ],
+  "journey": {
+    "destination": "yard",
+    "objective": "restoreFlow",
+    "approaches": 2,
+    "return": true,
+    "name": "Вернуть воду в городской водосбор",
+    "reason": "Прорыв затопил нижнюю галерею у могил. В верхнем городе иссякла вода. Участники шествия должны вернуться к чаше."
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="670" viewBox="0 0 1280 670" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <path id="hill" d="M-263-18Q-232-71-205-82C-164-97-184-128-110-140C-61-148-42-212 27-215C74-218 128-183 165-137S234-97 251-61C290 18 228 17 207 78S132 111 82 147S13 208-41 172S-100 127-158 126S-209 106-248 74Q-285 34-263-18Z"/>
+    <g id="rise">
+      <use href="#hill" transform="scale(.22)"/><use href="#hill" transform="scale(.29)"/>
+      <use href="#hill" transform="scale(.37)"/><use href="#hill" transform="scale(.46)"/>
+      <use href="#hill" transform="scale(.55)"/><use href="#hill" transform="scale(.61)"/>
+      <use href="#hill" transform="scale(.68)"/><use href="#hill" transform="scale(.77)"/>
+      <use href="#hill" transform="scale(.87)"/><use href="#hill" transform="scale(.96)"/>
+      <use href="#hill" transform="scale(1.04)"/><use href="#hill" transform="scale(1.13)"/>
+      <use href="#hill" transform="scale(1.22)"/><use href="#hill" transform="scale(1.33)"/>
+      <use href="#hill" transform="scale(1.45)"/><use href="#hill" transform="scale(1.56)"/>
+      <use href="#hill" transform="scale(1.69)"/><use href="#hill" transform="scale(1.82)"/>
+    </g>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M0 0h54V54H0Z" stroke="#acd5c3" opacity=".11" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="670" fill="url(#grid)"/>
+  <g stroke="#96cfb7" stroke-width=".9" opacity=".28">
+    <use href="#rise" transform="translate(1290 92) rotate(51) scale(1.05 .78)"/>
+    <use href="#rise" transform="translate(743 625) rotate(144) scale(1.32 .62)"/>
+    <use href="#rise" transform="translate(685 -83) rotate(22) scale(.7 .53)"/>
+  </g>
+</svg>

@@ -1,0 +1,147 @@
+{
+  "schema": "strataweft.story/2",
+  "title": "The crossing",
+  "language": "en",
+  "seed": 37,
+  "story": "In a medieval valley next to the river the monks keep an archive. Students copy manuscripts and read the chronicles. The monks carry books across the river.",
+  "accounts": [
+    {
+      "id": "story",
+      "kind": "fact",
+      "text": "In a medieval valley next to the river the monks keep an archive. Students copy manuscripts and read the chronicles. The monks carry books across the river.",
+      "from": "age1"
+    }
+  ],
+  "cultures": [
+    {
+      "id": "people",
+      "name": "The monastic community",
+      "motive": "Keep the chronicles legible for the next group of students."
+    }
+  ],
+  "phases": [
+    {
+      "id": "age1",
+      "name": "The copyists",
+      "culture": "people",
+      "horizon": "craft",
+      "confidence": "proposal",
+      "event": "The students copy the chronicles."
+    }
+  ],
+  "sites": [
+    {
+      "id": "origin",
+      "name": "Monastery archive",
+      "region": "River valley",
+      "height": 0,
+      "terrain": "bank",
+      "purpose": "Keep manuscripts and teach students to copy them.",
+      "history": [
+        {
+          "name": "Monastery archive",
+          "from": "age1",
+          "change": "found",
+          "purpose": "knowledge",
+          "confidence": "proposal"
+        }
+      ]
+    }
+  ],
+  "player": {
+    "start": "origin",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "rejected": [],
+  "meaning": {
+    "version": 1,
+    "readBy": "agent",
+    "facts": [
+      {
+        "id": "river",
+        "site": "origin",
+        "from": "age1",
+        "role": "place",
+        "stance": "stated",
+        "quote": "In a medieval valley next to the river the monks keep an archive",
+        "tags": [
+          "river",
+          "valley"
+        ],
+        "actor": "monks"
+      },
+      {
+        "id": "archive",
+        "site": "origin",
+        "from": "age1",
+        "role": "activity",
+        "stance": "stated",
+        "quote": "In a medieval valley next to the river the monks keep an archive",
+        "tags": [
+          "archive",
+          "preserve"
+        ],
+        "actor": "monks"
+      },
+      {
+        "id": "students",
+        "site": "origin",
+        "from": "age1",
+        "role": "activity",
+        "stance": "stated",
+        "quote": "Students copy manuscripts and read the chronicles",
+        "tags": [
+          "apprentice",
+          "archive",
+          "copy",
+          "manuscript",
+          "reading",
+          "records",
+          "study"
+        ],
+        "actor": "students"
+      },
+      {
+        "id": "bank",
+        "site": "origin",
+        "from": "age1",
+        "role": "place",
+        "stance": "stated",
+        "quote": "The monks carry books across the river",
+        "tags": [
+          "river"
+        ],
+        "actor": "monks"
+      },
+      {
+        "id": "cargo",
+        "site": "origin",
+        "from": "age1",
+        "role": "activity",
+        "stance": "stated",
+        "quote": "The monks carry books across the river",
+        "tags": [
+          "crossing",
+          "manuscript"
+        ],
+        "actor": "monks"
+      },
+      {
+        "id": "crossing",
+        "site": "origin",
+        "from": "age1",
+        "role": "service",
+        "stance": "stated",
+        "quote": "The monks carry books across the river",
+        "tags": [
+          "crossing",
+          "harbor"
+        ],
+        "actor": "monks",
+        "purpose": "transport",
+        "required": true
+      }
+    ]
+  }
+}

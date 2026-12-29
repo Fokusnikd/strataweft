@@ -1,0 +1,107 @@
+{
+  "schema": "strataweft.story/2",
+  "title": "Архив у реки",
+  "language": "ru",
+  "seed": 37,
+  "story": "В средневековой долине у реки монахи ведут архив. Здесь ученики делают копии рукописей и читают летописи.",
+  "accounts": [
+    {
+      "id": "story",
+      "kind": "fact",
+      "text": "В средневековой долине у реки монахи ведут архив. Здесь ученики делают копии рукописей и читают летописи.",
+      "from": "age1"
+    }
+  ],
+  "cultures": [
+    {
+      "id": "people",
+      "name": "Монастырская община",
+      "motive": "Сохранить летописи для следующих учеников."
+    }
+  ],
+  "phases": [
+    {
+      "id": "age1",
+      "name": "Время переписчиков",
+      "culture": "people",
+      "horizon": "craft",
+      "confidence": "proposal",
+      "event": "Ученики переписывают летописи."
+    }
+  ],
+  "sites": [
+    {
+      "id": "origin",
+      "name": "Монастырский архив",
+      "region": "Речная долина",
+      "height": 0,
+      "terrain": "bank",
+      "purpose": "Хранить рукописи и учить переписчиков.",
+      "history": [
+        {
+          "name": "Монастырский архив",
+          "from": "age1",
+          "change": "found",
+          "purpose": "knowledge",
+          "confidence": "proposal"
+        }
+      ]
+    }
+  ],
+  "player": {
+    "start": "origin",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "rejected": [],
+  "meaning": {
+    "version": 1,
+    "readBy": "agent",
+    "facts": [
+      {
+        "id": "river",
+        "site": "origin",
+        "from": "age1",
+        "role": "place",
+        "stance": "stated",
+        "quote": "В средневековой долине у реки монахи ведут архив",
+        "tags": [
+          "river",
+          "valley"
+        ],
+        "actor": "монахи"
+      },
+      {
+        "id": "archive",
+        "site": "origin",
+        "from": "age1",
+        "role": "activity",
+        "stance": "stated",
+        "quote": "В средневековой долине у реки монахи ведут архив",
+        "tags": [
+          "archive",
+          "preserve"
+        ],
+        "actor": "монахи"
+      },
+      {
+        "id": "students",
+        "site": "origin",
+        "from": "age1",
+        "role": "activity",
+        "stance": "stated",
+        "quote": "Здесь ученики делают копии рукописей и читают летописи",
+        "tags": [
+          "apprentice",
+          "archive",
+          "copy",
+          "manuscript",
+          "reading",
+          "records",
+          "study"
+        ],
+        "actor": "ученики"
+      }
+    ]
+  }
+}

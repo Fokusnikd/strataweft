@@ -130,7 +130,7 @@ function inspection(s,conflicts,L){
       if(h.services)h.services=h.services.filter(t=>!t.parents.every(id=>hidden.has(id)));
     }
   }
- delete cut.journey;delete cut.mission;
+ delete cut.journey;delete cut.mission;delete cut.exploration;
  if(hidden.has(cut.player.start))cut.player.start=cut.sites[0].id;
  if(cut.machine&&[cut.machine.site,cut.machine.out].some(id=>hidden.has(id)))delete cut.machine;
  cut.links=(cut.links||[]).filter(l=>!hidden.has(l.a)&&!hidden.has(l.b)&&!hidden.has(l.id));
@@ -144,7 +144,7 @@ function inspection(s,conflicts,L){
  if(cut.knowledge)cut.knowledge=cut.knowledge.filter(a=>!hidden.has(a.site));
  if(cut.charters)cut.charters=cut.charters.map(c=>({...c,sites:c.sites.filter(k=>!hidden.has(k))})).filter(c=>c.sites.length);
  let w;
- try{w=require('./compile').compile(cut,L)}
+ try{w=require('./compile').compile(cut,L,null,{previewOnly:true})}
  catch(err){
    if(!(err instanceof Conflict))throw err;
    const where=affected(cut,err);
@@ -166,7 +166,7 @@ function affected(s,e){
  const origin=s.actions?.find(a=>a.id===key)?.site||s.items?.find(a=>a.id===key)?.history.at(-1).site;
  if(origin)return origin;
  const match=/"edge":"([^"]+)"/.exec(e.reason);
- const path=match?.[1]||key;
+ const path=(match?.[1]||key).replace(/^(?:base:)?(?:link:|approach:)/,'').replace(/~$/,'');
  const site=s.sites.find(z=>path===z.id||path.startsWith(z.id+'.')||path.endsWith(':'+z.id));
  const link=s.links?.find(l=>l.id===path||path.startsWith(l.id+'.'));
  return site?.id||link?.id;

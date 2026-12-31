@@ -1,0 +1,51 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Strataweft · Проверка маршрутов</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:#182e31;font:15px/1.45 "Segoe UI",Arial,sans-serif}
+button,select,input{font:inherit;color:inherit;border:1px solid #cbd1c6;background:#fffdf7;border-radius:6px;padding:.52em .8em}button,select{cursor:pointer}
+button:hover{border-color:#3a7776;background:#edf5f0}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c97610;outline-offset:2px}
+header{background:#10272f;color:#fff9e9;padding:20px 0 30px;position:relative;overflow:hidden}
+.wrap{width:min(1390px,93%);margin:auto;position:relative}
+header .art{height:100%;width:38%;position:absolute;right:1.5%;top:1%;opacity:.6}
+nav{display:flex;align-items:center;gap:10px}nav svg{width:32px;height:32px}nav b{font:22px Georgia,serif}
+#lang{margin-left:auto;background:#17343b;color:white;border-color:#496066}nav small{color:#efbf69}
+h1,h2,h3{font:normal 26px/1.18 Georgia,serif;margin:13px 0;letter-spacing:-.015em}h1{font-size:clamp(31px,4.2vw,61px);max-width:80%;margin:23px 0 8px}
+p{margin:7px 0}header p{color:#c6dbd4;max-width:min(740px,75%)}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#c9d1c7;border:1px solid #c9d1c7;border-radius:9px;overflow:hidden;margin:21px 0 14px}
+#stats>div{padding:13px 19px;background:#fffdf8;display:flex;gap:12px;align-items:center}
+#stats b{font:32px Georgia,serif;white-space:nowrap}#stats span{font-size:13px;color:#506361}
+details{border:solid #cdd0c7;border-width:1px 0;padding:12px 2px;margin:18px 0}
+summary{cursor:pointer;font-weight:630;color:#205d5c}details[open] summary{margin-bottom:12px}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr);align-items:start;gap:25px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}
+.filter{display:grid;grid-template-columns:1.15fr 1fr .83fr;gap:9px;margin:13px 0 9px}input,select{min-width:0;width:100%}
+#groups button{flex:auto;font-size:13px;padding:7px 9px}button[aria-pressed=true]{background:#175554;color:white;border-color:#175554}
+#count{font-size:13px;color:#57706c;margin:12px 0}#table{overflow:auto;max-height:68vh;min-height:225px;scrollbar-color:#9daea5 #f3eee3;border:1px solid #ced4cc;border-radius:7px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th{position:sticky;top:0;background:#dee7df;font-weight:600;font-size:12px;vertical-align:middle}
+td,th{padding:11px 7px;text-align:center;border-bottom:1px solid #dcded6}th:first-child,td:first-child{text-align:left;padding-left:14px}
+td button.pick{display:block;border:none;background:transparent;color:inherit;text-align:left;width:100%;font-weight:600;padding:0;line-height:1.33}
+td small,small{font-size:12px;color:#596a68}td em{font-style:normal;color:#939e97}
+#list tr{cursor:pointer}#list tr:hover{background:#e3ebe3}#list tr.on{background:#fee9bf;box-shadow:inset 4px 0 0 #ce7f25}
+aside{background:#fffdf7;border:1px solid #cfd6c9;padding:21px;border-radius:9px;overflow-wrap:anywhere;max-height:86vh;overflow:auto}
+aside h2{margin:7px 0}aside h3{font-size:21px;margin:20px 0 7px}aside p{font-size:14px}aside small{display:block}code{font:12px ui-monospace,Consolas,monospace;word-break:break-word}
+.chip{display:inline-block;font-size:12px;padding:3px 7px;background:#e2ebe4;border-radius:4px;margin:2px 4px 1px 0;color:#185954}
+.kicker{color:#277372;font-weight:650;letter-spacing:.06em;font-size:11px;text-transform:uppercase}
+.box{padding:13px;background:#e4eeea;border-left:3px solid #367674;margin:9px 0;border-radius:3px}.amber{background:#f8edda;border-color:#d49133}
+.scroll{overflow:auto}footer{font-size:13px;color:#506260;margin:21px 0;padding-bottom:28px}footer p{max-width:1080px}
+@media(max-width:1060px){.cols{grid-template-columns:1.4fr 1fr;gap:14px}#stats>div{padding:10px;flex-wrap:wrap;gap:7px}.filter{grid-template-columns:1fr 1fr}.filter input{grid-column:span 2}aside{padding:14px}#table td,#table th{padding:9px 4px}#table th{font-size:11px}}
+@media(max-width:835px){.cols{display:block}#stats{grid-template-columns:1fr 1fr}aside{margin-top:15px;max-height:none}#table{max-height:44vh}header p,h1{max-width:100%}header .art{opacity:.2}#stats b{font-size:25px}#stats>div{column-gap:9px}#groups{display:grid;grid-template-columns:1fr 1fr}#lang{padding:5px 10px}}
+@media(max-width:540px){#table th{white-space:normal;max-width:59px;overflow-wrap:anywhere;font-size:10px}#table td{font-size:13px}#table td:first-child{min-width:108px}#table td small{font-size:10px}#table td:nth-child(4),#table th:nth-child(4){display:none}.filter select{font-size:13px}#stats>div{display:block}#stats span{display:block}#stats{margin-top:12px}#groups{gap:4px}.wrap{width:93%}#groups button{padding:7px 2px}}
+</style></head><body>
+<header>
+<svg class="art" viewBox="0 0 510 220" fill="none" aria-hidden="true">
+<g stroke="#376b71"><path d="M-39 44 114 25 168 72 183 171 224 184 270 156 323 43 478 -19"/><path d="M-20 7 107 6 179 57 201 161 221 161 256 137 304 31 417 -12"/><path d="M95 255 199 212 263 205 304 167 354 88 528 9"/><path d="M175 260 273 218 327 170 372 100 524 30"/><path d="M273 256 364 192 399 123 523 82"/><path d="M309 253 398 199 421 146 545 105"/></g>
+<g stroke-width="2.5" stroke-linejoin="round"><path stroke="#e7ad51" d="M72 144 130 114 185 115 257 54 322 65 391 43 450 120"/><path stroke="#82dacd" d="M72 144 160 158 228 133 287 132 325 176 378 178 450 120"/></g>
+<g stroke="#fff1d0" fill="#10272f" stroke-width="3"><circle cx="72" cy="144" r="7"/><circle cx="450" cy="120" r="8"/><circle cx="257" cy="54" r="4"/><circle cx="325" cy="176" r="4"/></g></svg>
+<div class="wrap"><nav><svg viewBox="0 0 36 36" stroke="#f4bd5c" stroke-width="1.6" fill="none" aria-hidden="true"><path d="m1 18 17-17 17 17-17 17zM7 18 18 7l11 11-11 11zM2 18h32M18 10v17"/></svg><b>Strataweft</b><small id="version"></small><button id="lang">EN</button></nav>
+<h1 id="title"></h1><p id="intro"></p></div></header>
+<main class="wrap"><section id="stats"></section><details id="baseline"><summary id="compare"></summary><div id="before"></div></details>
+<div class="cols"><section><div id="groups" class="row"></div><div class="filter"><input type="search" id="query" autocomplete="off"><select id="family"></select><select id="state"></select></div>
+<div id="count" aria-live="polite"></div><div id="table"><table><thead id="head"></thead><tbody id="list"></tbody></table></div></section><aside id="detail"></aside></div>
+<footer id="limits"></footer></main><script>/*DATA*/</script></body></html>

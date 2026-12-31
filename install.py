@@ -17,13 +17,14 @@ from uuid import uuid4
 
 NAME = "strataweft-2"
 SOURCE = Path(__file__).resolve().parent / "skill" / NAME
-VERSION = "2.2.0"
+VERSION = "2.3.0"
 # SHA-256 of the canonical path -> SHA-256 inventory of each published skill.
 # Keep this outside the installation. No update code or state goes in user worlds.
 RELEASES = {
     "2.0.0": "3d675cbad3f55de23948a6e73281376432f5f1b8065df79bbcb63c58c0a4e073",
     "2.1.0": "dc949751b65166de5fcf5b59c2e15c075be89eb0cfc846f9f7ee72ef8f4c37c8",
     "2.2.0": "e2829034f0f0216c0abf5c4a9f05cc963f3918c1257c92fbccaec54972f3b6e5",
+    "2.3.0": "242ce2fb77c6672ba1b8490c3d4bdd257e9b8cf0e24b25f8c6e977185de64423",
 }
 CURRENT = RELEASES[VERSION]
 ID = re.compile(r"[0-9]{8}T[0-9]{6}Z-[a-f0-9]{12}")

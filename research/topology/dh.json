@@ -1,0 +1,3534 @@
+{
+  "game": "dh",
+  "indexSources": [
+    "ref.jgds2e",
+    "ref.a2s9hr",
+    "ref.1oxnpw4",
+    "ref.57ngw4",
+    "ref.1bz27io"
+  ],
+  "areas": [
+    {
+      "id": "dh.coldridge",
+      "name": {
+        "en": "Coldridge Prison",
+        "ru": "Тюрьма Колдридж"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1xhz2z",
+        "ref.1l6nzl2",
+        "ref.du4udj",
+        "ref.17wbedj",
+        "ref.la2yv2"
+      ]
+    },
+    {
+      "id": "dh.sewer",
+      "name": {
+        "en": "Dunwall Sewers",
+        "ru": "Канализация Дануолла"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1ye7hbg",
+        "ref.6dhcov"
+      ]
+    },
+    {
+      "id": "dh.pub",
+      "name": {
+        "en": "Hound Pits Pub",
+        "ru": "Паб «Песья яма»"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.jqntgl",
+        "ref.8qj8ef",
+        "ref.rqcsjy"
+      ]
+    },
+    {
+      "id": "dh.distillery",
+      "name": {
+        "en": "Distillery District",
+        "ru": "Винокуренный квартал"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.846ud",
+        "ref.1ba1k9z",
+        "ref.e0al8l"
+      ]
+    },
+    {
+      "id": "dh.overseer",
+      "name": {
+        "en": "Office of the High Overseer",
+        "ru": "Канцелярия Верховного смотрителя"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1gmvmfz",
+        "ref.8bb67f",
+        "ref.1xl4gpl"
+      ]
+    },
+    {
+      "id": "dh.golden",
+      "name": {
+        "en": "The Golden Cat",
+        "ru": "«Золотая кошка»"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.usegta",
+        "ref.dqvdby"
+      ]
+    },
+    {
+      "id": "dh.bridge",
+      "name": {
+        "en": "Kaldwin's Bridge",
+        "ru": "Мост Колдуина"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1d1e1uf",
+        "ref.6rsutu",
+        "ref.1a7qp9y"
+      ]
+    },
+    {
+      "id": "dh.sokolov",
+      "name": {
+        "en": "Sokolov's House",
+        "ru": "Дом Соколова"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.bepvdy"
+      ]
+    },
+    {
+      "id": "dh.boyle",
+      "name": {
+        "en": "Boyle Estate",
+        "ru": "Поместье Бойлов"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1rv6skv",
+        "ref.17gpd9i",
+        "ref.1oxnpw4",
+        "ref.1bpdvvj",
+        "ref.3aqqe2",
+        "ref.65k196"
+      ]
+    },
+    {
+      "id": "dh.tower",
+      "name": {
+        "en": "Dunwall Tower",
+        "ru": "Башня Дануолла"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.k5b1ql",
+        "ref.1kt4k0r",
+        "ref.1jsl45o",
+        "ref.gepzxb"
+      ]
+    },
+    {
+      "id": "dh.flood",
+      "name": {
+        "en": "Flooded District",
+        "ru": "Затопленный квартал"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1kkzilr",
+        "ref.ngt1if",
+        "ref.n47mq4"
+      ]
+    },
+    {
+      "id": "dh.fort",
+      "name": {
+        "en": "Kingsparrow Island",
+        "ru": "Остров Кингспарроу"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.yrsw0u",
+        "ref.15sauxo",
+        "ref.13zesit"
+      ]
+    },
+    {
+      "id": "dh.whale",
+      "name": {
+        "en": "Rothwild Slaughterhouse",
+        "ru": "Бойня Ротвильда"
+      },
+      "edition": "knife",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1q0io3j",
+        "ref.sawsa0",
+        "ref.qv186m"
+      ]
+    },
+    {
+      "id": "dh.legal",
+      "name": {
+        "en": "Legal District",
+        "ru": "Юридический квартал"
+      },
+      "edition": "knife",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1raah68",
+        "ref.1uoshm3",
+        "ref.qv186m"
+      ]
+    },
+    {
+      "id": "dh.hideout",
+      "name": {
+        "en": "Daud's Base",
+        "ru": "Убежище Дауда"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.147380r",
+        "ref.1vtyblb",
+        "ref.166pmm1"
+      ]
+    },
+    {
+      "id": "dh.drapers",
+      "name": {
+        "en": "Drapers Ward",
+        "ru": "Квартал ткачей"
+      },
+      "edition": "brigmore",
+      "coverage": "sampled",
+      "sources": [
+        "ref.du4udj",
+        "ref.1y7thcw"
+      ]
+    },
+    {
+      "id": "dh.brigmore",
+      "name": {
+        "en": "Brigmore Manor",
+        "ru": "Поместье Бригмор"
+      },
+      "edition": "brigmore",
+      "coverage": "sampled",
+      "sources": [
+        "ref.du4udj",
+        "ref.1y7thcw",
+        "ref.pq30w4"
+      ]
+    },
+    {
+      "id": "dh.mystery",
+      "name": {
+        "en": "Mystery Foe",
+        "ru": "Испытание с уликами"
+      },
+      "edition": "trials",
+      "coverage": "sampled",
+      "sources": [
+        "ref.a2s9hr",
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.burglar",
+      "name": {
+        "en": "Burglar",
+        "ru": "Ограбление дома"
+      },
+      "edition": "trials",
+      "coverage": "sampled",
+      "sources": [
+        "ref.a2s9hr",
+        "ref.1ngccq2",
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.bonfires",
+      "name": {
+        "en": "Bonfires",
+        "ru": "Маяки"
+      },
+      "edition": "trials",
+      "coverage": "partial",
+      "sources": [
+        "ref.a2s9hr",
+        "ref.lk33qx"
+      ],
+      "limit": "Проверены принцип перемещения и комбинации. Порядок появления целей не восстановлен. / Movement and combinations only. No reconstruction of target order."
+    },
+    {
+      "id": "dh.train",
+      "name": {
+        "en": "Train Runner",
+        "ru": "Гонка с поездом"
+      },
+      "edition": "trials",
+      "coverage": "sampled",
+      "sources": [
+        "ref.a2s9hr",
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.drop",
+      "name": {
+        "en": "Kill Cascade",
+        "ru": "Каскад спусков"
+      },
+      "edition": "trials",
+      "coverage": "sampled",
+      "sources": [
+        "ref.a2s9hr",
+        "ref.lk33qx",
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.glass",
+      "name": {
+        "en": "Bend Time Massacre",
+        "ru": "Испытание за стеклом"
+      },
+      "edition": "trials",
+      "coverage": "partial",
+      "sources": [
+        "ref.a2s9hr"
+      ],
+      "limit": "Изучена граница начала раунда. / Round threshold only."
+    },
+    {
+      "id": "dh.alley",
+      "name": {
+        "en": "Back Alley Brawl",
+        "ru": "Схватка в переулке"
+      },
+      "edition": "trials",
+      "coverage": "partial",
+      "sources": [
+        "ref.a2s9hr",
+        "ref.r6z1tl"
+      ],
+      "limit": "Описана ветвь коллекционного предмета. / Collectible branch only."
+    },
+    {
+      "id": "dh.assassin",
+      "name": {
+        "en": "Assassin's Run",
+        "ru": "Забег с арбалетом"
+      },
+      "edition": "trials",
+      "coverage": "partial",
+      "sources": [
+        "ref.a2s9hr",
+        "ref.r6z1tl"
+      ],
+      "limit": "Проверен только поиск куклы. / Only the collectible detour was traced."
+    },
+    {
+      "id": "dh.oil",
+      "name": {
+        "en": "Oil Drop",
+        "ru": "Испытание с баками"
+      },
+      "edition": "trials",
+      "coverage": "partial",
+      "sources": [
+        "ref.a2s9hr",
+        "ref.r6z1tl"
+      ],
+      "limit": "Проверена точка у старта. Остальное относится к мишеням. / Start cache only. The rest concerns targets."
+    },
+    {
+      "id": "dh.chain",
+      "name": {
+        "en": "Kill Chain Massacre",
+        "ru": "Серия действий"
+      },
+      "edition": "trials",
+      "coverage": "partial",
+      "sources": [
+        "ref.a2s9hr",
+        "ref.r6z1tl"
+      ],
+      "limit": "Проверен спуск к предмету. / Only the descent to the item was traced."
+    },
+    {
+      "id": "dh.void",
+      "name": {
+        "en": "Somewhere Else · first visit",
+        "ru": "Встреча с Чужим"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1ml6b8r"
+      ]
+    },
+    {
+      "id": "dh.galvani",
+      "name": {
+        "en": "Dr Galvani’s office",
+        "ru": "Дом доктора Гальвани"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1l010zm",
+        "ref.11jnjeq"
+      ]
+    },
+    {
+      "id": "dh.brewery",
+      "name": {
+        "en": "Old Dunwall Distillery",
+        "ru": "Винокурня Дануолла"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1q425vb",
+        "ref.11jnjeq"
+      ]
+    },
+    {
+      "id": "dh.dealer",
+      "name": {
+        "en": "Art Dealer’s Apartment",
+        "ru": "Квартира торговца искусством"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1ocffbo"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "dh.coldridge.meal",
+      "area": "dh.coldridge",
+      "from": {
+        "ru": "камера",
+        "en": "cell"
+      },
+      "to": {
+        "ru": "тюремный блок",
+        "en": "block"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "meal-searched"
+        ]
+      ],
+      "changes": [
+        "cell-key"
+      ],
+      "observed": {
+        "ru": "Ключ лежит в передаче для заключённого. Обычный способ снабжения объясняет доступ за решётку.",
+        "en": "A key arrives hidden in the prisoner's food. A routine delivery explains how access crosses a locked barrier."
+      },
+      "patterns": [
+        "supply-key"
+      ],
+      "sources": [
+        "ref.1xhz2z",
+        "ref.la2yv2"
+      ]
+    },
+    {
+      "id": "dh.coldridge.breach",
+      "area": "dh.coldridge",
+      "from": {
+        "ru": "внешние ворота",
+        "en": "outer gate"
+      },
+      "to": {
+        "ru": "вода",
+        "en": "water"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "explosive-planted"
+        ]
+      ],
+      "changes": [
+        "breach-open"
+      ],
+      "observed": {
+        "ru": "После взрыва в наружной стене открывается путь в воду. Плавание меняет характер дальнейшего движения.",
+        "en": "A blast opens the perimeter to a jump into water. Swimming becomes the next mode of escape."
+      },
+      "patterns": [
+        "breach",
+        "safe-fall"
+      ],
+      "sources": [
+        "ref.1l6nzl2"
+      ]
+    },
+    {
+      "id": "dh.coldridge.disguise",
+      "area": "dh.coldridge",
+      "edition": "brigmore",
+      "from": {
+        "ru": "река",
+        "en": "river"
+      },
+      "to": {
+        "ru": "внутренняя часть тюрьмы",
+        "en": "prison interior"
+      },
+      "vertical": "mixed",
+      "role": "revisit",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "overseer-disguise"
+        ],
+        [
+          "river-route"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Покупка услуги даёт форму смотрителя для официального входа. Вариант с реки позволяет отказаться от неё.",
+        "en": "A purchased favour supplies an Overseer disguise. A river approach avoids that admission requirement."
+      },
+      "patterns": [
+        "affiliation",
+        "back-entry"
+      ],
+      "sources": [
+        "ref.du4udj"
+      ]
+    },
+    {
+      "id": "dh.coldridge.ledger",
+      "area": "dh.coldridge",
+      "edition": "brigmore",
+      "from": {
+        "ru": "пультовая",
+        "en": "control room"
+      },
+      "to": {
+        "ru": "камера Лиззи",
+        "en": "Lizzy's cell"
+      },
+      "vertical": "stacked",
+      "role": "switch",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "cell-identified",
+          "control-used"
+        ]
+      ],
+      "changes": [
+        "cell-open"
+      ],
+      "observed": {
+        "ru": "Журнал даёт номер нужной камеры и сведения об управлении. Действие в центре тюрьмы меняет состояние конкретного помещения.",
+        "en": "A ledger identifies a cell and how to operate its release. A central control changes one distant room."
+      },
+      "patterns": [
+        "registry",
+        "remote-release"
+      ],
+      "sources": [
+        "ref.du4udj",
+        "ref.17wbedj"
+      ]
+    },
+    {
+      "id": "dh.coldridge.carry",
+      "area": "dh.coldridge",
+      "edition": "brigmore",
+      "from": {
+        "ru": "камера",
+        "en": "cell"
+      },
+      "to": {
+        "ru": "точка эвакуации",
+        "en": "extraction"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "lizzy-found"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Обратный путь нужно пройти с освобождённой пленницей на руках. Техника проникновения не гарантирует эвакуацию.",
+        "en": "The return carries a freed prisoner. A successful entry technique alone does not establish a usable extraction."
+      },
+      "patterns": [
+        "escort",
+        "carry"
+      ],
+      "sources": [
+        "ref.du4udj"
+      ]
+    },
+    {
+      "id": "dh.sewer.crank",
+      "area": "dh.sewer",
+      "from": {
+        "ru": "заблокированный ворот",
+        "en": "blocked crank"
+      },
+      "to": {
+        "ru": "ворота канализации",
+        "en": "sewer gate"
+      },
+      "vertical": "flat",
+      "role": "switch",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "body-moved",
+          "crank-turned"
+        ]
+      ],
+      "changes": [
+        "gate-open"
+      ],
+      "observed": {
+        "ru": "Механизм нельзя использовать, пока на нём висит тело. Предмет в мире объясняет недоступность рычага.",
+        "en": "A body physically obstructs the crank. Removing it explains why the control becomes usable."
+      },
+      "patterns": [
+        "obstruction"
+      ],
+      "sources": [
+        "ref.1ye7hbg"
+      ]
+    },
+    {
+      "id": "dh.sewer.cache",
+      "area": "dh.sewer",
+      "from": {
+        "ru": "сундук с припасами",
+        "en": "supply chest"
+      },
+      "to": {
+        "ru": "следующая решётка",
+        "en": "next grille"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "supply-chest"
+        ]
+      ],
+      "changes": [
+        "gate-key"
+      ],
+      "observed": {
+        "ru": "Тайник с оснащением содержит ключ к ближайшему проходу. Обязательный ресурс находится на пути к цели.",
+        "en": "The equipment cache includes a key to the nearby grille. The required resource is on the objective route."
+      },
+      "patterns": [
+        "threshold-cache"
+      ],
+      "sources": [
+        "ref.1ye7hbg",
+        "ref.6dhcov"
+      ]
+    },
+    {
+      "id": "dh.pub.dock",
+      "area": "dh.pub",
+      "from": {
+        "ru": "лодка",
+        "en": "boat"
+      },
+      "to": {
+        "ru": "общий зал",
+        "en": "common room"
+      },
+      "vertical": "flat",
+      "role": "first",
+      "returnPath": "both",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "С причала несколько дверей ведут в общее помещение. Выигрыш в выборе подхода ограничен общей точкой встречи.",
+        "en": "Several doors from the landing lead to one meeting room. Different thresholds share the same destination."
+      },
+      "patterns": [
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.jqntgl"
+      ]
+    },
+    {
+      "id": "dh.pub.oil",
+      "area": "dh.pub",
+      "from": {
+        "ru": "баки в мастерской",
+        "en": "workshop tanks"
+      },
+      "to": {
+        "ru": "приёмник",
+        "en": "receptacle"
+      },
+      "vertical": "up",
+      "role": "switch",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "tank-filled",
+          "tank-installed"
+        ]
+      ],
+      "changes": [
+        "device-powered"
+      ],
+      "observed": {
+        "ru": "Устройство в мастерской требует снять пустой бак, заполнить его и перенести к приёмнику. Место хранения задаёт часть пути.",
+        "en": "Powering a workshop device requires handling an empty tank, filling it and carrying it to a socket."
+      },
+      "patterns": [
+        "carry"
+      ],
+      "sources": [
+        "ref.jqntgl"
+      ]
+    },
+    {
+      "id": "dh.pub.occupied",
+      "area": "dh.pub",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "зал паба",
+        "en": "pub interior"
+      },
+      "vertical": "stacked",
+      "role": "revisit",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "При возвращении в занятый паб доступны двери нижнего этажа и подъём через окно к кровле. У здания сохраняется знакомая функция ориентира.",
+        "en": "On a later visit the occupied pub can be approached through ground doors or by climbing past a window to the roof."
+      },
+      "patterns": [
+        "window",
+        "roof-chain",
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.8qj8ef"
+      ]
+    },
+    {
+      "id": "dh.pub.pylon",
+      "area": "dh.pub",
+      "from": {
+        "ru": "мастерская",
+        "en": "workshop"
+      },
+      "to": {
+        "ru": "устройство на крыше",
+        "en": "roof device"
+      },
+      "vertical": "up",
+      "role": "revisit",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "filled-tank"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Навык обращения с баком нужен снова, но теперь маршрут переноски проходит через наружный балкон к крыше.",
+        "en": "The tank task recurs with a different carrying route via the outer balcony to a rooftop device."
+      },
+      "patterns": [
+        "carry"
+      ],
+      "sources": [
+        "ref.1kt0iuz"
+      ]
+    },
+    {
+      "id": "dh.pub.inspection",
+      "area": "dh.pub",
+      "from": {
+        "ru": "паб",
+        "en": "pub"
+      },
+      "to": {
+        "ru": "выход из канализации",
+        "en": "sewer end"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "sewer-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Ключ открывает люк во дворе. Короткий линейный осмотр канализации под знакомым местом объясняет угрозу для жильцов.",
+        "en": "The yard manhole key opens a short linear inspection below the familiar pub to check a threat to its occupants."
+      },
+      "patterns": [
+        "service",
+        "terminus"
+      ],
+      "sources": [
+        "ref.rqcsjy"
+      ]
+    },
+    {
+      "id": "dh.distillery.light",
+      "area": "dh.distillery",
+      "from": {
+        "ru": "первая стена",
+        "en": "first wall"
+      },
+      "to": {
+        "ru": "дальняя улица",
+        "en": "far street"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "fuel-removed"
+        ],
+        [
+          "rat-possession"
+        ],
+        [
+          "high-route"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У световой стены можно извлечь питание, обойти преграду сверху или пройти через решётку в теле крысы. Последние варианты сохраняют саму стену.",
+        "en": "Remove power, climb around the barrier or use a rat-sized opening by possession. The latter routes leave the wall active."
+      },
+      "patterns": [
+        "power-cut",
+        "small-access",
+        "bypass"
+      ],
+      "sources": [
+        "ref.846ud"
+      ]
+    },
+    {
+      "id": "dh.distillery.second",
+      "area": "dh.distillery",
+      "from": {
+        "ru": "вторая стена",
+        "en": "second wall"
+      },
+      "to": {
+        "ru": "нижняя улица",
+        "en": "lower street"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "fuel-removed"
+        ],
+        [
+          "lower-route"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Второй подобный барьер опять допускает отключение. Спуститься к обходу можно по лестнице или прыжком.",
+        "en": "Another powered barrier repeats the shutdown option, with stairs or a drop to the lower bypass."
+      },
+      "patterns": [
+        "repeat-cell",
+        "below-edge"
+      ],
+      "sources": [
+        "ref.1ba1k9z"
+      ]
+    },
+    {
+      "id": "dh.distillery.changed",
+      "area": "dh.distillery",
+      "from": {
+        "ru": "место высадки",
+        "en": "landing"
+      },
+      "to": {
+        "ru": "квартал",
+        "en": "district"
+      },
+      "vertical": "mixed",
+      "role": "revisit",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "На знакомой высадке меняется обстановка у башни. Как и прежде, можно идти по суше или подплыть к камням.",
+        "en": "The situation at the tower has changed on return to a familiar landing. The ground route and the swim to the rocks remain."
+      },
+      "patterns": [
+        "changed-view",
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.e0al8l"
+      ]
+    },
+    {
+      "id": "dh.overseer.talk",
+      "area": "dh.overseer",
+      "from": {
+        "ru": "запертые ворота",
+        "en": "locked gate"
+      },
+      "to": {
+        "ru": "верхний балкон",
+        "en": "upper balcony"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "climb"
+        ],
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "На балконе, достижимом прыжками или переносом, можно услышать об обряде клеймения. Высота даёт информацию о другом решении задачи.",
+        "en": "Climbing or blinking onto a balcony exposes a conversation about branding, a clue to another resolution."
+      },
+      "patterns": [
+        "overhear",
+        "reach-chain"
+      ],
+      "sources": [
+        "ref.1gmvmfz"
+      ]
+    },
+    {
+      "id": "dh.overseer.yard",
+      "area": "dh.overseer",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "задний двор",
+        "en": "rear yard"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Двор соединён с нижним этажом канцелярии и дверью в переулке. Внешний маршрут позволяет миновать внутренний.",
+        "en": "The rear yard connects to a ground-floor office exit and an alley door. The outdoor branch avoids the office interior."
+      },
+      "patterns": [
+        "through-house",
+        "bypass"
+      ],
+      "sources": [
+        "ref.8bb67f"
+      ]
+    },
+    {
+      "id": "dh.overseer.sill",
+      "area": "dh.overseer",
+      "from": {
+        "ru": "площадь",
+        "en": "square"
+      },
+      "to": {
+        "ru": "служебный корпус",
+        "en": "office block"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Слева от главного входа есть подъём на подоконник. С той же площади доступен ход через псарню.",
+        "en": "A climb to the sill beside the entrance and a door into the kennels offer different approaches from the square."
+      },
+      "patterns": [
+        "window",
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.1xl4gpl"
+      ]
+    },
+    {
+      "id": "dh.golden.vertical",
+      "area": "dh.golden",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "помещения клуба",
+        "en": "club rooms"
+      },
+      "vertical": "stacked",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Главная дверь, балкон над ней и ещё более высокое окно вводят на разные уровни одного фасада.",
+        "en": "A front door, the balcony above it and a still higher window distribute arrivals over one facade."
+      },
+      "patterns": [
+        "window",
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.usegta"
+      ]
+    },
+    {
+      "id": "dh.golden.hotel",
+      "area": "dh.golden",
+      "from": {
+        "ru": "отель",
+        "en": "hotel"
+      },
+      "to": {
+        "ru": "крыша через улицу",
+        "en": "roof across the street"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "hotel-access"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Выход через гостиницу выводит на крыши напротив клуба. Соседнее здание становится частью входного маршрута.",
+        "en": "The hotel offers a roof opposite the club. A neighbouring building becomes part of the approach."
+      },
+      "patterns": [
+        "through-house",
+        "roof-chain"
+      ],
+      "sources": [
+        "ref.usegta"
+      ]
+    },
+    {
+      "id": "dh.golden.water",
+      "area": "dh.golden",
+      "from": {
+        "ru": "кромка воды",
+        "en": "waterline"
+      },
+      "to": {
+        "ru": "затопленный тоннель",
+        "en": "submerged tunnel"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "fish-possession"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Перенос сознания в рыбу открывает затопленный тоннель. Способность меняет проходимый размер отверстия.",
+        "en": "Possessing a fish makes a submerged tunnel usable by changing the size of the traveller."
+      },
+      "patterns": [
+        "small-access",
+        "submerge"
+      ],
+      "sources": [
+        "ref.usegta"
+      ]
+    },
+    {
+      "id": "dh.golden.rescue",
+      "area": "dh.golden",
+      "from": {
+        "ru": "кабинет",
+        "en": "office"
+      },
+      "to": {
+        "ru": "выход для особых гостей",
+        "en": "VIP exit"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "master-key",
+          "emily-met"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Ключ хозяйки и встреча с пленницей связывают кабинет, комнаты и выход для важных гостей. Для эвакуации нужно учитывать второго участника.",
+        "en": "The proprietor's key and a meeting with the captive tie an office and private rooms to the VIP exit. Egress involves a second person."
+      },
+      "patterns": [
+        "escort"
+      ],
+      "sources": [
+        "ref.dqvdby",
+        "ref.1ocffbo"
+      ]
+    },
+    {
+      "id": "dh.golden.trade",
+      "area": "dh.golden",
+      "from": {
+        "ru": "код сейфа",
+        "en": "safe code"
+      },
+      "to": {
+        "ru": "винокурня",
+        "en": "distillery"
+      },
+      "vertical": "unknown",
+      "role": "detour",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "safe-code",
+          "previous-favour"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Комбинация сейфа из одной линии поручений имеет ценность в переговорах с другой группой за пределами клуба.",
+        "en": "A vault combination obtained through one task becomes bargaining power with another group outside the club."
+      },
+      "patterns": [
+        "bargain",
+        "knowledge"
+      ],
+      "sources": [
+        "ref.1svve8a"
+      ]
+    },
+    {
+      "id": "dh.bridge.chain",
+      "area": "dh.bridge",
+      "from": {
+        "ru": "набережная",
+        "en": "waterfront"
+      },
+      "to": {
+        "ru": "крыша заставы",
+        "en": "outpost roof"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "На подступах к заставе цепь ведёт к настилу. Можно остаться на нём либо подняться над постом.",
+        "en": "A chain leads to a walkway at the outpost. The player can stay on it or climb above the post."
+      },
+      "patterns": [
+        "climb-line",
+        "exposure"
+      ],
+      "sources": [
+        "ref.1d1e1uf"
+      ]
+    },
+    {
+      "id": "dh.bridge.span",
+      "area": "dh.bridge",
+      "from": {
+        "ru": "ближняя башня",
+        "en": "near tower"
+      },
+      "to": {
+        "ru": "дальний берег",
+        "en": "far bank"
+      },
+      "vertical": "stacked",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "guarded-deck"
+        ],
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Попасть на другой берег можно по настилу или конструкциям над ним. Плавание под пролётом здесь не решает задачу.",
+        "en": "Use the deck or the metalwork above it. The water below is a visible but invalid crossing."
+      },
+      "patterns": [
+        "parallel-height",
+        "false-route"
+      ],
+      "sources": [
+        "ref.6rsutu",
+        "ref.1a7qp9y"
+      ]
+    },
+    {
+      "id": "dh.sokolov.cellar",
+      "area": "dh.sokolov",
+      "from": {
+        "ru": "река",
+        "en": "river"
+      },
+      "to": {
+        "ru": "подвал",
+        "en": "basement"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "swim"
+        ],
+        [
+          "pipe"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В подвальное помещение можно попасть по трубам или вплавь. Два способа подхода заканчиваются одним входом.",
+        "en": "Pipes and swimming approach the same basement threshold. They are two approaches to one entrance."
+      },
+      "patterns": [
+        "converge"
+      ],
+      "sources": [
+        "ref.bepvdy"
+      ]
+    },
+    {
+      "id": "dh.sokolov.greenhouse",
+      "area": "dh.sokolov",
+      "from": {
+        "ru": "со стороны канала",
+        "en": "canal side"
+      },
+      "to": {
+        "ru": "теплица на крыше",
+        "en": "roof greenhouse"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "blink"
+        ],
+        [
+          "chain-climb"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Цель расположена в оранжерее наверху. Переходы по балконам и цепи позволяют начать исследование с целевого этажа.",
+        "en": "A greenhouse is the high objective. Balconies and a chain allow an approach from its own level."
+      },
+      "patterns": [
+        "roof-chain",
+        "climb-line"
+      ],
+      "sources": [
+        "ref.bepvdy"
+      ]
+    },
+    {
+      "id": "dh.boyle.invite",
+      "area": "dh.boyle",
+      "from": {
+        "ru": "мост для гостей",
+        "en": "guest bridge"
+      },
+      "to": {
+        "ru": "территория приёма",
+        "en": "party grounds"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "invitation"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Приглашение предъявляют у внешнего прохода для гостей. Условие относится к периметру приёма, а двери самого дома расположены дальше.",
+        "en": "An invitation serves the guest entrance at the perimeter. The building's own doors are a separate choice."
+      },
+      "patterns": [
+        "invitation"
+      ],
+      "sources": [
+        "ref.1rv6skv"
+      ]
+    },
+    {
+      "id": "dh.boyle.fence",
+      "area": "dh.boyle",
+      "from": {
+        "ru": "правый переулок",
+        "en": "right alley"
+      },
+      "to": {
+        "ru": "территория приёма",
+        "en": "party grounds"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Из правого переулка можно перенестись за ограду. Это обходит предъявление приглашения. Способность общая с документированным подходом к окнам охраны.",
+        "en": "Blink over the fence from the right alley to bypass guest admission. This shares an ability with the documented approach to the guard windows."
+      },
+      "patterns": [
+        "bypass",
+        "climb-around"
+      ],
+      "sources": [
+        "ref.1rv6skv"
+      ]
+    },
+    {
+      "id": "dh.boyle.guard",
+      "area": "dh.boyle",
+      "from": {
+        "ru": "соседний балкон",
+        "en": "neighbouring balcony"
+      },
+      "to": {
+        "ru": "внутренняя территория",
+        "en": "inner grounds"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "blink",
+          "guard-window",
+          "guard-key"
+        ],
+        [
+          "blink",
+          "upper-balcony"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "С соседнего балкона переносятся к окну, где далее нужен ключ от помещения охраны, или к верхнему балкону, где этот ключ не нужен. В обоих описанных подходах нужен перенос.",
+        "en": "Blink from the neighbouring balcony to a window and get the guard key inside, or Blink to a higher balcony and skip the key. Both documented approaches use Blink."
+      },
+      "patterns": [
+        "back-entry",
+        "bypass"
+      ],
+      "sources": [
+        "ref.1rv6skv"
+      ]
+    },
+    {
+      "id": "dh.boyle.second",
+      "area": "dh.boyle",
+      "from": {
+        "ru": "сад",
+        "en": "garden"
+      },
+      "to": {
+        "ru": "дом",
+        "en": "house"
+      },
+      "vertical": "stacked",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Уже за периметром остаются парадная дверь, вход в бальный зал и верхний балкон. Два рубежа требуют раздельного подсчёта.",
+        "en": "Past the perimeter, main and ballroom doors and a high balcony form a second boundary with its own conditions."
+      },
+      "patterns": [
+        "serial-boundary",
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.17gpd9i"
+      ]
+    },
+    {
+      "id": "dh.tower.lock",
+      "area": "dh.tower",
+      "from": {
+        "ru": "катер",
+        "en": "launch"
+      },
+      "to": {
+        "ru": "верх шлюза",
+        "en": "upper waterlock"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "swim",
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "К верхнему уровню водяного шлюза попадают из воды, меняя точки опоры между проёмами. Низ здания становится вертикальной прихожей.",
+        "en": "A swim into the waterlock leads to successive supports and openings. The building base becomes a vertical vestibule."
+      },
+      "patterns": [
+        "chimney",
+        "window"
+      ],
+      "sources": [
+        "ref.k5b1ql"
+      ]
+    },
+    {
+      "id": "dh.tower.arc",
+      "area": "dh.tower",
+      "from": {
+        "ru": "площадка шлюза",
+        "en": "lock landing"
+      },
+      "to": {
+        "ru": "защищённая дверь",
+        "en": "protected door"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "time-stop"
+        ],
+        [
+          "fuel-removed"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Электрическую защиту можно кратко миновать при остановленном времени или отключить, убрав бак.",
+        "en": "Stopping time permits a brief crossing. Removing the tank disables the barrier for later use."
+      },
+      "patterns": [
+        "power-cut",
+        "temporary"
+      ],
+      "sources": [
+        "ref.k5b1ql"
+      ]
+    },
+    {
+      "id": "dh.tower.key",
+      "area": "dh.tower",
+      "from": {
+        "ru": "балкон шлюза",
+        "en": "waterlock balcony"
+      },
+      "to": {
+        "ru": "боковая дверь",
+        "en": "side door"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "side-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У охраны верхнего уровня есть ключ боковой двери шлюза. Подъём даёт доступ к ещё одному порогу.",
+        "en": "An upper guard carries the side-door key. Gaining altitude provides access to another threshold."
+      },
+      "patterns": [
+        "back-entry"
+      ],
+      "sources": [
+        "ref.1kt4k0r"
+      ]
+    },
+    {
+      "id": "dh.tower.arrival",
+      "area": "dh.tower",
+      "from": {
+        "ru": "причал",
+        "en": "quay"
+      },
+      "to": {
+        "ru": "беседка",
+        "en": "gazebo"
+      },
+      "vertical": "mixed",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "В прологе проход мимо моста можно прервать игрой под ним. После короткого ответвления встреча в беседке остаётся общей целью.",
+        "en": "At the initial visit an optional activity below the bridge interrupts the approach to the gazebo. Both choices resume the same errand."
+      },
+      "patterns": [
+        "underside",
+        "off-axis"
+      ],
+      "sources": [
+        "ref.1jsl45o"
+      ]
+    },
+    {
+      "id": "dh.tower.vents",
+      "area": "dh.tower",
+      "from": {
+        "ru": "двор",
+        "en": "yard"
+      },
+      "to": {
+        "ru": "главный зал",
+        "en": "main hall"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Главная дверь доступна с земли. Вентиляция выводит над залом, боковая комната ведёт к ещё одной двери.",
+        "en": "The main door enters at grade. A duct arrives above the main hall and a side room leads to another door."
+      },
+      "patterns": [
+        "service",
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.gepzxb"
+      ]
+    },
+    {
+      "id": "dh.flood.high",
+      "area": "dh.flood",
+      "from": {
+        "ru": "граница очистного завода",
+        "en": "refinery perimeter"
+      },
+      "to": {
+        "ru": "путь к снаряжению",
+        "en": "equipment route"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "При поиске снаряжения у затопленного завода можно перемещаться по кровлям и кромкам над водой.",
+        "en": "An optional search for equipment offers roofs and ledges above a flooded industrial ground plane."
+      },
+      "patterns": [
+        "roof-chain",
+        "exposure"
+      ],
+      "sources": [
+        "ref.1kkzilr"
+      ]
+    },
+    {
+      "id": "dh.flood.tank",
+      "area": "dh.flood",
+      "from": {
+        "ru": "карантинная стена",
+        "en": "quarantine wall"
+      },
+      "to": {
+        "ru": "окраина порта",
+        "en": "port outskirts"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "ranged-hit"
+        ],
+        [
+          "manual-removal"
+        ]
+      ],
+      "changes": [
+        "wall-unpowered"
+      ],
+      "observed": {
+        "ru": "С одного подхода бак приходится разрушить издали. С другого к нему можно подобраться и вынуть. Оба воздействия обесточивают преграду.",
+        "en": "One approach offers a distant shot at the tank. Another permits manual removal. Both disable the same barrier."
+      },
+      "patterns": [
+        "remote-hit",
+        "power-cut"
+      ],
+      "sources": [
+        "ref.ngt1if"
+      ]
+    },
+    {
+      "id": "dh.flood.key",
+      "area": "dh.flood",
+      "from": {
+        "ru": "старая канализация",
+        "en": "old sewer"
+      },
+      "to": {
+        "ru": "второй сектор",
+        "en": "second sector"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "sewer-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В конфликте у канализации можно добыть ключ напрямую или через участие в событиях. Далее остаётся общий замок.",
+        "en": "Taking the key directly or intervening in the sewer dispute still leaves a common lock."
+      },
+      "patterns": [
+        "substitute"
+      ],
+      "sources": [
+        "ref.1wllib"
+      ]
+    },
+    {
+      "id": "dh.flood.box",
+      "area": "dh.flood",
+      "from": {
+        "ru": "тюремный контейнер",
+        "en": "prison container"
+      },
+      "to": {
+        "ru": "склад",
+        "en": "warehouse"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "loose-bricks"
+        ],
+        [
+          "possession",
+          "rat"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Из контейнера можно выбраться, пробив доски подручными предметами или воспользовавшись узким ходом в теле крысы.",
+        "en": "Escaping a container calls for loose bricks to break the boards or a rat-sized passage."
+      },
+      "patterns": [
+        "breach",
+        "small-access"
+      ],
+      "sources": [
+        "ref.n47mq4"
+      ]
+    },
+    {
+      "id": "dh.flood.store",
+      "area": "dh.flood",
+      "from": {
+        "ru": "склад",
+        "en": "warehouse"
+      },
+      "to": {
+        "ru": "набережная",
+        "en": "waterfront"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Нижний выход из склада ведёт в затопленный тоннель, верхний путь к балкону заканчивается прыжком в воду.",
+        "en": "The warehouse’s low exit uses a flooded tunnel. The balcony approach ends in a jump into the water."
+      },
+      "patterns": [
+        "dual-descent"
+      ],
+      "sources": [
+        "ref.n47mq4"
+      ]
+    },
+    {
+      "id": "dh.fort.walls",
+      "area": "dh.fort",
+      "from": {
+        "ru": "место высадки",
+        "en": "landing"
+      },
+      "to": {
+        "ru": "форт",
+        "en": "fort interior"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "harbour"
+        ],
+        [
+          "beach"
+        ],
+        [
+          "sewer"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Портовый и пляжный входы помечены буквами. Между ними есть канализация, обходящая обе световые стены.",
+        "en": "Lettered harbour and beach entrances flank a sewer approach that avoids both light walls."
+      },
+      "patterns": [
+        "multi-entry",
+        "service"
+      ],
+      "sources": [
+        "ref.yrsw0u"
+      ]
+    },
+    {
+      "id": "dh.fort.lift",
+      "area": "dh.fort",
+      "from": {
+        "ru": "надвратная башня",
+        "en": "gatehouse"
+      },
+      "to": {
+        "ru": "лифт маяка",
+        "en": "lighthouse lift"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "lift-key"
+        ],
+        [
+          "cage-climb"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Ключ помогает пройти через дверь. Без него можно использовать наружную часть металлической клетки лифта для подъёма.",
+        "en": "A key opens the door. The exterior of the lift cage is itself a climbing route when the key is absent."
+      },
+      "patterns": [
+        "climb-around"
+      ],
+      "sources": [
+        "ref.15sauxo"
+      ]
+    },
+    {
+      "id": "dh.fort.approach",
+      "area": "dh.fort",
+      "from": {
+        "ru": "лифт",
+        "en": "lift"
+      },
+      "to": {
+        "ru": "маяк",
+        "en": "lighthouse"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "catwalk"
+        ],
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Наверху остаётся выбор настила либо цепочки переносов с крыши лифта к верхнему входу маяка.",
+        "en": "At the lift a walkway competes with a chain of displacements from the car roof to the high lighthouse entrance."
+      },
+      "patterns": [
+        "roof-chain",
+        "catwalk"
+      ],
+      "sources": [
+        "ref.13zesit"
+      ]
+    },
+    {
+      "id": "dh.whale.gate",
+      "area": "dh.whale",
+      "from": {
+        "ru": "двор",
+        "en": "yard"
+      },
+      "to": {
+        "ru": "ворота канализации",
+        "en": "sewer gate"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "cover-key",
+          "oil-removed",
+          "control-used"
+        ]
+      ],
+      "changes": [
+        "grille-open"
+      ],
+      "observed": {
+        "ru": "Доступ к управлению со двора упрощает ключ от защитного кожуха питания. Выключение пилона и подъём решётки выполняют у разных устройств.",
+        "en": "A key exposes the pylon fuel. Disabling it and opening the sewer grille involve separate devices on the documented yard approach."
+      },
+      "patterns": [
+        "serial-boundary",
+        "power-cut"
+      ],
+      "sources": [
+        "ref.1q0io3j",
+        "ref.qv186m"
+      ]
+    },
+    {
+      "id": "dh.whale.pipe",
+      "area": "dh.whale",
+      "from": {
+        "ru": "площадка канализации",
+        "en": "sewer landing"
+      },
+      "to": {
+        "ru": "производственный этаж",
+        "en": "processing floor"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Вместо выхода к лестнице перед рабочими можно перейти в соседнюю трубу. Она выводит к другой кромке цеха.",
+        "en": "A second pipe beside a staffed stair leads to another ledge in the works and avoids the obvious exit."
+      },
+      "patterns": [
+        "service",
+        "small-access"
+      ],
+      "sources": [
+        "ref.sawsa0"
+      ]
+    },
+    {
+      "id": "dh.whale.shift",
+      "area": "dh.whale",
+      "from": {
+        "ru": "двор",
+        "en": "yard"
+      },
+      "to": {
+        "ru": "главный вход на завод",
+        "en": "main works entrance"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "workers-freed",
+          "card-collected"
+        ]
+      ],
+      "changes": [
+        "shift-card"
+      ],
+      "observed": {
+        "ru": "Помощь задержанным работникам позволяет получить производственную карточку. Она даёт путь через официальный вход помимо канализации.",
+        "en": "Freeing detained workers supplies a time card, enabling the ordinary work entrance in addition to the sewer approach."
+      },
+      "patterns": [
+        "favour",
+        "invitation"
+      ],
+      "sources": [
+        "ref.qv186m"
+      ]
+    },
+    {
+      "id": "dh.legal.vent",
+      "area": "dh.legal",
+      "from": {
+        "ru": "набережная",
+        "en": "waterfront"
+      },
+      "to": {
+        "ru": "тыл заставы",
+        "en": "outpost rear"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "swim",
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "От воды у световой стены контейнер служит ступенью к вентиляции. Верхняя линия ведёт в тыл поста.",
+        "en": "A container forms a step from the waterline to a vent pipe. It provides an elevated approach behind the checkpoint."
+      },
+      "patterns": [
+        "climb-line",
+        "service"
+      ],
+      "sources": [
+        "ref.1raah68"
+      ]
+    },
+    {
+      "id": "dh.legal.timsh",
+      "area": "dh.legal",
+      "from": {
+        "ru": "соседний балкон",
+        "en": "neighbour balcony"
+      },
+      "to": {
+        "ru": "подвал усадьбы",
+        "en": "estate cellar"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "balcony-access"
+        ]
+      ],
+      "changes": [
+        "basement-key"
+      ],
+      "observed": {
+        "ru": "Подсказку и ключ от подвала Тимша можно добыть через балкон соседнего здания. Его внутренний спуск участвует в маршруте.",
+        "en": "A neighbouring balcony and interior drop lead to a clue and a basement key for Timsh's property."
+      },
+      "patterns": [
+        "perimeter-key",
+        "through-house"
+      ],
+      "sources": [
+        "ref.1uoshm3"
+      ]
+    },
+    {
+      "id": "dh.legal.return",
+      "area": "dh.legal",
+      "from": {
+        "ru": "дверь усадьбы",
+        "en": "estate door"
+      },
+      "to": {
+        "ru": "набережная",
+        "en": "waterfront"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "waterfront-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Ключ у выхода позволяет вернуться к набережной. Входной путь по высоте и уход через дверь можно разделить.",
+        "en": "A key near the exit opens a return to the waterfront distinct from the high approach."
+      },
+      "patterns": [
+        "earned-exit"
+      ],
+      "sources": [
+        "ref.1uoshm3"
+      ]
+    },
+    {
+      "id": "dh.legal.second",
+      "area": "dh.legal",
+      "from": {
+        "ru": "пристань",
+        "en": "wharf"
+      },
+      "to": {
+        "ru": "юридический квартал",
+        "en": "legal district"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "gate-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После преодоления первого светового рубежа на описанном пути остаётся следующая дверь с отдельным ключом.",
+        "en": "Once the light barrier is passed, a separate gate key still matters on the documented approach."
+      },
+      "patterns": [
+        "serial-boundary",
+        "common-control"
+      ],
+      "sources": [
+        "ref.qv186m"
+      ]
+    },
+    {
+      "id": "dh.hideout.window",
+      "area": "dh.hideout",
+      "edition": "knife",
+      "from": {
+        "ru": "площадка у цепи",
+        "en": "chain landing"
+      },
+      "to": {
+        "ru": "дом напротив",
+        "en": "opposite building"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Цепь поднимает на третий этаж. Из окна можно перелететь в проём другого здания, минуя улицу.",
+        "en": "A chain reaches the third storey. From a window a blink crosses directly into the next building."
+      },
+      "patterns": [
+        "window",
+        "climb-line"
+      ],
+      "sources": [
+        "ref.147380r"
+      ]
+    },
+    {
+      "id": "dh.hideout.paths",
+      "area": "dh.hideout",
+      "from": {
+        "ru": "центральный квартал",
+        "en": "central district"
+      },
+      "to": {
+        "ru": "штаб",
+        "en": "headquarters"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Самое высокое здание служит ориентиром. Соседние дома образуют второй подход к нему сбоку.",
+        "en": "The tallest building is a reference. Adjacent houses supply a lateral alternative to the direct approach."
+      },
+      "patterns": [
+        "landmark",
+        "through-house"
+      ],
+      "sources": [
+        "ref.1vtyblb"
+      ]
+    },
+    {
+      "id": "dh.hideout.tunnel",
+      "area": "dh.hideout",
+      "from": {
+        "ru": "нижние помещения",
+        "en": "lower quarters"
+      },
+      "to": {
+        "ru": "цепь",
+        "en": "chain"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "room-key"
+        ],
+        [
+          "wall-opening"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У нижней двери можно использовать ключ либо отыскать проём в стене. Оба подхода заканчиваются в комнате с цепью.",
+        "en": "A key and a wall opening both lead to the same chain room."
+      },
+      "patterns": [
+        "bypass",
+        "converge"
+      ],
+      "sources": [
+        "ref.166pmm1"
+      ]
+    },
+    {
+      "id": "dh.hideout.shaft",
+      "area": "dh.hideout",
+      "from": {
+        "ru": "цепь",
+        "en": "chain"
+      },
+      "to": {
+        "ru": "нижний проход",
+        "en": "lower passage"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "На спуске по цепи есть остановки для обследования боковых этажей, которые пропускают при спуске до дна.",
+        "en": "Intermediate floors can be inspected from the chain and are missed by sliding straight to the bottom."
+      },
+      "patterns": [
+        "mid-exit"
+      ],
+      "sources": [
+        "ref.166pmm1"
+      ]
+    },
+    {
+      "id": "dh.drapers.mill",
+      "area": "dh.drapers",
+      "from": {
+        "ru": "двор",
+        "en": "yard"
+      },
+      "to": {
+        "ru": "текстильная фабрика",
+        "en": "textile mill"
+      },
+      "vertical": "stacked",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "roof-access"
+        ],
+        [
+          "key",
+          "boards-broken"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В мельницу ведут разбитые окна у крыши. Другой вариант требует расчистить окно и открыть дверь ключом.",
+        "en": "Broken roof windows give one entry. Another requires clearing a boarded window and using a door key."
+      },
+      "patterns": [
+        "multi-entry",
+        "window"
+      ],
+      "sources": [
+        "ref.du4udj"
+      ]
+    },
+    {
+      "id": "dh.drapers.coil",
+      "area": "dh.drapers",
+      "from": {
+        "ru": "канализация",
+        "en": "sewers"
+      },
+      "to": {
+        "ru": "катушка двигателя",
+        "en": "engine coil"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "water-restored"
+        ],
+        [
+          "combination"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Можно восстановить снабжение водой по соглашению или найти у механика зацепку к комбинации машинного отделения. Поиски пересекаются в канализации.",
+        "en": "Restoring water honours a bargain. A mechanic provides a clue to the machine room code. The searches intersect in the sewers."
+      },
+      "patterns": [
+        "bargain",
+        "knowledge"
+      ],
+      "sources": [
+        "ref.du4udj"
+      ]
+    },
+    {
+      "id": "dh.brigmore.falls",
+      "area": "dh.brigmore",
+      "from": {
+        "ru": "водопад за зданием",
+        "en": "rear waterfall"
+      },
+      "to": {
+        "ru": "главный вход",
+        "en": "main entrance"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "waterfall-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Ключ у водопада позади усадьбы позволяет вернуться к фасаду. Весь периметр работает на одну дверь.",
+        "en": "A key by the rear waterfall sends the player back around the grounds to the main door."
+      },
+      "patterns": [
+        "perimeter-key"
+      ],
+      "sources": [
+        "ref.du4udj",
+        "ref.pq30w4"
+      ]
+    },
+    {
+      "id": "dh.brigmore.lamp",
+      "area": "dh.brigmore",
+      "from": {
+        "ru": "пролом в потолке",
+        "en": "ceiling breach"
+      },
+      "to": {
+        "ru": "полотно в галерее",
+        "en": "gallery canvas"
+      },
+      "vertical": "up",
+      "role": "lock",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "lamp-found"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "К светильнику ведёт дыра в потолке. Возвращение к полотну со светильником превращает изображение в переход.",
+        "en": "The ceiling breach leads to a lamp. Bringing it back to the gallery turns a painting into a traversable threshold."
+      },
+      "patterns": [
+        "portal-surface",
+        "fitted-token"
+      ],
+      "sources": [
+        "ref.du4udj"
+      ]
+    },
+    {
+      "id": "dh.brigmore.crypt",
+      "area": "dh.brigmore",
+      "from": {
+        "ru": "территория усадьбы",
+        "en": "grounds"
+      },
+      "to": {
+        "ru": "склеп",
+        "en": "crypt"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "lever-part",
+          "repair"
+        ]
+      ],
+      "changes": [
+        "crypt-open"
+      ],
+      "observed": {
+        "ru": "Деталь из сарая восстанавливает рычаг в открытой могиле. Срабатывание раскрывает спуск непосредственно под игроком.",
+        "en": "A part from a shed restores the control in an open grave. Operating it releases a descent directly beneath the traveller."
+      },
+      "patterns": [
+        "carry",
+        "release-floor"
+      ],
+      "sources": [
+        "ref.pq30w4"
+      ]
+    },
+    {
+      "id": "dh.mystery.clues",
+      "area": "dh.mystery",
+      "from": {
+        "ru": "точка прибытия",
+        "en": "arrival"
+      },
+      "to": {
+        "ru": "опознанная цель",
+        "en": "identified target"
+      },
+      "vertical": "unknown",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "four-clues"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Сбор четырёх улик позволяет установить цель. Знание меняет назначение одного из присутствующих без открытия двери.",
+        "en": "Collecting four clues identifies a target. Knowledge changes the significance of a person without opening a door."
+      },
+      "patterns": [
+        "distributed-clue"
+      ],
+      "sources": [
+        "ref.a2s9hr",
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.mystery.pillar",
+      "area": "dh.mystery",
+      "from": {
+        "ru": "белая спальня",
+        "en": "white bedroom"
+      },
+      "to": {
+        "ru": "столб",
+        "en": "pillar"
+      },
+      "vertical": "up",
+      "role": "reward",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За дверью у коридора можно подняться на каменную опору в спальне ради куклы.",
+        "en": "A turn off the corridor leads to a bedroom pillar with a doll above the normal route."
+      },
+      "patterns": [
+        "perch"
+      ],
+      "sources": [
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.burglar.return",
+      "area": "dh.burglar",
+      "from": {
+        "ru": "задняя дверь",
+        "en": "back door"
+      },
+      "to": {
+        "ru": "шесть яиц и старт",
+        "en": "six eggs and start"
+      },
+      "vertical": "stacked",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "eggs-collected"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После сбора шести яиц требуется вернуться к началу. Этаж без основной добычи можно пропустить при быстром обходе.",
+        "en": "Six eggs lead back to the starting point. A floor without a primary pickup can be skipped on a fast circuit."
+      },
+      "patterns": [
+        "round-trip"
+      ],
+      "sources": [
+        "ref.1ngccq2"
+      ]
+    },
+    {
+      "id": "dh.burglar.lamp",
+      "area": "dh.burglar",
+      "from": {
+        "ru": "третий этаж",
+        "en": "third floor"
+      },
+      "to": {
+        "ru": "потайная комната",
+        "en": "secret room"
+      },
+      "vertical": "flat",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "lamp-used"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "На этаже без яиц светильник открывает потайную комнату с отдельной находкой. Важность этажа зависит от цели.",
+        "en": "On the floor without eggs a lamp opens a hidden room with a separate collectible. The floor matters to a different objective."
+      },
+      "patterns": [
+        "false-end",
+        "disguised-control"
+      ],
+      "sources": [
+        "ref.1ngccq2",
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.bonfires.beams",
+      "area": "dh.bonfires",
+      "from": {
+        "ru": "активный маяк",
+        "en": "active beacon"
+      },
+      "to": {
+        "ru": "следующий маяк",
+        "en": "next beacon"
+      },
+      "vertical": "mixed",
+      "role": "first",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Перемещения между световыми целями ограничены общим временем. Сложные прыжки отмечены отдельным испытанием.",
+        "en": "Successive light targets share one clock. Difficult combinations are tracked as a separate challenge."
+      },
+      "patterns": [
+        "timed-network"
+      ],
+      "sources": [
+        "ref.a2s9hr",
+        "ref.lk33qx"
+      ]
+    },
+    {
+      "id": "dh.train.ride",
+      "area": "dh.train",
+      "from": {
+        "ru": "опора пути",
+        "en": "track frame"
+      },
+      "to": {
+        "ru": "выходная платформа",
+        "en": "exit platform"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "blink",
+          "passing-train"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Поезд служит и соперником, и подвижной опорой. На него можно перейти с верхней рамы у путей.",
+        "en": "The train is both a competitor and a moving support reached from a frame beside the line."
+      },
+      "patterns": [
+        "moving-step",
+        "timing"
+      ],
+      "sources": [
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.train.doll",
+      "area": "dh.train",
+      "from": {
+        "ru": "опора пути",
+        "en": "track frame"
+      },
+      "to": {
+        "ru": "фиолетовый проём",
+        "en": "purple opening"
+      },
+      "vertical": "up",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Точка перехода к поезду соседствует с цветным проёмом к кукле. Осмотр требует отойти от траектории гонки.",
+        "en": "A distinctively coloured opening beside the boarding point leads away from the race line to a doll."
+      },
+      "patterns": [
+        "perch"
+      ],
+      "sources": [
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.drop.drop",
+      "area": "dh.drop",
+      "from": {
+        "ru": "верхняя платформа",
+        "en": "upper platform"
+      },
+      "to": {
+        "ru": "следующая площадка",
+        "en": "next landing"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Последовательные падения связывают платформы. В одном из испытаний решающим становится отсутствие препятствий на всей линии падения.",
+        "en": "Successive descents link platforms. One challenge depends on clearance along the full drop."
+      },
+      "patterns": [
+        "drop-cover"
+      ],
+      "sources": [
+        "ref.a2s9hr",
+        "ref.lk33qx",
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.glass.pane",
+      "area": "dh.glass",
+      "from": {
+        "ru": "смотровая кабина",
+        "en": "viewing booth"
+      },
+      "to": {
+        "ru": "зал с отсчётом времени",
+        "en": "timed room"
+      },
+      "vertical": "flat",
+      "role": "threshold",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "pane-broken"
+        ]
+      ],
+      "changes": [
+        "timer-started"
+      ],
+      "observed": {
+        "ru": "Через стекло можно заранее изучить задачу. Его разрушение запускает ограниченное окно действий.",
+        "en": "The glass allows inspection before entry. Breaking it starts the timed action window."
+      },
+      "patterns": [
+        "glass-start",
+        "temporary"
+      ],
+      "sources": [
+        "ref.a2s9hr"
+      ]
+    },
+    {
+      "id": "dh.alley.chain",
+      "area": "dh.alley",
+      "from": {
+        "ru": "стартовая крыша",
+        "en": "starting roof"
+      },
+      "to": {
+        "ru": "верх цепи",
+        "en": "chain top"
+      },
+      "vertical": "up",
+      "role": "reward",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У старта кровля и металлические фрагменты дают выход к паре цепей. Наверху скрыта кукла.",
+        "en": "A low roof and metal fragments lead to two chains. A doll rewards climbing above the start."
+      },
+      "patterns": [
+        "climb-line",
+        "threshold-cache"
+      ],
+      "sources": [
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.assassin.shelf",
+      "area": "dh.assassin",
+      "from": {
+        "ru": "зал испытания",
+        "en": "activity room"
+      },
+      "to": {
+        "ru": "боковая полка",
+        "en": "side shelf"
+      },
+      "vertical": "unknown",
+      "role": "reward",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "В небольшой комнате сбоку, откуда появляются заражённые, на полке спрятана кукла.",
+        "en": "A small room used by the weepers holds a doll on a shelf."
+      },
+      "patterns": [
+        "off-axis"
+      ],
+      "sources": [
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.oil.bush",
+      "area": "dh.oil",
+      "from": {
+        "ru": "старт",
+        "en": "start"
+      },
+      "to": {
+        "ru": "куст",
+        "en": "bush"
+      },
+      "vertical": "flat",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Кукла спрятана в кусте справа у старта, в стороне от падающих сверху целей.",
+        "en": "A bush beside the start hides the doll away from the falling targets."
+      },
+      "patterns": [
+        "threshold-cache"
+      ],
+      "sources": [
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.chain.rocks",
+      "area": "dh.chain",
+      "from": {
+        "ru": "конец пути",
+        "en": "track end"
+      },
+      "to": {
+        "ru": "скрытый проход",
+        "en": "concealed passage"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "У конца рельсов под краем видны камни. Спуск и поворот открывают ход к находке.",
+        "en": "At the rail end rocks are visible below the edge. A drop and a turn reveal a passage to the collectible."
+      },
+      "patterns": [
+        "below-edge",
+        "false-end"
+      ],
+      "sources": [
+        "ref.r6z1tl"
+      ]
+    },
+    {
+      "id": "dh.void.platforms",
+      "area": "dh.void",
+      "from": {
+        "ru": "спальня",
+        "en": "bedroom"
+      },
+      "to": {
+        "ru": "дальние платформы",
+        "en": "far platforms"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После получения переноса его осваивают на отдельных площадках. Письма и запасы на остановках дают повод прервать цепочку.",
+        "en": "Separated platforms teach displacement soon after acquisition. Letters and replenishment give each pause a purpose."
+      },
+      "patterns": [
+        "reach-chain",
+        "tool-hint"
+      ],
+      "sources": [
+        "ref.1ml6b8r"
+      ]
+    },
+    {
+      "id": "dh.galvani.front",
+      "area": "dh.galvani",
+      "from": {
+        "ru": "площадь",
+        "en": "square"
+      },
+      "to": {
+        "ru": "верхние комнаты",
+        "en": "upper rooms"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "front-stairs"
+        ],
+        [
+          "blink"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В дом между световыми стенами можно войти снизу или переместиться на один из верхних балконов.",
+        "en": "A house between light barriers admits entry at ground level and by displacement to balconies on different floors."
+      },
+      "patterns": [
+        "window",
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.1l010zm"
+      ]
+    },
+    {
+      "id": "dh.galvani.small",
+      "area": "dh.galvani",
+      "from": {
+        "ru": "первый этаж",
+        "en": "ground floor"
+      },
+      "to": {
+        "ru": "следующий этаж",
+        "en": "next floor"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "stairs"
+        ],
+        [
+          "possession",
+          "rat"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Кроме лестницы, этажи соединяет повреждённая вентиляция, доступная через вселение в крысу.",
+        "en": "Besides stairs, a damaged ventilation route between floors is accessible in a rat’s body."
+      },
+      "patterns": [
+        "small-access",
+        "service"
+      ],
+      "sources": [
+        "ref.1l010zm"
+      ]
+    },
+    {
+      "id": "dh.galvani.book",
+      "area": "dh.galvani",
+      "from": {
+        "ru": "кабинет",
+        "en": "study"
+      },
+      "to": {
+        "ru": "потайная комната",
+        "en": "hidden room"
+      },
+      "vertical": "flat",
+      "role": "revisit",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "book-used"
+        ],
+        [
+          "duct-access"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "При следующем визите в кабинете можно пройти вентиляцией либо потянуть за книгу. В тайнике теперь лежит руна.",
+        "en": "On a later visit a duct and a book-operated passage both lead to a secret room containing a new rune."
+      },
+      "patterns": [
+        "disguised-control",
+        "service"
+      ],
+      "sources": [
+        "ref.11jnjeq"
+      ]
+    },
+    {
+      "id": "dh.brewery.in",
+      "area": "dh.brewery",
+      "from": {
+        "ru": "двор",
+        "en": "yard"
+      },
+      "to": {
+        "ru": "производственные помещения",
+        "en": "production rooms"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Обычный вход ведёт к растяжке, а узкий ход в теле крысы — в кладовую с припасами.",
+        "en": "The usual entry leads towards a tripwire. A rat-sized duct ends in a supply room."
+      },
+      "patterns": [
+        "small-access",
+        "service"
+      ],
+      "sources": [
+        "ref.1q425vb"
+      ]
+    },
+    {
+      "id": "dh.brewery.report",
+      "area": "dh.brewery",
+      "from": {
+        "ru": "дом Гальвани",
+        "en": "Galvani house"
+      },
+      "to": {
+        "ru": "пультовая",
+        "en": "control room"
+      },
+      "vertical": "flat",
+      "role": "revisit",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "crowley-investigated"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После поиска в чужом доме место встречи с владельцем меняется. Теперь это пультовая винокурни.",
+        "en": "The follow-up meeting after investigating a house takes place in the distillery control room."
+      },
+      "patterns": [
+        "rendezvous"
+      ],
+      "sources": [
+        "ref.11jnjeq"
+      ]
+    },
+    {
+      "id": "dh.dealer.balcony",
+      "area": "dh.dealer",
+      "from": {
+        "ru": "квартал",
+        "en": "district"
+      },
+      "to": {
+        "ru": "дом торговца",
+        "en": "dealer home"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "apartment-key"
+        ],
+        [
+          "roof-access"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Помимо входа по ключу есть путь по трубам и крышам к верхнему балкону. Ещё один ключ лежит внутри.",
+        "en": "Pipes and roofs reach a high balcony as an alternative to a keyed entrance. There is also a key inside."
+      },
+      "patterns": [
+        "window",
+        "inside-key"
+      ],
+      "sources": [
+        "ref.1ocffbo"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref.1xhz2z",
+      "title": "Dishonored: Breaking out of the cell - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/breaking-out-of-the-cell/zc4107",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1l6nzl2",
+      "title": "Dishonored: Breaking free from Coolridge's prison - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/breaking-free-from-coolridges-prison/z6410a",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.du4udj",
+      "title": "Dishonored DLC – The Brigmore Witches (MAJOR SPOILERS) – whatchaa.com",
+      "url": "https://whatchaa.com/2020/05/31/dishonored-dlc-the-brigmore-witches-major-spoilers/",
+      "publication": "whatchaa.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.17wbedj",
+      "title": "\"Dishonored the Brigmore Witches\" Walkthrough - HubPages",
+      "url": "https://discover.hubpages.com/games-hobbies/dishonored-the-brigmore-witches-walkthrough",
+      "publication": "discover.hubpages.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.la2yv2",
+      "title": "Mission One - Cold Ridge Prision - Dishonored",
+      "url": "https://www.supercheats.com/dishonored/walkthrough/mission-one-cold-ridge-prision",
+      "publication": "supercheats.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ye7hbg",
+      "title": "Dishonored: Finding the supply chest in the sewers - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/finding-the-supply-chest-in-the-sewers/z7410b",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.6dhcov",
+      "title": "Dishonored: Finding a way out of the sewers - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/finding-a-way-out-of-the-sewers/z8410c",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.jqntgl",
+      "title": "Dishonored: Meeting with the Loyalists - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/meeting-with-the-loyalists-the-hound-pits-pub/za410e",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.8qj8ef",
+      "title": "Dishonored: Infiltrating the pub - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/infiltrating-the-pub/zf4380",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.rqcsjy",
+      "title": "Dishonored: Exploring the sewers - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/exploring-the-sewers/zc41af",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1kt0iuz",
+      "title": "Dishonored: Activating the arc pylon on the workshop's roof - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/activating-the-arc-pylon-on-the-workshops-roof/z24383",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.846ud",
+      "title": "Dishonored: Getting past the first Wall of Light - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/getting-past-the-first-wall-of-light/z641a0",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ba1k9z",
+      "title": "Dishonored: Getting past the second Wall of Light - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/getting-past-the-second-wall-of-light/z941a3",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.e0al8l",
+      "title": "Dishonored: Getting past the first watchtower - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/getting-past-the-first-watchtower/zb41b4",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1gmvmfz",
+      "title": "Dishonored: Reaching the High Overseer Campbell's Office - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/reaching-the-high-overseer-campbells-office/zb41a5",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.8bb67f",
+      "title": "Dishonored: Reaching the yard - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/reaching-the-yard/z741aa",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1xl4gpl",
+      "title": "Dishonored: Infiltrating the High Overseer Campbel's building - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/infiltrating-the-high-overseer-campbels-building/zc41a6",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.usegta",
+      "title": "Dishonored: Infiltrating the Golden Cat club - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/infiltrating-the-golden-cat-club/z041b9",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.dqvdby",
+      "title": "Dishonored: Rescuing Emily - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/rescuing-emily/z941bb",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ocffbo",
+      "title": "Dishonored: Exploring the Art Dealer's Apartment - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/exploring-the-art-dealers-apartment/za41bc",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1svve8a",
+      "title": "Dishonored: Choosing how to eliminate the Pendelton Twins - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/choosing-how-to-eliminate-the-pendelton-twins/zb41bd",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1d1e1uf",
+      "title": "Dishonored: Getting around the first outpost - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/getting-around-the-first-outpost/z241d9",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.6rsutu",
+      "title": "Dishonored: Reaching the other side of the drawbridge - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/reaching-the-other-side-of-the-drawbridge/zd41dd",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1a7qp9y",
+      "title": "Dishonored Walkthrough Kaldwin's bridge",
+      "url": "https://portforward.com/games/walkthroughs/Dishonored/Kaldwins-bridge.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.bepvdy",
+      "title": "Dishonored: Gaining access to Sokolov's apartment - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/gaining-access-to-sokolovs-apartment/zc41e2",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1rv6skv",
+      "title": "Dishonored: Infiltrating the Boyle Estate - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/infiltrating-the-boyle-estate/z9421b",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.17gpd9i",
+      "title": "Dishonored: Accessing the Boyle Estate building - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/accessing-the-boyle-estate-building/zb421d",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1oxnpw4",
+      "title": "The making of Dishonored's greatest mission, Lady Boyle's Last Party | PC Gamer",
+      "url": "https://www.pcgamer.com/the-making-of-dishonoreds-greatest-mission-lady-boyles-last-party/",
+      "publication": "pcgamer.com",
+      "type": "interview",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1bpdvvj",
+      "title": "The Boyle Estate (Grounds) (Mission 5, Lady Boyle's Last Party) Map, Dishonored: Definitive Edition - Trinity",
+      "url": "https://www.trinitymods.com/maps/dishonored/m5-boyle-estate-grounds",
+      "publication": "trinitymods.com",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.3aqqe2",
+      "title": "The Boyle Estate (Mansion) (Mission 5, Lady Boyle's Last Party) Map, Dishonored: Definitive Edition - Trinity",
+      "url": "https://www.trinitymods.com/maps/dishonored/m5-boyle-estate-mansion",
+      "publication": "trinitymods.com",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.65k196",
+      "title": "Dishonored: Exploring the Estate District - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/exploring-the-estate-district/zf4218",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.k5b1ql",
+      "title": "Dishonored: Reaching the waterlock top level - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/reaching-the-waterlock-top-level/ze423e",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1kt4k0r",
+      "title": "Dishonored: Reaching the Dunwall Tower - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/reaching-the-dunwall-tower/zf423f",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1jsl45o",
+      "title": "Dishonored: Encounter with The Emperess - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/encounter-with-the-emperess/z94104",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.gepzxb",
+      "title": "Dishonored: Infiltrating the Dunwall Tower - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/infiltrating-the-dunwall-tower/zb4241",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1kkzilr",
+      "title": "Dishonored: Exploring the Greaves Refinery area - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/exploring-the-greaves-refinery-area/zf434d",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.ngt1if",
+      "title": "Dishonored: Getting across the quarantine wall - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/getting-across-the-quarantine-wall/z34357",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.n47mq4",
+      "title": "Dishonored: Finding your way out of the warehouse - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/finding-your-way-out-of-the-warehouse/zc434a",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1wllib",
+      "title": "Dishonored: Obtaining the access key to the second part of the sewers - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/obtaining-the-access-key-to-the-second-part-of-the-sewers/zd435a",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.yrsw0u",
+      "title": "Dishonored: Infiltrating the fort - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/infiltrating-the-fort/z4439d",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.15sauxo",
+      "title": "Dishonored: Reaching the Lighthouse elevator - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/reaching-the-lighthouse-elevator/z843a0",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.13zesit",
+      "title": "Infiltrating the Lighthouse | Mission 9 - The Light at the End - Dishonored Game Guide - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/infiltrating-the-lighthouse/z943a1",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1q0io3j",
+      "title": "Dishonored: The Knife of Dunwall DLC Walkthrough Slaughterhouse Yard",
+      "url": "https://portforward.com/games/walkthroughs/Dishonored-The-Knife-of-Dunwall-DLC/Slaughterhouse-Yard.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.sawsa0",
+      "title": "Dishonored: The Knife of Dunwall DLC Walkthrough Rothwild Slaughterhouse",
+      "url": "https://portforward.com/games/walkthroughs/Dishonored-The-Knife-of-Dunwall-DLC/Rothwild-Slaughterhouse.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.qv186m",
+      "title": "Dishonored DLC – The Knife of Dunwall (MAJOR SPOILERS) – whatchaa.com",
+      "url": "https://whatchaa.com/2020/01/03/dishonored-dlc-the-knife-of-dunwall-major-spoilers/",
+      "publication": "whatchaa.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1raah68",
+      "title": "Dishonored: The Knife of Dunwall DLC Walkthrough The Legal District: Waterfront",
+      "url": "https://portforward.com/games/walkthroughs/Dishonored-The-Knife-of-Dunwall-DLC/The-Legal-District-Waterfront.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1uoshm3",
+      "title": "Dishonored: The Knife of Dunwall DLC Walkthrough The Legal District: Legal Plaza Timsh Estate",
+      "url": "https://portforward.com/games/walkthroughs/Dishonored-The-Knife-of-Dunwall-DLC/The-Legal-District-Legal-Plaza-Timsh-Estate.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.147380r",
+      "title": "Dishonored: The Knife of Dunwall DLC Walkthrough Flooded District",
+      "url": "https://portforward.com/games/walkthroughs/Dishonored-The-Knife-of-Dunwall-DLC/Flooded-District.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1vtyblb",
+      "title": "Dishonored: Infiltrating Daud's headquarters - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/infiltrating-dauds-headquarters/zd4351",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.166pmm1",
+      "title": "Dishonored: Getting to the tunnel underneath Daud's headquarters - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/getting-to-the-tunnel-underneath-dauds-headquarters/z04354",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1y7thcw",
+      "title": "Dishonored: Le Streghe di Brigmore - Soluzione - PC - 126866 - Multiplayer.it",
+      "url": "https://multiplayer.it/soluzioni/126866-dishonored-le-streghe-di-brigmore-la-soluzione-di-dishonored-le-streghe-di-brigmore.html",
+      "publication": "multiplayer.it",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.pq30w4",
+      "title": "Dishonored-brig-mission3 | Philosoph-ish",
+      "url": "https://philosoph-ish.wixsite.com/philosoph-ish/dishonored-brig-mission3",
+      "publication": "philosoph-ish.wixsite.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.a2s9hr",
+      "title": "Put Your Supernatural Skills to the Test in Dishonored’s Dunwall City Trials – PlayStation.Blog",
+      "url": "https://blog.playstation.com/2012/12/11/put-your-supernatural-skills-to-the-test-in-dishonoreds-dunwall-city-trials/",
+      "publication": "blog.playstation.com",
+      "type": "publisher",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.r6z1tl",
+      "title": "Steam Community :: Guide :: 100% Achievement Guide - Dishonored",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3120345624&l=english",
+      "publication": "steamcommunity.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ngccq2",
+      "title": "Burglar - Challenge Maps - Dunwall City Trials | Dishonored | Gamer Guides®",
+      "url": "https://www.gamerguides.com/dishonored/guide/dunwall-city-trials/challenge-maps/burglar",
+      "publication": "gamerguides.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.lk33qx",
+      "title": "Steam Community :: Guide :: Dishonored: Dunwall City Trials DLC - Achievement guide & tips",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1089518719",
+      "publication": "steamcommunity.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ml6b8r",
+      "title": "Encounter with The Outsider | Somewhere Else... - Dishonored Game Guide - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/encounter-with-the-outsider/z64110",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1l010zm",
+      "title": "Dishonored: Breaking into Doctor Galvani's House - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/breaking-into-doctor-galvanis-house/z741a1",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.11jnjeq",
+      "title": "Dishonored: Finding Crowley in Dr Galvani's flat - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/finding-crowley-in-dr-galvanis-flat/ze41b7",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1q425vb",
+      "title": "Dishonored: Contaminating the bootleg elixir in the Bottle Street Gang's headquarters - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/contaminating-the-bootleg-elixir-in-the-bottle-street-gangs-head/z841a2",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.jgds2e",
+      "title": "Dishonored Game Guide - gamepressure.com",
+      "url": "https://www.gamepressure.com/dishonored/",
+      "publication": "gamepressure.com",
+      "type": "area-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.57ngw4",
+      "title": "Dishonored: Definitive Edition Maps - Trinity",
+      "url": "https://www.trinitymods.com/maps/dishonored",
+      "publication": "trinitymods.com",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1bz27io",
+      "title": "Dishonored · Definitive Edition contents",
+      "url": "https://store.steampowered.com/sub/31292/",
+      "publication": "store.steampowered.com",
+      "type": "publisher",
+      "checked": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,3180 @@
+{
+  "context": {
+    "active-use": {
+      "ru": "активное применение",
+      "en": "active use"
+    },
+    "addressable-target": {
+      "ru": "цель можно выбрать",
+      "en": "addressable target"
+    },
+    "adjacent-routes": {
+      "ru": "соседние пути",
+      "en": "adjacent routes"
+    },
+    "advanced-access": {
+      "ru": "поздний способ доступа",
+      "en": "advanced access"
+    },
+    "air-control": {
+      "ru": "управление в воздухе",
+      "en": "air control"
+    },
+    "alternate-docks": {
+      "ru": "другие места причала",
+      "en": "alternate docks"
+    },
+    "alternate-support": {
+      "ru": "запасная опора",
+      "en": "alternate support"
+    },
+    "alternative": {
+      "ru": "другой вариант",
+      "en": "alternative"
+    },
+    "anchor-below": {
+      "ru": "точка зацепа внизу",
+      "en": "anchor below"
+    },
+    "answer": {
+      "ru": "ответ",
+      "en": "answer"
+    },
+    "apparent-stop": {
+      "ru": "кажущийся тупик",
+      "en": "apparent stop"
+    },
+    "area-hazard": {
+      "ru": "опасная область",
+      "en": "area hazard"
+    },
+    "arrival": {
+      "ru": "прибытие",
+      "en": "arrival"
+    },
+    "arrival-point": {
+      "ru": "точка прибытия",
+      "en": "arrival point"
+    },
+    "barrier": {
+      "ru": "преграда",
+      "en": "barrier"
+    },
+    "blocked-boundary": {
+      "ru": "перекрытая граница",
+      "en": "blocked boundary"
+    },
+    "branches": {
+      "ru": "расходящиеся пути",
+      "en": "branches"
+    },
+    "breakable-boundary": {
+      "ru": "ломкая преграда",
+      "en": "breakable boundary"
+    },
+    "capability": {
+      "ru": "способность",
+      "en": "capability"
+    },
+    "carrier": {
+      "ru": "средство перемещения",
+      "en": "carrier"
+    },
+    "central-door": {
+      "ru": "центральная дверь",
+      "en": "central door"
+    },
+    "changed-surface": {
+      "ru": "изменившаяся поверхность",
+      "en": "changed surface"
+    },
+    "changed-threshold": {
+      "ru": "изменившийся порог",
+      "en": "changed threshold"
+    },
+    "clear-span": {
+      "ru": "свободный пролёт",
+      "en": "clear span"
+    },
+    "clear-underneath": {
+      "ru": "свободное место снизу",
+      "en": "clear underneath"
+    },
+    "closed-side": {
+      "ru": "закрытая сторона",
+      "en": "closed side"
+    },
+    "common-destination": {
+      "ru": "общее место прибытия",
+      "en": "common destination"
+    },
+    "common-goal": {
+      "ru": "общая цель",
+      "en": "common goal"
+    },
+    "companion": {
+      "ru": "спутник",
+      "en": "companion"
+    },
+    "comparable-volumes": {
+      "ru": "сопоставимые объёмы",
+      "en": "comparable volumes"
+    },
+    "concealed-space": {
+      "ru": "скрытое пространство",
+      "en": "concealed space"
+    },
+    "concealed-threshold": {
+      "ru": "скрытый порог",
+      "en": "concealed threshold"
+    },
+    "conditional-link": {
+      "ru": "переход с условием",
+      "en": "conditional link"
+    },
+    "conjunction": {
+      "ru": "сочетание требований",
+      "en": "conjunction"
+    },
+    "connected-roofs": {
+      "ru": "соединённые крыши",
+      "en": "connected roofs"
+    },
+    "consequence": {
+      "ru": "последствие",
+      "en": "consequence"
+    },
+    "contact": {
+      "ru": "контакт",
+      "en": "contact"
+    },
+    "continuous-support": {
+      "ru": "непрерывная опора",
+      "en": "continuous support"
+    },
+    "contrasting-regions": {
+      "ru": "контрастные области",
+      "en": "contrasting regions"
+    },
+    "corresponding-positions": {
+      "ru": "соответствующие позиции",
+      "en": "corresponding positions"
+    },
+    "counterpart": {
+      "ru": "парное место",
+      "en": "counterpart"
+    },
+    "coupled-decks": {
+      "ru": "связанные платформы",
+      "en": "coupled decks"
+    },
+    "credential": {
+      "ru": "подтверждение допуска",
+      "en": "credential"
+    },
+    "crossing": {
+      "ru": "переправа",
+      "en": "crossing"
+    },
+    "deliberate-break": {
+      "ru": "намеренный разрыв",
+      "en": "deliberate break"
+    },
+    "delivery": {
+      "ru": "доставка",
+      "en": "delivery"
+    },
+    "departure": {
+      "ru": "отправление",
+      "en": "departure"
+    },
+    "designated-threshold": {
+      "ru": "конкретный порог",
+      "en": "designated threshold"
+    },
+    "destination-set": {
+      "ru": "несколько пунктов назначения",
+      "en": "destination set"
+    },
+    "destructible-boundary": {
+      "ru": "разрушаемая граница",
+      "en": "destructible boundary"
+    },
+    "different-functions": {
+      "ru": "разные назначения",
+      "en": "different functions"
+    },
+    "directional-prop": {
+      "ru": "предмет указывает направление",
+      "en": "directional prop"
+    },
+    "displacement-trigger": {
+      "ru": "условие переноса",
+      "en": "displacement trigger"
+    },
+    "disruptive-event": {
+      "ru": "событие меняет привычный путь",
+      "en": "disruptive event"
+    },
+    "distinct-context": {
+      "ru": "другой контекст",
+      "en": "distinct context"
+    },
+    "distinct-destination": {
+      "ru": "иное место назначения",
+      "en": "distinct destination"
+    },
+    "distinct-exits": {
+      "ru": "различимые выходы",
+      "en": "distinct exits"
+    },
+    "distinct-heights": {
+      "ru": "разные высоты",
+      "en": "distinct heights"
+    },
+    "distinct-portals": {
+      "ru": "разные порталы",
+      "en": "distinct portals"
+    },
+    "distributed-goals": {
+      "ru": "цели в разных местах",
+      "en": "distributed goals"
+    },
+    "earned-authority": {
+      "ru": "полученное право",
+      "en": "earned authority"
+    },
+    "elevated-structure": {
+      "ru": "надземная конструкция",
+      "en": "elevated structure"
+    },
+    "elevated-support": {
+      "ru": "высокая опора",
+      "en": "elevated support"
+    },
+    "emergent-support": {
+      "ru": "новая опора",
+      "en": "emergent support"
+    },
+    "enclosed-height": {
+      "ru": "замкнутый объём по высоте",
+      "en": "enclosed height"
+    },
+    "entry-object": {
+      "ru": "предмет для входа",
+      "en": "entry object"
+    },
+    "established-arrivals": {
+      "ru": "знакомые точки прибытия",
+      "en": "established arrivals"
+    },
+    "event": {
+      "ru": "событие",
+      "en": "event"
+    },
+    "exchange": {
+      "ru": "обмен",
+      "en": "exchange"
+    },
+    "exclusive-loads": {
+      "ru": "взаимоисключающие нагрузки",
+      "en": "exclusive loads"
+    },
+    "existing-loop": {
+      "ru": "существующая петля",
+      "en": "existing loop"
+    },
+    "existing-opening": {
+      "ru": "существующий проём",
+      "en": "existing opening"
+    },
+    "expiring-opportunity": {
+      "ru": "ограниченная по времени возможность",
+      "en": "expiring opportunity"
+    },
+    "extended-space": {
+      "ru": "протяжённый участок",
+      "en": "extended space"
+    },
+    "external-state": {
+      "ru": "внешнее состояние",
+      "en": "external state"
+    },
+    "extraction": {
+      "ru": "эвакуация",
+      "en": "extraction"
+    },
+    "familiar-place": {
+      "ru": "знакомое место",
+      "en": "familiar place"
+    },
+    "far-side": {
+      "ru": "дальняя сторона",
+      "en": "far side"
+    },
+    "finite-effect": {
+      "ru": "ограниченный срок действия",
+      "en": "finite effect"
+    },
+    "first-contact": {
+      "ru": "первая встреча",
+      "en": "first contact"
+    },
+    "first-reward": {
+      "ru": "первая награда",
+      "en": "first reward"
+    },
+    "first-route": {
+      "ru": "начальный путь",
+      "en": "first route"
+    },
+    "force": {
+      "ru": "воздействие",
+      "en": "force"
+    },
+    "forced-motion": {
+      "ru": "вынужденное движение",
+      "en": "forced motion"
+    },
+    "free-movement": {
+      "ru": "свободное перемещение",
+      "en": "free movement"
+    },
+    "future-route": {
+      "ru": "будущий путь",
+      "en": "future route"
+    },
+    "hazard": {
+      "ru": "опасность",
+      "en": "hazard"
+    },
+    "hazard-or-view": {
+      "ru": "опасность или обзор",
+      "en": "hazard or view"
+    },
+    "height-choice": {
+      "ru": "выбор высоты",
+      "en": "height choice"
+    },
+    "hidden-target": {
+      "ru": "скрытая цель",
+      "en": "hidden target"
+    },
+    "high-side": {
+      "ru": "верхняя сторона",
+      "en": "high side"
+    },
+    "independent-approach": {
+      "ru": "независимый подход",
+      "en": "independent approach"
+    },
+    "indirect-route": {
+      "ru": "непрямой путь",
+      "en": "indirect route"
+    },
+    "information": {
+      "ru": "сведения",
+      "en": "information"
+    },
+    "interior-actuator": {
+      "ru": "управление изнутри",
+      "en": "interior actuator"
+    },
+    "interior-token": {
+      "ru": "предмет внутри",
+      "en": "interior token"
+    },
+    "intermediate-space": {
+      "ru": "промежуточное пространство",
+      "en": "intermediate space"
+    },
+    "landing-between": {
+      "ru": "промежуточная площадка",
+      "en": "landing between"
+    },
+    "later-enabler": {
+      "ru": "позднее условие доступа",
+      "en": "later enabler"
+    },
+    "lateral-edge": {
+      "ru": "боковая кромка",
+      "en": "lateral edge"
+    },
+    "lateral-exit": {
+      "ru": "боковой выход",
+      "en": "lateral exit"
+    },
+    "legible-location": {
+      "ru": "узнаваемое место",
+      "en": "legible location"
+    },
+    "line-of-effect": {
+      "ru": "линия действия",
+      "en": "line of effect"
+    },
+    "linked-opening": {
+      "ru": "связанный проём",
+      "en": "linked opening"
+    },
+    "lip": {
+      "ru": "край",
+      "en": "lip"
+    },
+    "liquid": {
+      "ru": "жидкость",
+      "en": "liquid"
+    },
+    "listening-point": {
+      "ru": "точка прослушивания",
+      "en": "listening point"
+    },
+    "local-feed": {
+      "ru": "местное питание",
+      "en": "local feed"
+    },
+    "local-focus": {
+      "ru": "местный ориентир",
+      "en": "local focus"
+    },
+    "local-height-change": {
+      "ru": "перепад внутри места",
+      "en": "local height change"
+    },
+    "local-prop": {
+      "ru": "местный предмет",
+      "en": "local prop"
+    },
+    "local-tool": {
+      "ru": "инструмент поблизости",
+      "en": "local tool"
+    },
+    "locked-outlet": {
+      "ru": "запертый выход",
+      "en": "locked outlet"
+    },
+    "lookup": {
+      "ru": "поиск по указателю",
+      "en": "lookup"
+    },
+    "lost-span": {
+      "ru": "утраченная переправа",
+      "en": "lost span"
+    },
+    "low-goal": {
+      "ru": "цель внизу",
+      "en": "low goal"
+    },
+    "lower-shelf": {
+      "ru": "нижняя полка",
+      "en": "lower shelf"
+    },
+    "lower-space": {
+      "ru": "нижний объём",
+      "en": "lower space"
+    },
+    "maintenance": {
+      "ru": "обслуживание",
+      "en": "maintenance"
+    },
+    "marked-threshold": {
+      "ru": "отмеченный порог",
+      "en": "marked threshold"
+    },
+    "matching-receiver": {
+      "ru": "подходящий приёмник",
+      "en": "matching receiver"
+    },
+    "measurable-progress": {
+      "ru": "видимый прогресс",
+      "en": "measurable progress"
+    },
+    "meeting-point": {
+      "ru": "место встречи",
+      "en": "meeting point"
+    },
+    "missing-space": {
+      "ru": "недостающий объём",
+      "en": "missing space"
+    },
+    "movable-floor": {
+      "ru": "подвижный пол",
+      "en": "movable floor"
+    },
+    "movable-goal": {
+      "ru": "перемещаемая цель",
+      "en": "movable goal"
+    },
+    "moving-cycle": {
+      "ru": "цикл движения",
+      "en": "moving cycle"
+    },
+    "moving-force": {
+      "ru": "движущая сила",
+      "en": "moving force"
+    },
+    "moving-structure": {
+      "ru": "подвижная конструкция",
+      "en": "moving structure"
+    },
+    "moving-support": {
+      "ru": "подвижная опора",
+      "en": "moving support"
+    },
+    "multiple-actions": {
+      "ru": "несколько действий",
+      "en": "multiple actions"
+    },
+    "multiple-approaches": {
+      "ru": "несколько подходов",
+      "en": "multiple approaches"
+    },
+    "multiple-prerequisites": {
+      "ru": "несколько условий",
+      "en": "multiple prerequisites"
+    },
+    "narrow-gap": {
+      "ru": "узкий зазор",
+      "en": "narrow gap"
+    },
+    "narrow-support": {
+      "ru": "узкая опора",
+      "en": "narrow support"
+    },
+    "nearby-set": {
+      "ru": "набор объектов поблизости",
+      "en": "nearby set"
+    },
+    "neighbouring-streets": {
+      "ru": "соседние улицы",
+      "en": "neighbouring streets"
+    },
+    "nested-boundaries": {
+      "ru": "границы одна внутри другой",
+      "en": "nested boundaries"
+    },
+    "new-level": {
+      "ru": "новый ярус",
+      "en": "new level"
+    },
+    "new-reading": {
+      "ru": "иная трактовка знакомого места",
+      "en": "new reading"
+    },
+    "obscured-support": {
+      "ru": "плохо заметная опора",
+      "en": "obscured support"
+    },
+    "obstacle": {
+      "ru": "препятствие",
+      "en": "obstacle"
+    },
+    "one-way-change": {
+      "ru": "необратимое изменение",
+      "en": "one way change"
+    },
+    "open-volume": {
+      "ru": "свободный объём",
+      "en": "open volume"
+    },
+    "opposed-supports": {
+      "ru": "опоры напротив друг друга",
+      "en": "opposed supports"
+    },
+    "outside-link": {
+      "ru": "внешняя связь",
+      "en": "outside link"
+    },
+    "outside-support": {
+      "ru": "внешняя опора",
+      "en": "outside support"
+    },
+    "overlapping-layers": {
+      "ru": "перекрывающиеся ярусы",
+      "en": "overlapping layers"
+    },
+    "overlook": {
+      "ru": "точка обзора",
+      "en": "overlook"
+    },
+    "owned-item": {
+      "ru": "предмет при герое",
+      "en": "owned item"
+    },
+    "partial-evidence": {
+      "ru": "неполные сведения",
+      "en": "partial evidence"
+    },
+    "pause-space": {
+      "ru": "место для остановки",
+      "en": "pause space"
+    },
+    "payoff": {
+      "ru": "результат обхода",
+      "en": "payoff"
+    },
+    "peripheral-source": {
+      "ru": "источник на периферии",
+      "en": "peripheral source"
+    },
+    "persistent-indicator": {
+      "ru": "устойчивый признак",
+      "en": "persistent indicator"
+    },
+    "persistent-stop": {
+      "ru": "сохраняемая остановка",
+      "en": "persistent stop"
+    },
+    "portable-load": {
+      "ru": "переносимый груз",
+      "en": "portable load"
+    },
+    "portable-support": {
+      "ru": "переносная опора",
+      "en": "portable support"
+    },
+    "portable-token": {
+      "ru": "переносимый предмет",
+      "en": "portable token"
+    },
+    "powered-barrier": {
+      "ru": "преграда с питанием",
+      "en": "powered barrier"
+    },
+    "priced-access": {
+      "ru": "платный доступ",
+      "en": "priced access"
+    },
+    "primary-bearing": {
+      "ru": "основное направление",
+      "en": "primary bearing"
+    },
+    "prior-condition": {
+      "ru": "прежнее условие",
+      "en": "prior condition"
+    },
+    "prior-gap": {
+      "ru": "прежний разрыв",
+      "en": "prior gap"
+    },
+    "protection": {
+      "ru": "защита",
+      "en": "protection"
+    },
+    "reachable-source": {
+      "ru": "доступный источник",
+      "en": "reachable source"
+    },
+    "rear-frontage": {
+      "ru": "тыльная сторона",
+      "en": "rear frontage"
+    },
+    "receiver": {
+      "ru": "приёмник",
+      "en": "receiver"
+    },
+    "receiver-classes": {
+      "ru": "виды приёмников",
+      "en": "receiver classes"
+    },
+    "receiving-point": {
+      "ru": "точка приёма",
+      "en": "receiving point"
+    },
+    "receiving-space": {
+      "ru": "пространство приёма",
+      "en": "receiving space"
+    },
+    "recovery": {
+      "ru": "восстановление",
+      "en": "recovery"
+    },
+    "recurring-hazard": {
+      "ru": "повторяющаяся опасность",
+      "en": "recurring hazard"
+    },
+    "reliable-landing": {
+      "ru": "надёжное приземление",
+      "en": "reliable landing"
+    },
+    "remembered-place": {
+      "ru": "место, которое запомнили",
+      "en": "remembered place"
+    },
+    "remote-effect": {
+      "ru": "действие на расстоянии",
+      "en": "remote effect"
+    },
+    "remote-object": {
+      "ru": "удалённый предмет",
+      "en": "remote object"
+    },
+    "remote-place": {
+      "ru": "удалённое место",
+      "en": "remote place"
+    },
+    "remote-sites": {
+      "ru": "удалённые точки",
+      "en": "remote sites"
+    },
+    "remote-task": {
+      "ru": "задача вдали",
+      "en": "remote task"
+    },
+    "removable-block": {
+      "ru": "устранимое препятствие",
+      "en": "removable block"
+    },
+    "repeated-rule": {
+      "ru": "повторяющаяся закономерность",
+      "en": "repeated rule"
+    },
+    "resource": {
+      "ru": "ресурс",
+      "en": "resource"
+    },
+    "restored-state": {
+      "ru": "восстановленное состояние",
+      "en": "restored state"
+    },
+    "restricted-area": {
+      "ru": "область с ограниченным доступом",
+      "en": "restricted area"
+    },
+    "return-point": {
+      "ru": "точка возврата",
+      "en": "return point"
+    },
+    "revisit": {
+      "ru": "повторный визит",
+      "en": "revisit"
+    },
+    "reward": {
+      "ru": "награда",
+      "en": "reward"
+    },
+    "role": {
+      "ru": "роль",
+      "en": "role"
+    },
+    "safe-position": {
+      "ru": "безопасная позиция",
+      "en": "safe position"
+    },
+    "safe-trial": {
+      "ru": "безопасная проба",
+      "en": "safe trial"
+    },
+    "safer-line": {
+      "ru": "более безопасный путь",
+      "en": "safer line"
+    },
+    "same-span": {
+      "ru": "тот же пролёт",
+      "en": "same span"
+    },
+    "second-boundary": {
+      "ru": "вторая граница",
+      "en": "second boundary"
+    },
+    "second-entry": {
+      "ru": "второй вход",
+      "en": "second entry"
+    },
+    "second-release": {
+      "ru": "второй способ открыть",
+      "en": "second release"
+    },
+    "secondary-dock": {
+      "ru": "запасной причал",
+      "en": "secondary dock"
+    },
+    "self-closing": {
+      "ru": "автоматическое закрытие",
+      "en": "self closing"
+    },
+    "separate-descents": {
+      "ru": "раздельные спуски",
+      "en": "separate descents"
+    },
+    "separated-control": {
+      "ru": "вынесенное управление",
+      "en": "separated control"
+    },
+    "sequence-of-turns": {
+      "ru": "последовательность поворотов",
+      "en": "sequence of turns"
+    },
+    "several-links": {
+      "ru": "несколько переходов",
+      "en": "several links"
+    },
+    "shared-anchor": {
+      "ru": "общий ориентир",
+      "en": "shared anchor"
+    },
+    "shared-boundary": {
+      "ru": "общая граница",
+      "en": "shared boundary"
+    },
+    "shared-budget": {
+      "ru": "общий запас",
+      "en": "shared budget"
+    },
+    "shared-clock": {
+      "ru": "общий отсчёт времени",
+      "en": "shared clock"
+    },
+    "shared-condition": {
+      "ru": "общее условие",
+      "en": "shared condition"
+    },
+    "shared-goal": {
+      "ru": "общая цель",
+      "en": "shared goal"
+    },
+    "shared-trigger": {
+      "ru": "общее пусковое действие",
+      "en": "shared trigger"
+    },
+    "signal": {
+      "ru": "сигнал",
+      "en": "signal"
+    },
+    "single-approach": {
+      "ru": "единственный подход",
+      "en": "single approach"
+    },
+    "size-change": {
+      "ru": "изменение размера",
+      "en": "size change"
+    },
+    "sound-source": {
+      "ru": "источник звука",
+      "en": "sound source"
+    },
+    "special-medium": {
+      "ru": "особая среда",
+      "en": "special medium"
+    },
+    "split": {
+      "ru": "развилка",
+      "en": "split"
+    },
+    "stable-landing": {
+      "ru": "устойчивая площадка",
+      "en": "stable landing"
+    },
+    "stable-ledge": {
+      "ru": "устойчивый уступ",
+      "en": "stable ledge"
+    },
+    "stable-reference": {
+      "ru": "неизменный ориентир",
+      "en": "stable reference"
+    },
+    "stacked-landings": {
+      "ru": "площадки одна над другой",
+      "en": "stacked landings"
+    },
+    "staged-targets": {
+      "ru": "последовательные цели",
+      "en": "staged targets"
+    },
+    "steering": {
+      "ru": "управление направлением",
+      "en": "steering"
+    },
+    "submerged-route": {
+      "ru": "затопленный путь",
+      "en": "submerged route"
+    },
+    "switchable-periods": {
+      "ru": "переключаемые периоды",
+      "en": "switchable periods"
+    },
+    "synthesis": {
+      "ru": "объединение сведений",
+      "en": "synthesis"
+    },
+    "tempting-line": {
+      "ru": "заманчивый путь",
+      "en": "tempting line"
+    },
+    "terminal": {
+      "ru": "конечная точка",
+      "en": "terminal"
+    },
+    "threshold": {
+      "ru": "порог",
+      "en": "threshold"
+    },
+    "token-classes": {
+      "ru": "виды ключей",
+      "en": "token classes"
+    },
+    "transparent-boundary": {
+      "ru": "прозрачная граница",
+      "en": "transparent boundary"
+    },
+    "traversable-building": {
+      "ru": "проходное здание",
+      "en": "traversable building"
+    },
+    "trigger": {
+      "ru": "пусковое условие",
+      "en": "trigger"
+    },
+    "underwater-opening": {
+      "ru": "подводный проём",
+      "en": "underwater opening"
+    },
+    "unoccupied-shaft": {
+      "ru": "свободная шахта",
+      "en": "unoccupied shaft"
+    },
+    "unplanned-order": {
+      "ru": "произвольный порядок",
+      "en": "unplanned order"
+    },
+    "unsafe-face": {
+      "ru": "опасная сторона",
+      "en": "unsafe face"
+    },
+    "upper-lip": {
+      "ru": "верхняя кромка",
+      "en": "upper lip"
+    },
+    "upper-opening": {
+      "ru": "верхний проём",
+      "en": "upper opening"
+    },
+    "usable-surface": {
+      "ru": "пригодная поверхность",
+      "en": "usable surface"
+    },
+    "vertical-carrier": {
+      "ru": "средство подъёма или спуска",
+      "en": "vertical carrier"
+    },
+    "vertical-drop": {
+      "ru": "перепад высоты",
+      "en": "vertical drop"
+    },
+    "visible-goal": {
+      "ru": "видимая цель",
+      "en": "visible goal"
+    },
+    "visible-lock": {
+      "ru": "видимый запор",
+      "en": "visible lock"
+    },
+    "visible-reference": {
+      "ru": "видимый ориентир",
+      "en": "visible reference"
+    },
+    "visible-supports": {
+      "ru": "видимые опоры",
+      "en": "visible supports"
+    },
+    "working-space": {
+      "ru": "рабочее пространство",
+      "en": "working space"
+    }
+  },
+  "local": {
+    "abbey-disguise": {
+      "ru": "одежда служителя аббатства",
+      "en": "abbey disguise"
+    },
+    "access-granted": {
+      "ru": "доступ разрешён",
+      "en": "access granted"
+    },
+    "admission": {
+      "ru": "допуск",
+      "en": "admission"
+    },
+    "admitted": {
+      "ru": "герой допущен",
+      "en": "admitted"
+    },
+    "air-reach": {
+      "ru": "хватает дальности в воздухе",
+      "en": "sufficient reach in the air"
+    },
+    "airlock": {
+      "ru": "шлюз",
+      "en": "airlock"
+    },
+    "airlock-enabled": {
+      "ru": "шлюз включён",
+      "en": "airlock enabled"
+    },
+    "alarm-panel-used": {
+      "ru": "панель тревоги использована",
+      "en": "alarm panel used"
+    },
+    "alley-key": {
+      "ru": "ключ от переулка",
+      "en": "alley key"
+    },
+    "ally-key": {
+      "ru": "ключ союзника",
+      "en": "ally key"
+    },
+    "altar-registered": {
+      "ru": "алтарь зарегистрирован",
+      "en": "altar registered"
+    },
+    "alternate-resolution": {
+      "ru": "иной исход",
+      "en": "alternate resolution"
+    },
+    "anchor": {
+      "ru": "опора",
+      "en": "anchor"
+    },
+    "apartment-key": {
+      "ru": "ключ от квартиры",
+      "en": "apartment key"
+    },
+    "aquarium-broken": {
+      "ru": "аквариум разбит",
+      "en": "aquarium broken"
+    },
+    "archive-key": {
+      "ru": "ключ от архива",
+      "en": "archive key"
+    },
+    "armed": {
+      "ru": "устройство подготовлено",
+      "en": "armed"
+    },
+    "armory-key": {
+      "ru": "ключ от оружейной",
+      "en": "armory key"
+    },
+    "artorias-ring-equipped": {
+      "ru": "кольцо Арториаса надето",
+      "en": "Artorias ring equipped"
+    },
+    "authorization": {
+      "ru": "разрешение",
+      "en": "authorization"
+    },
+    "azure-torch": {
+      "ru": "лазурный факел",
+      "en": "azure torch"
+    },
+    "backup-restored": {
+      "ru": "копия восстановлена",
+      "en": "backup restored"
+    },
+    "balcony-access": {
+      "ru": "есть выход на балкон",
+      "en": "balcony access"
+    },
+    "balcony-key": {
+      "ru": "ключ от балкона",
+      "en": "balcony key"
+    },
+    "barrel-crossing": {
+      "ru": "переход по бочкам",
+      "en": "barrel crossing"
+    },
+    "barrier-off": {
+      "ru": "преграда отключена",
+      "en": "barrier off"
+    },
+    "basement-credentials": {
+      "ru": "данные доступа из подвала",
+      "en": "basement credentials"
+    },
+    "basement-key": {
+      "ru": "ключ от подвала",
+      "en": "basement key"
+    },
+    "beach": {
+      "ru": "берег",
+      "en": "beach"
+    },
+    "beacon-lit": {
+      "ru": "маяк зажжён",
+      "en": "beacon lit"
+    },
+    "beast-defeated": {
+      "ru": "зверь побеждён",
+      "en": "beast defeated"
+    },
+    "before-deadline": {
+      "ru": "до конца отсчёта",
+      "en": "before deadline"
+    },
+    "bell-offered": {
+      "ru": "колокольчик поднесён",
+      "en": "bell offered"
+    },
+    "bell-struck": {
+      "ru": "колокол прозвучал",
+      "en": "bell struck"
+    },
+    "below-decks-key": {
+      "ru": "ключ от нижней палубы",
+      "en": "below decks key"
+    },
+    "blade-equipped": {
+      "ru": "клинок в руках",
+      "en": "blade equipped"
+    },
+    "blast-key": {
+      "ru": "ключ от защитной двери",
+      "en": "blast door key"
+    },
+    "blink": {
+      "ru": "перенос",
+      "en": "Blink"
+    },
+    "block-code": {
+      "ru": "код секции",
+      "en": "block code"
+    },
+    "boards-broken": {
+      "ru": "доски сломаны",
+      "en": "boards broken"
+    },
+    "boat-key": {
+      "ru": "ключ от лодки",
+      "en": "boat key"
+    },
+    "body-moved": {
+      "ru": "тело перенесено",
+      "en": "body moved"
+    },
+    "body-touched": {
+      "ru": "касание тела",
+      "en": "body touched"
+    },
+    "book-used": {
+      "ru": "книга использована",
+      "en": "book used"
+    },
+    "booth-code": {
+      "ru": "код будки",
+      "en": "booth code"
+    },
+    "both-channels-engaged": {
+      "ru": "задействованы оба канала",
+      "en": "both channels engaged"
+    },
+    "box-cleared": {
+      "ru": "ящик убран",
+      "en": "box cleared"
+    },
+    "brain-dropped": {
+      "ru": "мозг сброшен вниз",
+      "en": "brain dropped"
+    },
+    "brakes-released": {
+      "ru": "тормоза отпущены",
+      "en": "brakes released"
+    },
+    "breach": {
+      "ru": "пролом",
+      "en": "breach"
+    },
+    "breach-open": {
+      "ru": "пролом открыт",
+      "en": "breach open"
+    },
+    "bridge-broken": {
+      "ru": "мост разрушен",
+      "en": "bridge broken"
+    },
+    "bridge-open": {
+      "ru": "мост открыт",
+      "en": "bridge open"
+    },
+    "bridge-side": {
+      "ru": "со стороны моста",
+      "en": "bridge side"
+    },
+    "broken-pendant": {
+      "ru": "сломанная подвеска",
+      "en": "broken pendant"
+    },
+    "broken-window": {
+      "ru": "разбитое окно",
+      "en": "broken window"
+    },
+    "button": {
+      "ru": "кнопка",
+      "en": "button"
+    },
+    "cage-climb": {
+      "ru": "подъём по клетке",
+      "en": "cage climb"
+    },
+    "cage-key": {
+      "ru": "ключ от клетки",
+      "en": "cage key"
+    },
+    "cage-open": {
+      "ru": "клетка открыта",
+      "en": "cage open"
+    },
+    "call-answered": {
+      "ru": "на звонок ответили",
+      "en": "call answered"
+    },
+    "candelabrum-used": {
+      "ru": "подсвечник приведён в действие",
+      "en": "candelabrum used"
+    },
+    "captive-freed": {
+      "ru": "пленник освобождён",
+      "en": "captive freed"
+    },
+    "card-collected": {
+      "ru": "карточка собрана",
+      "en": "card collected"
+    },
+    "card-taken": {
+      "ru": "карточка взята",
+      "en": "card taken"
+    },
+    "cargo-docked": {
+      "ru": "контейнер пристыкован",
+      "en": "cargo docked"
+    },
+    "carp-event": {
+      "ru": "событие с карпом",
+      "en": "carp event"
+    },
+    "carriage-code": {
+      "ru": "код экипажа",
+      "en": "carriage code"
+    },
+    "carry-required": {
+      "ru": "требуется переноска",
+      "en": "carry required"
+    },
+    "case-open": {
+      "ru": "футляр открыт",
+      "en": "case open"
+    },
+    "castle-side": {
+      "ru": "со стороны замка",
+      "en": "castle side"
+    },
+    "castle-stops-offline": {
+      "ru": "точки прибытия в замке недоступны",
+      "en": "castle arrivals disabled"
+    },
+    "catwalk": {
+      "ru": "технический мостик",
+      "en": "catwalk"
+    },
+    "ceaseless-defeated": {
+      "ru": "Неутомимый Воин побеждён",
+      "en": "Ceaseless Discharge defeated"
+    },
+    "celestial-dial": {
+      "ru": "небесный циферблат",
+      "en": "celestial dial"
+    },
+    "cell-identified": {
+      "ru": "камера найдена",
+      "en": "cell identified"
+    },
+    "cell-key": {
+      "ru": "ключ от камеры",
+      "en": "cell key"
+    },
+    "cell-open": {
+      "ru": "камера открыта",
+      "en": "cell open"
+    },
+    "chain-climb": {
+      "ru": "подъём по цепи",
+      "en": "chain climb"
+    },
+    "channel-clear": {
+      "ru": "канал свободен",
+      "en": "channel clear"
+    },
+    "chaos-servant-rank-two": {
+      "ru": "второй ранг Слуги Хаоса",
+      "en": "Chaos Servant rank two"
+    },
+    "clamps-broken": {
+      "ru": "крепления сломаны",
+      "en": "clamps broken"
+    },
+    "climb": {
+      "ru": "подъём",
+      "en": "climb"
+    },
+    "code": {
+      "ru": "код",
+      "en": "code"
+    },
+    "code-known": {
+      "ru": "код известен",
+      "en": "code known"
+    },
+    "code-learned": {
+      "ru": "код найден",
+      "en": "code learned"
+    },
+    "coffins-broken": {
+      "ru": "гробы разбиты",
+      "en": "coffins broken"
+    },
+    "combination": {
+      "ru": "комбинация",
+      "en": "combination"
+    },
+    "companion-lost": {
+      "ru": "спутник утрачен",
+      "en": "companion lost"
+    },
+    "compartment-open": {
+      "ru": "отсек открыт",
+      "en": "compartment open"
+    },
+    "computer-enabled": {
+      "ru": "компьютер включён",
+      "en": "computer enabled"
+    },
+    "conference-card": {
+      "ru": "пропуск в переговорную",
+      "en": "conference card"
+    },
+    "console": {
+      "ru": "пульт",
+      "en": "console"
+    },
+    "contact-made": {
+      "ru": "контакт установлен",
+      "en": "contact made"
+    },
+    "contact-met": {
+      "ru": "встреча с посредником",
+      "en": "contact met"
+    },
+    "container-number": {
+      "ru": "номер контейнера",
+      "en": "container number"
+    },
+    "control-used": {
+      "ru": "управление задействовано",
+      "en": "control used"
+    },
+    "controls-enabled": {
+      "ru": "управление включено",
+      "en": "controls enabled"
+    },
+    "cooled": {
+      "ru": "температура снижена",
+      "en": "cooled"
+    },
+    "correct-container": {
+      "ru": "нужный контейнер",
+      "en": "correct container"
+    },
+    "correct-pair": {
+      "ru": "верная пара",
+      "en": "correct pair"
+    },
+    "cover-key": {
+      "ru": "ключ от кожуха",
+      "en": "cover key"
+    },
+    "crank-turned": {
+      "ru": "рукоять повёрнута",
+      "en": "crank turned"
+    },
+    "crate": {
+      "ru": "ящик",
+      "en": "crate"
+    },
+    "crates-cleared": {
+      "ru": "ящики убраны",
+      "en": "crates cleared"
+    },
+    "credential-scroll": {
+      "ru": "грамота о допуске",
+      "en": "credential scroll"
+    },
+    "crest": {
+      "ru": "герб",
+      "en": "crest"
+    },
+    "crew-key": {
+      "ru": "ключ от жилого модуля",
+      "en": "crew key"
+    },
+    "crowley-investigated": {
+      "ru": "сведения о Кроули получены",
+      "en": "Crowley investigated"
+    },
+    "crown-equipped": {
+      "ru": "корона надета",
+      "en": "crown equipped"
+    },
+    "crypt-open": {
+      "ru": "склеп открыт",
+      "en": "crypt open"
+    },
+    "cups-seal": {
+      "ru": "печать чаш",
+      "en": "cups seal"
+    },
+    "dash": {
+      "ru": "рывок",
+      "en": "dash"
+    },
+    "data-collected": {
+      "ru": "данные собраны",
+      "en": "data collected"
+    },
+    "device-installed": {
+      "ru": "устройство установлено",
+      "en": "device installed"
+    },
+    "device-key": {
+      "ru": "ключ от устройства",
+      "en": "device key"
+    },
+    "device-powered": {
+      "ru": "питание подано",
+      "en": "device powered"
+    },
+    "digits-inspected": {
+      "ru": "цифры изучены",
+      "en": "digits inspected"
+    },
+    "direction-changed": {
+      "ru": "направление изменено",
+      "en": "direction changed"
+    },
+    "disk-carried": {
+      "ru": "диск перенесён",
+      "en": "disk carried"
+    },
+    "displace": {
+      "ru": "перемещение к метке",
+      "en": "Displace"
+    },
+    "dive": {
+      "ru": "погружение",
+      "en": "dive"
+    },
+    "diverter-ready": {
+      "ru": "узел восстановлен",
+      "en": "diverter ready"
+    },
+    "dock-command": {
+      "ru": "команда стыковки",
+      "en": "dock command"
+    },
+    "door-controlled": {
+      "ru": "дверью можно управлять",
+      "en": "door controlled"
+    },
+    "door-note": {
+      "ru": "записка на двери",
+      "en": "door note"
+    },
+    "door-open": {
+      "ru": "дверь открыта",
+      "en": "door open"
+    },
+    "door-ready": {
+      "ru": "дверь готова к открытию",
+      "en": "door ready"
+    },
+    "doors-breached": {
+      "ru": "двери взломаны",
+      "en": "doors breached"
+    },
+    "drained": {
+      "ru": "вода спущена",
+      "en": "drained"
+    },
+    "duct-access": {
+      "ru": "доступ к воздуховоду",
+      "en": "duct access"
+    },
+    "duct-open": {
+      "ru": "воздуховод открыт",
+      "en": "duct open"
+    },
+    "dumbwaiter-key": {
+      "ru": "ключ от грузового подъёмника",
+      "en": "dumbwaiter key"
+    },
+    "dusk-freed": {
+      "ru": "Заря освобождена",
+      "en": "Dusk freed"
+    },
+    "eave": {
+      "ru": "карниз",
+      "en": "eave"
+    },
+    "egg-released": {
+      "ru": "яйцо освобождено",
+      "en": "egg released"
+    },
+    "eggs-collected": {
+      "ru": "яйца собраны",
+      "en": "eggs collected"
+    },
+    "eight-seals": {
+      "ru": "восемь печатей",
+      "en": "eight seals"
+    },
+    "elevator-active": {
+      "ru": "лифт работает",
+      "en": "elevator active"
+    },
+    "emily-met": {
+      "ru": "встреча с Эмили",
+      "en": "Emily met"
+    },
+    "emissary-defeated": {
+      "ru": "посланник побеждён",
+      "en": "emissary defeated"
+    },
+    "emp": {
+      "ru": "импульс ЭМИ",
+      "en": "EMP"
+    },
+    "enhancement": {
+      "ru": "усиление",
+      "en": "enhancement"
+    },
+    "enter-in-motion": {
+      "ru": "вход во время движения",
+      "en": "enter in motion"
+    },
+    "equipment-reassigned": {
+      "ru": "оборудование переключено",
+      "en": "equipment reassigned"
+    },
+    "evidence-read": {
+      "ru": "свидетельство изучено",
+      "en": "evidence read"
+    },
+    "exit-alignment": {
+      "ru": "совмещение с выходом",
+      "en": "exit alignment"
+    },
+    "exit-code": {
+      "ru": "код выхода",
+      "en": "exit code"
+    },
+    "expert": {
+      "ru": "сложность «Эксперт»",
+      "en": "Expert difficulty"
+    },
+    "explosive-planted": {
+      "ru": "заряд размещён",
+      "en": "explosive planted"
+    },
+    "face-open": {
+      "ru": "циферблат открыт",
+      "en": "clock face open"
+    },
+    "faction-answer": {
+      "ru": "ответ фракции",
+      "en": "faction answer"
+    },
+    "false-window-broken": {
+      "ru": "ложное окно разбито",
+      "en": "false window broken"
+    },
+    "fan-paused": {
+      "ru": "вентилятор приостановлен",
+      "en": "fan paused"
+    },
+    "fan-route": {
+      "ru": "проход у вентилятора",
+      "en": "fan route"
+    },
+    "far-reach": {
+      "ru": "притяжение",
+      "en": "Far Reach"
+    },
+    "far-side": {
+      "ru": "дальняя сторона",
+      "en": "far side"
+    },
+    "father-bell": {
+      "ru": "колокольчик отца",
+      "en": "father bell"
+    },
+    "fee": {
+      "ru": "плата",
+      "en": "fee"
+    },
+    "fee-paid": {
+      "ru": "уплачено",
+      "en": "fee paid"
+    },
+    "field-paused": {
+      "ru": "поле временно отключено",
+      "en": "field paused"
+    },
+    "filled-tank": {
+      "ru": "полный бак",
+      "en": "filled tank"
+    },
+    "final-switch": {
+      "ru": "последний выключатель",
+      "en": "final switch"
+    },
+    "first-key": {
+      "ru": "первый ключ",
+      "en": "first key"
+    },
+    "first-wall": {
+      "ru": "первая стена",
+      "en": "first wall"
+    },
+    "fish-possession": {
+      "ru": "вселение в рыбу",
+      "en": "fish possession"
+    },
+    "five-switches": {
+      "ru": "пять переключателей",
+      "en": "five switches"
+    },
+    "five-trident-keys": {
+      "ru": "пять ключей-трезубцев",
+      "en": "five trident keys"
+    },
+    "floor-broken": {
+      "ru": "пол проломлен",
+      "en": "floor broken"
+    },
+    "floor-crossed": {
+      "ru": "пересечение пола",
+      "en": "floor crossed"
+    },
+    "floor-mark": {
+      "ru": "знак на полу",
+      "en": "floor mark"
+    },
+    "foam": {
+      "ru": "пена",
+      "en": "foam"
+    },
+    "foam-cleared": {
+      "ru": "пена расчищена",
+      "en": "foam cleared"
+    },
+    "foam-seal-removed": {
+      "ru": "заглушка из пены удалена",
+      "en": "foam seal removed"
+    },
+    "fog-cleared": {
+      "ru": "туман рассеялся",
+      "en": "fog cleared"
+    },
+    "fog-gate-gone": {
+      "ru": "туманная преграда снята",
+      "en": "fog gate gone"
+    },
+    "foresight": {
+      "ru": "предвидение",
+      "en": "Foresight"
+    },
+    "four-clues": {
+      "ru": "четыре улики",
+      "en": "four clues"
+    },
+    "four-dark-slates": {
+      "ru": "четыре тёмные плиты",
+      "en": "four dark slates"
+    },
+    "four-disabled": {
+      "ru": "четыре отключения",
+      "en": "four disabled"
+    },
+    "four-slates": {
+      "ru": "четыре плиты",
+      "en": "four slates"
+    },
+    "four-talismans": {
+      "ru": "четыре талисмана",
+      "en": "four talismans"
+    },
+    "free-counterpart": {
+      "ru": "соответствующее место свободно",
+      "en": "free counterpart"
+    },
+    "free-ladder": {
+      "ru": "свободная лестница",
+      "en": "free ladder"
+    },
+    "freezer-locked": {
+      "ru": "морозильник заперт",
+      "en": "freezer locked"
+    },
+    "front-key": {
+      "ru": "ключ от парадного входа",
+      "en": "front key"
+    },
+    "front-stairs": {
+      "ru": "парадная лестница",
+      "en": "front stairs"
+    },
+    "fuel-removed": {
+      "ru": "топливо извлечено",
+      "en": "fuel removed"
+    },
+    "gate-access": {
+      "ru": "допуск к воротам",
+      "en": "gate access"
+    },
+    "gate-b-open": {
+      "ru": "ворота B открыты",
+      "en": "gate B open"
+    },
+    "gate-broken": {
+      "ru": "ворота разбиты",
+      "en": "gate broken"
+    },
+    "gate-key": {
+      "ru": "ключ от ворот",
+      "en": "gate key"
+    },
+    "gate-open": {
+      "ru": "ворота открыты",
+      "en": "gate open"
+    },
+    "gate-shut": {
+      "ru": "ворота закрыты",
+      "en": "gate shut"
+    },
+    "giant-door-key": {
+      "ru": "ключ от большой двери",
+      "en": "giant door key"
+    },
+    "glass-broken": {
+      "ru": "стекло разбито",
+      "en": "glass broken"
+    },
+    "glide-chain": {
+      "ru": "связка планирований",
+      "en": "glide chain"
+    },
+    "grapple": {
+      "ru": "зацеп крюком",
+      "en": "grapple"
+    },
+    "grate-open": {
+      "ru": "решётка открыта",
+      "en": "grate open"
+    },
+    "gravity-lost": {
+      "ru": "гравитация отсутствует",
+      "en": "gravity lost"
+    },
+    "grille-open": {
+      "ru": "решётчатая дверь открыта",
+      "en": "grille open"
+    },
+    "grip": {
+      "ru": "захват",
+      "en": "grip"
+    },
+    "guard-key": {
+      "ru": "ключ охраны",
+      "en": "guard key"
+    },
+    "guard-window": {
+      "ru": "окно поста охраны",
+      "en": "guard window"
+    },
+    "guarded-deck": {
+      "ru": "охраняемый настил",
+      "en": "guarded deck"
+    },
+    "guardian-defeated": {
+      "ru": "страж побеждён",
+      "en": "guardian defeated"
+    },
+    "gwyn-defeated": {
+      "ru": "Гвин побеждён",
+      "en": "Gwyn defeated"
+    },
+    "hangar-code": {
+      "ru": "код ангара",
+      "en": "hangar code"
+    },
+    "harbour": {
+      "ru": "гавань",
+      "en": "harbour"
+    },
+    "hard": {
+      "ru": "высокая сложность",
+      "en": "Hard difficulty"
+    },
+    "hatch-key": {
+      "ru": "ключ от люка",
+      "en": "hatch key"
+    },
+    "hatch-open": {
+      "ru": "люк открыт",
+      "en": "hatch open"
+    },
+    "heir-called": {
+      "ru": "наследник позван",
+      "en": "heir called"
+    },
+    "hidden-access": {
+      "ru": "тайный вход",
+      "en": "hidden access"
+    },
+    "high-enhancement": {
+      "ru": "сильное усиление прыжка",
+      "en": "high jump enhancement"
+    },
+    "high-priest-hammer": {
+      "ru": "молот верховного жреца",
+      "en": "high priest hammer"
+    },
+    "high-route": {
+      "ru": "верхний путь",
+      "en": "high route"
+    },
+    "hostages-freed": {
+      "ru": "заложники освобождены",
+      "en": "hostages freed"
+    },
+    "hotel-access": {
+      "ru": "доступ в отель",
+      "en": "hotel access"
+    },
+    "house-crossed": {
+      "ru": "дом пройден насквозь",
+      "en": "house crossed"
+    },
+    "house-key": {
+      "ru": "ключ от дома",
+      "en": "house key"
+    },
+    "hunter-emblem": {
+      "ru": "эмблема охотника",
+      "en": "hunter emblem"
+    },
+    "hunter-eye": {
+      "ru": "глаз охотника",
+      "en": "hunter eye"
+    },
+    "infested-house": {
+      "ru": "заражённый дом",
+      "en": "infested house"
+    },
+    "inner-access": {
+      "ru": "допуск внутрь",
+      "en": "inner access"
+    },
+    "inner-button": {
+      "ru": "внутренняя кнопка",
+      "en": "inner button"
+    },
+    "inner-control": {
+      "ru": "внутренний механизм доступен",
+      "en": "inner control"
+    },
+    "inner-lever": {
+      "ru": "внутренний рычаг",
+      "en": "inner lever"
+    },
+    "inner-switch": {
+      "ru": "внутренний выключатель",
+      "en": "inner switch"
+    },
+    "inside-lever": {
+      "ru": "рычаг внутри",
+      "en": "inside lever"
+    },
+    "inside-painting": {
+      "ru": "внутри картины",
+      "en": "inside painting"
+    },
+    "inside-release": {
+      "ru": "открытие изнутри",
+      "en": "inside release"
+    },
+    "insulated-box": {
+      "ru": "изолированный блок",
+      "en": "insulated box"
+    },
+    "invasion": {
+      "ru": "вторжение",
+      "en": "invasion"
+    },
+    "invitation": {
+      "ru": "приглашение",
+      "en": "invitation"
+    },
+    "item-replaced": {
+      "ru": "предмет подменён",
+      "en": "item replaced"
+    },
+    "keeper-key": {
+      "ru": "ключ привратника",
+      "en": "keeper key"
+    },
+    "key": {
+      "ru": "ключ",
+      "en": "key"
+    },
+    "keycard": {
+      "ru": "ключ-карта",
+      "en": "keycard"
+    },
+    "kiln-open": {
+      "ru": "горнило открыто",
+      "en": "kiln open"
+    },
+    "kings-defeated": {
+      "ru": "короли побеждены",
+      "en": "kings defeated"
+    },
+    "kite-raised": {
+      "ru": "воздушный змей поднят",
+      "en": "kite raised"
+    },
+    "knight-met": {
+      "ru": "встреча с рыцарем",
+      "en": "knight met"
+    },
+    "knock": {
+      "ru": "стук",
+      "en": "knock"
+    },
+    "ladder-down": {
+      "ru": "лестница опущена",
+      "en": "ladder down"
+    },
+    "ladder-reached": {
+      "ru": "достигнута лестница",
+      "en": "ladder reached"
+    },
+    "lamp-found": {
+      "ru": "лампа найдена",
+      "en": "lamp found"
+    },
+    "lamp-used": {
+      "ru": "лампа использована",
+      "en": "lamp used"
+    },
+    "lantern": {
+      "ru": "фонарь",
+      "en": "lantern"
+    },
+    "lantern-used": {
+      "ru": "фонарь использован",
+      "en": "lantern used"
+    },
+    "launch-button": {
+      "ru": "кнопка запуска",
+      "en": "launch button"
+    },
+    "launch-changed": {
+      "ru": "цель изменена",
+      "en": "launch changed"
+    },
+    "layer-lever": {
+      "ru": "рычаг яруса",
+      "en": "layer lever"
+    },
+    "lead-found": {
+      "ru": "след найден",
+      "en": "lead found"
+    },
+    "lenses": {
+      "ru": "линзы",
+      "en": "lenses"
+    },
+    "lever": {
+      "ru": "рычаг",
+      "en": "lever"
+    },
+    "lever-part": {
+      "ru": "часть рычага",
+      "en": "lever part"
+    },
+    "lever-turned": {
+      "ru": "рычаг повёрнут",
+      "en": "lever turned"
+    },
+    "lever-used": {
+      "ru": "рычаг задействован",
+      "en": "lever used"
+    },
+    "library-key": {
+      "ru": "ключ от библиотеки",
+      "en": "library key"
+    },
+    "lift": {
+      "ru": "лифт",
+      "en": "lift"
+    },
+    "lift-active": {
+      "ru": "лифт работает",
+      "en": "lift active"
+    },
+    "lift-code": {
+      "ru": "код лифта",
+      "en": "lift code"
+    },
+    "lift-down": {
+      "ru": "лифт внизу",
+      "en": "lift down"
+    },
+    "lift-key": {
+      "ru": "ключ от лифта",
+      "en": "lift key"
+    },
+    "lift-online": {
+      "ru": "лифт в сети",
+      "en": "lift online"
+    },
+    "lift-raised": {
+      "ru": "лифт поднят",
+      "en": "lift raised"
+    },
+    "lift-spare": {
+      "ru": "деталь у лифта",
+      "en": "spare by the lift"
+    },
+    "light-on": {
+      "ru": "свет включён",
+      "en": "light on"
+    },
+    "lizzy-found": {
+      "ru": "Лиззи найдена",
+      "en": "Lizzy found"
+    },
+    "local-switch": {
+      "ru": "местный выключатель",
+      "en": "local switch"
+    },
+    "lockdown-ended": {
+      "ru": "блокировка снята",
+      "en": "lockdown ended"
+    },
+    "lockpick": {
+      "ru": "отмычка",
+      "en": "lockpick"
+    },
+    "lockpicks": {
+      "ru": "отмычки",
+      "en": "lockpicks"
+    },
+    "long-jump": {
+      "ru": "длинный прыжок",
+      "en": "long jump"
+    },
+    "loose-bricks": {
+      "ru": "незакреплённые кирпичи",
+      "en": "loose bricks"
+    },
+    "lords-offered": {
+      "ru": "души владык поднесены",
+      "en": "lord souls offered"
+    },
+    "lordvessel": {
+      "ru": "великая чаша",
+      "en": "Lordvessel"
+    },
+    "lower-alignment": {
+      "ru": "нижнее совмещение",
+      "en": "lower alignment"
+    },
+    "lower-route": {
+      "ru": "нижний путь",
+      "en": "lower route"
+    },
+    "lower-side": {
+      "ru": "со стороны нижнего яруса",
+      "en": "lower side"
+    },
+    "lunarium-key": {
+      "ru": "ключ от лунария",
+      "en": "lunarium key"
+    },
+    "lunarium-open": {
+      "ru": "лунарий открыт",
+      "en": "lunarium open"
+    },
+    "main-key": {
+      "ru": "основной ключ",
+      "en": "main key"
+    },
+    "mantle": {
+      "ru": "подтягивание на край",
+      "en": "mantle"
+    },
+    "manual-removal": {
+      "ru": "снятие вручную",
+      "en": "manual removal"
+    },
+    "map": {
+      "ru": "карта",
+      "en": "map"
+    },
+    "maps-read": {
+      "ru": "карты прочитаны",
+      "en": "maps read"
+    },
+    "mask": {
+      "ru": "маска",
+      "en": "mask"
+    },
+    "master-key": {
+      "ru": "универсальный ключ",
+      "en": "master key"
+    },
+    "match-ready": {
+      "ru": "матч готов к началу",
+      "en": "match ready"
+    },
+    "matching-recording": {
+      "ru": "подходящая запись",
+      "en": "matching recording"
+    },
+    "meal-searched": {
+      "ru": "еда осмотрена",
+      "en": "meal searched"
+    },
+    "mechanism-solved": {
+      "ru": "задача механизма решена",
+      "en": "mechanism solved"
+    },
+    "mechanism-used": {
+      "ru": "механизм задействован",
+      "en": "mechanism used"
+    },
+    "memory-changed": {
+      "ru": "воспоминание изменилось",
+      "en": "memory changed"
+    },
+    "message-read": {
+      "ru": "сообщение прочитано",
+      "en": "message read"
+    },
+    "mimic": {
+      "ru": "подражание",
+      "en": "mimic"
+    },
+    "mindy-helped": {
+      "ru": "оказана помощь Минди",
+      "en": "Mindy helped"
+    },
+    "moving-cage": {
+      "ru": "движущаяся клетка",
+      "en": "moving cage"
+    },
+    "murus-tasks-done": {
+      "ru": "поручения Муруса выполнены",
+      "en": "Murus tasks complete"
+    },
+    "nest-used": {
+      "ru": "гнездо использовано",
+      "en": "nest used"
+    },
+    "noble-defeated": {
+      "ru": "вельможа побеждён",
+      "en": "noble defeated"
+    },
+    "normal": {
+      "ru": "обычная сложность",
+      "en": "Normal difficulty"
+    },
+    "note-obtained": {
+      "ru": "записка получена",
+      "en": "note obtained"
+    },
+    "note-read": {
+      "ru": "записка прочитана",
+      "en": "note read"
+    },
+    "office-key": {
+      "ru": "ключ от кабинета",
+      "en": "office key"
+    },
+    "oil": {
+      "ru": "масло",
+      "en": "oil"
+    },
+    "oil-removed": {
+      "ru": "масло извлечено",
+      "en": "oil removed"
+    },
+    "on-foot": {
+      "ru": "пешком",
+      "en": "on foot"
+    },
+    "other-alignment": {
+      "ru": "иное совмещение",
+      "en": "other alignment"
+    },
+    "outpost-key": {
+      "ru": "ключ от поста",
+      "en": "outpost key"
+    },
+    "overseer-disguise": {
+      "ru": "одежда смотрителя",
+      "en": "overseer disguise"
+    },
+    "owl-key": {
+      "ru": "ключ Филина",
+      "en": "Owl's key"
+    },
+    "painting-open": {
+      "ru": "проход через картину открыт",
+      "en": "painting open"
+    },
+    "pane-broken": {
+      "ru": "оконное стекло разбито",
+      "en": "pane broken"
+    },
+    "panel-open": {
+      "ru": "панель открыта",
+      "en": "panel open"
+    },
+    "pantry-passage": {
+      "ru": "проход в кладовой",
+      "en": "pantry passage"
+    },
+    "parish-side": {
+      "ru": "со стороны прихода",
+      "en": "parish side"
+    },
+    "passage-enabled": {
+      "ru": "проход доступен",
+      "en": "passage enabled"
+    },
+    "passage-open": {
+      "ru": "проход открыт",
+      "en": "passage open"
+    },
+    "passage-temporary": {
+      "ru": "временный проход",
+      "en": "passage temporary"
+    },
+    "passing-train": {
+      "ru": "проходящий поезд",
+      "en": "passing train"
+    },
+    "password": {
+      "ru": "пароль",
+      "en": "password"
+    },
+    "pay-fee": {
+      "ru": "внести плату",
+      "en": "pay fee"
+    },
+    "peculiar-doll": {
+      "ru": "странная кукла",
+      "en": "peculiar doll"
+    },
+    "period-changed": {
+      "ru": "период сменился",
+      "en": "period changed"
+    },
+    "personal-key": {
+      "ru": "личный ключ",
+      "en": "personal key"
+    },
+    "phrase-known": {
+      "ru": "фраза известна",
+      "en": "phrase known"
+    },
+    "pilot-available": {
+      "ru": "пилот доступен",
+      "en": "pilot available"
+    },
+    "pilot-present": {
+      "ru": "пилот на месте",
+      "en": "pilot present"
+    },
+    "pipe": {
+      "ru": "труба",
+      "en": "pipe"
+    },
+    "pipe-access": {
+      "ru": "доступ по трубе",
+      "en": "pipe access"
+    },
+    "pit-entered": {
+      "ru": "спуск в яму",
+      "en": "pit entered"
+    },
+    "pit-filled": {
+      "ru": "яма заполнена",
+      "en": "pit filled"
+    },
+    "plate-pressed": {
+      "ru": "плита нажата",
+      "en": "plate pressed"
+    },
+    "pod-ready": {
+      "ru": "капсула готова",
+      "en": "pod ready"
+    },
+    "possession": {
+      "ru": "вселение",
+      "en": "possession"
+    },
+    "power": {
+      "ru": "питание",
+      "en": "power"
+    },
+    "power-off": {
+      "ru": "питание отключено",
+      "en": "power off"
+    },
+    "power-restored": {
+      "ru": "питание восстановлено",
+      "en": "power restored"
+    },
+    "precise-leap": {
+      "ru": "точный прыжок",
+      "en": "precise leap"
+    },
+    "present-replaced": {
+      "ru": "настоящее изменилось",
+      "en": "present replaced"
+    },
+    "previous-favour": {
+      "ru": "ранее оказанная услуга",
+      "en": "previous favour"
+    },
+    "priest": {
+      "ru": "жрец",
+      "en": "priest"
+    },
+    "prism-stones": {
+      "ru": "радужные камни",
+      "en": "prism stones"
+    },
+    "propulsion": {
+      "ru": "двигатели",
+      "en": "propulsion"
+    },
+    "prototype-recovered": {
+      "ru": "прототип получен",
+      "en": "prototype recovered"
+    },
+    "protrusion-used": {
+      "ru": "выступ нажат",
+      "en": "protrusion used"
+    },
+    "psychoscope-found": {
+      "ru": "психоскоп получен",
+      "en": "psychoscope found"
+    },
+    "puwema-lens": {
+      "ru": "линза Пувемы",
+      "en": "Puwema lens"
+    },
+    "raft": {
+      "ru": "плот",
+      "en": "raft"
+    },
+    "rafters-control": {
+      "ru": "механизм у стропил",
+      "en": "rafters control"
+    },
+    "rail-safe": {
+      "ru": "путь по рельсам безопасен",
+      "en": "rail safe"
+    },
+    "ranged-hit": {
+      "ru": "попадание издалека",
+      "en": "ranged hit"
+    },
+    "rat": {
+      "ru": "крыса",
+      "en": "rat"
+    },
+    "rat-possession": {
+      "ru": "вселение в крысу",
+      "en": "rat possession"
+    },
+    "reach": {
+      "ru": "способность дотянуться",
+      "en": "reach"
+    },
+    "reactor-unblocked": {
+      "ru": "доступ к реактору открыт",
+      "en": "reactor unblocked"
+    },
+    "refuge": {
+      "ru": "укрытие",
+      "en": "refuge"
+    },
+    "regulator-fixed": {
+      "ru": "регулятор исправен",
+      "en": "regulator fixed"
+    },
+    "release-captive": {
+      "ru": "освободить пленника",
+      "en": "release captive"
+    },
+    "remote-decision": {
+      "ru": "решение в другом месте",
+      "en": "remote decision"
+    },
+    "remote-switch": {
+      "ru": "удалённый выключатель",
+      "en": "remote switch"
+    },
+    "remove-tank": {
+      "ru": "вынуть бак",
+      "en": "remove tank"
+    },
+    "repair": {
+      "ru": "ремонт",
+      "en": "repair"
+    },
+    "repair-skill": {
+      "ru": "навык ремонта",
+      "en": "repair skill"
+    },
+    "replica": {
+      "ru": "копия",
+      "en": "replica"
+    },
+    "reported": {
+      "ru": "задание сдано",
+      "en": "reported"
+    },
+    "repository-open": {
+      "ru": "хранилище открыто",
+      "en": "repository open"
+    },
+    "reset": {
+      "ru": "перезапуск",
+      "en": "reset"
+    },
+    "restart": {
+      "ru": "команда перезапуска",
+      "en": "restart"
+    },
+    "reward-eligible": {
+      "ru": "выполнено условие награды",
+      "en": "reward eligible"
+    },
+    "riddle-solved": {
+      "ru": "загадка решена",
+      "en": "riddle solved"
+    },
+    "ritual-active": {
+      "ru": "ритуал идёт",
+      "en": "ritual active"
+    },
+    "ritual-ready": {
+      "ru": "обряд подготовлен",
+      "en": "ritual ready"
+    },
+    "rival-delivered": {
+      "ru": "соперник доставлен",
+      "en": "rival delivered"
+    },
+    "river-route": {
+      "ru": "путь с реки",
+      "en": "river route"
+    },
+    "rock-released": {
+      "ru": "камень отпущен",
+      "en": "rock released"
+    },
+    "roof-access": {
+      "ru": "доступ на крышу",
+      "en": "roof access"
+    },
+    "roof-crossing": {
+      "ru": "переход по крыше",
+      "en": "roof crossing"
+    },
+    "roof-reach": {
+      "ru": "можно достичь крыши",
+      "en": "roof reach"
+    },
+    "room-key": {
+      "ru": "ключ от комнаты",
+      "en": "room key"
+    },
+    "room-linked": {
+      "ru": "есть проход в комнату",
+      "en": "room linked"
+    },
+    "room-shifted": {
+      "ru": "комната переместилась",
+      "en": "room shifted"
+    },
+    "rope": {
+      "ru": "верёвка",
+      "en": "rope"
+    },
+    "rope-arrow": {
+      "ru": "верёвочная стрела",
+      "en": "rope arrow"
+    },
+    "roulette-used": {
+      "ru": "рулетка задействована",
+      "en": "roulette used"
+    },
+    "runes-visible": {
+      "ru": "руны видны",
+      "en": "runes visible"
+    },
+    "running-jump": {
+      "ru": "прыжок с разбега",
+      "en": "running jump"
+    },
+    "safe-code": {
+      "ru": "код сейфа",
+      "en": "safe code"
+    },
+    "safe-cycle": {
+      "ru": "безопасная пауза в цикле",
+      "en": "safe cycle"
+    },
+    "safe-deck": {
+      "ru": "безопасный настил",
+      "en": "safe deck"
+    },
+    "safe-haven": {
+      "ru": "убежище",
+      "en": "safe haven"
+    },
+    "safe-open": {
+      "ru": "сейф открыт",
+      "en": "safe open"
+    },
+    "scanner": {
+      "ru": "сканер",
+      "en": "scanner"
+    },
+    "screen-broken": {
+      "ru": "перегородка сломана",
+      "en": "screen broken"
+    },
+    "seal-key": {
+      "ru": "ключ от печати",
+      "en": "seal key"
+    },
+    "second-key": {
+      "ru": "второй ключ",
+      "en": "second key"
+    },
+    "second-wall": {
+      "ru": "вторая стена",
+      "en": "second wall"
+    },
+    "secret-knock": {
+      "ru": "условный стук",
+      "en": "secret knock"
+    },
+    "security-card": {
+      "ru": "пропуск охраны",
+      "en": "security card"
+    },
+    "security-code": {
+      "ru": "код охраны",
+      "en": "security code"
+    },
+    "security-unlocked": {
+      "ru": "защита снята",
+      "en": "security unlocked"
+    },
+    "service-code": {
+      "ru": "служебный код",
+      "en": "service code"
+    },
+    "sewer": {
+      "ru": "канализация",
+      "en": "sewer"
+    },
+    "sewer-gate-open": {
+      "ru": "ворота канализации открыты",
+      "en": "sewer gate open"
+    },
+    "sewer-key": {
+      "ru": "ключ от канализации",
+      "en": "sewer key"
+    },
+    "shelf-open": {
+      "ru": "стеллаж отодвинут",
+      "en": "shelf open"
+    },
+    "shift-card": {
+      "ru": "рабочая карточка",
+      "en": "shift card"
+    },
+    "shore-accessible": {
+      "ru": "к берегу можно подойти",
+      "en": "shore accessible"
+    },
+    "shortcut-unsealed": {
+      "ru": "сокращение открыто",
+      "en": "shortcut unsealed"
+    },
+    "side-key": {
+      "ru": "ключ от боковой двери",
+      "en": "side key"
+    },
+    "signet": {
+      "ru": "перстень-печать",
+      "en": "signet"
+    },
+    "silver-key": {
+      "ru": "серебряный ключ",
+      "en": "silver key"
+    },
+    "silvergraph": {
+      "ru": "сереброграмма",
+      "en": "silvergraph"
+    },
+    "simulation-exposed": {
+      "ru": "симуляция раскрыта",
+      "en": "simulation exposed"
+    },
+    "sister-disguise": {
+      "ru": "одежда сестры ордена",
+      "en": "sister disguise"
+    },
+    "six-books": {
+      "ru": "шесть книг",
+      "en": "six books"
+    },
+    "six-runes": {
+      "ru": "шесть рун",
+      "en": "six runes"
+    },
+    "skull-lantern": {
+      "ru": "фонарь-череп",
+      "en": "skull lantern"
+    },
+    "skylight-broken": {
+      "ru": "световой люк разбит",
+      "en": "skylight broken"
+    },
+    "skylight-open": {
+      "ru": "световой люк открыт",
+      "en": "skylight open"
+    },
+    "small-crate": {
+      "ru": "маленький ящик",
+      "en": "small crate"
+    },
+    "small-object": {
+      "ru": "маленький предмет",
+      "en": "small object"
+    },
+    "snatcher-defeat": {
+      "ru": "поражение от похитителя",
+      "en": "defeat by a Snatcher"
+    },
+    "soapstone": {
+      "ru": "мелок для посланий",
+      "en": "soapstone"
+    },
+    "sokolov-carried": {
+      "ru": "Соколов на руках",
+      "en": "carrying Sokolov"
+    },
+    "source-defeated": {
+      "ru": "источник угрозы устранён",
+      "en": "source defeated"
+    },
+    "speed-aid": {
+      "ru": "усиление скорости",
+      "en": "speed aid"
+    },
+    "spell": {
+      "ru": "заклинание",
+      "en": "spell"
+    },
+    "stacked-crates": {
+      "ru": "ящики один на другом",
+      "en": "stacked crates"
+    },
+    "stair-climbed": {
+      "ru": "подъём по лестнице",
+      "en": "stair climbed"
+    },
+    "stair-key": {
+      "ru": "ключ от лестницы",
+      "en": "stair key"
+    },
+    "stairs": {
+      "ru": "лестница",
+      "en": "stairs"
+    },
+    "stairs-aligned": {
+      "ru": "лестница развёрнута к проходу",
+      "en": "stairs aligned"
+    },
+    "stairs-raised": {
+      "ru": "лестница поднята",
+      "en": "stairs raised"
+    },
+    "stash-open": {
+      "ru": "тайник открыт",
+      "en": "stash open"
+    },
+    "stilton-fate-changed": {
+      "ru": "судьба Стилтона изменена",
+      "en": "Stilton's fate changed"
+    },
+    "stored-spare": {
+      "ru": "деталь со склада",
+      "en": "spare from storage"
+    },
+    "structure-crossed": {
+      "ru": "переход по конструкции",
+      "en": "structure crossed"
+    },
+    "suit": {
+      "ru": "костюм",
+      "en": "suit"
+    },
+    "suit-propulsion": {
+      "ru": "двигатели скафандра",
+      "en": "suit propulsion"
+    },
+    "summons": {
+      "ru": "приглашение",
+      "en": "summons"
+    },
+    "sunlight-maggot": {
+      "ru": "светящийся головной убор",
+      "en": "Sunlight Maggot"
+    },
+    "supply-chest": {
+      "ru": "сундук с припасами",
+      "en": "supply chest"
+    },
+    "survivor-delivered": {
+      "ru": "выживший доставлен",
+      "en": "survivor delivered"
+    },
+    "swim": {
+      "ru": "плавание",
+      "en": "swim"
+    },
+    "switch-used": {
+      "ru": "переключатель задействован",
+      "en": "switch used"
+    },
+    "tank-filled": {
+      "ru": "бак заполнен",
+      "en": "tank filled"
+    },
+    "tank-installed": {
+      "ru": "бак установлен",
+      "en": "tank installed"
+    },
+    "tattoo": {
+      "ru": "татуировка",
+      "en": "tattoo"
+    },
+    "technopath-removed": {
+      "ru": "технопат устранён",
+      "en": "technopath removed"
+    },
+    "temporary-access": {
+      "ru": "временный допуск",
+      "en": "temporary access"
+    },
+    "terminal-skill": {
+      "ru": "навык работы с терминалом",
+      "en": "terminal skill"
+    },
+    "terminal-used": {
+      "ru": "терминал использован",
+      "en": "terminal used"
+    },
+    "third-tank": {
+      "ru": "третий бак",
+      "en": "third tank"
+    },
+    "three-beacons": {
+      "ru": "три маяка",
+      "en": "three beacons"
+    },
+    "three-orbs": {
+      "ru": "три сферы",
+      "en": "three orbs"
+    },
+    "three-stations-off": {
+      "ru": "три станции отключены",
+      "en": "three stations off"
+    },
+    "three-turrets": {
+      "ru": "три турели",
+      "en": "three turrets"
+    },
+    "tile-pressed": {
+      "ru": "плитка нажата",
+      "en": "tile pressed"
+    },
+    "time-stop": {
+      "ru": "остановка времени",
+      "en": "time stop"
+    },
+    "timepiece": {
+      "ru": "прибор смены времени",
+      "en": "Timepiece"
+    },
+    "timer-started": {
+      "ru": "отсчёт начался",
+      "en": "timer started"
+    },
+    "tomb-open": {
+      "ru": "гробница открыта",
+      "en": "tomb open"
+    },
+    "tomb-shifted": {
+      "ru": "надгробие сдвинуто",
+      "en": "tomb shifted"
+    },
+    "tonsil-stone": {
+      "ru": "миндалевидный камень",
+      "en": "Tonsil Stone"
+    },
+    "torches-lit": {
+      "ru": "факелы зажжены",
+      "en": "torches lit"
+    },
+    "touch-eye": {
+      "ru": "коснуться глаза",
+      "en": "touch eye"
+    },
+    "tower-key": {
+      "ru": "ключ от башни",
+      "en": "tower key"
+    },
+    "tower-off": {
+      "ru": "башня отключена",
+      "en": "tower off"
+    },
+    "tunnel-code": {
+      "ru": "код тоннеля",
+      "en": "tunnel code"
+    },
+    "tunnel-open": {
+      "ru": "тоннель открыт",
+      "en": "tunnel open"
+    },
+    "underwater-entry": {
+      "ru": "вход под водой",
+      "en": "underwater entry"
+    },
+    "upper-balcony": {
+      "ru": "верхний балкон",
+      "en": "upper balcony"
+    },
+    "upper-key": {
+      "ru": "ключ верхнего яруса",
+      "en": "upper key"
+    },
+    "upper-recess": {
+      "ru": "верхняя ниша",
+      "en": "upper recess"
+    },
+    "upper-tier": {
+      "ru": "верхний ярус",
+      "en": "upper tier"
+    },
+    "valley-key": {
+      "ru": "ключ от долины",
+      "en": "valley key"
+    },
+    "valve": {
+      "ru": "вентиль",
+      "en": "valve"
+    },
+    "valves-set": {
+      "ru": "вентили выставлены",
+      "en": "valves set"
+    },
+    "vault-dropped": {
+      "ru": "хранилище упало",
+      "en": "vault dropped"
+    },
+    "vault-ejected": {
+      "ru": "модуль хранилища отделён",
+      "en": "vault ejected"
+    },
+    "vault-enabled": {
+      "ru": "хранилище доступно",
+      "en": "vault enabled"
+    },
+    "vault-key": {
+      "ru": "ключ от хранилища",
+      "en": "vault key"
+    },
+    "vault-upstairs": {
+      "ru": "хранилище наверху",
+      "en": "vault upstairs"
+    },
+    "vent": {
+      "ru": "вентиляция",
+      "en": "vent"
+    },
+    "vent-cleared": {
+      "ru": "воздуховод расчищен",
+      "en": "vent cleared"
+    },
+    "vent-open": {
+      "ru": "воздуховод открыт",
+      "en": "vent open"
+    },
+    "ventilation-on": {
+      "ru": "вентиляция включена",
+      "en": "ventilation on"
+    },
+    "vessel-placed": {
+      "ru": "чаша установлена",
+      "en": "vessel placed"
+    },
+    "visited-lamp": {
+      "ru": "посещённая лампа",
+      "en": "visited lamp"
+    },
+    "visitor-gone": {
+      "ru": "посетитель ушёл",
+      "en": "visitor gone"
+    },
+    "voice-accepted": {
+      "ru": "голос распознан",
+      "en": "voice accepted"
+    },
+    "voice-samples": {
+      "ru": "образцы голоса",
+      "en": "voice samples"
+    },
+    "void-entered": {
+      "ru": "переход в Бездну",
+      "en": "Void entered"
+    },
+    "wall-broken": {
+      "ru": "стена сломана",
+      "en": "wall broken"
+    },
+    "wall-hit": {
+      "ru": "удар по стене",
+      "en": "wall hit"
+    },
+    "wall-jump": {
+      "ru": "прыжок от стены",
+      "en": "wall jump"
+    },
+    "wall-open": {
+      "ru": "стена открыта",
+      "en": "wall open"
+    },
+    "wall-opening": {
+      "ru": "проём в стене",
+      "en": "wall opening"
+    },
+    "wall-pressed": {
+      "ru": "нажатие на стену",
+      "en": "wall pressed"
+    },
+    "wall-unpowered": {
+      "ru": "питание стены отключено",
+      "en": "wall unpowered"
+    },
+    "walls-moving": {
+      "ru": "стены в движении",
+      "en": "walls moving"
+    },
+    "wards-open": {
+      "ru": "печати сняты",
+      "en": "wards open"
+    },
+    "water-lowered": {
+      "ru": "уровень воды снижен",
+      "en": "water lowered"
+    },
+    "water-restored": {
+      "ru": "вода снова поступает",
+      "en": "water restored"
+    },
+    "water-safer": {
+      "ru": "в воде стало безопаснее",
+      "en": "water safer"
+    },
+    "waterfall-key": {
+      "ru": "ключ у водопада",
+      "en": "waterfall key"
+    },
+    "waterfall-ladder": {
+      "ru": "лестница у водопада",
+      "en": "waterfall ladder"
+    },
+    "waterfront-key": {
+      "ru": "ключ у набережной",
+      "en": "waterfront key"
+    },
+    "well-cleared": {
+      "ru": "колодец расчищен",
+      "en": "well cleared"
+    },
+    "well-key": {
+      "ru": "ключ от колодца",
+      "en": "well key"
+    },
+    "wheel": {
+      "ru": "колесо",
+      "en": "wheel"
+    },
+    "wheel-used": {
+      "ru": "колесо применено",
+      "en": "wheel used"
+    },
+    "wind-dash": {
+      "ru": "воздушный рывок",
+      "en": "Wind Dash"
+    },
+    "windmill-stopped": {
+      "ru": "мельница остановлена",
+      "en": "windmill stopped"
+    },
+    "window-exit": {
+      "ru": "выход через окно",
+      "en": "window exit"
+    },
+    "within-window": {
+      "ru": "в отведённое время",
+      "en": "within time window"
+    },
+    "workers-freed": {
+      "ru": "работники освобождены",
+      "en": "workers freed"
+    },
+    "workshop-descent": {
+      "ru": "спуск через мастерскую",
+      "en": "workshop descent"
+    }
+  },
+  "example": {
+    "answer": {
+      "ru": "ведомость прочитана",
+      "en": "ledger read"
+    },
+    "blue": {
+      "ru": "синяя печать",
+      "en": "blue seal"
+    },
+    "clue": {
+      "ru": "подсказка",
+      "en": "clue"
+    },
+    "dash": {
+      "ru": "рывок",
+      "en": "dash"
+    },
+    "device": {
+      "ru": "прибор",
+      "en": "device"
+    },
+    "double": {
+      "ru": "двойной прыжок",
+      "en": "double jump"
+    },
+    "down": {
+      "ru": "настил опущен",
+      "en": "deck lowered"
+    },
+    "dry": {
+      "ru": "ров осушён",
+      "en": "moat drained"
+    },
+    "fitted": {
+      "ru": "чаша установлена",
+      "en": "vessel fitted"
+    },
+    "frame": {
+      "ru": "рама исправна",
+      "en": "frame intact"
+    },
+    "hatch": {
+      "ru": "доступ к люку",
+      "en": "hatch access"
+    },
+    "jump2": {
+      "ru": "двойной прыжок",
+      "en": "double jump"
+    },
+    "known": {
+      "ru": "место известно",
+      "en": "location known"
+    },
+    "knows": {
+      "ru": "знает боковой путь",
+      "en": "knows side route"
+    },
+    "load": {
+      "ru": "груз в руках",
+      "en": "carrying load"
+    },
+    "low": {
+      "ru": "нижнее положение",
+      "en": "low position"
+    },
+    "member": {
+      "ru": "член ордена",
+      "en": "order member"
+    },
+    "open": {
+      "ru": "открыто",
+      "en": "open"
+    },
+    "page": {
+      "ru": "страница получена",
+      "en": "page collected"
+    },
+    "pass": {
+      "ru": "пропуск",
+      "en": "pass"
+    },
+    "permit": {
+      "ru": "разрешение",
+      "en": "permit"
+    },
+    "quest": {
+      "ru": "поручение выполнено",
+      "en": "task complete"
+    },
+    "reach": {
+      "ru": "хватает дальности",
+      "en": "in reach"
+    },
+    "red": {
+      "ru": "красная печать",
+      "en": "red seal"
+    },
+    "sound": {
+      "ru": "звук",
+      "en": "sound"
+    },
+    "trace": {
+      "ru": "след",
+      "en": "trace"
+    }
+  }
+}

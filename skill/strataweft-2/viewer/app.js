@@ -9,6 +9,17 @@ let divider=50,replaying=null,frame=0,lastTime=0,moving=false,dirty=false,settle
 let mesh,priorMesh,nearest=null,drag=null,unknown=[],only=new Set();
 const keys=new Set(),cache=new WeakMap(),cuts=new WeakMap(),viewport=()=>area.getBoundingClientRect();
 const t=(ru,en)=>lang==='ru'?ru:en;
+let present,walkControls=null;
+const routes=AtlasRoutes.create({t,active:()=>mode==='routes',refresh,invalidate,frame:routeView});
+function routeView(points,size=null,preserve=false,close=false){
+ const r=viewport(),yaw=preserve?view.yaw:close?-.46:-.22,pitch=preserve?view.pitch:close?-.79:-1.025;
+ const cs=Math.cos(yaw),sn=Math.sin(yaw);
+ const xs=points.map(q=>q[0]*cs+q[1]*sn),ys=points.map(q=>q[1]*cs-q[0]*sn),zs=points.map(q=>q[2]);
+ const mid=v=>(Math.min(...v)+Math.max(...v))/2,span=v=>Math.max(...v)-Math.min(...v);
+ const tx=mid(xs),ty=mid(ys),ratio=r.width/Math.max(1,r.height);
+ const measure=Math.max(span(xs)*1.23+9,(span(ys)*Math.abs(Math.sin(pitch))+span(zs)*.62+12)*ratio*1.25);
+ view={target:[tx*cs-ty*sn,ty*cs+tx*sn,mid(zs)],yaw,pitch,span:size||Math.max(14,measure)};
+}
 const get=s=>{if(!cache.has(s))cache.set(s,Studio.build(s));return cache.get(s)};
 const now=()=>i===w.snapshots.length-1,year=p=>p.year!=null?String(p.year):t('Этап ','Stage ')+(w.phases.indexOf(p)+1);
 const clipped=scene=>{if(!cuts.has(scene))cuts.set(scene,Studio.build(scene,true));return cuts.get(scene)};
@@ -19,6 +30,12 @@ const changed=()=>{
 };
 let bookmark=null;
 function home(){bookmark=null;
+ if(mode==='routes'){routes.fitScene();return}
+ if(w.exploration&&now()){
+   const points=RouteLab.models(w.exploration).flatMap(g=>Object.values(g.nodes));
+   for(const z of Object.values(w.layout))for(const j of [0,2])points.push([z.bounds[j],z.bounds[j+1],z.center[2]]);
+   routeView(points);$('sight').value='all';return;
+ }
  const b=Session.bounds(w),a=viewport(),ratio=a.width/Math.max(1,a.height);
  const span=Math.max((b.width+.21*b.depth+12)*1.08,(b.depth+.24*b.width+23)*.86*ratio);
  view={target:b.target.slice(),span,yaw:-.245,pitch:-.80};
@@ -29,7 +46,9 @@ function refreshControls(){
  $('world').innerHTML=WORLDS.map((a,n)=>option(n,a.label||a.title,wi===n)).join('');
  $('world').title=w.story;
  $('bookIcon').innerHTML=icon('map');$('focusIcon').innerHTML=icon('eye');
- $('modes').innerHTML=[['orbit','map',t('Обзор','Orbit')],['fly','fly',t('Полёт','Fly')],['walk','walk',t('Прогулка','Walk')],['inspect','examine',t('Осмотр','Inspect')]].map(([k,g,n])=>btn('mode:'+k,n,g,mode===k?'on':'',true,'aria-pressed="'+(mode===k)+'"')).join('');
+ const modes=[['orbit','map',t('Обзор','Orbit')],['fly','fly',t('Полёт','Fly')],['walk','walk',t('Прогулка','Walk')],['inspect','examine',t('Осмотр','Inspect')]];
+ if(w.exploration)modes.push(['routes','route',t('Анализ','Analyze')]);
+ $('modes').innerHTML=modes.map(([k,g,n])=>btn('mode:'+k,n,g,mode===k?'on':'',true,'aria-pressed="'+(mode===k)+'"')).join('');
  init('open',t('Открыть','Open'),'open',true);init('help',t('Управление','Controls'),'help');
  init('sidebar',t('Панель сведений','Inspector'),'panel');
  $('lang').textContent=lang==='ru'?'EN':'RU';$('lang').title=t('English interface','Русский интерфейс');
@@ -40,14 +59,14 @@ function refreshControls(){
  $('zoom').innerHTML=btn('plus',t('Приблизить','Zoom in'),'plus','',false)+btn('minus',t('Отдалить','Zoom out'),'minus','',false)+'<hr>'+btn('home',t('Весь мир · H','Frame world · H'),'home','',false);
  $('sight').innerHTML=option('all',t('Весь мир','Whole world'))+
  (mode==='inspect'&&selected!=='world'?option('object',s.entities[selected]?.name,!bookmark):'')+s.views.map((v,n)=>option(n,v.name,v.owner===bookmark)).join('');
- $('sights').hidden=compare||mode==='walk'||!!replaying;
+ $('sights').hidden=compare||mode==='walk'||mode==='routes'||!!replaying;
  $('walkFocus').hidden=mode!=='walk'&&mode!=='fly';
  canvas.classList.toggle('examine',mode==='inspect');
  const label={orbit:t('Вращение · левая кнопка     Сдвиг · правая     Масштаб · колесо','Drag to rotate · Right drag to pan · Scroll to zoom'),
    inspect:t('Выберите объект на карте или в списке','Pick any object on the map or in the directory'),
    fly:t('WASD · движение   Q / E · высота   Мышь · взгляд','WASD · movement   Q / E · height   Drag · look'),
    walk:t('WASD · идти    Мышь · взгляд    E · действие    R · к началу','WASD · walk    Drag · look    E · interact    R · return')};
- $('caption').textContent=replaying?'':label[mode];
+ $('caption').textContent=replaying?'':label[mode]||'';
  $('timeLabel').textContent=t('История места','Site history');
  init('compare',t('Сравнить','Compare'),'compare',true);$('compare').classList.toggle('on',compare);
  $('compare').disabled=w.phases.length<2;
@@ -58,7 +77,7 @@ function refreshControls(){
  if(compare)updateDivider();
  $('tabs').innerHTML=[['info',t('Сведения','Details')],['places',t('Объекты','Objects')],['check',t('Проверка','Checks')]].map(([k,t])=>'<button data-cmd="tab:'+k+'" class="'+(k===tab?'on':'')+'">'+t+'</button>').join('');
  $('foot').innerHTML='<span>'+icon(unknown.length?'trace':'ok')+' '+(unknown.length?t('Есть ограничения','Some limits'):t('Локальный мир','Offline world'))+'</span><span>1 H · '+t('рост героя','hero height')+'</span>';
- tools();
+ routes.controls();tools();
 }
 function tools(){
  const toggle=(id,txt,checked)=>'<label><input type="checkbox" data-layer="'+esc(id)+'" '+(checked?'checked':'')+'>'+esc(txt)+'</label>';
@@ -73,13 +92,14 @@ function tools(){
 function context(){return {w,s,i,t,lang,tab,selected,query,flags:now()?flags:new Set(),unknown,tint:tintChanges,compare,diff,past}}
 function card(reset=true){
  const body=$('content'),top=body.scrollTop;
- body.innerHTML=Inspector.describe(context()).html();body.scrollTop=reset?0:top;
+ body.innerHTML=routes.active()?routes.card():Inspector.describe(context()).html();body.scrollTop=reset?0:top;
 }
 function refresh(reset=true){refreshControls();card(reset);invalidate()}
 function setPhase(j,preserve=false){
  if(!Number.isInteger(j)||!w.snapshots[j])return;
  if(replaying)endReplay();
- i=j;s=w.snapshots[j];mesh=get(s);unknown=mesh.unknown;
+ i=j;s=now()?present:w.snapshots[j];mesh=get(s);unknown=mesh.unknown;
+ if(!now()&&mode==='routes'){routes.stop();mode='orbit';tab='info'}
  if(!now()&&(mode==='walk'||mode==='fly'))mode='orbit';
  if(!s.entities[selected]){
    if(selected!=='world')notify(t('В этом срезе объект отсутствует.','Object absent in this period.'));
@@ -91,16 +111,18 @@ function setPhase(j,preserve=false){
  refresh();
 }
 function start(n){
- const data=Session.validate(WORLDS[n]);if(replaying)endReplay();
+ const data=RouteLab.validate(Session.validate(WORLDS[n]));if(replaying)endReplay();
+ present=RouteLab.project(data);routes.reset(data);
  w=data;wi=n;compare=false;past=null;marks=false;only.clear();cut=false;roofLevel=0;
- tab='info';selected='world';query='';mode='orbit';flags=new Set();
+ tab='info';selected='world';query='';mode='orbit';flags=new Set(data.exploration?.main.initial||[]);
  setPhase(w.snapshots.length-1);
  resetWalk();
 }
 function resetWalk(){
- const actual=w.snapshots.at(-1);
+ const actual=present;
  const f=new Motion.Field(actual,flags),p=actual.nodes[actual.start].at;
- walker=new Motion.Walker(f,f.settle(p)||p,actual.player);
+ walker=new Motion.Walker(f,f.settle(p)||p,w.exploration?RouteMotion.kit(actual.player,flags):actual.player);
+ walkControls=w.exploration?new RouteLab.Controls(w,actual,walker):null;
  look={yaw:0,pitch:-.04};
 }
 function frameView(n){
@@ -136,12 +158,23 @@ function focus(id){
 }
 function take(id,open=true){
  if(!Object.hasOwn(s.entities,id))return;
+ if(s.entities[id].kind==='passage'&&routes.pick(id)){
+   selected=id;if(mode!=='routes')setMode('routes');refresh();return;
+ }
+ if(mode==='routes'){routes.stop();mode='inspect'}
  selected=id;tab='info';if(open)document.querySelector('main').classList.remove('full');
  refresh();
 }
 function setMode(next){
- if(!['orbit','inspect','fly','walk'].includes(next))return;
+ if(!['orbit','inspect','fly','walk','routes'].includes(next))return;
+ if(next==='routes'&&!w.exploration)return;
  if(replaying)endReplay();
+ if(mode==='routes'&&next!=='routes'){routes.stop();tab='info';selected='world';showZones=true}
+ if(next==='routes'){
+   compare=false;if(!now())setPhase(w.snapshots.length-1);
+   mode=next;tab='routes';showZones=false;cut=true;roofLevel=0;marks=false;
+   $('tools').hidden=true;keys.clear();changed();routes.enter();refresh();return;
+ }
  if(next==='walk'||next==='fly'){
    compare=false;changed();
    if(next==='walk'&&!now())setPhase(w.snapshots.length-1,true);
@@ -154,6 +187,7 @@ function setMode(next){
  mode=next;keys.clear();refresh(false);
 }
 function camera(){
+ if(routes.eye)return Session.camera(routes.eye,'walk');
  if(mode==='walk')return Session.camera({target:[walker.p[0],walker.p[1],walker.p[2]+.838],...look},'walk');
  if(mode==='fly')return Session.camera(fly,'fly');
  return Session.camera(view);
@@ -173,6 +207,9 @@ function compareTime(){
 
 function labelLayer(cam,rect,scale){
  const el=$('labels'),boxes=[];
+ if(routes.active()){
+   el.innerHTML='';routes.paint(right.project,rect,scale);return;
+ }
  let html='';
  function label(pos,name,id,cls,num='',glyph=''){
    const [a,b,z]=right.project(...pos);if(cam.mode!=='orbit'&&z<.4)return;
@@ -195,6 +232,12 @@ function labelLayer(cam,rect,scale){
      if(only.has(a.kind))continue;
      label([a.at[0],a.at[1],a.at[2]+.45],a.name,a.owner,'point'+(flags.has(a.id)?' done':'')+(cam.span>96||cam.mode!=='orbit'?' dot':''),'',actionIcon(a.kind));
    }
+   if(marks&&s.exploration)for(const g of RouteLab.models(s.exploration))for(const a of g.marks){
+      if(!['ability','handle','find','gate','trace','cue'].includes(a.kind))continue;
+      const title=a.label||g.elements[a.owner]?.name||s.entities[a.owner]?.name||'';
+      label([a.at[0],a.at[1],a.at[2]+.46],title,a.owner,'point'+(flags.has(a.when)?' done':'')+' dot','',
+        a.kind==='find'?'chest':a.kind==='gate'?'latch':a.kind==='cue'?'trace':'pin');
+   }
    if(showZones&&cam.mode==='orbit'&&view.span>43){
      for(const z of s.sites){
        const e=s.entities[z.owner],d=z.programme;
@@ -216,16 +259,17 @@ function draw(){
  if(!s)return;
  const rect=viewport(),cam=camera();
  if(rect.width<1||rect.height<1)return;
- const mult=moving||replaying?.run?Math.min(1,830/rect.width):Math.min(1.48,1690/rect.width);
+ const mult=moving||replaying?.run||routes.running?Math.min(1,830/rect.width):Math.min(1.48,1690/rect.width);
  const wide=Math.round(rect.width*mult),high=Math.round(rect.height*mult);
+ const sliced=cut&&!routes.eye&&!routes.roof;
  const renderOne=(r,scene,geo,fl,shadows,changes)=>{
-   r.draw(cam,(cut?clipped(scene):geo).batches,{
-     w:wide,h:high,close:mode==='inspect'&&view.span<16,selected:scene.entities[selected]?selected:null,mono,shadow:true,shadowKey:shadows,
+   r.draw(cam,(sliced?clipped(scene):geo).batches,{
+     w:wide,h:high,close:mode==='inspect'&&view.span<16,selected:routes.active()?routes.selected||null:scene.entities[selected]?selected:null,mono,shadow:true,shadowKey:shadows,
      light:night?'moon':'day',diff:tintChanges&&changes||null,
-     show:m=>Motion.active(m,fl)&&!(cut&&['roof','lid'].includes(m.layer))&&!(roofLevel&&m.level>0)
+     show:m=>Motion.active(m,fl)&&!(sliced&&['roof','lid'].includes(m.layer))&&!(!routes.eye&&roofLevel&&m.level>0)
    });
  };
- const mainFlags=now()?flags:new Set(),key=i+'.'+cut+'.'+roofLevel+'|'+[...mainFlags].join('|');
+ const mainFlags=routes.active()?routes.flags:now()?flags:new Set(),key=i+'.'+sliced+'.'+(routes.eye?0:roofLevel)+'|'+[...mainFlags].join('|');
  renderOne(right,s,mesh,mainFlags,key,diff?.plus);
  if(compare){
     renderOne(left,w.snapshots[past],priorMesh,new Set(),'past.'+past+'.'+cut+'.'+roofLevel,diff?.minus);
@@ -240,9 +284,9 @@ function draw(){
    $('scale').querySelector('small').textContent=+size.toFixed(2)+' H';
  }
  labelLayer(cam,rect,wide/rect.width);
- const a=mode==='walk'?walker.field.nearest(walker.p):null;
- if(a!==nearest){nearest=a;$('action').hidden=!nearest;
-   if(a)$('action').innerHTML='<kbd>E</kbd> '+esc(a.name)}
+ const a=mode==='walk'?(walkControls?walkControls.closest():walker.field.nearest(walker.p)):null;
+ if(a?.id!==nearest?.id||a?.count!==nearest?.count){nearest=a;$('action').hidden=!nearest;
+   if(a)$('action').innerHTML='<kbd>E</kbd> '+esc(a.name)+(a.count>1?' <kbd>F</kbd> '+(a.idx+1)+'/'+a.count:'')}
 }
 function flyBy(dx,dy,dz){
  const x=Math.cos(fly.yaw),y=Math.sin(fly.yaw);
@@ -258,7 +302,15 @@ function update(ts){
  const held=(...k)=>k.some(v=>keys.has(v))?1:0;
  const move=[held('KeyD','ArrowRight')-held('KeyA','ArrowLeft'),held('KeyW','ArrowUp')-held('KeyS','ArrowDown')];
  let continuous=false;
- if(replaying?.run){
+ if(mode==='walk'&&walkControls&&(walkControls.guided||[...walkControls.clocks.values()].some(v=>v>0))){
+   const guided=!!walkControls.guided;
+   if(walkControls.tick(dt)){dirty=true;if(!walkControls.guided)card(false)}
+   continuous=true;
+   if(guided){if(dirty){dirty=false;draw()}invalidate();return}
+ }
+ if(routes.active()&&routes.running){
+   continuous=routes.tick(dt);dirty=true;
+ }else if(replaying?.run){
    replaying.time=Math.min(replaying.anim.duration,replaying.time+dt*replaying.speed);
    const pos=replaying.anim.to(replaying.time);
    view.target=pos.pos;flags=new Set(replaying.walk.closed?['close:'+replaying.walk.closed,...pos.flags]:pos.flags);
@@ -275,7 +327,7 @@ function update(ts){
    const f=dt*(held('ShiftLeft','ShiftRight')?22:9);
    flyBy(move[0]*f,move[1]*f,(held('KeyE')-held('KeyQ'))*f);
    continuous=dirty=true;resetMotion();
- }else if((mode==='orbit'||mode==='inspect')&&!replaying&&move.some(Boolean)){
+ }else if((mode==='orbit'||mode==='inspect'||mode==='routes')&&!replaying&&move.some(Boolean)){
    pan(-move[0]*dt*295,move[1]*dt*295);continuous=dirty=true;resetMotion();
  }
  if(dirty){dirty=false;draw()}
@@ -287,6 +339,7 @@ function pan(dx,dy){
  view.target[0]-=(x*dx-y*dy/f)*m;view.target[1]-=(y*dx+x*dy/f)*m;
 }
 function zoom(n){
+ if(routes.eye){routes.dispatch('map');return}
  if(mode==='fly')flyBy(0,n<1?1.5:-1.5,0);
  else if(mode==='walk'){mode='orbit';showZones=true;view.target=walker.p.slice();view.span=18;refresh(false)}
  else view.span=clamp(view.span*n,4,Math.max(218,Session.bounds(w).width*3));
@@ -307,7 +360,7 @@ canvas.addEventListener('pointerdown',e=>{
 canvas.addEventListener('pointermove',e=>{
  if(!drag){
    if(mode!=='inspect'||moving)return;
-   const [id,j]=pick(e),p=w.snapshots[j].entities[id],h=$('hint'),r=viewport();
+   const [id,j]=pick(e),p=(j===i?s:w.snapshots[j]).entities[id],h=$('hint'),r=viewport();
    h.hidden=!p;if(p){h.textContent=p.name;h.style.left=Math.min(e.clientX-r.x+12,r.width-175)+'px';h.style.top=Math.max(0,e.clientY-r.y-38)+'px'}return;
  }
  if(fingers.has(e.pointerId))fingers.set(e.pointerId,[e.clientX,e.clientY]);
@@ -315,8 +368,8 @@ canvas.addEventListener('pointermove',e=>{
  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.dist+=Math.abs(dx)+Math.abs(dy);drag.x=e.clientX;drag.y=e.clientY;
  if(drag.dist<3)return;
  canvas.classList.add('moving');resetMotion();
- if(mode==='walk'||mode==='fly'){
-   const c=mode==='walk'?look:fly;c.yaw+=dx*.005;c.pitch=clamp(c.pitch-dy*.005,-1.49,1.49);
+ if(mode==='walk'||mode==='fly'||routes.eye){
+   const c=routes.eye||(mode==='walk'?look:fly);c.yaw+=dx*.005;c.pitch=clamp(c.pitch-dy*.005,-1.49,1.49);
  }else if(drag.pan)pan(dx,dy);
  else{view.yaw-=dx*.006;view.pitch=clamp(view.pitch-dy*.006,-1.56,-.08)}
  invalidate();
@@ -354,15 +407,23 @@ function toggle(id){
 }
 function act(){
  if(mode!=='walk')return;
+ if(walkControls){
+   const result=walkControls.begin(walkControls.closest());
+   notify(result.ok?result.name:t('Подойдите к доступной точке с нужной стороны','Approach the control from the correct side'));
+   refresh(false);return;
+ }
  const a=walker.field.nearest(walker.p);
  if(a&&walker.field.use(a.id,walker.p)){notify(a.reward);refresh(false)}
  else notify(t('Подойдите ближе к доступной точке','Move closer to a reachable point'));
 }
 function showHelp(){
  $('modal').hidden=false;keys.clear();
- $('instructions').innerHTML='<div class="eyebrow">Strataweft 2.2</div><h1 id="modalTitle">'+t('Как читать мир','Exploring a world')+'</h1>'+
+ $('instructions').innerHTML='<div class="eyebrow">Strataweft 2.3</div><h1 id="modalTitle">'+t('Как читать мир','Exploring a world')+'</h1>'+
  t('<p>В обзоре вращайте сцену левой кнопкой, перемещайте правой или с Shift, меняйте масштаб колесом. Щелчок откроет карточку. В осмотре видны названия при наведении.</p><p><kbd>W A S D</kbd> движение. Мышь с зажатой кнопкой меняет направление взгляда. В полёте <kbd>Q</kbd> и <kbd>E</kbd> меняют высоту, Shift ускоряет.</p><p>В прогулке <kbd>E</kbd> задействует ближайшую точку. Пробел — прыжок. При наличии способности Shift даёт рывок. <kbd>R</kbd> вернёт на старт, сохранив действия.</p><p><kbd>M</kbd> покажет все находки, включая секреты. Через слои оставьте нужные категории. <kbd>X</kbd> снимет кровли. <kbd>H</kbd> покажет весь мир.</p><p>Сравнение держит один ракурс для обеих дат. Ползунок делит экран. Прошлое доступно для наблюдения, прогулка проходит в настоящем. Вкладка «Проверка» управляет условиями и повторами.</p>',
  '<p>Drag to orbit, right-drag or Shift-drag to pan, scroll to zoom. Click any part to read its card. Inspect adds names on hover.</p><p>Move with WASD and drag to look around. In flight use Q/E to change height, Shift to accelerate.</p><p>Walk up to controls and press E. Space jumps. Shift dashes if supported. R returns to the start while retaining actions.</p><p>M reveals discoveries including secrets. Layers filter the markers. X cuts roofs. H frames the world.</p><p>Select two dates and drag the divider to compare from one camera. Walk in the present. The Checks tab includes state previews and recorded walkthroughs.</p>');
+ $('instructions').insertAdjacentHTML('beforeend',t(
+   '<p>В «Анализе» сопоставьте ветви A и B. Снимите общий допуск или умение и проверьте новый маршрут. Пробел ставит повтор на паузу. «Проверить отсюда» начинает опыт от границы команды. В прогулке нажмите F для выбора действия и E для его выполнения.</p>',
+   '<p>In Analysis compare A and B. Disable an action or skill and examine the new route. Space pauses playback. Check from here starts a test at the current command boundary. While walking, use F to cycle nearby actions and E to perform one.</p>'));
  $('close').focus();
 }
 function replayMenu(){
@@ -390,9 +451,9 @@ function cmd(key){
  if(replaying&&!['speed','play','end','plus','minus'].includes(action))endReplay();
  switch(action){
  case 'mode':setMode(v);break;
- case 'tab':tab=v;refresh();break;
+ case 'tab':if(routes.active())setMode('orbit');tab=v;refresh();break;
  case 'era':setPhase(+v,true);break;
- case 'home':setMode('orbit');home();invalidate();break;
+ case 'home':if(!routes.active())setMode('orbit');home();invalidate();break;
  case 'plus':zoom(.78);break;
  case 'minus':zoom(1.25);break;
  case 'cut':cut=!cut;refresh(false);break;
@@ -405,7 +466,7 @@ function cmd(key){
  case 'tint':tintChanges=!tintChanges;refresh(false);break;
  case 'toggle':toggle(v);break;
  case 'block':if(now()){if(flags.has(v))flags.delete(v);else flags.add(v);updateState()}break;
- case 'reset':flags.clear();resetWalk();refresh(false);break;
+ case 'reset':flags.clear();for(const k of w.exploration?.main.initial||[])flags.add(k);resetWalk();refresh(false);break;
  case 'replay':replay(+v);break;
  case 'play':if(replaying){if(replaying.time>=replaying.anim.duration)replaying.time=0;replaying.run=!replaying.run;replayMenu();invalidate()}break;
  case 'speed':if(replaying){replaying.speed=replaying.speed>=4?1:replaying.speed*2;replayMenu()}break;
@@ -415,7 +476,7 @@ function cmd(key){
 document.addEventListener('click',e=>{
  const c=e.target.closest('[data-cmd]'),x=e.target.closest('[data-take]');
  if(c)cmd(c.dataset.cmd);
- if(x){take(x.dataset.take);if(x.closest('#labels'))focus(selected)}
+ if(x){take(x.dataset.take);if(!routes.active()&&x.closest('#labels'))focus(selected)}
 });
 function explainMatches(page=0){
  const root=$('whyResults');if(!root)return;
@@ -457,7 +518,7 @@ $('open').onclick=()=>$('file').click();
 $('file').onchange=async e=>{
  const f=e.target.files?.[0];if(!f)return;
  try{
-   const next=Session.validate(JSON.parse((await f.text()).replace(/^\ufeff/,'')));
+   const next=RouteLab.validate(Session.validate(JSON.parse((await f.text()).replace(/^\ufeff/,''))));
    get(next.snapshots.at(-1));WORLDS.push(next);start(WORLDS.length-1);notify(t('Мир открыт','World opened'));
  }catch(err){notify(err.message,8500)}
  e.target.value='';
@@ -467,6 +528,8 @@ $('close').onclick=()=>{$('modal').hidden=true};
 $('modal').onclick=e=>{if(e.target===$('modal'))$('modal').hidden=true};
 window.addEventListener('keydown',e=>{
  if(e.code==='Escape'){
+   if(routes.eye&&$('modal').hidden){routes.dispatch('map');return}
+   if(routes.active())setMode('orbit');
    if(replaying)endReplay();
    $('tools').hidden=$('modal').hidden=true;refreshControls();return;
  }
@@ -476,11 +539,14 @@ window.addEventListener('keydown',e=>{
    keys.add(e.code);e.preventDefault();invalidate();
  }
  if(e.repeat)return;
+ if(routes.active()&&e.code==='Space')routes.dispatch('play');
  if(e.code==='KeyM')cmd('marks');
  if(e.code==='KeyX')cmd('cut');
  if(e.code==='KeyH')cmd('home');
  if(mode==='walk'){
    if(e.code==='KeyR'){resetWalk();invalidate()}
+   if(walkControls?.guided)return;
+   if(e.code==='KeyF'){walkControls?.closest(true);invalidate()}
    if(e.code==='Space')walker.jump();
    if(e.code==='KeyE')act();
    if(e.code==='ShiftLeft'||e.code==='ShiftRight')walker.dash(Math.sin(look.yaw),-Math.cos(look.yaw));

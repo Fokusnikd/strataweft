@@ -56,7 +56,10 @@ function run(){
  step('readings',require('./independent').test);
  step('independence',independent);
  step('viewerGeometry',require('./renderer').test);
+ step('topology',require('./route-suite').test);
  report.limits=[
+  'The 132 paired route stories are targeted fixtures. Original, frozen and new showcase stories are reported separately.',
+  'Reachability enumerates discrete states in the compiled model. Swept trajectories and sightline samples are finite tests.',
   'One representative context per architectural observation, plus partial and exterior only where supported.',
   'The 32 seed sweep is for the cups story. Capability cases are isolated fixtures.',
   'The 769 catalogue cases probe selection, refusal and implementation on structured inputs. They are not a free-text benchmark.',

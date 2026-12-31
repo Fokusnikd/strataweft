@@ -1,0 +1,2049 @@
+{
+  "game": "prey",
+  "indexSources": [
+    "ref.9dl4ns",
+    "ref.gzyroa",
+    "ref.59yqa6",
+    "ref.1cfvnql",
+    "ref.1cegk22",
+    "ref.n49jxw"
+  ],
+  "areas": [
+    {
+      "id": "prey.neuromod",
+      "name": {
+        "en": "Neuromod Division · simulation",
+        "ru": "Отдел нейромодов · симуляция"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.73llrx",
+        "ref.tvdcty",
+        "ref.1rn8lmi"
+      ]
+    },
+    {
+      "id": "prey.lobby",
+      "name": {
+        "en": "Talos I Lobby",
+        "ru": "Холл «Талоса-1»"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.9dl4ns",
+        "ref.1th0vty",
+        "ref.rpx8r1",
+        "ref.18nunxw",
+        "ref.1i6wnve",
+        "ref.1sltged",
+        "ref.3496p9",
+        "ref.1fkjc9a",
+        "ref.ad9juw"
+      ]
+    },
+    {
+      "id": "prey.labs",
+      "name": {
+        "en": "Hardware Labs",
+        "ru": "Аппаратная лаборатория"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.18nunxw",
+        "ref.q03rw",
+        "ref.1as7axq",
+        "ref.vcfh73"
+      ]
+    },
+    {
+      "id": "prey.psych",
+      "name": {
+        "en": "Psychotronics",
+        "ru": "Психотроника"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1i6wnve",
+        "ref.1pmlfmi",
+        "ref.28y1c"
+      ]
+    },
+    {
+      "id": "prey.guts",
+      "name": {
+        "en": "G.U.T.S. · utility tunnels",
+        "ru": "Транспортные тоннели G.U.T.S."
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1i6wnve",
+        "ref.x2txjz",
+        "ref.136jk6l"
+      ]
+    },
+    {
+      "id": "prey.arboretum",
+      "name": {
+        "en": "Arboretum",
+        "ru": "Дендрарий"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1sltged",
+        "ref.tcf9c4",
+        "ref.1jazn2s",
+        "ref.158txph"
+      ]
+    },
+    {
+      "id": "prey.crew",
+      "name": {
+        "en": "Crew Quarters",
+        "ru": "Жилой сектор"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1mri1qo",
+        "ref.158txph",
+        "ref.1jazn2s",
+        "ref.1df2ecb"
+      ]
+    },
+    {
+      "id": "prey.archive",
+      "name": {
+        "en": "Deep Storage",
+        "ru": "Хранилище данных"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.nqqet8",
+        "ref.17u80hs",
+        "ref.158txph",
+        "ref.18xd7p4"
+      ]
+    },
+    {
+      "id": "prey.exterior",
+      "name": {
+        "en": "Talos I Exterior",
+        "ru": "Внешняя обшивка станции"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.vcfh73",
+        "ref.1xkzh8k",
+        "ref.yxcsry",
+        "ref.11ru19k"
+      ]
+    },
+    {
+      "id": "prey.cargo",
+      "name": {
+        "en": "Cargo Bay",
+        "ru": "Грузовой отсек"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1byxxlv",
+        "ref.yxcsry"
+      ]
+    },
+    {
+      "id": "prey.life",
+      "name": {
+        "en": "Life Support",
+        "ru": "Жизнеобеспечение"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.l3cwpl",
+        "ref.qrrx0b",
+        "ref.4lidvn",
+        "ref.iy61kn"
+      ]
+    },
+    {
+      "id": "prey.power",
+      "name": {
+        "en": "Power Plant",
+        "ru": "Электростанция"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.qrrx0b",
+        "ref.l3cwpl",
+        "ref.tcf9c4",
+        "ref.iy61kn",
+        "ref.zvu0h4"
+      ]
+    },
+    {
+      "id": "prey.shuttle",
+      "name": {
+        "en": "Shuttle Bay",
+        "ru": "Ангар шаттлов"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.su9xo4",
+        "ref.tcf9c4",
+        "ref.4lidvn"
+      ]
+    },
+    {
+      "id": "prey.bridge",
+      "name": {
+        "en": "Talos I Bridge",
+        "ru": "Мостик «Талоса-1»"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.8jmlwl",
+        "ref.1di4sk6",
+        "ref.tcf9c4"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "prey.neuromod.script",
+      "area": "prey.neuromod",
+      "from": {
+        "ru": "квартира",
+        "en": "apartment"
+      },
+      "to": {
+        "ru": "испытательный комплекс",
+        "en": "test site"
+      },
+      "vertical": "mixed",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Вначале лифты задают привычный порядок пути через крышу к месту испытаний. Выйти за рамки постановки можно позже.",
+        "en": "Lifts initially establish a familiar itinerary via the roof to the tests. Leaving the staged itinerary comes later."
+      },
+      "patterns": [
+        "serial-boundary"
+      ],
+      "sources": [
+        "ref.73llrx"
+      ]
+    },
+    {
+      "id": "prey.neuromod.break",
+      "area": "prey.neuromod",
+      "from": {
+        "ru": "квартира",
+        "en": "apartment"
+      },
+      "to": {
+        "ru": "служебная часть",
+        "en": "backstage"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "false-window-broken"
+        ],
+        [
+          "aquarium-broken"
+        ]
+      ],
+      "changes": [
+        "simulation-exposed"
+      ],
+      "observed": {
+        "ru": "В повторяющейся квартире достаточно разбить окно либо аквариум в коридоре. Оба разрыва ведут на техническую сторону сцены.",
+        "en": "A window in the repeated apartment and a corridor aquarium are breakable boundaries into the technical space around it."
+      },
+      "patterns": [
+        "glass-start",
+        "breach"
+      ],
+      "sources": [
+        "ref.tvdcty"
+      ]
+    },
+    {
+      "id": "prey.lobby.security",
+      "area": "prey.lobby",
+      "from": {
+        "ru": "холл",
+        "en": "lobby"
+      },
+      "to": {
+        "ru": "пост охраны",
+        "en": "security office"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "keycard"
+        ],
+        [
+          "pipe-access"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "К посту службы безопасности можно добыть карту на другом уровне либо подойти по трубе к вентиляции.",
+        "en": "Access to security is available by card from another level or along a pipe to a duct."
+      },
+      "patterns": [
+        "service",
+        "bypass"
+      ],
+      "sources": [
+        "ref.9dl4ns",
+        "ref.1th0vty",
+        "ref.1fkjc9a",
+        "ref.ad9juw"
+      ]
+    },
+    {
+      "id": "prey.lobby.cross",
+      "area": "prey.lobby",
+      "from": {
+        "ru": "балкон",
+        "en": "balcony"
+      },
+      "to": {
+        "ru": "подход к лаборатории",
+        "en": "lab approach"
+      },
+      "vertical": "stacked",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "conference-card"
+        ],
+        [
+          "structure-crossed"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Через конференц-центр пропускает карта. Переход по конструкции между балконами позволяет пропустить центр.",
+        "en": "The conferencing wing takes a card. A crossing between balconies via the structure skips that wing."
+      },
+      "patterns": [
+        "catwalk",
+        "bypass"
+      ],
+      "sources": [
+        "ref.18nunxw"
+      ]
+    },
+    {
+      "id": "prey.lobby.detour",
+      "area": "prey.lobby",
+      "from": {
+        "ru": "лифт внизу",
+        "en": "ground lift"
+      },
+      "to": {
+        "ru": "дендрарий",
+        "en": "Arboretum"
+      },
+      "vertical": "mixed",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Неисправный центральный лифт отправляет к цели через Психотронику и транспортные тоннели.",
+        "en": "A failed central lift sends the first trip through Psychotronics and the utility tunnels."
+      },
+      "patterns": [
+        "deferred-door",
+        "layer-loop"
+      ],
+      "sources": [
+        "ref.1i6wnve"
+      ]
+    },
+    {
+      "id": "prey.labs.shop",
+      "area": "prey.labs",
+      "from": {
+        "ru": "атриум",
+        "en": "atrium"
+      },
+      "to": {
+        "ru": "механический цех",
+        "en": "machine shop"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "foam"
+        ],
+        [
+          "power-off"
+        ],
+        [
+          "vent"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У мастерской разряд можно изолировать пеной, убрать питание или пройти через вентиляцию кладовой.",
+        "en": "Insulating the fault and cutting power treat the same entrance. The storeroom duct bypasses it spatially."
+      },
+      "patterns": [
+        "power-cut",
+        "service",
+        "substitute"
+      ],
+      "sources": [
+        "ref.18nunxw"
+      ]
+    },
+    {
+      "id": "prey.labs.ramp",
+      "area": "prey.labs",
+      "from": {
+        "ru": "пол цеха",
+        "en": "shop floor"
+      },
+      "to": {
+        "ru": "высокая площадка",
+        "en": "high platform"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "foam"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Пена на стене позволяет сделать собственный подъём к площадке мастерской.",
+        "en": "Foam creates a climbable ramp to a workshop platform."
+      },
+      "patterns": [
+        "deploy-anchor"
+      ],
+      "sources": [
+        "ref.q03rw"
+      ]
+    },
+    {
+      "id": "prey.labs.breach",
+      "area": "prey.labs",
+      "from": {
+        "ru": "точка наблюдения",
+        "en": "observation point"
+      },
+      "to": {
+        "ru": "дрейфующее тело",
+        "en": "drifting body"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "airlock",
+          "propulsion"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Видимая за пробоиной цель недостижима из повреждённой комнаты. К ней добираются с внешней стороны станции.",
+        "en": "A visible body beyond a breach cannot be reached from inside that room. The approach goes outside the station."
+      },
+      "patterns": [
+        "exposed-return",
+        "preview"
+      ],
+      "sources": [
+        "ref.18nunxw",
+        "ref.q03rw"
+      ]
+    },
+    {
+      "id": "prey.labs.outside",
+      "area": "prey.labs",
+      "from": {
+        "ru": "мастерская",
+        "en": "workshop"
+      },
+      "to": {
+        "ru": "снаружи станции",
+        "en": "station exterior"
+      },
+      "vertical": "unknown",
+      "role": "switch",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "terminal-used"
+        ]
+      ],
+      "changes": [
+        "airlock-enabled"
+      ],
+      "observed": {
+        "ru": "Ближайший шлюз сначала разблокируют с терминала мастерской, получая выход за оболочку станции.",
+        "en": "A terminal in the machine shop activates the adjacent airlock for outside access."
+      },
+      "patterns": [
+        "register"
+      ],
+      "sources": [
+        "ref.vcfh73",
+        "ref.1as7axq"
+      ]
+    },
+    {
+      "id": "prey.psych.wash",
+      "area": "prey.psych",
+      "from": {
+        "ru": "вход",
+        "en": "entry"
+      },
+      "to": {
+        "ru": "обеззараживание",
+        "en": "decontamination"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Две раздевалки перед санитарным барьером не снимают общего требования психоскопа.",
+        "en": "The two changing-room paths reconverge at the same psychoscope requirement."
+      },
+      "patterns": [
+        "common-control",
+        "converge"
+      ],
+      "sources": [
+        "ref.1i6wnve"
+      ]
+    },
+    {
+      "id": "prey.psych.hole",
+      "area": "prey.psych",
+      "from": {
+        "ru": "камера обеззараживания",
+        "en": "decontamination"
+      },
+      "to": {
+        "ru": "снаряжение",
+        "en": "equipment"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [],
+      "changes": [
+        "psychoscope-found"
+      ],
+      "observed": {
+        "ru": "Необходимый прибор ищут через провал в одной из уже пройденных комнат. Отказ на пороге возвращает внимание к полу.",
+        "en": "A refusal at decontamination draws attention back to a floor breach in a room already crossed. It leads to the required tool."
+      },
+      "patterns": [
+        "perimeter-key",
+        "below-edge"
+      ],
+      "sources": [
+        "ref.1i6wnve"
+      ]
+    },
+    {
+      "id": "prey.psych.armory",
+      "area": "prey.psych",
+      "from": {
+        "ru": "зона извлечения",
+        "en": "extraction area"
+      },
+      "to": {
+        "ru": "оружейная",
+        "en": "armory"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "release-captive",
+          "code"
+        ],
+        [
+          "mimic",
+          "small-object"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Освобождение пленника даёт код. Способность принять форму небольшого предмета позволяет попасть внутрь через окно.",
+        "en": "Releasing a captive gives a code. Mimicking a small object offers a separate opening at the window."
+      },
+      "patterns": [
+        "favour",
+        "small-access"
+      ],
+      "sources": [
+        "ref.28y1c"
+      ]
+    },
+    {
+      "id": "prey.psych.vivarium",
+      "area": "prey.psych",
+      "from": {
+        "ru": "зал",
+        "en": "hall"
+      },
+      "to": {
+        "ru": "виварий",
+        "en": "vivarium"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "foam-seal-removed"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Заделанное пеной окно вивария служит вторичной точкой входа после удаления заглушки.",
+        "en": "A foam-sealed vivarium window becomes a secondary entry once cleared."
+      },
+      "patterns": [
+        "breach"
+      ],
+      "sources": [
+        "ref.1pmlfmi"
+      ]
+    },
+    {
+      "id": "prey.guts.fan",
+      "area": "prey.guts",
+      "from": {
+        "ru": "труба без гравитации",
+        "en": "zero gravity tube"
+      },
+      "to": {
+        "ru": "дальний тоннель",
+        "en": "far tunnel"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "emp"
+        ]
+      ],
+      "changes": [
+        "fan-paused"
+      ],
+      "observed": {
+        "ru": "Закрытый шлюз направляет к вентилятору. Импульс на время освобождает объём для пролёта.",
+        "en": "A closed airlock points towards a fan. A pulse briefly clears a volume for flight."
+      },
+      "patterns": [
+        "temporary",
+        "flight"
+      ],
+      "sources": [
+        "ref.1i6wnve"
+      ]
+    },
+    {
+      "id": "prey.guts.fault",
+      "area": "prey.guts",
+      "from": {
+        "ru": "узел под напряжением",
+        "en": "live junction"
+      },
+      "to": {
+        "ru": "следующая секция",
+        "en": "next section"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "insulated-box"
+        ],
+        [
+          "fan-route"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Следующий опасный участок предлагает работу с источником разряда и ход у большого вентилятора.",
+        "en": "The next obstruction offers a choice between treating an electrical fault and a path near a large fan."
+      },
+      "patterns": [
+        "substitute",
+        "flight"
+      ],
+      "sources": [
+        "ref.1i6wnve"
+      ]
+    },
+    {
+      "id": "prey.guts.cycle",
+      "area": "prey.guts",
+      "from": {
+        "ru": "развилка",
+        "en": "junction"
+      },
+      "to": {
+        "ru": "ворота научного сектора",
+        "en": "research gate"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "safe-cycle",
+          "card-taken"
+        ],
+        [
+          "field-paused",
+          "card-taken"
+        ]
+      ],
+      "changes": [
+        "gate-access"
+      ],
+      "observed": {
+        "ru": "За картой к тоннелю приходится зайти в камеру магнитосферы и вернуться. Есть выбор между промежутком в импульсах и временным отключением поля с пульта.",
+        "en": "The tunnel card requires an excursion into the magnetosphere chamber. Time the pulses or suspend the field temporarily from a workstation, then return."
+      },
+      "patterns": [
+        "timing",
+        "perimeter-key",
+        "temporary"
+      ],
+      "sources": [
+        "ref.1i6wnve",
+        "ref.x2txjz",
+        "ref.136jk6l"
+      ]
+    },
+    {
+      "id": "prey.arboretum.lift",
+      "area": "prey.arboretum",
+      "from": {
+        "ru": "дендрарий",
+        "en": "arboretum"
+      },
+      "to": {
+        "ru": "холл и жизнеобеспечение",
+        "en": "lobby and life support"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "technopath-removed"
+        ]
+      ],
+      "changes": [
+        "lift-online"
+      ],
+      "observed": {
+        "ru": "С верхней стороны можно устранить причину отказа. После этого доступна прямая связь сразу трёх уровней.",
+        "en": "Addressing the fault from the upper side restores a direct connection between three levels."
+      },
+      "patterns": [
+        "lift-loop",
+        "latch"
+      ],
+      "sources": [
+        "ref.1sltged"
+      ]
+    },
+    {
+      "id": "prey.arboretum.bell",
+      "area": "prey.arboretum",
+      "from": {
+        "ru": "центральный коридор",
+        "en": "central corridor"
+      },
+      "to": {
+        "ru": "тайник контрабандиста",
+        "en": "smuggler stash"
+      },
+      "vertical": "flat",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "bell-struck"
+        ]
+      ],
+      "changes": [
+        "stash-open"
+      ],
+      "observed": {
+        "ru": "У тела в проходе к лифту находится первый тайник за звонком. Тот же способ проверки применим в других секторах.",
+        "en": "A bell beside a body on the lift approach hides a cache. The interaction recurs across other sectors."
+      },
+      "patterns": [
+        "disguised-control",
+        "repeat-cell"
+      ],
+      "sources": [
+        "ref.1jazn2s"
+      ]
+    },
+    {
+      "id": "prey.arboretum.zero",
+      "area": "prey.arboretum",
+      "from": {
+        "ru": "сад",
+        "en": "garden"
+      },
+      "to": {
+        "ru": "подход к лифту",
+        "en": "lift approach"
+      },
+      "vertical": "mixed",
+      "role": "revisit",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "gravity-lost"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Позднее событие лишает сад гравитации. В ходе возврата прежний участок приходится пролетать.",
+        "en": "A late event removes gravity from the garden. Returning along a familiar connection now involves flight."
+      },
+      "patterns": [
+        "flight",
+        "changed-floor"
+      ],
+      "sources": [
+        "ref.tcf9c4"
+      ]
+    },
+    {
+      "id": "prey.crew.samples",
+      "area": "prey.crew",
+      "from": {
+        "ru": "каюты",
+        "en": "cabins"
+      },
+      "to": {
+        "ru": "ворота архива",
+        "en": "archive gate"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "voice-samples"
+        ]
+      ],
+      "changes": [
+        "voice-accepted"
+      ],
+      "observed": {
+        "ru": "Голос для проверки у входа в архив собирают по записям в жилых помещениях, затем возвращаются к биометрическому порогу.",
+        "en": "The voice needed for archive access is assembled from recordings in living spaces before returning to the biometric check."
+      },
+      "patterns": [
+        "distributed-clue",
+        "spoken-gate"
+      ],
+      "sources": [
+        "ref.158txph"
+      ]
+    },
+    {
+      "id": "prey.crew.freezer",
+      "area": "prey.crew",
+      "from": {
+        "ru": "кухня",
+        "en": "kitchen"
+      },
+      "to": {
+        "ru": "морозильник",
+        "en": "freezer"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "regulator-fixed"
+        ]
+      ],
+      "changes": [
+        "freezer-locked"
+      ],
+      "observed": {
+        "ru": "После восстановления подачи воды повар допускает в морозильник и запирает дверь за вошедшим.",
+        "en": "Fixing the water regulator gains the cook’s permission to enter the freezer. He then locks the door behind the visitor."
+      },
+      "patterns": [
+        "favour",
+        "commit"
+      ],
+      "sources": [
+        "ref.1mri1qo"
+      ]
+    },
+    {
+      "id": "prey.crew.vent",
+      "area": "prey.crew",
+      "from": {
+        "ru": "морозильник",
+        "en": "freezer"
+      },
+      "to": {
+        "ru": "кухня",
+        "en": "kitchen"
+      },
+      "vertical": "flat",
+      "role": "shortcut",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "vent-cleared"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Выбраться из запертой камеры обратно на кухню можно через вентиляцию.",
+        "en": "A duct returns the player from the locked freezer to the kitchen."
+      },
+      "patterns": [
+        "service",
+        "earned-exit"
+      ],
+      "sources": [
+        "ref.1mri1qo"
+      ]
+    },
+    {
+      "id": "prey.crew.high",
+      "area": "prey.crew",
+      "from": {
+        "ru": "коридор раздевалки",
+        "en": "locker corridor"
+      },
+      "to": {
+        "ru": "тайник в сигнализации",
+        "en": "alarm cache"
+      },
+      "vertical": "up",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "foam"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Знакомый тайник в жилом секторе требует предварительно добраться до нужной высоты с помощью пены.",
+        "en": "The familiar cache in the living sector adds a height problem that foam solves."
+      },
+      "patterns": [
+        "disguised-control",
+        "deploy-anchor"
+      ],
+      "sources": [
+        "ref.1jazn2s"
+      ]
+    },
+    {
+      "id": "prey.crew.hunt",
+      "area": "prey.crew",
+      "from": {
+        "ru": "карты сокровищ",
+        "en": "treasure maps"
+      },
+      "to": {
+        "ru": "чипсет",
+        "en": "chipset"
+      },
+      "vertical": "mixed",
+      "role": "reward",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "maps-read",
+          "digits-inspected"
+        ]
+      ],
+      "changes": [
+        "reward-eligible"
+      ],
+      "observed": {
+        "ru": "Четыре карты отправляют по разным секторам за цифрами. Для полноценной награды важна проверка мест, даже если комбинация уже известна.",
+        "en": "Four maps send the player across the station to inspect digits. Eligibility for the full reward depends on visiting clues even if the combination is known."
+      },
+      "patterns": [
+        "distributed-clue",
+        "registry"
+      ],
+      "sources": [
+        "ref.1df2ecb"
+      ]
+    },
+    {
+      "id": "prey.archive.office",
+      "area": "prey.archive",
+      "from": {
+        "ru": "вход в архив",
+        "en": "archive entrance"
+      },
+      "to": {
+        "ru": "пост охраны",
+        "en": "security station"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "security-card"
+        ],
+        [
+          "broken-window"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Карта от запертого поста лежит в командном центре. Через разбитое окно можно добраться до того же терминала.",
+        "en": "The card for the locked security station lies in the command centre. A broken window also reaches the console."
+      },
+      "patterns": [
+        "window"
+      ],
+      "sources": [
+        "ref.nqqet8"
+      ]
+    },
+    {
+      "id": "prey.archive.command",
+      "area": "prey.archive",
+      "from": {
+        "ru": "пост охраны",
+        "en": "security station"
+      },
+      "to": {
+        "ru": "центральное хранилище",
+        "en": "central repository"
+      },
+      "vertical": "flat",
+      "role": "switch",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "console",
+          "inside-release"
+        ]
+      ],
+      "changes": [
+        "repository-open",
+        "security-unlocked"
+      ],
+      "observed": {
+        "ru": "Изнутри можно снять запор поста и воспользоваться открытым с его терминала проходом в центральное хранилище.",
+        "en": "From inside, the station can be unlocked before using the nearby repository passage enabled at its terminal."
+      },
+      "patterns": [
+        "remote-release",
+        "inside-key"
+      ],
+      "sources": [
+        "ref.nqqet8"
+      ]
+    },
+    {
+      "id": "prey.archive.disk",
+      "area": "prey.archive",
+      "from": {
+        "ru": "стеллажи в невесомости",
+        "en": "zero gravity stack"
+      },
+      "to": {
+        "ru": "считыватель",
+        "en": "reader"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "disk-carried"
+        ]
+      ],
+      "changes": [
+        "backup-restored"
+      ],
+      "observed": {
+        "ru": "Диск велик, его переносят к считывателю вручную в невесомости. Прямой путь назад имеет самостоятельную ценность.",
+        "en": "The large disk must be carried to a reader in zero gravity. A clear return path has value in its own right."
+      },
+      "patterns": [
+        "carry",
+        "flight"
+      ],
+      "sources": [
+        "ref.nqqet8",
+        "ref.18xd7p4"
+      ]
+    },
+    {
+      "id": "prey.archive.eject",
+      "area": "prey.archive",
+      "from": {
+        "ru": "хранилище B",
+        "en": "vault B"
+      },
+      "to": {
+        "ru": "открытый космос",
+        "en": "exterior"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "vault-enabled",
+          "launch-button"
+        ]
+      ],
+      "changes": [
+        "vault-ejected"
+      ],
+      "observed": {
+        "ru": "Во время блокировки с терминала открывают хранилище B. Кнопка за шлюзом отделяет модуль от станции вместе с игроком.",
+        "en": "During lockdown a console opens vault B. A button beyond an airlock ejects the module with the player inside."
+      },
+      "patterns": [
+        "earned-exit",
+        "commit"
+      ],
+      "sources": [
+        "ref.nqqet8"
+      ]
+    },
+    {
+      "id": "prey.exterior.hull",
+      "area": "prey.exterior",
+      "from": {
+        "ru": "шлюз",
+        "en": "airlock"
+      },
+      "to": {
+        "ru": "узлы коралла",
+        "en": "coral nodes"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "suit-propulsion",
+          "scanner"
+        ]
+      ],
+      "changes": [
+        "data-collected"
+      ],
+      "observed": {
+        "ru": "Для сканирования узлов приходится покинуть станцию, пройти тесные участки и вернуться к шлюзу с данными.",
+        "en": "A scan requires leaving the station, flying through tight spaces and returning to an airlock with data."
+      },
+      "patterns": [
+        "flight",
+        "round-trip"
+      ],
+      "sources": [
+        "ref.11ru19k"
+      ]
+    },
+    {
+      "id": "prey.exterior.dock",
+      "area": "prey.exterior",
+      "from": {
+        "ru": "дрейфующие контейнеры",
+        "en": "drifting containers"
+      },
+      "to": {
+        "ru": "вход в зону отгрузки",
+        "en": "shipping access"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "container-number",
+          "dock-command"
+        ]
+      ],
+      "changes": [
+        "cargo-docked"
+      ],
+      "observed": {
+        "ru": "Номер одного из дрейфующих контейнеров позволяет подать его к стыковочному месту. Доставка груза становится способом входа.",
+        "en": "Selecting a floating container by number brings it to a berth. Moving freight becomes a way inside."
+      },
+      "patterns": [
+        "moving-target"
+      ],
+      "sources": [
+        "ref.yxcsry"
+      ]
+    },
+    {
+      "id": "prey.exterior.rescue",
+      "area": "prey.exterior",
+      "from": {
+        "ru": "открытый космос",
+        "en": "exterior"
+      },
+      "to": {
+        "ru": "занятый контейнер",
+        "en": "occupied container"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "correct-container",
+          "before-deadline"
+        ]
+      ],
+      "changes": [
+        "survivor-delivered"
+      ],
+      "observed": {
+        "ru": "Пока есть время на спасение, выбор определённого контейнера совмещает стыковку с доставкой человека.",
+        "en": "Within a rescue window, choosing one particular container combines docking with recovery of a survivor."
+      },
+      "patterns": [
+        "timed-gate",
+        "escort"
+      ],
+      "sources": [
+        "ref.1xkzh8k",
+        "ref.yxcsry"
+      ]
+    },
+    {
+      "id": "prey.cargo.high",
+      "area": "prey.cargo",
+      "from": {
+        "ru": "зона подготовки грузов",
+        "en": "staging floor"
+      },
+      "to": {
+        "ru": "мостик",
+        "en": "walkway"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "foam"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Площадка с грузом под закрытой дверью служит основой для подъёма к настилу поверху.",
+        "en": "A freight platform beside the sealed entrance provides a base for a climb onto the overhead walkway."
+      },
+      "patterns": [
+        "deploy-anchor",
+        "catwalk"
+      ],
+      "sources": [
+        "ref.yxcsry"
+      ]
+    },
+    {
+      "id": "prey.cargo.ready",
+      "area": "prey.cargo",
+      "from": {
+        "ru": "зона погрузки",
+        "en": "loading zone"
+      },
+      "to": {
+        "ru": "сектор B",
+        "en": "sector B"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "three-turrets",
+          "authorization"
+        ],
+        [
+          "terminal-skill"
+        ]
+      ],
+      "changes": [
+        "gate-b-open"
+      ],
+      "observed": {
+        "ru": "Сбор или изготовление трёх установок позволяет получить допуск у ответственной за отсек. Другой путь к той же створке даёт навык работы с терминалом.",
+        "en": "Collecting or fabricating three units earns authorisation from the person responsible. A terminal skill operates the same door."
+      },
+      "patterns": [
+        "accumulate",
+        "favour",
+        "common-control"
+      ],
+      "sources": [
+        "ref.1byxxlv",
+        "ref.yxcsry"
+      ]
+    },
+    {
+      "id": "prey.life.fault",
+      "area": "prey.life",
+      "from": {
+        "ru": "порог электростанции",
+        "en": "plant threshold"
+      },
+      "to": {
+        "ru": "к очистке воды и обратно",
+        "en": "treatment and back"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "technopath-removed"
+        ]
+      ],
+      "changes": [
+        "reactor-unblocked"
+      ],
+      "observed": {
+        "ru": "Проверка закрытого прохода на электростанцию указывает на источник блокировки. После обхода можно вернуться к тому же порогу.",
+        "en": "Examining the blocked power plant access reveals the cause. A detour resolves it before returning to the threshold."
+      },
+      "patterns": [
+        "remote-release",
+        "remove-hazard"
+      ],
+      "sources": [
+        "ref.qrrx0b",
+        "ref.iy61kn"
+      ]
+    },
+    {
+      "id": "prey.life.track",
+      "area": "prey.life",
+      "from": {
+        "ru": "туалеты",
+        "en": "toilets"
+      },
+      "to": {
+        "ru": "инжектор",
+        "en": "injector"
+      },
+      "vertical": "flat",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "foam-cleared"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Искомый предмет доступен в боковом ходе за запененным помещением. Поиск сотрудника на посту охраны даёт необязательную наводку.",
+        "en": "A side shaft beyond a foam obstruction leads to the injector. Looking up its owner at security is an optional lead."
+      },
+      "patterns": [
+        "service",
+        "registry"
+      ],
+      "sources": [
+        "ref.l3cwpl"
+      ]
+    },
+    {
+      "id": "prey.power.repair",
+      "area": "prey.power",
+      "from": {
+        "ru": "нижний ярус реактора",
+        "en": "reactor floor"
+      },
+      "to": {
+        "ru": "пультовая",
+        "en": "control room"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "repair-skill"
+        ],
+        [
+          "stored-spare"
+        ],
+        [
+          "lift-spare"
+        ]
+      ],
+      "changes": [
+        "diverter-ready"
+      ],
+      "observed": {
+        "ru": "Повреждённый узел можно починить или заменить. Деталь описана и на складе, и у сломанного лифта. Все варианты требуют вернуться к пульту.",
+        "en": "Repair in place or fit a replacement. A spare is documented both in storage and by the broken lift. All options lead back to the console."
+      },
+      "patterns": [
+        "substitute",
+        "carry"
+      ],
+      "sources": [
+        "ref.qrrx0b",
+        "ref.iy61kn",
+        "ref.zvu0h4"
+      ]
+    },
+    {
+      "id": "prey.power.reboot",
+      "area": "prey.power",
+      "from": {
+        "ru": "пульт реактора",
+        "en": "reactor console"
+      },
+      "to": {
+        "ru": "сеть переходов станции",
+        "en": "station connections"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "diverter-ready",
+          "restart"
+        ]
+      ],
+      "changes": [
+        "lockdown-ended"
+      ],
+      "observed": {
+        "ru": "Успешный перезапуск снимает блокировку и возвращает доступ к лифту и шлюзам станции.",
+        "en": "A successful restart ends the lockdown and restores lift and airlock travel throughout the station."
+      },
+      "patterns": [
+        "raise-network"
+      ],
+      "sources": [
+        "ref.qrrx0b",
+        "ref.iy61kn",
+        "ref.zvu0h4"
+      ]
+    },
+    {
+      "id": "prey.power.shaft",
+      "area": "prey.power",
+      "from": {
+        "ru": "нижний проём",
+        "en": "lower opening"
+      },
+      "to": {
+        "ru": "след сотрудницы",
+        "en": "stranded crew trail"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "foam"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Через нижний проём шахты можно начать подъём по закреплённой на стене пене. Это отдельный путь поиска пропавшей сотрудницы.",
+        "en": "A lower lift-shaft opening gives access to a climb along foam to follow a missing crew member’s trail."
+      },
+      "patterns": [
+        "deploy-anchor",
+        "vertical-pocket"
+      ],
+      "sources": [
+        "ref.l3cwpl"
+      ]
+    },
+    {
+      "id": "prey.power.arm",
+      "area": "prey.power",
+      "from": {
+        "ru": "служебный тоннель",
+        "en": "service tunnel"
+      },
+      "to": {
+        "ru": "гнёзда под реактором",
+        "en": "reactor sockets"
+      },
+      "vertical": "down",
+      "role": "lock",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "first-key",
+          "second-key"
+        ]
+      ],
+      "changes": [
+        "armed"
+      ],
+      "observed": {
+        "ru": "Два ключа устанавливаются под реактором. Подтвердить действие предстоит на мостике.",
+        "en": "Two keys are fitted beneath the reactor. Confirmation belongs to the bridge."
+      },
+      "patterns": [
+        "compound-key",
+        "serial-boundary"
+      ],
+      "sources": [
+        "ref.tcf9c4"
+      ]
+    },
+    {
+      "id": "prey.shuttle.pod",
+      "area": "prey.shuttle",
+      "from": {
+        "ru": "управление капсулой",
+        "en": "pod control"
+      },
+      "to": {
+        "ru": "замки на обшивке",
+        "en": "hull latches"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "clamps-broken"
+        ]
+      ],
+      "changes": [
+        "pod-ready"
+      ],
+      "observed": {
+        "ru": "Чтобы освободить капсулу, нужно выйти за борт, убрать крепления снаружи и вернуться к пусковому пульту.",
+        "en": "Freeing a pod calls for an exterior trip to its clamps and a return to the launch console."
+      },
+      "patterns": [
+        "exposed-return",
+        "remote-release"
+      ],
+      "sources": [
+        "ref.su9xo4"
+      ]
+    },
+    {
+      "id": "prey.shuttle.pilot",
+      "area": "prey.shuttle",
+      "from": {
+        "ru": "ангар шаттлов",
+        "en": "shuttle bay"
+      },
+      "to": {
+        "ru": "за пределы станции",
+        "en": "off-station"
+      },
+      "vertical": "unknown",
+      "role": "threshold",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "pilot-available"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Доступность эвакуации на шаттле зависит от того, сохранилась ли возможность использовать помощь пилота.",
+        "en": "Shuttle evacuation depends on previous decisions that keep a pilot available."
+      },
+      "patterns": [
+        "exit-choice",
+        "favour"
+      ],
+      "sources": [
+        "ref.tcf9c4",
+        "ref.4lidvn"
+      ]
+    },
+    {
+      "id": "prey.bridge.confluence",
+      "area": "prey.bridge",
+      "from": {
+        "ru": "дендрарий",
+        "en": "arboretum"
+      },
+      "to": {
+        "ru": "командный пульт",
+        "en": "command console"
+      },
+      "vertical": "up",
+      "role": "threshold",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "armed"
+        ],
+        [
+          "device-installed"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Разные завершающие задачи возвращают через дендрарий на мостик. Различаются подготовительные действия, конечный участок общий.",
+        "en": "Different end objectives lead back through the arboretum to the bridge. Preparations differ while the last leg is shared."
+      },
+      "patterns": [
+        "converge"
+      ],
+      "sources": [
+        "ref.1di4sk6",
+        "ref.tcf9c4"
+      ]
+    },
+    {
+      "id": "prey.bridge.remote",
+      "area": "prey.bridge",
+      "from": {
+        "ru": "каюта капитана",
+        "en": "captain cabin"
+      },
+      "to": {
+        "ru": "улетевший шаттл",
+        "en": "departed shuttle"
+      },
+      "vertical": "unknown",
+      "role": "switch",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "message-read"
+        ]
+      ],
+      "changes": [
+        "remote-decision"
+      ],
+      "observed": {
+        "ru": "Из сообщения в каюте капитана становится известно о вылетевшем шаттле. Вмешаться в его судьбу можно с местной станции.",
+        "en": "A cabin message reveals the fate of a departed shuttle is still subject to a local workstation decision."
+      },
+      "patterns": [
+        "remote-release"
+      ],
+      "sources": [
+        "ref.8jmlwl"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref.73llrx",
+      "title": "Prey: First Day on the Job - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/first-day-on-the-job/z49be4",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.tvdcty",
+      "title": "Prey: Break Out - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/break-out/z59be5",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1rn8lmi",
+      "title": "Prey Low Spoilers Walkthrough | Pt.1 Break Out - The Escapist",
+      "url": "https://www.escapistmagazine.com/prey-low-spoilers-walkthrough-pt-1-break-out/",
+      "publication": "escapistmagazine.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.9dl4ns",
+      "title": "Prey: Talos I Lobby - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/talos-i-lobby/z19bea",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1th0vty",
+      "title": "Prey Alternate Paths - Secret Passage & Shortcut Locations",
+      "url": "https://www.gosunoob.com/prey/alternate-paths-secret-passage-shortcut-locations/",
+      "publication": "gosunoob.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.rpx8r1",
+      "title": "Prey: An Office With a View - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/an-office-with-a-view/z69be6",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.18nunxw",
+      "title": "Prey: Through a Glass Darkly - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/through-a-glass-darkly/z79be7",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1i6wnve",
+      "title": "Prey: Detour - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/detour/ze9c11",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1sltged",
+      "title": "Prey: Arboretum - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/arboretum/z99c67",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.3496p9",
+      "title": "An Office with a View — Prey Guide - Prima Games",
+      "url": "https://primagames.com/eguides/prey-eguide/walkthrough-story-objectives/an-office-with-a-view",
+      "publication": "primagames.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1fkjc9a",
+      "title": "Prey (2017) Where To Find The Shotgun - GameRevolution",
+      "url": "https://www.gamerevolution.com/guides/72271-prey-2017-where-to-find-the-shotgun",
+      "publication": "gamerevolution.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.ad9juw",
+      "title": "5 Non-Random Safe Codes in Prey",
+      "url": "https://www.keengamer.com/articles/guides/5-non-random-safe-codes-in-prey/",
+      "publication": "keengamer.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.q03rw",
+      "title": "Through a Glass Darkly — Prey Guide - Prima Games",
+      "url": "https://primagames.com/eguides/prey-eguide/walkthrough-story-objectives/through-a-glass-darkly",
+      "publication": "primagames.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1as7axq",
+      "title": "Prey: Hardware Labs - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/hardware-labs/zd9c10",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.vcfh73",
+      "title": "Explore Talos I Exterior in Prey (2017)",
+      "url": "https://www.ludo.guide/guide/prey-2017/prey-2017-part-17",
+      "publication": "ludo.guide",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1pmlfmi",
+      "title": "Prey: Psychotronics - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/psychotronics/z59c27",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.28y1c",
+      "title": "Prey: How to access the Armory in Psychotronics? - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/how-to-access-the-armory-in-psychotronics/ze9c1a",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.x2txjz",
+      "title": "Detour — Prey Guide - Prima Games",
+      "url": "https://primagames.com/eguides/prey-eguide/walkthrough-story-objectives/detour",
+      "publication": "primagames.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.136jk6l",
+      "title": "Main Mission Walkthrough - Detour [Prey] - SAMURAI GAMERS",
+      "url": "https://samurai-gamers.com/prey/main-mission-walkthrough-detour/",
+      "publication": "samurai-gamers.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.tcf9c4",
+      "title": "Prey: Perdition - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/perdition/z89e19",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1jazn2s",
+      "title": "Prey: Talos Smuggling Ring - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/talos-smuggling-ring/z09e1a",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.158txph",
+      "title": "Main Mission Walkthrough - Gathering Echoes [Prey] - SAMURAI GAMERS",
+      "url": "https://samurai-gamers.com/prey/main-mission-walkthrough-gathering-echoes/",
+      "publication": "samurai-gamers.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1mri1qo",
+      "title": "Prey: Crew Quarters - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/crew-quarters/za9c68",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1df2ecb",
+      "title": "Prey: Treasure Hunt - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/treasure-hunt/z19e1b",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.nqqet8",
+      "title": "Prey: Restore from Backup - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/restore-from-backup/z39c6a",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.17u80hs",
+      "title": "Prey: The Keys to the Kingdom - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/the-keys-to-the-kingdom/z49c6b",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.18xd7p4",
+      "title": "Restore From Backup — Prey Guide - Prima Games",
+      "url": "https://primagames.com/eguides/prey-eguide/walkthrough-story-objectives/restore-from-backup",
+      "publication": "primagames.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1xkzh8k",
+      "title": "Prey: Dayo Igwe; Mikhaila Ilyushin - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/dayo-igwe-mikhaila-ilyushin/zb9c69",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.yxcsry",
+      "title": "Prey Low Spoilers Walkthrough | Pt.7 This Side Up / Shipping & Receiving - The Escapist",
+      "url": "https://www.escapistmagazine.com/prey-low-spoilers-walkthrough-pt-7-this-side-up-shipping-receiving/",
+      "publication": "escapistmagazine.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.11ru19k",
+      "title": "Prey: Before I Give You the Key - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/before-i-give-you-the-key/za9d58",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1byxxlv",
+      "title": "Prey: Shipping and Receiving - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/shipping-and-receiving/z69c6d",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.l3cwpl",
+      "title": "Prey: Life Support - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/life-support/zf9d02",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.qrrx0b",
+      "title": "Prey: Reboot - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/reboot/z69c7c",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.4lidvn",
+      "title": "Prey: Dahl - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/dahl/z59d5c",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.iy61kn",
+      "title": "Reboot — Prey Guide - Prima Games",
+      "url": "https://primagames.com/eguides/prey-eguide/walkthrough-story-objectives/reboot",
+      "publication": "primagames.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.zvu0h4",
+      "title": "Main Mission Walkthrough – Reboot [Prey] - SAMURAI GAMERS",
+      "url": "https://samurai-gamers.com/prey/main-mission-walkthrough-reboot-prey/",
+      "publication": "samurai-gamers.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.su9xo4",
+      "title": "Prey: Shuttle Bay - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/shuttle-bay/z49d5b",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.8jmlwl",
+      "title": "Prey: Talos I Bridge - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/talos-i-bridge/z39d5a",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1di4sk6",
+      "title": "Prey: A Mind Without Limits - gamepressure.com",
+      "url": "https://www.gamepressure.com/prey/a-mind-without-limits/z79e18",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.gzyroa",
+      "title": "How Prey succeeds in giving players space to tell their own stories",
+      "url": "https://www.gamedeveloper.com/design/how-prey-succeeds-in-giving-players-space-to-tell-their-own-stories",
+      "publication": "gamedeveloper.com",
+      "type": "analysis",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.59yqa6",
+      "title": "Designing Prey's sci-fi space station to be like a 'mega-dungeon'",
+      "url": "https://www.gamedeveloper.com/design/designing-i-prey-i-s-sci-fi-space-station-to-be-like-a-mega-dungeon-",
+      "publication": "gamedeveloper.com",
+      "type": "interview",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1cfvnql",
+      "title": "Prey's lead designer created a game where enemies are everywhere - GamesBeat",
+      "url": "https://gamesbeat.com/preys-lead-designer-created-a-game-where-enemies-are-everywhere/",
+      "publication": "gamesbeat.com",
+      "type": "interview",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1cegk22",
+      "title": "Arkane Studios about working on the design of Prey | App2top",
+      "url": "https://app2top.com/game_development/arkane-studios-about-working-on-the-design-of-prey-100408.html",
+      "publication": "app2top.com",
+      "type": "interview",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.n49jxw",
+      "title": "Talos I Equipment Orientation — Prey Guide - Prima Games",
+      "url": "https://primagames.com/eguides/prey-eguide/introduction/talos-i-equipment-orientation",
+      "publication": "primagames.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    }
+  ]
+}

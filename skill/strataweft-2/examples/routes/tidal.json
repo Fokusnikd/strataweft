@@ -1,0 +1,127 @@
+{
+  "schema": "strataweft.story/2",
+  "seed": 831,
+  "title": "Письма на отливе",
+  "story": "Остров остался без переписчика. Курьер ищет свёрток с именами погибших лодочников. У песчаной косы створки закрываются по сигналу прилива. В старом бассейне под почтой сохранилась решётка для ныряльщиков.",
+  "language": "ru",
+  "cultures": [
+    {
+      "id": "local",
+      "name": "Держатели почты",
+      "motive": "Доставлять даже письма, за которые уже некому платить."
+    }
+  ],
+  "phases": [
+    {
+      "id": "present",
+      "name": "Год короткого отлива",
+      "year": 398,
+      "horizon": "craft",
+      "culture": "local",
+      "event": "Прилив отнял у почты старый двор."
+    }
+  ],
+  "sites": [
+    {
+      "id": "port",
+      "name": "Маячная почта",
+      "region": "Соль и песок",
+      "terrain": "bank",
+      "height": 2,
+      "purpose": "Лодочники заводят шлюзовой затвор на время разгрузки барки.",
+      "history": [
+        {
+          "from": "present",
+          "name": "Маячная почта",
+          "purpose": "transport",
+          "change": "found",
+          "reason": "Лодочники заводят шлюзовой затвор на время разгрузки барки.",
+          "type": "arch.relayhut"
+        }
+      ]
+    },
+    {
+      "id": "archive",
+      "name": "Палата переписчика",
+      "region": "Соль и песок",
+      "terrain": "island",
+      "height": 0,
+      "purpose": "Для утраченного реестра держали отдельную комнату. Нижний двор имеет затопленную галерею.",
+      "history": [
+        {
+          "from": "present",
+          "name": "Палата переписчика",
+          "purpose": "knowledge",
+          "change": "found",
+          "reason": "Для утраченного реестра держали отдельную комнату. Нижний двор имеет затопленную галерею.",
+          "type": "form.archive",
+          "needs": [
+            "inside"
+          ]
+        }
+      ]
+    }
+  ],
+  "player": {
+    "start": "port",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "journey": {
+    "objective": "relic",
+    "destination": "archive",
+    "approaches": 2,
+    "return": true,
+    "name": "Вернуть опись на маяк",
+    "reason": "За ночь вода забирает последние записи."
+  },
+  "exploration": {
+    "facts": [
+      {
+        "site": "port",
+        "from": "present",
+        "traits": [
+          "tide",
+          "crossing",
+          "port",
+          "ferry"
+        ],
+        "reason": "На косе створки приливных ворот держатся, пока бежит вода из верхней чаши."
+      },
+      {
+        "site": "archive",
+        "from": "present",
+        "traits": [
+          "pool",
+          "water",
+          "archive",
+          "cellar",
+          "flooded"
+        ],
+        "reason": "Под сушильней остался глубокий, частично перекрытый водой бассейн."
+      },
+      {
+        "site": "archive",
+        "from": "present",
+        "traits": [
+          "documents",
+          "school"
+        ],
+        "reason": "В школе писцов учили читать описи утонувших лодок."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "swim",
+        "at": "port",
+        "required": true
+      },
+      {
+        "id": "dash",
+        "after": [
+          "swim"
+        ]
+      }
+    ]
+  }
+}

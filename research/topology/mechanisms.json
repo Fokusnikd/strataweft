@@ -1,0 +1,2002 @@
+[
+  {
+    "observation": "ds.londo.drain",
+    "mode": "lasting",
+    "control": {
+      "ru": "Башня над руинами, за дверью с печатью",
+      "en": "Tower over the ruins, past the sealed door"
+    },
+    "before": {
+      "ru": "Под верхней улицей видна вода.",
+      "en": "Water below the high street."
+    },
+    "effect": {
+      "ru": "Открываются нижние улицы и нижняя связь с долиной. Верхняя дверь имеет свой ключ.",
+      "en": "Lower streets and valley link open. The upper door has its own key."
+    },
+    "egress": {
+      "ru": "Выйти по осушенному низу к долине или вернуться к верхнему пути. Обратное затопление не описано.",
+      "en": "Leave by the exposed low ground to the valley or rejoin the high approach. No reflooding described."
+    }
+  },
+  {
+    "observation": "ds.abyss.rest",
+    "mode": "lasting",
+    "control": {
+      "ru": "Исход встречи внизу",
+      "en": "Outcome of the encounter below"
+    },
+    "before": {
+      "ru": "До спуска нового костра ещё нет.",
+      "en": "No new bonfire before the descent."
+    },
+    "effect": {
+      "ru": "Вместо продолжения падения появляется местная точка выхода.",
+      "en": "A local departure point becomes available after the drop."
+    },
+    "egress": {
+      "ru": "Уйти через костёр. Обратного подъёма по траектории падения нет.",
+      "en": "Leave via the bonfire. The fall itself cannot be climbed."
+    }
+  },
+  {
+    "observation": "ds.catacombs.spikes",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Отдельная площадка у скалы",
+      "en": "Separate control ledge"
+    },
+    "before": {
+      "ru": "Полотно обращено штырями вверх.",
+      "en": "Spikes face upwards."
+    },
+    "effect": {
+      "ru": "Доступна ровная сторона той же переправы.",
+      "en": "The flat face of the same span becomes usable."
+    },
+    "egress": {
+      "ru": "В ровном положении переходят туда и обратно. Возможность вернуть штыри этим же действием не подтверждена.",
+      "en": "The flat span permits travel both ways. Reversing the spikes by the same action is unconfirmed."
+    }
+  },
+  {
+    "observation": "ds.sen.boulder",
+    "mode": "mixed",
+    "control": {
+      "ru": "Большой рычаг распределителя",
+      "en": "Large distributor lever"
+    },
+    "before": {
+      "ru": "Видны траектория шаров и кладка у нижнего хода.",
+      "en": "Boulder lane and masonry at a lower passage."
+    },
+    "effect": {
+      "ru": "Смена направления освобождает старую линию, нагружает новую и может оставить пролом.",
+      "en": "Redirecting frees one lane, endangers another and can leave a breach."
+    },
+    "egress": {
+      "ru": "Можно сменить направление снова. Стена от этого не восстанавливается. Полный обратный путь из комнаты не установлен.",
+      "en": "Redirection can be repeated. It does not rebuild the wall. Full egress from the chamber is unverified."
+    }
+  },
+  {
+    "observation": "ds.anor.rotor",
+    "mode": "reversible",
+    "control": {
+      "ru": "Рукоять в центре поворотной башни",
+      "en": "Crank at the tower centre"
+    },
+    "before": {
+      "ru": "Видны разнесённые по высоте стыки и лестница.",
+      "en": "The stair and junctions at different heights are visible."
+    },
+    "effect": {
+      "ru": "При снижении меняется стык с мостом, дальше доступен нижний костёр.",
+      "en": "Lowering swaps the bridge alignment and then gives access to the low bonfire."
+    },
+    "egress": {
+      "ru": "Вернуться к оси и поднять лестницу. Отдельно проверять вызов со стороны неподвижного стыка.",
+      "en": "Return to the axis and raise the stair. A call from a fixed landing needs separate checking."
+    }
+  },
+  {
+    "observation": "ds.painting.statue",
+    "mode": "lasting",
+    "control": {
+      "ru": "Колесо на столбе у освещённого скелета внизу",
+      "en": "Wheel on a pillar by the lit skeleton below"
+    },
+    "before": {
+      "ru": "У центральной статуи продолжение закрыто.",
+      "en": "The way near the central statue is shut."
+    },
+    "effect": {
+      "ru": "Открывается путь к дальней части двора.",
+      "en": "The route past the courtyard opens."
+    },
+    "egress": {
+      "ru": "Вернуться наверх и пройти возле статуи. Обратный ход механизма не указан.",
+      "en": "Return above and pass the statue. No reversal described."
+    }
+  },
+  {
+    "observation": "ds.archives.stairs",
+    "mode": "reversible",
+    "control": {
+      "ru": "Колесо посередине самой лестницы",
+      "en": "Wheel midway along the moving stair"
+    },
+    "before": {
+      "ru": "Перед поворотом видны балконы по обе стороны.",
+      "en": "Balconies flank the current alignment."
+    },
+    "effect": {
+      "ru": "Лестница уносит игрока и вместо старой пары балконов соединяет другую.",
+      "en": "The stair carries the rider and replaces one gallery connection with another."
+    },
+    "egress": {
+      "ru": "Встать на середину и повернуть обратно. Сход на соседний балкон требует нового подхода к колесу.",
+      "en": "Turn back from the midpoint. After leaving for a gallery, access to the wheel must be re-established."
+    }
+  },
+  {
+    "observation": "ds.demon.cool",
+    "mode": "lasting",
+    "control": {
+      "ru": "Исход встречи у лавового поля",
+      "en": "Encounter outcome by the lava field"
+    },
+    "before": {
+      "ru": "Лава закрывает нижний путь.",
+      "en": "Lava bars the low approach."
+    },
+    "effect": {
+      "ru": "Часть поля можно пересечь. Остальные горячие участки проверяются отдельно.",
+      "en": "Part of the field becomes traversable. Check remaining hot sections separately."
+    },
+    "egress": {
+      "ru": "Продолжить по открытому полю. Возврат по всей линии и обратный нагрев не показаны.",
+      "en": "Continue across the exposed ground. Full return and reheating are undocumented."
+    }
+  },
+  {
+    "observation": "bb.ward.tomb",
+    "mode": "lasting",
+    "control": {
+      "ru": "Устройство верхнего балкона часовни",
+      "en": "Upper balcony device in the chapel"
+    },
+    "before": {
+      "ru": "Надгробие занимает середину часовни.",
+      "en": "A tomb occupies the centre of the chapel."
+    },
+    "effect": {
+      "ru": "Сдвиг открывает вход на лестницу вниз.",
+      "en": "Moving it reveals the descending stair."
+    },
+    "egress": {
+      "ru": "Сойти с балкона к надгробию. Повторное закрытие не требуется на описанном пути.",
+      "en": "Go back down to the tomb. No reclosure needed on the documented route."
+    }
+  },
+  {
+    "observation": "bb.research.stairs",
+    "mode": "lasting",
+    "control": {
+      "ru": "Центр стропильных балок",
+      "en": "Centre of the rafters"
+    },
+    "before": {
+      "ru": "Сверху можно сопоставить лестничный узел и галереи.",
+      "en": "The stair assembly and galleries can be compared from above."
+    },
+    "effect": {
+      "ru": "Вся конструкция поднимается. Старые примыкания больше нельзя считать действующими.",
+      "en": "The assembly rises as a unit. Previous junctions need rechecking."
+    },
+    "egress": {
+      "ru": "Выход на верхние балки описан. Обратный перевод и полный возврат к исходной лестнице не показаны.",
+      "en": "The upper rafters are reached. Lowering and a complete trip to the original stair are unconfirmed."
+    }
+  },
+  {
+    "observation": "sk.depths.seal",
+    "mode": "lasting",
+    "control": {
+      "ru": "Событие у прохода за ядовитой низиной",
+      "en": "Event by the passage past the poison pool"
+    },
+    "before": {
+      "ru": "Белая пелена закрывает тоннель.",
+      "en": "A white barrier fills the tunnel."
+    },
+    "effect": {
+      "ru": "После победы тоннель свободен.",
+      "en": "The tunnel clears on victory."
+    },
+    "egress": {
+      "ru": "Проход используется с обеих сторон. Прежний рубеж в этом эпизоде не возвращается.",
+      "en": "The passage works both ways. The earlier barrier does not return in this episode."
+    }
+  },
+  {
+    "observation": "sk.forest.clear",
+    "mode": "lasting",
+    "control": {
+      "ru": "Внутри строения под крышей",
+      "en": "Inside the building below its roof"
+    },
+    "before": {
+      "ru": "Снаружи плохо читаются деревья и проходы.",
+      "en": "Mist obscures trees and paths outside."
+    },
+    "effect": {
+      "ru": "Исчезает помеха видимости. Новая геометрия из этого не следует.",
+      "en": "Visibility improves. No new geometry follows from that alone."
+    },
+    "egress": {
+      "ru": "Продолжение видно после устранения источника. Подъём обратно через крышу не доказан.",
+      "en": "The onward route becomes legible. Climbing back through the roof is unproven."
+    }
+  },
+  {
+    "observation": "sk.fountain.bridge",
+    "mode": "lasting",
+    "control": {
+      "ru": "Событие на мосту от площадки у цветов",
+      "en": "Event on the bridge by the flower stage"
+    },
+    "before": {
+      "ru": "Мост кажется непрерывным.",
+      "en": "The bridge appears continuous."
+    },
+    "effect": {
+      "ru": "Пропадает настил, остаются зацепы через разрыв.",
+      "en": "The deck breaks, leaving grapple points across the gap."
+    },
+    "egress": {
+      "ru": "Перенестись крюком и выйти за строения. Обратные зацепы отдельно не подтверждены.",
+      "en": "Grapple across and continue behind the buildings. Reverse anchors not independently confirmed."
+    }
+  },
+  {
+    "observation": "qd.tower.align",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Пульт за разрывом под самоцветом",
+      "en": "Switch across a gap under the gem"
+    },
+    "before": {
+      "ru": "Ступени ещё не выстроены для подъёма. До пульта нужен рывок.",
+      "en": "Stairs are misaligned. The switch takes a dash to reach."
+    },
+    "effect": {
+      "ru": "После поворота доступна верхняя площадка.",
+      "en": "Rotation connects the upper landing."
+    },
+    "egress": {
+      "ru": "Затем спуститься на лифте к рыцарю. Повторный разворот лестницы не подтверждён.",
+      "en": "Continue down by lift to the knight. No repeat rotation confirmed."
+    }
+  },
+  {
+    "observation": "qd.ancient.stations",
+    "mode": "lasting",
+    "control": {
+      "ru": "Три разнесённые станции",
+      "en": "Three separate stations"
+    },
+    "before": {
+      "ru": "Стеклянный переход пока закрыт.",
+      "en": "The glass crossing is shut."
+    },
+    "effect": {
+      "ru": "После третьего отключения открывается общий переход.",
+      "en": "The third shutdown opens the common crossing."
+    },
+    "egress": {
+      "ru": "Пройти по мосту к замку. Перезапуск станций и обратный переход не установлены.",
+      "en": "Cross to the castle. Restart and reverse travel are unverified."
+    }
+  },
+  {
+    "observation": "dh.coldridge.ledger",
+    "mode": "episode",
+    "control": {
+      "ru": "Пульт в центре тюрьмы и журнал",
+      "en": "Control room in the prison centre and ledger"
+    },
+    "before": {
+      "ru": "Закрытые камеры различаются номерами.",
+      "en": "Closed cells have distinct numbers."
+    },
+    "effect": {
+      "ru": "Выбранная по журналу камера открывается. Это не общий допуск по тюрьме.",
+      "en": "The identified cell opens. Other prison permissions remain separate."
+    },
+    "egress": {
+      "ru": "Перейти к камере и искать выход с пленницей. Повторное запирание не доказано.",
+      "en": "Reach the cell and extract the prisoner. Relocking unverified."
+    }
+  },
+  {
+    "observation": "dh.sewer.crank",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Рукоять у водостока",
+      "en": "Crank at the drain"
+    },
+    "before": {
+      "ru": "На вороте висит тело, мешающее вращению.",
+      "en": "A body obstructs the crank."
+    },
+    "effect": {
+      "ru": "Снятие освобождает привод. Только поворот открывает решётку.",
+      "en": "Removal frees the crank. Turning it opens the grille."
+    },
+    "egress": {
+      "ru": "Выйти в следующую часть стока. Управление с той стороны не установлено.",
+      "en": "Proceed into the next drain section. Far-side control unverified."
+    }
+  },
+  {
+    "observation": "dh.pub.oil",
+    "mode": "episode",
+    "control": {
+      "ru": "Верхняя заправка и гнездо в мастерской",
+      "en": "Upper filling point and workshop socket"
+    },
+    "before": {
+      "ru": "Есть пустая ёмкость, устройство обесточено.",
+      "en": "An empty tank is available. The machine lacks power."
+    },
+    "effect": {
+      "ru": "После заполнения и установки доступна работа устройства. Улица при этом не меняется.",
+      "en": "Filling and installing powers the machine with no street change."
+    },
+    "egress": {
+      "ru": "Обратно к месту выдачи задания по знакомому пути. Снятие после выполнения не проверено.",
+      "en": "Return along the familiar approach. Removal after completion unverified."
+    }
+  },
+  {
+    "observation": "dh.whale.gate",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Кожух питания во дворе и пульт у решётки",
+      "en": "Power cover in the yard and grille control"
+    },
+    "before": {
+      "ru": "Пилон защищает подход. Решётка опущена.",
+      "en": "A pylon covers the approach. The grille is down."
+    },
+    "effect": {
+      "ru": "Изъятие бака отключает пилон. Решётку поднимают отдельно.",
+      "en": "Removing power disables the pylon. A separate action lifts the grille."
+    },
+    "egress": {
+      "ru": "Уйти в сток. Обратное включение и управление изнутри не доказаны.",
+      "en": "Enter the drain. Repowering and control from inside unverified."
+    }
+  },
+  {
+    "observation": "dh2.streets.gate",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Питание в боковой постройке, пульт у ворот",
+      "en": "Feed in a side building, console by the gate"
+    },
+    "before": {
+      "ru": "У закрытых ворот пустует гнездо.",
+      "en": "The closed gate has an empty supply socket."
+    },
+    "effect": {
+      "ru": "Установка полного бака даёт питание. Команда открывает путь во двор.",
+      "en": "A full tank supplies power. The command opens access to the grounds."
+    },
+    "egress": {
+      "ru": "Пройти на территорию. Работа пульта изнутри и последствия снятия бака не установлены.",
+      "en": "Proceed onto the grounds. Inner control and effects of later removal are unverified."
+    }
+  },
+  {
+    "observation": "dh2.addermire.lobby",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Балкон над вестибюлем",
+      "en": "Balcony over the lobby"
+    },
+    "before": {
+      "ru": "На оси входа действует световая стена.",
+      "en": "A powered barrier occupies the entry axis."
+    },
+    "effect": {
+      "ru": "Отключение наверху освобождает нижнюю линию.",
+      "en": "Disconnecting above clears the line below."
+    },
+    "egress": {
+      "ru": "Сойти обратно в вестибюль. Повторное подключение с дальней стороны не установлено.",
+      "en": "Descend to the lobby. Far-side reconnection unverified."
+    }
+  },
+  {
+    "observation": "dh2.addermire.embark",
+    "mode": "episode",
+    "control": {
+      "ru": "Бак на береговой башне",
+      "en": "Tank on the coastal tower"
+    },
+    "before": {
+      "ru": "Подход лодки перекрыт работающей башней.",
+      "en": "An operating tower prevents boat pickup."
+    },
+    "effect": {
+      "ru": "Берег становится доступен для посадки.",
+      "en": "The shore becomes available for pickup."
+    },
+    "egress": {
+      "ru": "Спуститься к воде и покинуть участок на лодке. Обратный рейс не установлен.",
+      "en": "Descend and leave by boat. No return trip established."
+    }
+  },
+  {
+    "observation": "dh2.clockwork.walls",
+    "mode": "reversible",
+    "control": {
+      "ru": "Рычаги конфигурации в комнатах",
+      "en": "Configuration levers in the rooms"
+    },
+    "before": {
+      "ru": "Видны швы и основные объёмы здания.",
+      "en": "Seams and main spaces give reference points."
+    },
+    "effect": {
+      "ru": "При перестройке меняются границы залов и доступ к служебной стороне. Некоторые ходы существуют только в движении.",
+      "en": "Room boundaries and backstage access change. Some opportunities exist only in motion."
+    },
+    "egress": {
+      "ru": "Вернуться к доступному рычагу для перестройки. Доступность рычага из каждой щели не доказана.",
+      "en": "Return to an accessible lever to reconfigure. Reach from every gap remains unverified."
+    }
+  },
+  {
+    "observation": "dh2.clockwork.plates",
+    "mode": "reversible",
+    "control": {
+      "ru": "Плиты в испытательной камере",
+      "en": "Assessment chamber floor plates"
+    },
+    "before": {
+      "ru": "Перегородки отделяют пленника. На полу заметна первая плита.",
+      "en": "Partitions separate the captive. The first plate is visible."
+    },
+    "effect": {
+      "ru": "Нажатия меняют примыкания и открывают камеру. Старый прямой проход может исчезнуть.",
+      "en": "Steps change connections and open the cell. A former straight path may vanish."
+    },
+    "egress": {
+      "ru": "С пленником снова нажимать плиты по пути наружу. Выход требует другой последовательности.",
+      "en": "Use plates again while carrying the captive out. Egress takes a different sequence."
+    }
+  },
+  {
+    "observation": "dh2.clockwork.power",
+    "mode": "reversible",
+    "control": {
+      "ru": "Два стенда лаборатории и выключатель",
+      "en": "Two lab stations and a switch"
+    },
+    "before": {
+      "ru": "Видны шкала мощности и неактивное устройство.",
+      "en": "Power scale and inactive machine are visible."
+    },
+    "effect": {
+      "ru": "При распределении нагрузки на анатомию и оптику хватает питания. Меняются также доступные площадки.",
+      "en": "Assigning anatomy and optics frees sufficient power. Accessible platforms also change."
+    },
+    "egress": {
+      "ru": "Возврат к стендам позволяет перераспределить нагрузку. Само выполнение конечной задачи рассматривается отдельно.",
+      "en": "Revisit selectors to redistribute load. The final task outcome is a separate operation."
+    }
+  },
+  {
+    "observation": "dh2.stilton.shift",
+    "mode": "reversible",
+    "control": {
+      "ru": "Носимый прибор в свободной точке",
+      "en": "Portable device at a clear position"
+    },
+    "before": {
+      "ru": "Через прибор видно, свободно ли то же место в другом времени.",
+      "en": "The device previews occupancy in the other period."
+    },
+    "effect": {
+      "ru": "Меняется проходимость того же участка. Прежнее препятствие может отсутствовать.",
+      "en": "Passability changes at the same location. A prior obstruction can be absent."
+    },
+    "egress": {
+      "ru": "Обойти преграду и вернуться в свободной точке. Изменение судьбы хозяина меняет саму пару состояний.",
+      "en": "Bypass the blockage and switch back at a clear point. Changing the owner’s fate revises the state pair."
+    }
+  },
+  {
+    "observation": "dh2.bank.travel",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Центр управления хранилищем",
+      "en": "Vault control centre"
+    },
+    "before": {
+      "ru": "Хранилище находится на другом ярусе.",
+      "en": "The vault is on another level."
+    },
+    "effect": {
+      "ru": "Контейнер поднимается к директору, его нет на прежней отметке.",
+      "en": "The vault rises to the director’s floor, vacating its old position."
+    },
+    "egress": {
+      "ru": "Дойти туда по лестнице. Обратный вызов после дальнейшего вмешательства не установлен.",
+      "en": "Follow by stairs. Recall after later intervention is unverified."
+    }
+  },
+  {
+    "observation": "dh2.bank.fall",
+    "mode": "lasting",
+    "control": {
+      "ru": "Тормозное устройство на хранилище",
+      "en": "Brake mechanism on the vault"
+    },
+    "before": {
+      "ru": "Подвешенный объём удерживается над перекрытием.",
+      "en": "The suspended volume is held over a floor."
+    },
+    "effect": {
+      "ru": "Снятие тормозов пробивает пол. Цель теперь внизу, прежний стык пуст.",
+      "en": "Releasing brakes breaches the floor. The target is below and its former dock is empty."
+    },
+    "egress": {
+      "ru": "Доступ к упавшему хранилищу показан. Возврат на исходную высоту после разрушения не предполагается.",
+      "en": "Access to the fallen vault is documented. Restoring its former height after the crash is not assumed."
+    }
+  },
+  {
+    "observation": "dh2.stilton.changed",
+    "mode": "lasting",
+    "control": {
+      "ru": "Решение во дворе в прошлом",
+      "en": "Decision in the past courtyard"
+    },
+    "before": {
+      "ru": "Дом имеет исходное позднее состояние.",
+      "en": "The manor starts with one later state."
+    },
+    "effect": {
+      "ru": "Меняется поздняя версия здания. Старое настоящее больше не выбирается.",
+      "en": "The later building changes. The original present is no longer selectable."
+    },
+    "egress": {
+      "ru": "Выход искать в изменённой версии. Старую цепочку действий заново не засчитывать.",
+      "en": "Seek egress in the revised version. Do not reuse the original path as proof."
+    }
+  },
+  {
+    "observation": "dh2.stilton.wheel",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Подвал, пролом и гнездо вентиля",
+      "en": "Basement breach and valve socket"
+    },
+    "before": {
+      "ru": "Причина разделения видна по воде, стене и отсутствующей рукояти.",
+      "en": "Water, a wall and the missing crank separate the two tasks."
+    },
+    "effect": {
+      "ru": "Через отверстие проходит деталь. Установка и поворот снижают воду у руны.",
+      "en": "The part passes through the opening. Fitting and turning drains the rune area."
+    },
+    "egress": {
+      "ru": "Подход героя к вентилю проверять отдельно от пути детали. Точный порядок временных состояний оставлен открытым.",
+      "en": "Check personal access separately from the part’s path. Exact order of period changes remains unresolved."
+    }
+  },
+  {
+    "observation": "dh2.clockwork.recess",
+    "mode": "reversible",
+    "control": {
+      "ru": "Рычаг у зоны ожидания и кнопка внизу",
+      "en": "Waiting area lever and a button below"
+    },
+    "before": {
+      "ru": "Во время перестройки открывается щель между ярусами.",
+      "en": "A gap between tiers opens during reconfiguration."
+    },
+    "effect": {
+      "ru": "Вход в нишу позволяет спуститься. Возврат вверх выводит ко второй нише с находкой.",
+      "en": "Entering the recess gives a ride down. Returning up reveals a second recess with a find."
+    },
+    "egress": {
+      "ru": "С нижней отметки запустить обратный ход кнопкой. Полная дорога наружу после находки не проверена.",
+      "en": "Use the button below for the reverse motion. Full egress after collection is unverified."
+    }
+  },
+  {
+    "observation": "prey.labs.outside",
+    "mode": "lasting",
+    "control": {
+      "ru": "Терминал у лестницы в мастерской",
+      "en": "Terminal by the machine shop stairs"
+    },
+    "before": {
+      "ru": "Виден ещё не доступный местный шлюз.",
+      "en": "The local airlock is visible but unavailable."
+    },
+    "effect": {
+      "ru": "Снимается блокировка этого шлюза. Остальные требуют своих действий.",
+      "en": "This airlock unlocks. Others require separate actions."
+    },
+    "egress": {
+      "ru": "После полёта возможен возврат в мастерскую через доступный шлюз. Общая блокировка станции имеет приоритет.",
+      "en": "Return through the enabled airlock. A station lockdown takes precedence."
+    }
+  },
+  {
+    "observation": "prey.guts.fan",
+    "mode": "temporary",
+    "control": {
+      "ru": "Точка запуска импульса перед вентилятором",
+      "en": "Pulse position before the fan"
+    },
+    "before": {
+      "ru": "Рядом закрыт прямой проход. Лопасти перекрывают сечение трубы.",
+      "en": "The direct route is shut. Blades occupy the tube."
+    },
+    "effect": {
+      "ru": "На время остановки освобождается место для пролёта.",
+      "en": "The paused fan briefly clears space to fly through."
+    },
+    "egress": {
+      "ru": "Пройти до возобновления вращения. Ресурс для повторного импульса с дальней стороны не установлен.",
+      "en": "Pass before rotation resumes. A second pulse from the far side is unverified."
+    }
+  },
+  {
+    "observation": "prey.archive.command",
+    "mode": "episode",
+    "control": {
+      "ru": "Терминал и внутренняя дверь поста",
+      "en": "Station terminal and inside door"
+    },
+    "before": {
+      "ru": "Закрыты и сам пост, и вход в центральное хранилище.",
+      "en": "Both the station and the repository entrance are locked."
+    },
+    "effect": {
+      "ru": "Команда снимает дальний запор. Выходная дверь поста открывается отдельно изнутри.",
+      "en": "The terminal releases the far gate. Unlock the station door separately from within."
+    },
+    "egress": {
+      "ru": "Вернуться из поста к большому входу. Невесомость дальше меняет способ движения.",
+      "en": "Leave the station for the main entry. Movement changes in zero gravity beyond."
+    }
+  },
+  {
+    "observation": "prey.archive.eject",
+    "mode": "lasting",
+    "control": {
+      "ru": "Сначала терминал, затем кнопка в секции B",
+      "en": "First the terminal, then the button in vault B"
+    },
+    "before": {
+      "ru": "Обычный выход заблокирован, секция ещё пристыкована.",
+      "en": "Ordinary exit is blocked and the vault remains docked."
+    },
+    "effect": {
+      "ru": "Открывается секция. При запуске теряется стык и появляется выход за борт.",
+      "en": "The vault opens. Launch severs the dock and provides exterior egress."
+    },
+    "egress": {
+      "ru": "Покинуть отсек снаружи. Считать вылет односторонним, искать другое место стыковки.",
+      "en": "Leave the compartment outside. Treat launch as one way and seek a different point of re-entry."
+    }
+  },
+  {
+    "observation": "prey.exterior.dock",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Консоль в зоне погрузки",
+      "en": "Loading area terminal"
+    },
+    "before": {
+      "ru": "Видны плавающие контейнеры с номерами.",
+      "en": "Numbered containers drift outside."
+    },
+    "effect": {
+      "ru": "Выбранный контейнер оказывается у причала и даёт иной доступ к грузу.",
+      "en": "The chosen container docks and exposes its contents by a new approach."
+    },
+    "egress": {
+      "ru": "Дойти до причала. Отправка обратно и доступ внутрь при смене груза не проверены.",
+      "en": "Reach the dock. Redispatch and access after replacing cargo are unverified."
+    }
+  },
+  {
+    "observation": "prey.power.repair",
+    "mode": "episode",
+    "control": {
+      "ru": "Реактор, склад, сломанный лифт и пульт",
+      "en": "Reactor, store, broken lift and console"
+    },
+    "before": {
+      "ru": "Узел неисправен. Установка не готова к перезапуску.",
+      "en": "A faulty component blocks restart."
+    },
+    "effect": {
+      "ru": "Ремонт и замена приводят к одной готовности. Сам перезапуск ещё не выполнен.",
+      "en": "Repair and replacement produce the same readiness. Restart is still pending."
+    },
+    "egress": {
+      "ru": "Вернуться к пульту любым доступным путём. Возврат к неисправности не требуется.",
+      "en": "Return to the console by a viable route. No need to restore the fault."
+    }
+  },
+  {
+    "observation": "prey.power.reboot",
+    "mode": "lasting",
+    "control": {
+      "ru": "Пульт реактора после восстановления узла",
+      "en": "Reactor console once the part works"
+    },
+    "before": {
+      "ru": "Сеть переходов станции ограничена блокировкой.",
+      "en": "Lockdown limits station travel."
+    },
+    "effect": {
+      "ru": "Завершение восстанавливает связи. Ранее не открытые шлюзы сверять отдельно.",
+      "en": "Completion restores connections. Check never-enabled airlocks separately."
+    },
+    "egress": {
+      "ru": "Уйти из реакторной в восстановленную сеть. Произвольное повторение блокировки не доказано.",
+      "en": "Rejoin the network from the reactor. Voluntary reinstatement of lockdown is unverified."
+    }
+  },
+  {
+    "observation": "prey.shuttle.pod",
+    "mode": "lasting",
+    "control": {
+      "ru": "Крепления снаружи и пульт капсул внутри",
+      "en": "Exterior latches and interior pod console"
+    },
+    "before": {
+      "ru": "Капсулу удерживают внешние фиксаторы.",
+      "en": "Exterior latches hold the pod."
+    },
+    "effect": {
+      "ru": "Разрушение даёт готовность к пуску. Команду выполняют с поста внутри.",
+      "en": "Breaking the latches enables launch. The actual command is issued inside."
+    },
+    "egress": {
+      "ru": "Вернуться через шлюз к консоли и выбрать капсулу. Игроку не нужно лететь в ней.",
+      "en": "Re-enter through an airlock and select the pod at the console. The player need not ride it."
+    }
+  },
+  {
+    "observation": "prey.bridge.remote",
+    "mode": "episode",
+    "control": {
+      "ru": "Вторая рабочая станция в каюте",
+      "en": "Second workstation in the cabin"
+    },
+    "before": {
+      "ru": "Из сообщения известно об отбывшем челноке.",
+      "en": "A message establishes the shuttle has departed."
+    },
+    "effect": {
+      "ru": "Меняется исход удалённого события. Физический проход к челноку не появляется.",
+      "en": "The remote outcome changes. No physical route to the shuttle appears."
+    },
+    "egress": {
+      "ru": "Игрок остаётся в каюте. Отмена решения не документирована.",
+      "en": "The player remains in the cabin. Reversal undocumented."
+    }
+  },
+  {
+    "observation": "dx.station.water",
+    "mode": "episode",
+    "control": {
+      "ru": "Пара вентилей и собеседник на станции",
+      "en": "Two valves and a contact at the station"
+    },
+    "before": {
+      "ru": "Отсутствует подача воды, доступ к тайному ходу ещё не объяснён.",
+      "en": "The supply is down. Access to the hidden passage has not been explained."
+    },
+    "effect": {
+      "ru": "Два вентиля возвращают подачу. Доклад отдельно даёт код.",
+      "en": "Two valves restore water. Reporting separately yields the code."
+    },
+    "egress": {
+      "ru": "Вернуться на станцию до ввода кода. Перекрытие воды после доклада не проверено.",
+      "en": "Return to the station before using the code. Closing the water after reporting is unverified."
+    }
+  },
+  {
+    "observation": "dx.hq.hatch",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Пульт вдали от круга на полу",
+      "en": "Terminal away from the floor circle"
+    },
+    "before": {
+      "ru": "Круг на полу виден до открытия.",
+      "en": "The floor circle is visible before activation."
+    },
+    "effect": {
+      "ru": "Панель открывает спуск в подвал.",
+      "en": "The panel exposes basement access."
+    },
+    "egress": {
+      "ru": "Вернуться к метке и спуститься. Подъём и управление снизу не установлены.",
+      "en": "Return to the mark and descend. Ascent and operation from below unverified."
+    }
+  },
+  {
+    "observation": "dx.helibase.release",
+    "mode": "lasting",
+    "control": {
+      "ru": "Верхний пульт и пилот внизу",
+      "en": "Upper control and pilot below"
+    },
+    "before": {
+      "ru": "Воздушное судно и закрытые створки находятся внизу.",
+      "en": "Aircraft and closed doors are below."
+    },
+    "effect": {
+      "ru": "Снятие блокировки даёт пилоту возможность пробить створки.",
+      "en": "Releasing the lock enables the pilot to breach the doors."
+    },
+    "egress": {
+      "ru": "Спуститься к вертолёту и использовать открывшийся путь. Восстановление створок не описано.",
+      "en": "Return to the helicopter and use the breach. No restoration documented."
+    }
+  },
+  {
+    "observation": "dx.area.pair",
+    "mode": "episode",
+    "control": {
+      "ru": "Два устройства по бокам зала",
+      "en": "Devices at both sides of the room"
+    },
+    "before": {
+      "ru": "Известны два канала и центральная точка.",
+      "en": "Two channels and a central point are identified."
+    },
+    "effect": {
+      "ru": "Два включения позволяют завершить ветвь за компьютером.",
+      "en": "Activating both enables completion at the computer."
+    },
+    "egress": {
+      "ru": "Вернуться к компьютеру до финального выбора. За пределами финала возврат не проверяется.",
+      "en": "Return to the computer before the final choice. No post-ending return test."
+    }
+  },
+  {
+    "observation": "dx.area.four",
+    "mode": "episode",
+    "control": {
+      "ru": "Четыре установки и финальный пульт",
+      "en": "Four units and the final console"
+    },
+    "before": {
+      "ru": "Доступна серия устройств в опасной среде.",
+      "en": "Several devices occupy a hazardous area."
+    },
+    "effect": {
+      "ru": "После четвёртого отключения можно завершить выбранный исход.",
+      "en": "The fourth shutdown enables the chosen ending."
+    },
+    "egress": {
+      "ru": "Вернуться к пульту с учётом оставшейся защиты. Концовка завершает проверку.",
+      "en": "Return to the console with remaining protection. The ending concludes the check."
+    }
+  },
+  {
+    "observation": "thief.bafford.sound",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Рычаг над водой в коллекторе",
+      "en": "Lever above the sewer pool"
+    },
+    "before": {
+      "ru": "Видны рычаг и ограниченный подземный путь.",
+      "en": "The lever and constrained underground approach are visible."
+    },
+    "effect": {
+      "ru": "Звук металла сообщает о движении решётки. Доступен тыл домика колодца.",
+      "en": "A metallic sound signals the grille moving. The well house rear becomes accessible."
+    },
+    "egress": {
+      "ru": "Проверить подход по стоку. Второй рычаг со стороны дома не установлен.",
+      "en": "Follow the drain to the house. A second lever on the house side is unconfirmed."
+    }
+  },
+  {
+    "observation": "thief.thieves.roulette",
+    "mode": "temporary",
+    "control": {
+      "ru": "Рулетка в зале и кнопка с другой стороны",
+      "en": "Roulette wheel in the hall and a switch beyond"
+    },
+    "before": {
+      "ru": "Вход скрыт, в зале есть игровой стол.",
+      "en": "The doorway is concealed and a gaming table is present."
+    },
+    "effect": {
+      "ru": "Проход открывается и сам закрывается.",
+      "en": "The passage opens and closes automatically."
+    },
+    "egress": {
+      "ru": "Если опоздать, снова повернуть рулетку. Внутри воспользоваться отдельной кнопкой.",
+      "en": "Turn the wheel again after a miss. Use a separate switch inside."
+    }
+  },
+  {
+    "observation": "thief.cathedral.grid",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Распределительный щит в квартале",
+      "en": "Power panel in the district"
+    },
+    "before": {
+      "ru": "Улицы затемнены, табличка помогает найти щит.",
+      "en": "Dark streets and a sign pointing to the panel."
+    },
+    "effect": {
+      "ru": "Становится легче видеть улицу. Нового прохода из этого не следует.",
+      "en": "The street is easier to read. No new link implied."
+    },
+    "egress": {
+      "ru": "Вернуться по улице, ориентируясь на освещённые элементы. Обратное отключение не установлено.",
+      "en": "Retrace the street by the newly visible elements. Switching off unconfirmed."
+    }
+  },
+  {
+    "observation": "thief.hammer.locks",
+    "mode": "mixed",
+    "control": {
+      "ru": "Пять приводов по сведениям из библиотеки",
+      "en": "Five controls located from library information"
+    },
+    "before": {
+      "ru": "Свиток объясняет ограничение времени и порядок доступа.",
+      "en": "A scroll explains the time constraint and access procedure."
+    },
+    "effect": {
+      "ru": "При выполнении набора вовремя доступен внутренний выключатель. Отдельно нужна площадка у клеток.",
+      "en": "Timely completion exposes an inner switch. The cage platform remains a separate approach."
+    },
+    "egress": {
+      "ru": "При опоздании до последнего действия придётся повторить последовательность. При успехе добраться до клеток можно позднее. Остаётся открыть правую клетку и снять печать.",
+      "en": "Expiry before the last action calls for a retry. After success reach the cages at leisure. The right cage and its seal are separate checks."
+    }
+  },
+  {
+    "observation": "thief.maw.exchange",
+    "mode": "episode",
+    "control": {
+      "ru": "Центр обряда",
+      "en": "Ritual centre"
+    },
+    "before": {
+      "ru": "Время действия ограничено незавершённым обрядом.",
+      "en": "The unfinished ritual bounds the opportunity."
+    },
+    "effect": {
+      "ru": "Подмена меняет исход. Из неё не следует новый выход.",
+      "en": "The exchange changes the outcome. It does not imply a new exit."
+    },
+    "egress": {
+      "ru": "Отойти от центра. До подмены спуск обратно по лозе приостанавливает обряд по описанию Фуна.",
+      "en": "Withdraw from the centre. Before the swap, climbing back down the vine pauses the ritual in Fung’s account."
+    }
+  },
+  {
+    "observation": "ds.asylum.return",
+    "mode": "episode",
+    "control": {
+      "ru": "Возврат в центральный двор",
+      "en": "Revisit to the central court"
+    },
+    "before": {
+      "ru": "Знакомый пол кажется целым.",
+      "en": "The familiar floor appears intact."
+    },
+    "effect": {
+      "ru": "В середине пропадает опора и открывается нижняя камера.",
+      "en": "The middle gives way into a chamber below."
+    },
+    "egress": {
+      "ru": "Искать выход из камеры. Немедленный обратный прыжок не предполагается.",
+      "en": "Seek an exit below. No immediate upward leap assumed."
+    }
+  },
+  {
+    "observation": "ds.burg.ladder",
+    "mode": "lasting",
+    "control": {
+      "ru": "Верх лестницы со стороны моста",
+      "en": "Ladder head on the bridge side"
+    },
+    "before": {
+      "ru": "Нижний конец недостижим из убежища.",
+      "en": "The foot is out of reach from the refuge."
+    },
+    "effect": {
+      "ru": "Спущенная лестница соединяет мост с местом отдыха.",
+      "en": "The lowered ladder links bridge and rest point."
+    },
+    "egress": {
+      "ru": "Спуститься и подняться обратно. Повторный обход не нужен.",
+      "en": "Descend and climb back. The detour is no longer necessary."
+    }
+  },
+  {
+    "observation": "ds.lower.aqueduct",
+    "mode": "lasting",
+    "control": {
+      "ru": "Оборотная сторона решётки у торговки",
+      "en": "Back of the grille by the merchant"
+    },
+    "before": {
+      "ru": "С ранней стороны водовода проход закрыт.",
+      "en": "The early approach through the aqueduct is shut."
+    },
+    "effect": {
+      "ru": "Снятый запор связывает водовод с нижним путём.",
+      "en": "The released gate joins the aqueduct and lower route."
+    },
+    "egress": {
+      "ru": "Вернуться через решётку. Для первого открытия нужен подход из нижнего района.",
+      "en": "Return through the gate. First release requires the lower approach."
+    }
+  },
+  {
+    "observation": "ds.parish.portcullis",
+    "mode": "episode",
+    "control": {
+      "ru": "Ворота и боковые помещения",
+      "en": "Gate and adjacent rooms"
+    },
+    "before": {
+      "ru": "Решётка ещё поднята.",
+      "en": "The portcullis is still up."
+    },
+    "effect": {
+      "ru": "После опускания прямой вход исчезает, боковой остаётся.",
+      "en": "Closure removes direct access while the side approach survives."
+    },
+    "egress": {
+      "ru": "Если опоздать, пройти через соседние помещения. Возврат решётки снаружи не засчитан.",
+      "en": "If late, go through adjoining rooms. No outside reset credited."
+    }
+  },
+  {
+    "observation": "ds.parish.elevator",
+    "mode": "reversible",
+    "control": {
+      "ru": "Кабина в церкви",
+      "en": "Car in the church"
+    },
+    "before": {
+      "ru": "Раннее убежище далеко по первому маршруту.",
+      "en": "The early refuge is far by the original route."
+    },
+    "effect": {
+      "ru": "Появляется короткая вертикальная связь.",
+      "en": "A short vertical connection becomes available."
+    },
+    "egress": {
+      "ru": "Доехать до нижней остановки и воспользоваться подъёмом. Активация и текущая высота различаются.",
+      "en": "Ride down and use the upward connection. Activation differs from car height."
+    }
+  },
+  {
+    "observation": "ds.sen.cage",
+    "mode": "lasting",
+    "control": {
+      "ru": "Верхняя клетка и её замок",
+      "en": "Upper cage and lock"
+    },
+    "before": {
+      "ru": "Клетка заперта.",
+      "en": "The cage is locked."
+    },
+    "effect": {
+      "ru": "Ключ превращает клетку в действующую связь.",
+      "en": "The key puts the cage into service."
+    },
+    "egress": {
+      "ru": "Спуститься к началу. Сохраняется факт отпирания, положение клетки может изменяться.",
+      "en": "Descend to the start. Unlocking persists while cage position can change."
+    }
+  },
+  {
+    "observation": "ds.archives.shelf",
+    "mode": "lasting",
+    "control": {
+      "ru": "Рычаг у лестницы",
+      "en": "Lever at the ladder"
+    },
+    "before": {
+      "ru": "Из зала скрытая дверь закрыта.",
+      "en": "The secret door is closed from the hall."
+    },
+    "effect": {
+      "ru": "Открывается прямая связь с залом.",
+      "en": "A direct link to the hall opens."
+    },
+    "egress": {
+      "ru": "Пройти из зала к рабочей стороне уже без прежнего обхода.",
+      "en": "Re-enter from the hall without the earlier detour."
+    }
+  },
+  {
+    "observation": "ds.demon.fog",
+    "mode": "lasting",
+    "control": {
+      "ru": "Установка чаши вне руин",
+      "en": "Vessel placement outside the ruins"
+    },
+    "before": {
+      "ru": "В руинах видна золотая граница.",
+      "en": "A golden barrier is visible in the ruins."
+    },
+    "effect": {
+      "ru": "Удалённая установка убирает преграду.",
+      "en": "Placement elsewhere removes the barrier."
+    },
+    "egress": {
+      "ru": "Вернуться в руины. Восстановление преграды в пути не показано.",
+      "en": "Return to the ruins. Restoration on this route is undocumented."
+    }
+  },
+  {
+    "observation": "ds.wood.lift",
+    "mode": "lasting",
+    "control": {
+      "ru": "Дальняя площадка подъёмника",
+      "en": "Far lift landing"
+    },
+    "before": {
+      "ru": "За мостом видна неработающая остановка.",
+      "en": "An inactive stop is visible beyond the bridge."
+    },
+    "effect": {
+      "ru": "Позднее становится доступен короткий возврат.",
+      "en": "A shorter return later comes online."
+    },
+    "egress": {
+      "ru": "Выйти к мосту. Регистрация линии и положение кабины различаются.",
+      "en": "Go back toward the bridge. Service activation and car position differ."
+    }
+  },
+  {
+    "observation": "ds.township.gazebo",
+    "mode": "lasting",
+    "control": {
+      "ru": "Позднее подключение беседки",
+      "en": "Later activation of the gazebo stop"
+    },
+    "before": {
+      "ru": "На верхнем пути видна пустая беседка.",
+      "en": "The high route has an empty gazebo."
+    },
+    "effect": {
+      "ru": "Знакомое место становится верхней остановкой.",
+      "en": "The familiar structure becomes an upper stop."
+    },
+    "egress": {
+      "ru": "Использовать короткий спуск повторно. Обратное отключение не установлено.",
+      "en": "Reuse the short descent. Deactivation unverified."
+    }
+  },
+  {
+    "observation": "ds.arena.trap",
+    "mode": "episode",
+    "control": {
+      "ru": "Люк в месте ожидания",
+      "en": "Hatch in the staging area"
+    },
+    "before": {
+      "ru": "Пол закрыт до готовности участников.",
+      "en": "Floor closed before readiness."
+    },
+    "effect": {
+      "ru": "Начало открывает вход сверху.",
+      "en": "The start opens entry from above."
+    },
+    "egress": {
+      "ru": "Обратное движение через люк не засчитывается. Конец матча вне разбора.",
+      "en": "No reverse trip through the hatch credited. Match end excluded."
+    }
+  },
+  {
+    "observation": "bb.central.lamp",
+    "mode": "lasting",
+    "control": {
+      "ru": "Рычаг у экипажа",
+      "en": "Lever by the carriage"
+    },
+    "before": {
+      "ru": "Лестница ещё поднята.",
+      "en": "The ladder is raised."
+    },
+    "effect": {
+      "ru": "Появляется подъём к лампе.",
+      "en": "The lamp becomes reachable above."
+    },
+    "egress": {
+      "ru": "Подняться и проверить спуск по опущенной лестнице. Обратное поднятие не описано.",
+      "en": "Ascend and check descent by the lowered ladder. Re-raising undocumented."
+    }
+  },
+  {
+    "observation": "bb.central.house",
+    "mode": "lasting",
+    "control": {
+      "ru": "Из дома к калитке у лампы",
+      "en": "From the house to the lamp gate"
+    },
+    "before": {
+      "ru": "Калитка отделяет лампу от нижнего прохода.",
+      "en": "A gate separates the lamp from the lower way."
+    },
+    "effect": {
+      "ru": "Сквозное здание соединяется с наружной петлёй.",
+      "en": "The walk-through building joins the outer loop."
+    },
+    "egress": {
+      "ru": "Повторно войти от лампы и выйти к мосту через дом.",
+      "en": "Re-enter from the lamp and cross the house toward the bridge."
+    }
+  },
+  {
+    "observation": "bb.ward.emblem",
+    "mode": "lasting",
+    "control": {
+      "ru": "Главные ворота и дальний подход через мастерскую",
+      "en": "Main gate and far approach via the workshop"
+    },
+    "before": {
+      "ru": "Перед воротами требуется эмблема.",
+      "en": "The front gate asks for an emblem."
+    },
+    "effect": {
+      "ru": "Покупка либо достижение дальней стороны дают проход в квартал.",
+      "en": "Purchase or reaching the far side grants access to the district."
+    },
+    "egress": {
+      "ru": "Повторить после открытия. Спуск через мастерскую имеет собственные предварительные условия.",
+      "en": "Repeat after opening. The workshop descent has its own prerequisites."
+    }
+  },
+  {
+    "observation": "bb.old.second",
+    "mode": "lasting",
+    "control": {
+      "ru": "Винтовой подъём с нижней улицы",
+      "en": "Spiral ascent from the lower street"
+    },
+    "before": {
+      "ru": "Решётка близко к началу закрыта.",
+      "en": "The grille near the start is locked."
+    },
+    "effect": {
+      "ru": "Открывается петля через нижнюю часть района.",
+      "en": "A loop through the lower district opens."
+    },
+    "egress": {
+      "ru": "Вернуться к началу и пройти через новую связь к лестнице.",
+      "en": "Return to the start and re-enter toward the stair."
+    }
+  },
+  {
+    "observation": "bb.hemwick.lift",
+    "mode": "lasting",
+    "control": {
+      "ru": "Верхняя сторона подъёмника",
+      "en": "Upper lift approach"
+    },
+    "before": {
+      "ru": "Внизу видны остановка и ворота.",
+      "en": "A stop and gate are visible below."
+    },
+    "effect": {
+      "ru": "Подключение подъёмника сокращает путь. Доступность ворот проверяется отдельно.",
+      "en": "Enabling the lift shortens travel. Gate access remains separate."
+    },
+    "egress": {
+      "ru": "Спуститься в раннюю часть. Не считать все соседние двери открытыми.",
+      "en": "Return to the early section. Do not infer nearby doors opened."
+    }
+  },
+  {
+    "observation": "bb.woods.gate",
+    "mode": "lasting",
+    "control": {
+      "ru": "Подъём за мостом",
+      "en": "Ascent beyond the bridge"
+    },
+    "before": {
+      "ru": "Входной рубеж отделяет лампу.",
+      "en": "A gate separates the lamp."
+    },
+    "effect": {
+      "ru": "Открывается первый отрезок возврата. Лифт обслуживает другой.",
+      "en": "A first return segment opens. The lift serves a different segment."
+    },
+    "egress": {
+      "ru": "Вернуться к лампе. Для другой петли проверить отдельный запуск.",
+      "en": "Return to the lamp. Check separate activation of the other loop."
+    }
+  },
+  {
+    "observation": "bb.frontier.swamp",
+    "mode": "lasting",
+    "control": {
+      "ru": "Дальняя сторона шахты",
+      "en": "Far end of the shaft"
+    },
+    "before": {
+      "ru": "Ближняя остановка недоступна.",
+      "en": "Near stop inaccessible."
+    },
+    "effect": {
+      "ru": "Открывается связь мимо опасной низины.",
+      "en": "A connection bypasses the hazardous lowland."
+    },
+    "egress": {
+      "ru": "Начать следующий визит от ближней остановки и проверить объезд.",
+      "en": "Start the next visit at the near stop and check the bypass."
+    }
+  },
+  {
+    "observation": "bb.mensis.loft",
+    "mode": "lasting",
+    "control": {
+      "ru": "Верхние коридоры",
+      "en": "Upper corridors"
+    },
+    "before": {
+      "ru": "Внизу есть знакомая лампа.",
+      "en": "A familiar lamp lies below."
+    },
+    "effect": {
+      "ru": "Лифт подключает ярус к основанию.",
+      "en": "The lift connects the tier to the base."
+    },
+    "egress": {
+      "ru": "Использовать ту же связь при следующем подъёме.",
+      "en": "Use the link on the following ascent."
+    }
+  },
+  {
+    "observation": "bb.chalice.layers",
+    "mode": "episode",
+    "control": {
+      "ru": "Рычаг в ответвлении яруса",
+      "en": "Lever on a branch of the tier"
+    },
+    "before": {
+      "ru": "Конечная дверь яруса закрыта.",
+      "en": "The tier’s final door is locked."
+    },
+    "effect": {
+      "ru": "Доступна дверь текущего яруса, не всего подземелья.",
+      "en": "Only the current tier’s door is released."
+    },
+    "egress": {
+      "ru": "Возврат к двери. На другом ярусе нужен свой факт активации.",
+      "en": "Return to the door. The next tier requires its own activation."
+    }
+  },
+  {
+    "observation": "bb.research.altar",
+    "mode": "reversible",
+    "control": {
+      "ru": "Главная площадка и рычаг внизу",
+      "en": "Main platform and a lower lever"
+    },
+    "before": {
+      "ru": "На месте нижней опоры виден алтарь.",
+      "en": "The altar occupies the lower stop."
+    },
+    "effect": {
+      "ru": "При поднятом алтаре приходит скрытая площадка для спуска.",
+      "en": "Raising the altar exposes a second platform for descent."
+    },
+    "egress": {
+      "ru": "Воспользоваться рычагом для возврата обычной площадки. Проверять место ожидания при движении.",
+      "en": "Use the lever to restore the ordinary platform. Check the waiting spot during motion."
+    }
+  },
+  {
+    "observation": "bb.hamlet.ladder",
+    "mode": "lasting",
+    "control": {
+      "ru": "Верх у домов",
+      "en": "Upper end by the houses"
+    },
+    "before": {
+      "ru": "У первой лампы пока нет подъёма.",
+      "en": "No climb yet at the first lamp."
+    },
+    "effect": {
+      "ru": "Сбрасывание открывает короткую лестницу.",
+      "en": "Dropping the ladder opens a short climb."
+    },
+    "egress": {
+      "ru": "Спуск к лампе и повторный подъём к домам.",
+      "en": "Descend to the lamp and climb back to the houses."
+    }
+  },
+  {
+    "observation": "sk.temple.door",
+    "mode": "lasting",
+    "control": {
+      "ru": "Скрытая стена со стороны замка",
+      "en": "Hidden wall on the castle side"
+    },
+    "before": {
+      "ru": "Внутри видна обычная стена.",
+      "en": "The interior shows an ordinary wall."
+    },
+    "effect": {
+      "ru": "Поворот соединяет помещение с ранним убежищем.",
+      "en": "Rotation links the room to the early refuge."
+    },
+    "egress": {
+      "ru": "Пройти обратно из убежища после раскрытия. Факт знакомства с путём отделён от поворота.",
+      "en": "Return from the refuge after discovery. Discovery and physical rotation differ."
+    }
+  },
+  {
+    "observation": "sk.castle.raid",
+    "mode": "episode",
+    "control": {
+      "ru": "Вторжение в замок",
+      "en": "Castle invasion"
+    },
+    "before": {
+      "ru": "Идолы замка уже служили точками прибытия.",
+      "en": "Castle idols had served as arrival points."
+    },
+    "effect": {
+      "ru": "Часть адресов сети недоступна. Сохраняется подход от входа в подземелье.",
+      "en": "Several destinations go offline. An approach survives from the dungeon entrance."
+    },
+    "egress": {
+      "ru": "Войти от оставшейся точки и заново открыть доступ. Вторжение этим не отменяется.",
+      "en": "Enter from the remaining point and reopen access. The invasion is not undone."
+    }
+  },
+  {
+    "observation": "sk.senpou.kite",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Устройство запуска внизу и ветвь наверху",
+      "en": "Launcher below and branch above"
+    },
+    "before": {
+      "ru": "С верхней стороны виден разрыв.",
+      "en": "A gap is visible from above."
+    },
+    "effect": {
+      "ru": "Поднятый змей даёт опору для крюка.",
+      "en": "The raised kite supplies a grapple point."
+    },
+    "egress": {
+      "ru": "С верхней ветви переместиться на дальнюю сторону. Возврат и длительность удержания не зафиксированы.",
+      "en": "Cross from the upper branch. Reverse travel and hold duration unverified."
+    }
+  },
+  {
+    "observation": "sk.fountain.tree",
+    "mode": "lasting",
+    "control": {
+      "ru": "Дерево над озером",
+      "en": "Tree above the lake"
+    },
+    "before": {
+      "ru": "Внизу заметна опасность при погружении.",
+      "en": "Diving below is hazardous."
+    },
+    "effect": {
+      "ru": "Устранение источника делает доступ к глубине безопаснее.",
+      "en": "Removing the source makes depth access safer."
+    },
+    "egress": {
+      "ru": "Вернуться к воде, затем нырнуть. Возврат из глубины проверять отдельно.",
+      "en": "Return to water and dive. Test egress from below separately."
+    }
+  },
+  {
+    "observation": "qd.tower.pit",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Люк нижней башни",
+      "en": "Hatch in the lower tower"
+    },
+    "before": {
+      "ru": "В полу есть отдельный порог.",
+      "en": "A separate threshold lies in the floor."
+    },
+    "effect": {
+      "ru": "После спуска доступна подземная связь.",
+      "en": "Descent gives access to a subterranean link."
+    },
+    "egress": {
+      "ru": "Продолжить через пещеры. Подъём через тот же люк не установлен.",
+      "en": "Continue through the caves. Ascent via that hatch unverified."
+    }
+  },
+  {
+    "observation": "qd.deimpo.lever",
+    "mode": "lasting",
+    "control": {
+      "ru": "Изнутри у нижней двери",
+      "en": "Inside at the low door"
+    },
+    "before": {
+      "ru": "Вход в начале закрыт.",
+      "en": "The threshold is initially shut."
+    },
+    "effect": {
+      "ru": "Дальнее открытие сокращает возврат.",
+      "en": "Far-side release shortens the return."
+    },
+    "egress": {
+      "ru": "Вернуться к началу через дверь. Первый подход к рычагу проходит иначе.",
+      "en": "Return through the door. The first approach to its lever differs."
+    }
+  },
+  {
+    "observation": "qd.prison.lift",
+    "mode": "unresolved",
+    "control": {
+      "ru": "У обрыва низины",
+      "en": "By the lowland cliff"
+    },
+    "before": {
+      "ru": "Видна вертикальная связь с верхним участком.",
+      "en": "A vertical connection to higher ground is visible."
+    },
+    "effect": {
+      "ru": "Подъём открывает другой подход к тюрьме.",
+      "en": "The ascent gives another prison approach."
+    },
+    "egress": {
+      "ru": "Продолжить от верхней остановки. Вызов сверху не подтверждён.",
+      "en": "Continue from the upper stop. Recall from above unverified."
+    }
+  },
+  {
+    "observation": "qd.record.roots",
+    "mode": "lasting",
+    "control": {
+      "ru": "Событие в архиве",
+      "en": "Archive event"
+    },
+    "before": {
+      "ru": "Ограда отделяет участок.",
+      "en": "A fence divides the area."
+    },
+    "effect": {
+      "ru": "Выросший ствол становится мостом через ограду.",
+      "en": "A grown trunk bridges the fence."
+    },
+    "egress": {
+      "ru": "Пеший возврат через ограду требует высоты на лозе и Wind Dash. Travel Crystal позволяет уйти без этого перехода. Простого подъёма по прежнему пути источник не подтверждает.",
+      "en": "The described return starts high on the vine and uses Wind Dash. A Travel Crystal bypasses this crossing. Walking straight back up the original path is unverified."
+    }
+  },
+  {
+    "observation": "dh.tower.arc",
+    "mode": "mixed",
+    "control": {
+      "ru": "Способность у рубежа либо бак питания",
+      "en": "Ability at the threshold or power tank"
+    },
+    "before": {
+      "ru": "Активна электрическая защита.",
+      "en": "Powered protection active."
+    },
+    "effect": {
+      "ru": "Остановка времени даёт окно, изъятие бака отключает устройство.",
+      "en": "Stopping time gives a window. Removing the tank disables the device."
+    },
+    "egress": {
+      "ru": "За временным проходом проверить обратную дорогу при действующей защите. Обратная вставка бака не проверена.",
+      "en": "Check the return after protection resumes. Reinserting the tank is unverified."
+    }
+  },
+  {
+    "observation": "dh.brigmore.crypt",
+    "mode": "lasting",
+    "control": {
+      "ru": "Рукоять в сарае, устройство в могиле",
+      "en": "Handle in the shed, mechanism in the grave"
+    },
+    "before": {
+      "ru": "У открытой могилы отсутствует деталь.",
+      "en": "The open grave lacks a part."
+    },
+    "effect": {
+      "ru": "Установка и срабатывание открывают ход вниз.",
+      "en": "Fitting and operating exposes a downward route."
+    },
+    "egress": {
+      "ru": "Спуститься в склеп. Подъём и повторное закрытие не доказаны.",
+      "en": "Descend into the crypt. Ascent and reclosure unproven."
+    }
+  },
+  {
+    "observation": "dh.bonfires.beams",
+    "mode": "temporary",
+    "control": {
+      "ru": "Общий отсчёт испытания",
+      "en": "Shared challenge clock"
+    },
+    "before": {
+      "ru": "Видны световые цели.",
+      "en": "Light targets are visible."
+    },
+    "effect": {
+      "ru": "До истечения срока учитываются достигнутые точки.",
+      "en": "Targets reached before expiry count."
+    },
+    "egress": {
+      "ru": "При окончании нужна новая попытка. Восстановление порядка целей не исследовано.",
+      "en": "Expiry calls for a new attempt. Target order on reset unstudied."
+    }
+  },
+  {
+    "observation": "dh.train.ride",
+    "mode": "temporary",
+    "control": {
+      "ru": "Верхняя рама у путей",
+      "en": "Upper frame by the track"
+    },
+    "before": {
+      "ru": "Виден движущийся состав.",
+      "en": "The moving train is visible."
+    },
+    "effect": {
+      "ru": "Совпадение по позиции даёт посадку на подвижную опору.",
+      "en": "Alignment allows boarding the moving support."
+    },
+    "egress": {
+      "ru": "Съехать к цели испытания. Обратная поездка не подтверждена.",
+      "en": "Ride toward the objective. No return trip confirmed."
+    }
+  },
+  {
+    "observation": "dh.glass.pane",
+    "mode": "temporary",
+    "control": {
+      "ru": "Стекло перед началом раунда",
+      "en": "Pane before the round"
+    },
+    "before": {
+      "ru": "Цель видна сквозь целое стекло.",
+      "en": "The goal is visible through intact glass."
+    },
+    "effect": {
+      "ru": "Разбитие начинает ограниченное время действий.",
+      "en": "Breaking it starts a limited action window."
+    },
+    "egress": {
+      "ru": "После срока продолжить по правилам испытания. Обратный переход к разведке в той же попытке не показан.",
+      "en": "Follow challenge progression after expiry. No same-attempt return to preview documented."
+    }
+  },
+  {
+    "observation": "dh2.clockwork.in-motion",
+    "mode": "temporary",
+    "control": {
+      "ru": "Рычаг и верх стены",
+      "en": "Lever and upper wall"
+    },
+    "before": {
+      "ru": "До перестройки верхняя кромка находится в другом положении.",
+      "en": "The upper edge starts in a different position."
+    },
+    "effect": {
+      "ru": "При движении возникает короткое окно для переноса.",
+      "en": "Movement creates a brief displacement window."
+    },
+    "egress": {
+      "ru": "Выйти на верхнюю кромку. Пропустив окно, проверить доступ к рычагу до повтора.",
+      "en": "Land above. Check lever access before retrying a missed window."
+    }
+  },
+  {
+    "observation": "dh2.clockwork.burden",
+    "mode": "reversible",
+    "control": {
+      "ru": "Плиты со стороны камеры",
+      "en": "Plates on the cell side"
+    },
+    "before": {
+      "ru": "Пленник теперь на руках.",
+      "en": "The captive is now being carried."
+    },
+    "effect": {
+      "ru": "Очередность перестроек создаёт проход наружу.",
+      "en": "A sequence of changes connects outward."
+    },
+    "egress": {
+      "ru": "Дойти с ношей до последней плиты и проверить оставшуюся дверь. Не использовать свободные руки без основания.",
+      "en": "Carry the passenger to the last plate and check the remaining door. Do not assume free hands."
+    }
+  },
+  {
+    "observation": "dh2.gardens.prototype",
+    "mode": "episode",
+    "control": {
+      "ru": "Панель на высоте над подходом",
+      "en": "Elevated panel over the approach"
+    },
+    "before": {
+      "ru": "Защита связана с местом цели.",
+      "en": "Protection is tied to the objective site."
+    },
+    "effect": {
+      "ru": "Доступ к панели позволяет снять помеху при работе с целью.",
+      "en": "Access to the panel permits removal of the obstacle at the goal."
+    },
+    "egress": {
+      "ru": "Вернуться от панели по верхнему подходу. Повторная сборка не установлена.",
+      "en": "Retrace the upper approach from the panel. Reassembly unverified."
+    }
+  },
+  {
+    "observation": "dh2.baths.key",
+    "mode": "episode",
+    "control": {
+      "ru": "Кабинет частного отделения и устройство внизу",
+      "en": "Private section office and device below"
+    },
+    "before": {
+      "ru": "План у входа помогает найти кабинет.",
+      "en": "An entry plan identifies the office."
+    },
+    "effect": {
+      "ru": "Полученный ключ даёт управление конкретным устройством.",
+      "en": "The key grants control of one device."
+    },
+    "egress": {
+      "ru": "Вернуться вниз с ключом. Устройство не считается отдельным входом.",
+      "en": "Return below with the key. The device is not a separate entry."
+    }
+  },
+  {
+    "observation": "dh2.shan.service",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Замок служебного подъёмника",
+      "en": "Service lift lock"
+    },
+    "before": {
+      "ru": "В кухне доступен особый подъёмник.",
+      "en": "A distinct lift is present in the kitchen."
+    },
+    "effect": {
+      "ru": "Ключ открывает подъём к верхним комнатам.",
+      "en": "The key enables travel to the upper rooms."
+    },
+    "egress": {
+      "ru": "Выйти наверху. Обратное управление отдельно не доказано.",
+      "en": "Leave at the top. Return control unconfirmed."
+    }
+  },
+  {
+    "observation": "dh2.quarry.lift",
+    "mode": "temporary",
+    "control": {
+      "ru": "Колесо у гаража и точка за окном",
+      "en": "Garage wheel and spot beyond the window"
+    },
+    "before": {
+      "ru": "У лифта требуется ключ, гараж закрыт.",
+      "en": "The lift needs a key and the garage is shut."
+    },
+    "effect": {
+      "ru": "После поворота есть короткое окно, которое использует заранее намеченная точка переноса.",
+      "en": "Turning gives a brief window aided by a preset displacement target."
+    },
+    "egress": {
+      "ru": "Оказаться за воротами до закрытия. Проверить альтернативу с ключом. Повтор изнутри не установлен.",
+      "en": "Get beyond before closure. Check the keyed alternative. Inner retrigger unverified."
+    }
+  },
+  {
+    "observation": "prey.guts.cycle",
+    "mode": "temporary",
+    "control": {
+      "ru": "Ритм импульсов в камере и пульт у входа",
+      "en": "Pulse cycle in the chamber and a workstation outside"
+    },
+    "before": {
+      "ru": "Импульсы разделяют подходящие моменты входа.",
+      "en": "Pulses separate viable entry windows."
+    },
+    "effect": {
+      "ru": "Взять карту во время паузы или временно подавить импульсы с пульта.",
+      "en": "Retrieve the card between pulses or temporarily suppress them at the workstation."
+    },
+    "egress": {
+      "ru": "Выйти обратно с картой. Не считать опасность выключенной навсегда.",
+      "en": "Return with the card. Do not count permanent suppression."
+    }
+  },
+  {
+    "observation": "prey.arboretum.lift",
+    "mode": "lasting",
+    "control": {
+      "ru": "Верхняя сторона шахты",
+      "en": "Upper side of the shaft"
+    },
+    "before": {
+      "ru": "Общий лифт недоступен.",
+      "en": "Main lift offline."
+    },
+    "effect": {
+      "ru": "Устранение причины восстанавливает связь нескольких секторов.",
+      "en": "Removing the cause restores access among several sectors."
+    },
+    "egress": {
+      "ru": "Проверить поездку через несколько остановок. Поздняя общая блокировка учитывается отдельно.",
+      "en": "Test travel across several stops. A later general lockdown is separate."
+    }
+  },
+  {
+    "observation": "prey.exterior.rescue",
+    "mode": "temporary",
+    "control": {
+      "ru": "Терминал причала до истечения срока",
+      "en": "Dock console before the deadline"
+    },
+    "before": {
+      "ru": "Есть сведения о человеке в конкретном грузе.",
+      "en": "A person is reported in a particular shipment."
+    },
+    "effect": {
+      "ru": "Нужный номер вовремя даёт спасение вместе со стыковкой.",
+      "en": "Docking the correct number in time also enables rescue."
+    },
+    "egress": {
+      "ru": "Выйти к контейнеру. Поздняя доставка не доказывает, что человек спасён.",
+      "en": "Reach the container. A later delivery cannot establish rescue."
+    }
+  },
+  {
+    "observation": "prey.life.fault",
+    "mode": "lasting",
+    "control": {
+      "ru": "От закрытого порога к источнику сбоя",
+      "en": "From the blocked threshold to the fault source"
+    },
+    "before": {
+      "ru": "Порог электростанции заблокирован.",
+      "en": "The power plant threshold is locked down."
+    },
+    "effect": {
+      "ru": "Устранение локального источника снимает преграду.",
+      "en": "Removing the local cause clears the blocker."
+    },
+    "egress": {
+      "ru": "Вернуться к прежней двери. Общий перезапуск реактора следует отдельно.",
+      "en": "Revisit the original door. General reactor restart comes separately."
+    }
+  },
+  {
+    "observation": "dx.unatco.office",
+    "mode": "episode",
+    "control": {
+      "ru": "Уход посетителя",
+      "en": "Visitor departure"
+    },
+    "before": {
+      "ru": "Кабинет пока недоступен.",
+      "en": "The office is initially unavailable."
+    },
+    "effect": {
+      "ru": "Когда встреча заканчивается, можно войти и взять другой ключ.",
+      "en": "Once the meeting ends, another key can be acquired inside."
+    },
+    "egress": {
+      "ru": "Выйти из кабинета. Встреча повторно не запускается в описанном ходе.",
+      "en": "Leave the office. No meeting retrigger on the documented route."
+    }
+  },
+  {
+    "observation": "dx.ocean.module",
+    "mode": "episode",
+    "control": {
+      "ru": "Допуск к жилому модулю",
+      "en": "Crew module access"
+    },
+    "before": {
+      "ru": "За стеклом виден целевой модуль.",
+      "en": "The target module is visible beyond glass."
+    },
+    "effect": {
+      "ru": "Ключ разрешает подход к нужному спуску.",
+      "en": "The key grants access to the descent."
+    },
+    "egress": {
+      "ru": "Спуститься к производственному ярусу. Обратный выход снизу не доказан.",
+      "en": "Descend to the production level. Reverse access unproven."
+    }
+  },
+  {
+    "observation": "thief.crag.freight",
+    "mode": "unresolved",
+    "control": {
+      "ru": "Грузовой подъёмник у рабочего входа",
+      "en": "Freight lift by the work entrance"
+    },
+    "before": {
+      "ru": "Лестница выводит на посадочную точку.",
+      "en": "A stair leads to boarding."
+    },
+    "effect": {
+      "ru": "Кабина соединяет с рабочим входом.",
+      "en": "The car connects to a work entrance."
+    },
+    "egress": {
+      "ru": "Продолжить за остановкой. Вызов обратно не исследован.",
+      "en": "Continue past the landing. Recall unstudied."
+    }
+  },
+  {
+    "observation": "thief.thieves.inside",
+    "mode": "reversible",
+    "control": {
+      "ru": "Переключатель сразу за тайной дверью",
+      "en": "Switch just inside the secret doorway"
+    },
+    "before": {
+      "ru": "Створка сама закрывается за вошедшим.",
+      "en": "The door closes automatically behind the entrant."
+    },
+    "effect": {
+      "ru": "Внутренняя команда повторно открывает выход.",
+      "en": "An inside action reopens the exit."
+    },
+    "egress": {
+      "ru": "Выйти к рулетке. Новый вход возможен снаружи.",
+      "en": "Leave toward the roulette wheel. Fresh entry is available outside."
+    }
+  },
+  {
+    "observation": "thief.towers.lever",
+    "mode": "reversible",
+    "control": {
+      "ru": "Рычаг внутри скрытой комнаты",
+      "en": "Lever inside the hidden room"
+    },
+    "before": {
+      "ru": "После входа дверь сама закрывается.",
+      "en": "The door closes automatically after entry."
+    },
+    "effect": {
+      "ru": "Рычаг вновь открывает выход.",
+      "en": "The lever reopens the exit."
+    },
+    "egress": {
+      "ru": "Выйти обратно и проверить открытие снаружи соответствующим предметом.",
+      "en": "Exit and check external release using the corresponding prop."
+    }
+  }
+]

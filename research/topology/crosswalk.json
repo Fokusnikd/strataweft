@@ -1,0 +1,734 @@
+{
+  "baseline": "2.2.0",
+  "rules": [
+    {
+      "library": "wayfinding",
+      "rule": "crossing.reveal",
+      "links": [
+        {
+          "pattern": "preview",
+          "relation": "match"
+        },
+        {
+          "pattern": "over-under",
+          "relation": "related"
+        },
+        {
+          "pattern": "parallel-height",
+          "relation": "related"
+        },
+        {
+          "pattern": "perch",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Сравнить видимость обеих ветвей до шага с площадки. Нужны и разные доступные пути.",
+        "en": "Compare visibility of both options before leaving the landing. Check that distinct routes exist."
+      }
+    },
+    {
+      "library": "wayfinding",
+      "rule": "route.latch",
+      "links": [
+        {
+          "pattern": "latch",
+          "relation": "match"
+        },
+        {
+          "pattern": "inside-key",
+          "relation": "related"
+        },
+        {
+          "pattern": "deferred-door",
+          "relation": "related"
+        },
+        {
+          "pattern": "nested-loop",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Сначала пройти в обход, снять запор и сравнить повторный путь с отключённым действием.",
+        "en": "Take the detour, release the latch and compare the repeat trip with the action disabled."
+      }
+    },
+    {
+      "library": "wayfinding",
+      "rule": "route.pause",
+      "links": [
+        {
+          "pattern": "refuge",
+          "relation": "partial"
+        },
+        {
+          "pattern": "hub",
+          "relation": "related"
+        },
+        {
+          "pattern": "perch",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Проверить ровность, свободную полосу возврата и реальную пользу остановки у ветвей.",
+        "en": "Check grade, clear return space and whether pausing at the fork is useful."
+      }
+    },
+    {
+      "library": "wayfinding",
+      "rule": "route.lower",
+      "links": [
+        {
+          "pattern": "service",
+          "relation": "partial"
+        },
+        {
+          "pattern": "underside",
+          "relation": "partial"
+        },
+        {
+          "pattern": "breadcrumb",
+          "relation": "related"
+        },
+        {
+          "pattern": "layer-loop",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Сопоставить возраст двух конструкций, входы, указатели направления и сохранность выхода снизу.",
+        "en": "Compare the age of both structures, approaches, directional cues and surviving lower exit."
+      }
+    },
+    {
+      "library": "wayfinding",
+      "rule": "route.height",
+      "links": [
+        {
+          "pattern": "perch",
+          "relation": "partial"
+        },
+        {
+          "pattern": "reach-chain",
+          "relation": "related"
+        },
+        {
+          "pattern": "climb-line",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Снять верхнюю площадку в контрольной копии. Сверить размер посадки, видимость цели и возможность уйти.",
+        "en": "Remove the upper landing in a control copy. Check landing margin, sight of goal and egress."
+      }
+    },
+    {
+      "library": "wayfinding",
+      "rule": "secret.seam",
+      "links": [
+        {
+          "pattern": "trace",
+          "relation": "partial"
+        },
+        {
+          "pattern": "false-end",
+          "relation": "related"
+        },
+        {
+          "pattern": "void-clue",
+          "relation": "related"
+        },
+        {
+          "pattern": "disguised-control",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Проверить обычный ритм до нарушения, обнаружение шва и действие за ним.",
+        "en": "Check normal repetition before the break, seam discovery and interaction beyond."
+      }
+    },
+    {
+      "library": "wayfinding",
+      "rule": "depth.read",
+      "links": [
+        {
+          "pattern": "feedback",
+          "relation": "partial"
+        },
+        {
+          "pattern": "drain",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Проверить видимость прежнего уровня и достижимость сухого управления в обоих состояниях.",
+        "en": "Check the old level mark and dry control access in both states."
+      }
+    },
+    {
+      "library": "wayfinding",
+      "rule": "route.gallery",
+      "links": [
+        {
+          "pattern": "over-under",
+          "relation": "partial"
+        },
+        {
+          "pattern": "catwalk",
+          "relation": "partial"
+        },
+        {
+          "pattern": "parallel-height",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Убрать галерею и сравнить доступ. В исходном варианте искать реальные соединения между уровнями.",
+        "en": "Remove the gallery and compare access. Check actual connectors in the original."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "ground.rest",
+      "links": [
+        {
+          "pattern": "refuge",
+          "relation": "partial"
+        },
+        {
+          "pattern": "perch",
+          "relation": "partial"
+        }
+      ],
+      "test": {
+        "ru": "Проверить, что ровное место лежит до опасности и вмещает остановку.",
+        "en": "Confirm the level space comes before danger and accommodates a stop."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "hub.levels",
+      "links": [
+        {
+          "pattern": "over-under",
+          "relation": "match"
+        },
+        {
+          "pattern": "parallel-height",
+          "relation": "partial"
+        }
+      ],
+      "test": {
+        "ru": "Исключить переход в месте проекции и сравнить начала и цели двух путей.",
+        "en": "Exclude a junction at the projected crossing and compare both endpoints."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "return.release",
+      "links": [
+        {
+          "pattern": "latch",
+          "relation": "match"
+        }
+      ],
+      "test": {
+        "ru": "Доказать сокращение после открытия с дальней стороны.",
+        "en": "Show savings after far-side release."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "water.open",
+      "links": [
+        {
+          "pattern": "drain",
+          "relation": "match"
+        }
+      ],
+      "test": {
+        "ru": "Проверить отвод воды, спуск и выход через новый слой.",
+        "en": "Check drainage, descent and egress through the new layer."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "layer.echo",
+      "links": [
+        {
+          "pattern": "changed-view",
+          "relation": "partial"
+        },
+        {
+          "pattern": "changed-floor",
+          "relation": "partial"
+        },
+        {
+          "pattern": "memory",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Найти общий ориентир в двух состояниях и доказать, что это то же место.",
+        "en": "Find a shared landmark in both states and verify place identity."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "reveal.late",
+      "links": [
+        {
+          "pattern": "preview",
+          "relation": "related"
+        },
+        {
+          "pattern": "hazard-code",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Сравнить момент раскрытия с последним безопасным местом остановки.",
+        "en": "Compare reveal time with the last safe stopping point."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "house.cross",
+      "links": [
+        {
+          "pattern": "multi-entry",
+          "relation": "partial"
+        },
+        {
+          "pattern": "window",
+          "relation": "partial"
+        },
+        {
+          "pattern": "back-entry",
+          "relation": "partial"
+        }
+      ],
+      "test": {
+        "ru": "Пройти через оба входа без второй роли и сравнить препятствия.",
+        "en": "Traverse both entries without a second role and compare blockers."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "lock.identity",
+      "links": [
+        {
+          "pattern": "fitted-token",
+          "relation": "partial"
+        },
+        {
+          "pattern": "typed-lock",
+          "relation": "partial"
+        },
+        {
+          "pattern": "perimeter-key",
+          "relation": "partial"
+        }
+      ],
+      "test": {
+        "ru": "Проверить пары, чужой ключ и достижимость своего до отпирания.",
+        "en": "Check matches, a wrong key and acquisition before unlocking."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "move.landing",
+      "links": [
+        {
+          "pattern": "reach-chain",
+          "relation": "partial"
+        },
+        {
+          "pattern": "drop-cover",
+          "relation": "partial"
+        },
+        {
+          "pattern": "safe-fall",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Снизить дальность и проверить запас у посадки и высоту над головой.",
+        "en": "Reduce reach and check landing and overhead margins."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "look.beacon",
+      "links": [
+        {
+          "pattern": "landmark",
+          "relation": "partial"
+        },
+        {
+          "pattern": "breadcrumb",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Подтвердить видимость ориентира с доступных сторон и полезность направления.",
+        "en": "Verify landmark sight from accessible sides and direction utility."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "reward.side",
+      "links": [
+        {
+          "pattern": "off-axis",
+          "relation": "partial"
+        },
+        {
+          "pattern": "threshold-cache",
+          "relation": "partial"
+        },
+        {
+          "pattern": "terminus",
+          "relation": "partial"
+        },
+        {
+          "pattern": "vertical-pocket",
+          "relation": "partial"
+        }
+      ],
+      "test": {
+        "ru": "Сопоставить цену обхода с добычей, подсказкой или выходом.",
+        "en": "Compare detour cost to reward, clue or exit."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "move.drop",
+      "links": [
+        {
+          "pattern": "commit",
+          "relation": "partial"
+        },
+        {
+          "pattern": "below-edge",
+          "relation": "partial"
+        },
+        {
+          "pattern": "drop-cover",
+          "relation": "partial"
+        },
+        {
+          "pattern": "catch-fall",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "До отрыва увидеть исход, после посадки проверить путь с тем же набором возможностей.",
+        "en": "Read the outcome before takeoff and test egress with the same abilities."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "secret.teach",
+      "links": [
+        {
+          "pattern": "trace",
+          "relation": "partial"
+        },
+        {
+          "pattern": "repeat-cell",
+          "relation": "partial"
+        },
+        {
+          "pattern": "void-clue",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Проверить, что ранее показанная подсказка помогает найти второй шов.",
+        "en": "Check that an earlier cue helps reveal a second seam."
+      }
+    },
+    {
+      "library": "legacy",
+      "rule": "inspect.floor",
+      "links": [
+        {
+          "pattern": "tiers",
+          "relation": "related"
+        },
+        {
+          "pattern": "over-under",
+          "relation": "related"
+        }
+      ],
+      "test": {
+        "ru": "Фильтр этажей помогает читать план. Проверять переходы нужно по отдельным связям.",
+        "en": "Floor filtering aids reading. Test transitions using explicit links."
+      }
+    }
+  ],
+  "context": [
+    {
+      "rule": "repair.open",
+      "related": [
+        "tool-hint"
+      ],
+      "scope": {
+        "ru": "Условия обучения перед входом.",
+        "en": "Learning before entry."
+      }
+    },
+    {
+      "rule": "repair.house",
+      "related": [
+        "invitation",
+        "affiliation"
+      ],
+      "scope": {
+        "ru": "Контроль у мастерской.",
+        "en": "Workshop admission."
+      }
+    },
+    {
+      "rule": "water.convey",
+      "related": [
+        "feedback"
+      ],
+      "scope": {
+        "ru": "Работающая подача видна.",
+        "en": "Visible live flow."
+      }
+    },
+    {
+      "rule": "water.loss",
+      "related": [
+        "changed-view",
+        "feedback"
+      ],
+      "scope": {
+        "ru": "След прежнего потока.",
+        "en": "Trace of a prior flow."
+      }
+    },
+    {
+      "rule": "time.common",
+      "related": [],
+      "scope": {
+        "ru": "Мера времени сама по себе не ограничивает вход.",
+        "en": "A time measure alone imposes no access deadline."
+      }
+    },
+    {
+      "rule": "care.shared",
+      "related": [
+        "hub",
+        "tiers"
+      ],
+      "scope": {
+        "ru": "Общий сбор и доступ к уступам.",
+        "en": "Assembly point and terrace access."
+      }
+    },
+    {
+      "rule": "witness.water",
+      "related": [
+        "tiers"
+      ],
+      "scope": {
+        "ru": "Разделение сторон слушания. Перепад высот не обязателен.",
+        "en": "Separation of parties at a hearing. Height difference optional."
+      }
+    },
+    {
+      "rule": "fabric.fill",
+      "related": [
+        "changed-floor"
+      ],
+      "scope": {
+        "ru": "Сохранение основания при потере входа.",
+        "en": "Foundation survives after loss of entry."
+      }
+    },
+    {
+      "rule": "fabric.clear",
+      "related": [],
+      "scope": {
+        "ru": "Остаточный след разборки без заданного прохода.",
+        "en": "Demolition trace without a specified passage."
+      }
+    },
+    {
+      "rule": "fabric.reopen",
+      "related": [
+        "layer-loop"
+      ],
+      "scope": {
+        "ru": "Отдельный спуск в старый слой. Для петли нужен выход.",
+        "en": "Separate descent into an old layer. A loop still needs an exit."
+      }
+    },
+    {
+      "rule": "fabric.over",
+      "related": [
+        "over-under",
+        "underside"
+      ],
+      "scope": {
+        "ru": "Давний ход под более поздним полом.",
+        "en": "Old route under a later floor."
+      }
+    },
+    {
+      "rule": "fabric.patch",
+      "related": [
+        "trace"
+      ],
+      "scope": {
+        "ru": "Стык кладки может служить подсказкой.",
+        "en": "A masonry joint might serve as a cue."
+      }
+    },
+    {
+      "rule": "vow.path",
+      "related": [
+        "breadcrumb"
+      ],
+      "scope": {
+        "ru": "Повторяющиеся метки пути.",
+        "en": "Recurring processional markers."
+      }
+    },
+    {
+      "rule": "vow.scale",
+      "related": [
+        "landmark"
+      ],
+      "scope": {
+        "ru": "Высокий ориентир требует проверки видимости.",
+        "en": "A tall landmark needs a visibility test."
+      }
+    },
+    {
+      "rule": "route.slope",
+      "related": [],
+      "scope": {
+        "ru": "Рельеф направляет ось. Самостоятельного обхода правило не обещает.",
+        "en": "Terrain guides alignment with no claim of an alternative."
+      }
+    },
+    {
+      "rule": "route.bank",
+      "related": [
+        "service"
+      ],
+      "scope": {
+        "ru": "Уступ для обслуживания берега.",
+        "en": "Shore maintenance ledge."
+      }
+    },
+    {
+      "rule": "roof.snow",
+      "related": [],
+      "scope": {
+        "ru": "Форма кровли не гарантирует проход.",
+        "en": "Roof shape gives no traversal guarantee."
+      }
+    },
+    {
+      "rule": "roof.heat",
+      "related": [],
+      "scope": {
+        "ru": "Тень у входа без правила перехода.",
+        "en": "Threshold shade without a movement rule."
+      }
+    },
+    {
+      "rule": "guild.sign",
+      "related": [
+        "breadcrumb",
+        "typed-lock"
+      ],
+      "scope": {
+        "ru": "Повтор клейма на местах проверки.",
+        "en": "Repeated mark at inspection points."
+      }
+    },
+    {
+      "rule": "testimony.old",
+      "related": [],
+      "scope": {
+        "ru": "След автора на вещи. Условие доступа не задано.",
+        "en": "Maker evidence on an item. Access unspecified."
+      }
+    },
+    {
+      "rule": "vow.walk",
+      "related": [
+        "connector"
+      ],
+      "scope": {
+        "ru": "Связь остановок свободной полосой.",
+        "en": "Clear strip joining stops."
+      }
+    },
+    {
+      "rule": "keep.old",
+      "related": [
+        "through-house"
+      ],
+      "scope": {
+        "ru": "Сквозные ворота в старой границе.",
+        "en": "Through gates at a former perimeter."
+      }
+    },
+    {
+      "rule": "keep.corner",
+      "related": [],
+      "scope": {
+        "ru": "Плотность застройки угла без правила ветвления.",
+        "en": "Corner density without a branching rule."
+      }
+    },
+    {
+      "rule": "keep.guest",
+      "related": [
+        "tiers",
+        "service",
+        "serial-boundary"
+      ],
+      "scope": {
+        "ru": "Разведение снабжения и приёма.",
+        "en": "Supply and reception separation."
+      }
+    },
+    {
+      "rule": "keep.ridge",
+      "related": [],
+      "scope": {
+        "ru": "Кольцо помещений не гарантирует проходимой петли.",
+        "en": "A building ring does not ensure a traversable loop."
+      }
+    },
+    {
+      "rule": "keep.wharf",
+      "related": [
+        "service"
+      ],
+      "scope": {
+        "ru": "Строительная доставка как причина прохода.",
+        "en": "Construction delivery as a motive for access."
+      }
+    },
+    {
+      "rule": "keep.stop",
+      "related": [],
+      "scope": {
+        "ru": "История стройки двух дворов без гарантии связи.",
+        "en": "Two-yard building history without guaranteed traversal."
+      }
+    }
+  ]
+}

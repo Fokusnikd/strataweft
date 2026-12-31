@@ -137,6 +137,17 @@ function brief(s,draft=null,L=library(),answers={}){
      tr('Влияет на масштаб, доступ и причину сохранности.','Determines investment, access and upkeep.'));
  if(open&&!s.journey&&(s.sites.length===1||draft.source.links===undefined))ask('journey',[55,57,61,66,70],tr('Какое место видит герой первым, куда нужно попасть и по каким препятствиям он узнаёт местность?',
     'Where does the journey start, where does it lead and which obstacle matters?'),tr('Можно оставить один участок или выбрать связанные зоны.','Choose a single site or linked districts.'));
+ if(open&&!s.exploration?.abilities)ask('movement',[55,57,66],
+    tr('Что герой умеет сразу, чему может научиться и какие умения нужны для завершения?',
+      'Which moves are available at the start, learnable later, or required for completion?'),
+    tr('Для новых умений можно закрепить место получения. Остальное предложит генератор.',
+      'You may pin acquisition sites. The planner proposes the rest.'),
+    [tr('Обычные движения','Basic movement'),...require('./route-planner').skills.map(id=>L.topology.traits['skill.'+id][s.language])]);
+ if(open&&!s.exploration?.facts)ask('passages',[55,61,66,70],
+   tr('Какие рубежи нельзя обойти по сюжету, какие проходы могут исчезнуть и что позволяет вернуться?',
+      'Which boundaries are essential to the plot, which passages can be lost, and what permits the return?'),
+   tr('Проверьте права доступа, уцелевшие опоры и действующие механизмы. Две эпохи сами по себе не дают перехода во времени.',
+      'Confirm rights, surviving supports and working mechanisms. Two periods alone do not imply time travel.'));
  if(open)discovery.follow(s,draft,L,ask);
  for(const p of s.phases){
    const h=L.horizons[p.horizon];

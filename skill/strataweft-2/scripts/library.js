@@ -25,6 +25,7 @@ function fire(rule,inputs){
 class Library {
   constructor(){
     const evidence=asset('evidence');
+    this.topology=asset('topology');
     this.cards=evidence.cards; this.sources=evidence.sources;
     this.horizons=index(asset('horizons'),'horizons');
     this.lenses=asset('lenses');
@@ -68,7 +69,7 @@ class Library {
     applications.purposes=this.purposes;
     const compiler=digest(fs.readdirSync(__dirname).filter(n=>n.endsWith('.js')).sort()
       .map(n=>[n,fs.readFileSync(path.join(__dirname,n),'utf8').replace(/\r\n/g,'\n')]));
-    this.lock={version:VERSION,compiler,library:digest({applications,neighbours:require('./neighbours').contacts,markers:this.markers,bays:this.bays,connectivity:require('./partition').goals,fittings:this.fittings,traversal:asset('traversal'),programs:this.programs,structures:this.structures,horizons:this.horizons,sites:this.families,rules:this.byRule,navigation:this.navigation,evidence,lenses:this.lenses})};
+    this.lock={version:VERSION,compiler,topology:digest(this.topology),library:digest({applications,neighbours:require('./neighbours').contacts,markers:this.markers,bays:this.bays,connectivity:require('./partition').goals,fittings:this.fittings,traversal:asset('traversal'),programs:this.programs,structures:this.structures,horizons:this.horizons,sites:this.families,rules:this.byRule,navigation:this.navigation,evidence,lenses:this.lenses})};
   }
   find(text='',limit=18) {
     const terms=text.toLowerCase().split(/\s+/).filter(Boolean);

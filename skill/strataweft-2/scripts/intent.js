@@ -47,6 +47,7 @@ function independent(links,from,to){
 }
 function complete(source,L=require('./library').library(),options={}){
  const s=clone(source);
+ const auto={links:source.links===undefined,actions:source.actions===undefined};
  check(Array.isArray(s.phases)&&Array.isArray(s.sites),'source','Нужны места и периоды / Provide sites and periods');
  validate(s);
  const dates=s.phases.map(p=>p.id),tr=(ru,en)=>s.language==='en'?en:ru;
@@ -213,6 +214,7 @@ function complete(source,L=require('./library').library(),options={}){
        tr('Сохранившийся знак · ','Surviving sign · ')+first.name,source,[id],{hidden:true}));
    }
  }
+ require('./route-planner').prepare(s,auto);
  return {source:s,decisions};
 }
 module.exports={complete,validate,independent};

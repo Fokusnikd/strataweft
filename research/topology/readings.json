@@ -1,0 +1,681 @@
+[
+  {
+    "id": "ds.study.valves",
+    "agreement": "supported",
+    "locator": "Upper door to the valley · draining New Londo",
+    "title": {
+      "ru": "Одна долина, два разных порога",
+      "en": "One valley, two distinct thresholds"
+    },
+    "observations": [
+      "ds.londo.gate",
+      "ds.londo.drain",
+      "ds.londo.outlet",
+      "ds.londo.skip"
+    ],
+    "sources": [
+      "ref.1qanc4f",
+      "ref.w49352",
+      "ref.1o8v0y3"
+    ],
+    "comparison": {
+      "ru": "Указатель карты различает верхнюю дверь и нижние ворота. Прохождение связывает открытие низа с рычагом в башне и отводом воды.",
+      "en": "The map index distinguishes an upper door from the lower floodgate. The walkthrough ties lower access to the tower control and drainage."
+    },
+    "reading": {
+      "ru": "Из долины верхний проход требует ключа. Из верхних руин после осушения есть спуск на нижние улицы. Связь внизу зависит от воды.",
+      "en": "The upper valley approach needs a key. After drainage, the upper ruins allow a drop to the lower streets. The lower link depends on water."
+    },
+    "countercheck": {
+      "ru": "Убрать ключи верхней двери и оставить воду. Затем осушить низ. Измениться должен только нижний доступ и связанный с ним спуск. Полная обратимость спуска не установлена.",
+      "en": "Remove both upper keys and retain water. Then drain. Only lower access and the related descent should change. Reverse travel up the drop is unverified."
+    }
+  },
+  {
+    "id": "ds.study.library",
+    "agreement": "supported",
+    "locator": "East and west chambers · wheel at the middle · lever at the ladder",
+    "title": {
+      "ru": "Лестница и дверь хранят разные состояния",
+      "en": "A stair and a gate keep different states"
+    },
+    "observations": [
+      "ds.archives.stairs",
+      "ds.archives.shelf"
+    ],
+    "sources": [
+      "ref.1l1s5i4",
+      "ref.3hqhs9"
+    ],
+    "comparison": {
+      "ru": "Описаны переход с поворотом самой лестницы, смена галереи и отдельный рычаг в конце участка.",
+      "en": "Accounts describe riding a turning stair to a different gallery, plus a distinct lever near the end."
+    },
+    "reading": {
+      "ru": "Положение игрока относительно оси важно во время поворота. Открытие скрытой двери в основной зал сокращает последующую дорогу.",
+      "en": "Position relative to the axis matters during rotation. Releasing the hidden hall door shortens a later trip."
+    },
+    "countercheck": {
+      "ru": "Сменить угол обратно после открытия двери. Для будущей реализации проверить, что состояние засова не потерялось. Прохождение не даёт полного перебора углов.",
+      "en": "Reverse the angle after opening the door. Test retention of the latch in a future implementation. The guide does not enumerate every angle."
+    }
+  },
+  {
+    "id": "bb.study.house",
+    "agreement": "supported",
+    "locator": "Central Yharnam · dark house, Great Bridge and fence by coffins",
+    "title": {
+      "ru": "Один дом сокращает внешний путь",
+      "en": "One house shortens an outdoor trip"
+    },
+    "observations": [
+      "bb.central.lamp",
+      "bb.central.house",
+      "bb.central.coffins"
+    ],
+    "sources": [
+      "ref.xk8sbs",
+      "ref.pqual9",
+      "ref.1prmrha",
+      "ref.15qngnv"
+    ],
+    "comparison": {
+      "ru": "Указатель объединяет тёмный дом и мост в один участок. Прохождения различают лестницу в начале, проход через дом и пролом за гробами.",
+      "en": "The index groups the dark house and bridge. Walkthroughs distinguish an initial ladder, a house passage and a gap behind coffins."
+    },
+    "reading": {
+      "ru": "Проверять разные цели. Связь от моста к лампе возникает после прохода через дом. Пролом у ограды уводит к другой ветви.",
+      "en": "Check distinct goals. A link from bridge to lamp follows traversal of the house. The fence gap leads to another branch."
+    },
+    "countercheck": {
+      "ru": "Закрыть калитку до первого визита. Не прибавлять пролом как второй вход к лампе без цепочки соединений. Общее число линий на карте для этого непригодно.",
+      "en": "Keep the gate closed before first arrival. Do not count the fence gap as a second lamp approach without a connecting path. The map’s line count cannot prove this."
+    }
+  },
+  {
+    "id": "sk.study.dojo",
+    "agreement": "disputed",
+    "locator": "Ashina Castle · Upper Tower, dojo idol · Way to the roof, path 2",
+    "title": {
+      "ru": "Обязательна ли встреча в додзё?",
+      "en": "Is the dojo encounter mandatory?"
+    },
+    "observations": [
+      "sk.castle.roofs",
+      "sk.castle.dojo",
+      "sk.castle.raid"
+    ],
+    "sources": [
+      "ref.15ia8yp",
+      "ref.1b2sqve",
+      "ref.1a7ilaa",
+      "ref.1knlk9c",
+      "ref.v95ylo",
+      "ref.1oqg6ic"
+    ],
+    "comparison": {
+      "ru": "PowerPyx называет встречу обязательной. Два раздела Gamepressure описывают разрушаемую стену под лестницей. SuperCheats тоже допускает обход. Два текста одного издания не считаем двумя независимыми авторами.",
+      "en": "PowerPyx calls the encounter mandatory. Two Gamepressure sections describe a breakable wall below the stair. SuperCheats also allows a skip. Two pages in one outlet do not establish independent authorship."
+    },
+    "reading": {
+      "ru": "От идола сравнить прямой зал и спуск к перегородке. Подтверждение альтернативы сильнее для достижения кровли, чем для всей дальнейшей истории.",
+      "en": "From the idol compare the hall and the descent to the screen. Evidence is stronger for reaching the roof than for subsequent story progression."
+    },
+    "countercheck": {
+      "ru": "Проверить в игре до вторжения с целой стеной, затем после её разрушения. При вторжении старые точки прибытия не переносить в новый расчёт.",
+      "en": "Test before the invasion with the screen intact and then broken. After invasion, exclude lost arrival points from the new calculation."
+    }
+  },
+  {
+    "id": "qd.study.floors",
+    "agreement": "supported",
+    "locator": "Tower of Knowledge · categories per floor and numbered sheets · Storm Gem",
+    "title": {
+      "ru": "Вверх к пульту, вниз к цели",
+      "en": "Up to the control, down to the goal"
+    },
+    "observations": [
+      "qd.tower.align",
+      "qd.tower.keeper",
+      "qd.tower.upper",
+      "qd.tower.skull"
+    ],
+    "sources": [
+      "ref.1c3fjwz",
+      "ref.1ue1k69",
+      "ref.16mwd87"
+    ],
+    "comparison": {
+      "ru": "На 13 листах башни отмечены монументы на 1, 4 и 9, перенос на 7, секретные стены на 1–3, 5 и 6. Указатель не задаёт рёбер между ними. На листе 8 не записано меток.",
+      "en": "Across 13 tower sheets the index marks monuments on 1, 4 and 9, transit on 7 and secret walls on 1–3, 5 and 6. This supplies no edges. Sheet 8 has no recorded markers."
+    },
+    "reading": {
+      "ru": "Прохождение даёт последовательность до рыцаря. Рывок к пульту, поворот лестницы, подъём, спуск на лифте. Череп под другой площадкой служит примером обследования освобождённого объёма.",
+      "en": "The documented sequence to the knight is a dash to a switch, rotating the stair, ascending and riding down. A skull beneath a platform illustrates checking vacated space."
+    },
+    "countercheck": {
+      "ru": "Отдельно доказать достижимость пульта. Не выводить путь, высоту этажа или обязательность секрета из числа значков. Не приравнивать местоположение черепа к лифту рыцаря без подтверждения.",
+      "en": "Prove switch access separately. Marker counts do not yield travel, floor height or mandatory secrets. Do not assume the skull is at the knight’s lift."
+    }
+  },
+  {
+    "id": "qd.study.edge",
+    "agreement": "disputed",
+    "locator": "Umbada’s Islet · roof cross, takeoff ledge and pointed roof",
+    "title": {
+      "ru": "Что разрешает ранний перелёт?",
+      "en": "What permits an early crossing?"
+    },
+    "observations": [
+      "qd.islet.sight",
+      "qd.islet.cross",
+      "qd.islet.keys",
+      "qd.islet.rim"
+    ],
+    "sources": [
+      "ref.oyja99",
+      "ref.i54s2d",
+      "ref.1wymcb3"
+    ],
+    "comparison": {
+      "ru": "Один ранний маршрут использует удар вверх и четыре рывка с выпадами. Другой сообщает о пяти рывках и оружии для выпада. Описан и поздний набор.",
+      "en": "One early report uses a rising strike and four dashes with lunges. Another cites five dashes and a lunging weapon. A later loadout is also described."
+    },
+    "reading": {
+      "ru": "Общий элемент — выбор позиции под крестом на крыше и дальнего ориентира. Для входа на пост по прибытии нужен отдельный ключ.",
+      "en": "The shared idea is a takeoff below the roof cross and a distant bearing. The post itself requires a separate key after arrival."
+    },
+    "countercheck": {
+      "ru": "Сохранить варианты по наборам, не задавать универсальные число рывков и дистанцию. До проверки обратного перелёта ранний путь остаётся условным.",
+      "en": "Retain alternatives by loadout without prescribing a global dash count or distance. Early travel remains conditional pending a return test."
+    }
+  },
+  {
+    "id": "qd.study.well",
+    "agreement": "supported",
+    "locator": "Neasied well · Verdant Forest / Verdant Hollow",
+    "title": {
+      "ru": "Связь раннего и позднего слоя",
+      "en": "Link between early and late layers"
+    },
+    "observations": [
+      "qd.isle.well",
+      "qd.hollow.grotto"
+    ],
+    "sources": [
+      "ref.t05nrg",
+      "ref.10alui0",
+      "ref.t0odu9",
+      "ref.wt3ppv"
+    ],
+    "comparison": {
+      "ru": "В интервью поздний участок под колодцем назван Verdant Forest. Указатель карты называет зелёную низину Verdant Hollow. Пользуемся описанием перехода, сохраняя разночтение.",
+      "en": "The interview calls the lower section Verdant Forest. The map index labels the lowland Verdant Hollow. We retain the naming discrepancy and use the described connection."
+    },
+    "reading": {
+      "ru": "Сопоставить с подходом через люк и пещеры. Удостовериться, что после раннего спуска хватает средств покинуть нижнюю область.",
+      "en": "Compare the hatch and cave approach. Check that early equipment suffices to leave the lower region."
+    },
+    "countercheck": {
+      "ru": "Не приписывать рассказ об исправлении застревания именно этому колодцу. Связь адресов и гарантированный выход нуждаются в отдельной проверке.",
+      "en": "Do not ascribe the developer’s stranded-player fix specifically to this well. Address correspondence and guaranteed escape need separate testing."
+    }
+  },
+  {
+    "id": "dh.study.grounds",
+    "agreement": "supported",
+    "locator": "Mission 5 · grounds, guard quarters, mansion, upper balcony",
+    "title": {
+      "ru": "Два последовательных периметра",
+      "en": "Two successive perimeters"
+    },
+    "observations": [
+      "dh.boyle.invite",
+      "dh.boyle.fence",
+      "dh.boyle.guard",
+      "dh.boyle.second"
+    ],
+    "sources": [
+      "ref.57ngw4",
+      "ref.1bpdvvj",
+      "ref.3aqqe2",
+      "ref.1rv6skv",
+      "ref.17gpd9i",
+      "ref.1oxnpw4"
+    ],
+    "comparison": {
+      "ru": "Индекс Trinity разделяет территорию и особняк. На плане двора различимы граница воды и подходы. Прохождение отдельно описывает внешний рубеж и двери здания. Смит подтверждает роль приглашения.",
+      "en": "Trinity separates grounds from mansion. The grounds plan distinguishes the water edge and approaches. Separate guide pages cover perimeter and building doors. Smith confirms the invitation’s role."
+    },
+    "reading": {
+      "ru": "С приглашением можно пройти через будку. Из правого переулка возможен перенос за ограду. С соседнего балкона перенос ведёт либо к окну и ключу, либо выше. Внутри периметра главная дверь и бальный зал выводят на общий этаж. Верхний балкон меняет этаж входа.",
+      "en": "An invitation serves the booth. Blink can clear the right fence. From a neighbouring balcony it leads either to the window and key or higher. Main and ballroom doors share a destination floor, while the high balcony changes entry level."
+    },
+    "countercheck": {
+      "ru": "Отключить перенос. В разобранных ветвях приглашение сохраняет смысл, ключ помещения охраны сам по себе до окна не доставит. Не перемножать количество наружных и внутренних входов.",
+      "en": "Disable Blink. In these branches the invitation remains viable. The guard key alone cannot reach the window. Do not multiply the two entry counts."
+    }
+  },
+  {
+    "id": "dh.study.prison",
+    "agreement": "supported",
+    "locator": "Prison escape · Brigmore, finding Lizzy and opening the cell",
+    "title": {
+      "ru": "Тюрьма с обратным заданием",
+      "en": "Prison with a reversed mission"
+    },
+    "observations": [
+      "dh.coldridge.meal",
+      "dh.coldridge.breach",
+      "dh.coldridge.disguise",
+      "dh.coldridge.ledger",
+      "dh.coldridge.carry"
+    ],
+    "sources": [
+      "ref.1xhz2z",
+      "ref.1l6nzl2",
+      "ref.du4udj",
+      "ref.17wbedj"
+    ],
+    "comparison": {
+      "ru": "В кампании начало внутри, ключ приходит с передачей, выход ведёт к воде. В дополнении начало снаружи. Форма действует лишь на части территории, а камера выбирается по журналу.",
+      "en": "In the campaign, start inside, receive a key in a delivery and exit toward water. In the expansion, start outside. A uniform works only in part of the site and the ledger identifies a cell."
+    },
+    "reading": {
+      "ru": "Форма или подход со стороны воды решают вопрос проникновения. Пульт и конкретная камера образуют следующий рубеж. Вывод человека задаёт иной профиль движения.",
+      "en": "The uniform or water approach addresses ingress. The console and a particular cell form the next boundary. Extraction creates a different movement profile."
+    },
+    "countercheck": {
+      "ru": "Без формы проверить водный подход. При закрытом пульте оба подхода не подтверждают освобождение. Выход с ношей сверять отдельно.",
+      "en": "Without the uniform test the water route. With the control unavailable neither entry establishes release. Check loaded egress separately."
+    }
+  },
+  {
+    "id": "dh2.study.machine",
+    "agreement": "supported",
+    "locator": "Clockwork Mansion · assessment chamber, moving waiting area, plate sequence",
+    "title": {
+      "ru": "Ориентация внутри движущегося здания",
+      "en": "Orientation inside a moving building"
+    },
+    "observations": [
+      "dh2.clockwork.glass",
+      "dh2.clockwork.walls",
+      "dh2.clockwork.in-motion",
+      "dh2.clockwork.plates",
+      "dh2.clockwork.burden",
+      "dh2.clockwork.recess"
+    ],
+    "sources": [
+      "ref.83wuzw",
+      "ref.14j2cm9",
+      "ref.3u6kvo",
+      "ref.laq1bp",
+      "ref.1o6nq3n"
+    ],
+    "comparison": {
+      "ru": "Каррье объясняет видимость основных объёмов из служебных. Найтингейл показывает ранние и отброшенные схемы. Прохождения описывают вход сверху, плиты и нишу во время движения.",
+      "en": "Carrier explains sight of major rooms from backstage. Nightingale shows early and discarded layouts. Guides describe the upper route, plates and a recess in motion."
+    },
+    "reading": {
+      "ru": "Отделить три задачи. Войти за оболочку, пройти к камере и выйти с пленником. В отдельном ответвлении рычаг опускает зону ожидания, снизу кнопка даёт подъём ко второй нише.",
+      "en": "Separate getting backstage, reaching the cell and carrying the prisoner out. In a distinct detour a lever lowers the waiting area. A button below allows ascent to a second recess."
+    },
+    "countercheck": {
+      "ru": "При отключении способности исчезает описанный перенос через стекло. Для плит нужна отдельная последовательность выхода. Не смешивать рычаги разных помещений в одну кнопку сброса.",
+      "en": "Removing mobility disables the documented transfer through glass. Plates require a separate egress sequence. Do not pool controls in different rooms into one reset."
+    }
+  },
+  {
+    "id": "dh2.study.vault",
+    "agreement": "supported",
+    "locator": "Grand Palace · Duke’s vault, after receiving the key",
+    "title": {
+      "ru": "Три подхода к одному ключу",
+      "en": "Three approaches to a single key check"
+    },
+    "observations": [
+      "dh2.palace.garden",
+      "dh2.palace.kitchen",
+      "dh2.palace.flood",
+      "dh2.palace.exit"
+    ],
+    "sources": [
+      "ref.1uy5u83",
+      "ref.1kp2sti",
+      "ref.1lzdsox"
+    ],
+    "comparison": {
+      "ru": "Gamepressure указывает три подхода, мимо пилона, с кухни и через затопленный склад. Prima отдельно подтверждает служебный ход из кладовой и различает внешнюю часть и внутреннюю дверь с ключом. Полный список трёх подходов даёт один источник.",
+      "en": "Gamepressure lists three approaches via pylon, kitchen and flooded storage. Prima confirms the pantry route and distinguishes the outer area from a keyed inner door. The full list of three comes from one source."
+    },
+    "reading": {
+      "ru": "Разделить достижение порога и использование двери. Только для второго ключ общий. Выход через балкон рассматривается изнутри.",
+      "en": "Separate reaching the threshold from using its door. The key is common only to the latter. Treat the balcony as egress from inside."
+    },
+    "countercheck": {
+      "ru": "Убрать ключ. Обсуждаемые маршруты к двери остаются, полных способов пройти через неё в этой выборке нет. Другие методы во всей игре не исключены.",
+      "en": "Remove the key. These approaches remain, with no completed opening in this sample. Other game-wide methods are not ruled out."
+    }
+  },
+  {
+    "id": "dh2.study.time",
+    "agreement": "disputed",
+    "locator": "A Crack in the Slab · flooded basement, valve, present after intervention",
+    "title": {
+      "ru": "Через стену проходит предмет",
+      "en": "An item passes through the wall"
+    },
+    "observations": [
+      "dh2.stilton.shift",
+      "dh2.stilton.wheel",
+      "dh2.stilton.changed"
+    ],
+    "sources": [
+      "ref.3t52he",
+      "ref.sqadiw",
+      "ref.1a4i0qa",
+      "ref.17bdoci",
+      "ref.142u4zz"
+    ],
+    "comparison": {
+      "ru": "Источники согласны о колесе, проломе, затопленной части и руне. Они расходятся в указании периода переноса и установки. Два подтверждения доступны фрагментами.",
+      "en": "Accounts agree on a crank, breach, flooded section and rune. Their period assignments for transfer and installation conflict. Two confirmations are excerpts."
+    },
+    "reading": {
+      "ru": "Отдельно проследить положение детали и героя. Смена периода в свободной точке обратима. Изменение судьбы хозяина заменяет одну из версий дома.",
+      "en": "Trace the part and player separately. Switching periods at a free point is reversible. Changing the owner’s fate replaces one house version."
+    },
+    "countercheck": {
+      "ru": "Не закреплять конкретную последовательность периодов для вентиля до воспроизведения. Не считать, что герой помещается в любой проём вместе с деталью.",
+      "en": "Leave the valve’s exact period sequence open pending replay. A gap admitting the part need not fit the player."
+    }
+  },
+  {
+    "id": "dh2.study.district",
+    "agreement": "supported",
+    "locator": "Dust District · riddle, Durante, opposed offices",
+    "title": {
+      "ru": "Одна дверь, несколько источников ответа",
+      "en": "One door with several sources of the answer"
+    },
+    "observations": [
+      "dh2.dust.neutral",
+      "dh2.dust.offices",
+      "dh2.dust.permit"
+    ],
+    "sources": [
+      "ref.10w6vu0",
+      "ref.1q6u1z3",
+      "ref.f529vc",
+      "ref.xvdgdn"
+    ],
+    "comparison": {
+      "ru": "Граница у особняка общая. Есть самостоятельное решение, сведения от одной из групп и записка из кабинета. Ключ от кабинета связывает враждующие участки.",
+      "en": "The manor has a common threshold. There is deduction, information from a group and an office note. The office key connects opposing areas."
+    },
+    "reading": {
+      "ru": "Ответ, членство и маршрут за сведениями учитывать раздельно. Доставка соперника меняет допуск. Сама логическая задача остаётся на том же месте.",
+      "en": "Separate answer, membership and the trip for information. Delivering a rival changes admission. The puzzle remains at one location."
+    },
+    "countercheck": {
+      "ru": "Отключить сотрудничество, затем доступ к кабинету. Сохраняется попытка решить самостоятельно. Разрушение единственной двери как функционального узла лишит все ветви общей цели.",
+      "en": "Remove cooperation, then office access. Deduction remains. Losing the single usable door would affect all branches."
+    }
+  },
+  {
+    "id": "prey.study.lobby",
+    "agreement": "supported",
+    "locator": "Talos I Lobby · Security Station on level 1, IT on level 2, hatch",
+    "title": {
+      "ru": "Граница поста и его содержимое",
+      "en": "An office boundary and its contents"
+    },
+    "observations": [
+      "prey.lobby.security",
+      "prey.lobby.cross"
+    ],
+    "sources": [
+      "ref.n49jxw",
+      "ref.9dl4ns",
+      "ref.1th0vty",
+      "ref.1fkjc9a",
+      "ref.ad9juw"
+    ],
+    "comparison": {
+      "ru": "Указатель станции различает схему помещения и связи между секторами. Прохождения помещают пост на первом уровне, карту доступа на втором, а вдоль коридора указывают трубу и люк.",
+      "en": "The station guide distinguishes local maps from sector connections. Guides put security on level one, a card on two and a pipe with a hatch along the corridor."
+    },
+    "reading": {
+      "ru": "За картой нужно уйти на другой этаж. Путь наверху коридора выводит внутрь поста без карты. Сейф в комнате остаётся отдельной задачей.",
+      "en": "The card requires another floor. Overhead travel enters the office without the card. Its safe remains a distinct task."
+    },
+    "countercheck": {
+      "ru": "Убрать карту и проверить люк. Перекрыть трубу и проверить посещение второго этажа. Спуск внутрь сам по себе не доказывает обратного подъёма.",
+      "en": "Remove the card and check the hatch. Block the pipe and check the second floor. A drop into the room does not establish reverse ascent."
+    }
+  },
+  {
+    "id": "prey.study.hull",
+    "agreement": "supported",
+    "locator": "Machine Shop · nearby airlock, hull breach and drifting body",
+    "title": {
+      "ru": "Рядом по виду, далеко по пути",
+      "en": "Close in sight, distant by travel"
+    },
+    "observations": [
+      "prey.labs.shop",
+      "prey.labs.breach",
+      "prey.labs.outside"
+    ],
+    "sources": [
+      "ref.n49jxw",
+      "ref.18nunxw",
+      "ref.q03rw",
+      "ref.vcfh73",
+      "ref.1as7axq",
+      "ref.1cfvnql"
+    ],
+    "comparison": {
+      "ru": "Изнутри видно цель возле разгерметизированного объёма. Прохождение ведёт к другому порогу и наружному участку. В интервью подтверждена возможность облетать станцию и возвращаться.",
+      "en": "The objective near a breached section can be seen from inside. The walkthrough uses a different threshold and exterior section. The interview confirms exterior travel and re-entry."
+    },
+    "reading": {
+      "ru": "Связать мастерскую с терминалом шлюза, затем добавить выход за корпус и подход снаружи. Факт видимости хранить отдельно.",
+      "en": "Connect the shop to its airlock terminal, then exit the hull and approach from outside. Keep visibility separate."
+    },
+    "countercheck": {
+      "ru": "Запретить выход в космос. Видимость остаётся, документированный подход исчезает. Разрешая его, проверить возвращение к работающему шлюзу.",
+      "en": "Disable space travel. Sight remains and the documented approach disappears. With it enabled, check return to an operating airlock."
+    }
+  },
+  {
+    "id": "prey.study.restart",
+    "agreement": "supported",
+    "locator": "Reboot · replacement part, control room and station lockdown",
+    "title": {
+      "ru": "Два ремонта и один перезапуск",
+      "en": "Two repairs and one restart"
+    },
+    "observations": [
+      "prey.power.repair",
+      "prey.power.reboot",
+      "prey.life.fault"
+    ],
+    "sources": [
+      "ref.qrrx0b",
+      "ref.iy61kn",
+      "ref.zvu0h4"
+    ],
+    "comparison": {
+      "ru": "Gamepressure описывает ремонт на месте и замену со склада. Prima и Samurai Gamers указывают ещё одну деталь у сломанного лифта. В обоих случаях после ремонта нужно вернуться к пульту.",
+      "en": "Gamepressure describes on-site repair or a spare from storage. Prima and Samurai Gamers also place a spare near a broken lift. Both methods lead back to the console."
+    },
+    "reading": {
+      "ru": "Разделить доступ к реактору, готовность компонента и снятие общей блокировки. Два способа восстановить компонент сходятся на одном пульте.",
+      "en": "Separate reactor access, working component and release of lockdown. Two ways to restore the part converge at a common console."
+    },
+    "countercheck": {
+      "ru": "Убрать навык ремонта и закрыть склад. Остаётся запасная деталь у лифта. Отключить пульт. Теперь ни одна замена не снимает блокировку. Каждый шлюз проверять с учётом его изначального состояния.",
+      "en": "Remove repair skill and close storage. The spare at the lift remains. Disable the console and neither replacement clears lockdown. Check individual airlocks against their starting states."
+    }
+  },
+  {
+    "id": "dx.study.island",
+    "agreement": "supported",
+    "locator": "Liberty Island · numbered entries 3, 10 and 13, north dock, inside stairs",
+    "title": {
+      "ru": "Вход с пристани или подъём по грузу",
+      "en": "Dock contact or cargo ascent"
+    },
+    "observations": [
+      "dx.liberty.front",
+      "dx.liberty.back",
+      "dx.liberty.rescue",
+      "dx.liberty.dock"
+    ],
+    "sources": [
+      "ref.xzoncd",
+      "ref.1vls5ug",
+      "ref.33icm9",
+      "ref.18lu92u",
+      "ref.an3s2a"
+    ],
+    "comparison": {
+      "ru": "В пронумерованном описании GameBanshee начальное резюме говорит о коде, пункт 10 и Port Forward описывают ключ. Оба прохождения дают подход с ящиков к верхней части.",
+      "en": "The GameBanshee summary mentions a code. Entry 10 and Port Forward describe a key. Both document a crate approach to the upper part."
+    },
+    "reading": {
+      "ru": "Отделить поход к контакту от подъёма по грузу. После входа ответвление к пленнику и подъём к основной цели расходятся. Затопленный тайник на пристани имеет свою награду.",
+      "en": "Separate the trip to the contact from climbing cargo. Inside, the prisoner and main objective lead in different directions. A sunken cache at the dock has its own payoff."
+    },
+    "countercheck": {
+      "ru": "Проверить подход без встречи и подход без перестановки ящиков. Четыре грани верхнего сооружения не дают четырёх независимых маршрутов от старта.",
+      "en": "Check access without the meeting and without moving crates. Four faces of the upper structure do not prove four independent start routes."
+    }
+  },
+  {
+    "id": "thief.study.well",
+    "agreement": "supported",
+    "locator": "Bafford · city sewers, well house and underground river",
+    "title": {
+      "ru": "Решётка и задняя дверь колодца",
+      "en": "Grille and well-house back door"
+    },
+    "observations": [
+      "thief.bafford.covers",
+      "thief.bafford.sound",
+      "thief.bafford.well"
+    ],
+    "sources": [
+      "ref.1ygyibu",
+      "ref.1b33kwq"
+    ],
+    "comparison": {
+      "ru": "Оба прохождения различают путь через городской сток и домик колодца. У Клатремуса есть оговорка об изменениях TFix. Сопоставлена общая последовательность, без точного совпадения версий.",
+      "en": "Both guides distinguish the street drain from the well house. Klatremus notes TFix changes. The comparison is of broad sequence, without assuming identical versions."
+    },
+    "reading": {
+      "ru": "От уличного люка дойти до рычага, услышать сдвиг решётки и подойти с тыла. Ключ от домика и спуск по шахте решают уже следующую часть.",
+      "en": "Approach the lever from a street cover, hear the grille and reach the rear. The well house key and shaft descent belong to the next leg."
+    },
+    "countercheck": {
+      "ru": "Убрать ключ. Открытый сток не означает входа в усадьбу. После спуска первой задачей становится выход к воздуху.",
+      "en": "Remove the key. An open drain does not guarantee manor entry. The first task after the drop is reaching air."
+    }
+  },
+  {
+    "id": "thief.study.temple",
+    "agreement": "supported",
+    "locator": "Undercover, Talisman Hall and library · Strange Bedfellows",
+    "title": {
+      "ru": "Площадка, запор и печать",
+      "en": "Ledge, lock and seal"
+    },
+    "observations": [
+      "thief.hammer.platform",
+      "thief.hammer.locks",
+      "thief.hammer.ruin",
+      "thief.hammer.secret",
+      "thief.hammer.raft"
+    ],
+    "sources": [
+      "ref.14ba3uh",
+      "ref.2kmi4k",
+      "ref.vo129n"
+    ],
+    "comparison": {
+      "ru": "Алекс Фунг описывает мост со знаком, ящики снизу и верёвочную стрелу на обычной сложности. В прохождении Klatremus возможен прыжок с подтягиванием. Оба описывают пять переключателей. При возвращении меняются двери часовни и условия эвакуации.",
+      "en": "Alex Fung describes a marked bridge, crates from below and a rope arrow on Normal. Klatremus uses an angled jump and mantle. Both document five switches. Chapel doors and extraction conditions change on return."
+    },
+    "reading": {
+      "ru": "Разделить подход к площадке, завершение пяти действий до срока, выключатель в левой клетке и снятие печати с предмета. После успешной серии доступ сохраняется. Для обратного визита заново проверить выход с ношей.",
+      "en": "Separate reaching the ledge, completing five controls in time, operating the inner switch and breaking the seal. Success survives the timer. Check exits with a burden again on the later visit."
+    },
+    "countercheck": {
+      "ru": "Убрать молот и верёвку. Остаются ящики и сложный прыжок. Ни то ни другое не выполняет пять действий. Сравнить истечение времени после четырёх и после пяти переключений. Перепроверять различия сложности.",
+      "en": "Remove hammer and rope. Crates and a harder jump remain. Both still require the five controls. Compare expiry after four and after five. Recheck difficulty differences."
+    }
+  },
+  {
+    "id": "thief.study.slide",
+    "agreement": "supported",
+    "locator": "Into the Maw of Chaos · Ice Slope, Waterfall or Waterrise, Ritual Pit",
+    "title": {
+      "ru": "Мост пересекает склон только на плане",
+      "en": "Bridge and slope meet in projection only"
+    },
+    "observations": [
+      "thief.maw.slide",
+      "thief.maw.overlook",
+      "thief.maw.fall",
+      "thief.maw.exchange"
+    ],
+    "sources": [
+      "ref.1pav1sw",
+      "ref.1falknc",
+      "ref.poornj"
+    ],
+    "comparison": {
+      "ru": "В прохождении для оригинала и Gold описаны каменный мост над льдом, отдельный вход на склон, течение вверх и обряд. У автора не получился безопасный спуск прямо с моста. Второе прохождение описывает исходную игру.",
+      "en": "The original and Gold guide covers a stone bridge over ice, a separate slope entry, upward flow and the ritual. Its author found no safe direct drop. The second guide covers the original."
+    },
+    "reading": {
+      "ru": "Использовать мост для предварительного обзора и возвращаться к началу спуска. Течение вверх встречается позднее. Сходство движения не делает эти участки соседними.",
+      "en": "Use the bridge for preview and return to the slope start. Upward flow occurs later. Similar movement does not establish adjacency."
+    },
+    "countercheck": {
+      "ru": "Исключить прыжок с моста из гарантированных переходов. Неудача одного автора не доказывает абсолютную невозможность. Варианты модифицированных версий не обобщать.",
+      "en": "Exclude the bridge drop from guaranteed links. One author’s failure does not prove impossibility. Avoid extrapolating to modified versions."
+    }
+  },
+  {
+    "id": "thief.study.volume",
+    "agreement": "limited",
+    "locator": "The Mage Towers · Central Library upper floor, western shelf",
+    "title": {
+      "ru": "Недостающий объём над библиотекой",
+      "en": "Missing volume above the library"
+    },
+    "observations": [
+      "thief.towers.small",
+      "thief.towers.lever"
+    ],
+    "sources": [
+      "ref.15xsaxb",
+      "ref.1ec7169"
+    ],
+    "comparison": {
+      "ru": "Оба автора нашли подвижную книгу и потайную дверь. Только Алекс Фунг явно сопоставляет размеры залов. По его тексту можно вывести подсказку, но её намеренность разработчиками не подтверждена.",
+      "en": "Both authors found the movable book and hidden door. Only Alex Fung explicitly compares the room sizes. The implied spatial hint is an inference. Designer intent is unconfirmed."
+    },
+    "reading": {
+      "ru": "Игрок может заметить нехватку пространства, если уже видел нижний зал. При входе сверху подсказка сработает позже. Выход из тайника требует отдельной проверки.",
+      "en": "A visitor who has seen the room below can notice missing volume. Coming from above defers the clue. Checking the exit from inside is a separate task."
+    },
+    "countercheck": {
+      "ru": "Поменять порядок посещения этажей. Если игрок не может сравнить размеры, дать второй след у самой полки. Проверить возврат после закрытия.",
+      "en": "Reverse the floor order. When the scale comparison is unavailable, supply another cue at the shelf. Check exit after closure."
+    }
+  }
+]

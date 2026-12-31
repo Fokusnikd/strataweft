@@ -1,0 +1,148 @@
+{
+  "schema": "strataweft.story/2",
+  "seed": 231,
+  "title": "Часы на изломе",
+  "story": "Два города стоят друг на друге. Башенные часы позволяют войти в тот же двор до землетрясения. Новое хранилище собрано из фрагментов прежнего, а к старой лестнице теперь ведут только обрывки настила.",
+  "language": "ru",
+  "cultures": [
+    {
+      "id": "local",
+      "name": "Межевые мастера",
+      "motive": "Сохранить свидетельства о первом землетрясении."
+    }
+  ],
+  "phases": [
+    {
+      "id": "first",
+      "name": "Служба землемеров",
+      "year": 23,
+      "horizon": "industry",
+      "culture": "local",
+      "event": "Первые мастера подняли на скалу межевую палату."
+    },
+    {
+      "id": "present",
+      "name": "Новая граница",
+      "year": 398,
+      "horizon": "automatic",
+      "culture": "local",
+      "event": "Городскому архиву отдали руины старой палаты."
+    }
+  ],
+  "sites": [
+    {
+      "id": "steps",
+      "name": "Каменоломня",
+      "region": "Ступени",
+      "terrain": "cliff",
+      "height": 5,
+      "purpose": "Оборванные сходни разделяет ущелье, а на вышке лежит страховочная лебёдка.",
+      "history": [
+        {
+          "from": "present",
+          "name": "Каменоломня",
+          "purpose": "work",
+          "change": "found",
+          "reason": "Оборванные сходни разделяет ущелье, а на вышке лежит страховочная лебёдка.",
+          "type": "form.guild"
+        }
+      ]
+    },
+    {
+      "id": "court",
+      "name": "Палата межевания",
+      "region": "Ступени",
+      "terrain": "terrace",
+      "height": 2,
+      "purpose": "Старую мерную палату приспособили под хранилище границ.",
+      "history": [
+        {
+          "name": "Старая палата",
+          "purpose": "knowledge",
+          "change": "found",
+          "from": "first",
+          "type": "form.archive"
+        },
+        {
+          "from": "present",
+          "name": "Палата межевания",
+          "purpose": "knowledge",
+          "change": "reuse",
+          "reason": "Старую мерную палату приспособили под хранилище границ.",
+          "type": "form.archive"
+        }
+      ]
+    }
+  ],
+  "player": {
+    "start": "steps",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "journey": {
+    "objective": "survey",
+    "destination": "court",
+    "approaches": 2,
+    "return": true,
+    "name": "Сверить две межи и вернуться",
+    "reason": "Только свидетели знают, какой из дворов был построен первым."
+  },
+  "exploration": {
+    "facts": [
+      {
+        "site": "steps",
+        "from": "present",
+        "traits": [
+          "ravine",
+          "ledge",
+          "unfinished"
+        ],
+        "reason": "Между опорами старого настила осталась большая брешь."
+      },
+      {
+        "site": "court",
+        "from": "present",
+        "traits": [
+          "phasegate",
+          "buried",
+          "mixed",
+          "reused"
+        ],
+        "reason": "Физический переход соединяет старый и новый двор. Переставленная в прошлом опора исчезает в настоящем."
+      },
+      {
+        "site": "court",
+        "from": "present",
+        "traits": [
+          "statues",
+          "archive"
+        ],
+        "reason": "Указующий перст землемера указывает на забытую межу."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "jump2",
+        "at": "steps"
+      },
+      {
+        "id": "dash",
+        "after": [
+          "jump2"
+        ]
+      },
+      {
+        "id": "jump3",
+        "after": [
+          "dash"
+        ]
+      },
+      {
+        "id": "dash2",
+        "after": [
+          "jump3"
+        ]
+      }
+    ]
+  }
+}

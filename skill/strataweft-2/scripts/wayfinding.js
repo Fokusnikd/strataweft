@@ -2,12 +2,25 @@
 const {move,round}=require('./core');
 const {lerp,v,xy}=require('./space');
 const {navRule}=require('./layers');
-function restPosition(s,center){
- const {lineDistance}=require('./fittings');
- const walks=s.edges.flatMap(e=>{
+function approaches(s){
+ return s.edges.flatMap(e=>{
    const points=[s.nodes[e.a].at,...e.via,s.nodes[e.b].at];
    return points.slice(1).map((b,i)=>[points[i],b]);
  });
+}
+function markerPosition(s,base){
+ const {lineDistance}=require('./fittings'),walks=approaches(s);
+ // Prefer the original shoulder. The sign must not block a diagonal approach
+ // or the foot of the stairs when a narrow site compresses the fork.
+ for(const [x,y] of [[-8.18,1.36],[-8.18,-1.36],[-7,1.6],[-7,-1.6],[-5.7,1.8],[-5.7,-1.8]]){
+   const p=move(base,x,y);
+   if(walks.every(([a,b])=>Math.max(a[2],b[2])<p[2]-1.16||Math.min(a[2],b[2])>p[2]+1.8||
+       lineDistance(p,a,b)>.6))return p;
+ }
+ return null;
+}
+function restPosition(s,center){
+ const {lineDistance}=require('./fittings'),walks=approaches(s);
  // Test the whole length, not only the midpoint, against the reserved
  // approaches including diagonal bypasses. Both sides fit a 9 H square.
  for(const [x,y]of [[2.53,2.21],[-2.53,2.21],[2.53,-2.21],[-2.53,-2.21]]){
@@ -58,7 +71,9 @@ function wayfinding(B,states,layout,L){
    const n=k+'.vista';
    B.node(n,view,top,'vista');B.edge(n,square.node,n,view,[move(start,-1.95,0,.072),start,land]);
    B.focus(view,'Обе дороги',move(high,10,3,-1),-1.36,-.38,54);
-   const marker=B.entity('pointer:'+k,'marker','Медная развилка',id,move(base,-8.18,1.36),
+   const shaft=markerPosition(s,base);
+   if(!shaft)continue;
+   const marker=B.entity('pointer:'+k,'marker','Медная развилка',id,shaft,
     {origin,why:'Светлая чаша отмечает шествие, тёмная балка указывает на служебный спуск.'});
    const at=s.entities[marker].at;
    B.solid(marker,at,.26,.26,1.69,'timber');

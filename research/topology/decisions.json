@@ -1,0 +1,2259 @@
+[
+  {
+    "area": "ds.asylum",
+    "reading": "state",
+    "basedOn": [
+      "ds.asylum.flight",
+      "ds.asylum.return"
+    ],
+    "note": {
+      "ru": "Первый выход закрывается. При возвращении другой риск возникает уже под ногами.",
+      "en": "The first escape closes. On return the danger is underfoot."
+    }
+  },
+  {
+    "area": "ds.firelink",
+    "reading": "branches",
+    "basedOn": [
+      "ds.firelink.spokes",
+      "ds.firelink.nest"
+    ],
+    "note": {
+      "ru": "Сначала выбрать цель. Сход с подъёмника по пути к гнезду не заменяет все выходы узла.",
+      "en": "Choose a destination first. Leaving the lift for the nest does not replace every hub exit."
+    }
+  },
+  {
+    "area": "ds.burg",
+    "reading": "approaches",
+    "basedOn": [
+      "ds.burg.bridge",
+      "ds.burg.ladder"
+    ],
+    "note": {
+      "ru": "Настил и путь под мостом дают выбор до отпирания лестницы к месту отдыха.",
+      "en": "Deck and underside permit a choice before deploying the ladder to rest."
+    }
+  },
+  {
+    "area": "ds.lower",
+    "reading": "state",
+    "basedOn": [
+      "ds.lower.basement",
+      "ds.lower.aqueduct"
+    ],
+    "note": {
+      "ru": "Вход по позднему ключу и открытый изнутри водовод относятся к разным моментам.",
+      "en": "The later key and inside release of the aqueduct belong to different moments."
+    }
+  },
+  {
+    "area": "ds.parish",
+    "reading": "approaches",
+    "basedOn": [
+      "ds.parish.portcullis"
+    ],
+    "note": {
+      "ru": "При опоздании к воротам проверить обход через боковые помещения.",
+      "en": "Test the side rooms after missing the open gate."
+    }
+  },
+  {
+    "area": "ds.depths",
+    "reading": "branches",
+    "basedOn": [
+      "ds.depths.kitchen",
+      "ds.depths.slide"
+    ],
+    "note": {
+      "ru": "Спуск за рабочим столом и выбор края потока меняют место приземления. Общий финиш не установлен.",
+      "en": "The kitchen drop and channel edge change landing. No common finish established."
+    }
+  },
+  {
+    "area": "ds.blight",
+    "reading": "branches",
+    "basedOn": [
+      "ds.blight.wheel",
+      "ds.blight.hollow"
+    ],
+    "note": {
+      "ru": "Подъёмник у болота и корень за сундуком обслуживают разные направления.",
+      "en": "The swamp lift and root beyond the chest lead in different directions."
+    }
+  },
+  {
+    "area": "ds.quelaag",
+    "reading": "terminus",
+    "basedOn": [
+      "ds.quelaag.shrine"
+    ],
+    "note": {
+      "ru": "Боковое укрытие у колокола оправдано отдыхом и встречей. Отдельный сквозной ход не нужен.",
+      "en": "Rest and a meeting justify the bell-side refuge as a spur."
+    }
+  },
+  {
+    "area": "ds.hollow",
+    "reading": "segment",
+    "basedOn": [
+      "ds.hollow.branches",
+      "ds.hollow.descent"
+    ],
+    "note": {
+      "ru": "Ветвь является самостоятельной точкой посадки. Второй способ выйти с неё требует проверки.",
+      "en": "A branch is a landing in itself. A second way off needs checking."
+    }
+  },
+  {
+    "area": "ds.ash",
+    "reading": "terminus",
+    "basedOn": [
+      "ds.ash.shore"
+    ],
+    "note": {
+      "ru": "Встреча на дальнем берегу завершает паломничество. Отдых по концам смягчает цену возврата.",
+      "en": "A meeting on the far shore ends the pilgrimage. Rest at both ends offsets retracing."
+    }
+  },
+  {
+    "area": "ds.garden",
+    "reading": "approaches",
+    "basedOn": [
+      "ds.garden.crest"
+    ],
+    "note": {
+      "ru": "Печать сокращает путь. Без покупки остаётся подъём со стороны водопада.",
+      "en": "The crest shortens the trip. The waterfall ascent avoids purchase."
+    }
+  },
+  {
+    "area": "ds.basin",
+    "reading": "methods",
+    "basedOn": [
+      "ds.basin.tower"
+    ],
+    "note": {
+      "ru": "Одна дверь принимает разные ключи. Именно у неё нет двух геометрических входов.",
+      "en": "One door accepts different keys. Its physical threshold is shared."
+    }
+  },
+  {
+    "area": "ds.valley",
+    "reading": "branches",
+    "basedOn": [
+      "ds.valley.junction",
+      "ds.valley.ladder"
+    ],
+    "note": {
+      "ru": "Долина распределяет по соседним местам. Подъём за кольцом заканчивается наградой над опасным низом.",
+      "en": "The valley distributes travel. The ring climb ends in a reward above danger."
+    }
+  },
+  {
+    "area": "ds.londo",
+    "reading": "state",
+    "basedOn": [
+      "ds.londo.gate",
+      "ds.londo.outlet",
+      "ds.londo.drain"
+    ],
+    "note": {
+      "ru": "Две высоты ведут в долину. Верх требует ключа, низ появляется после осушения.",
+      "en": "Two heights reach the valley. The upper needs a key, the lower requires drainage."
+    }
+  },
+  {
+    "area": "ds.abyss",
+    "reading": "state",
+    "basedOn": [
+      "ds.abyss.floor",
+      "ds.abyss.rest"
+    ],
+    "note": {
+      "ru": "Сначала подтвердить возможность спуска. Новый выход возникает лишь после события внизу.",
+      "en": "Verify descent first. The new exit depends on the event below."
+    }
+  },
+  {
+    "area": "ds.catacombs",
+    "reading": "approaches",
+    "basedOn": [
+      "ds.catacombs.fall",
+      "ds.catacombs.spikes"
+    ],
+    "note": {
+      "ru": "Путь по уступам может сократить обычный спуск. Возврат по нему не доказан.",
+      "en": "Ledges can shorten a normal descent. A return by the same line is unproven."
+    }
+  },
+  {
+    "area": "ds.tomb",
+    "reading": "branches",
+    "basedOn": [
+      "ds.tomb.ledge",
+      "ds.tomb.lamp"
+    ],
+    "note": {
+      "ru": "Вид на костёр направляет движение, а спуск к находке меняет доступные средства.",
+      "en": "The sight of rest guides travel. A detour for a find changes available tools."
+    }
+  },
+  {
+    "area": "ds.sen",
+    "reading": "state",
+    "basedOn": [
+      "ds.sen.cage",
+      "ds.sen.fill"
+    ],
+    "note": {
+      "ru": "Поздняя клетка сокращает возвращение. Яма, заполненная шарами, решает отдельную задачу.",
+      "en": "The cage later shortens retreat. A pit filled with boulders serves a separate task."
+    }
+  },
+  {
+    "area": "ds.anor",
+    "reading": "state",
+    "basedOn": [
+      "ds.anor.rafters",
+      "ds.anor.rotor"
+    ],
+    "note": {
+      "ru": "Сначала обойти по балкам. Впоследствии поворотный узел сам меняет доступные ярусы.",
+      "en": "Use rafters first. The rotating structure later changes accessible tiers."
+    }
+  },
+  {
+    "area": "ds.painting",
+    "reading": "approaches",
+    "basedOn": [
+      "ds.painting.valve",
+      "ds.painting.statue"
+    ],
+    "note": {
+      "ru": "Разные спуски к одному колесу не переживут отказ этого колеса.",
+      "en": "Distinct descents to the same wheel cannot survive its failure."
+    }
+  },
+  {
+    "area": "ds.archives",
+    "reading": "state",
+    "basedOn": [
+      "ds.archives.stairs",
+      "ds.archives.shelf"
+    ],
+    "note": {
+      "ru": "Различать текущее примыкание лестницы и постоянно открытый срез.",
+      "en": "Distinguish stair alignment from the released shortcut."
+    }
+  },
+  {
+    "area": "ds.cave",
+    "reading": "methods",
+    "basedOn": [
+      "ds.cave.snow",
+      "ds.cave.marker"
+    ],
+    "note": {
+      "ru": "Разные способы увидеть опору помогают пройти один и тот же участок.",
+      "en": "Different ways to read a foothold reveal the same crossing."
+    }
+  },
+  {
+    "area": "ds.demon",
+    "reading": "state",
+    "basedOn": [
+      "ds.demon.cool",
+      "ds.demon.fog"
+    ],
+    "note": {
+      "ru": "У местной лавы и удалённой границы разные причины снятия.",
+      "en": "Local lava and the distant seal respond to different events."
+    }
+  },
+  {
+    "area": "ds.izalith",
+    "reading": "approaches",
+    "basedOn": [
+      "ds.izalith.rank"
+    ],
+    "note": {
+      "ru": "Доступ по рангу позволяет миновать обычный лавовый маршрут.",
+      "en": "Rank can bypass the normal lava route."
+    }
+  },
+  {
+    "area": "ds.altar",
+    "reading": "approaches",
+    "basedOn": [
+      "ds.altar.pit",
+      "ds.altar.converge"
+    ],
+    "note": {
+      "ru": "К одному алтарю можно попасть через посредника или прыжком. Дальнейшие подношения общие.",
+      "en": "An intermediary or a drop reaches one altar. Later offerings are shared."
+    }
+  },
+  {
+    "area": "ds.kiln",
+    "reading": "terminus",
+    "basedOn": [
+      "ds.kiln.ending"
+    ],
+    "note": {
+      "ru": "Финальный выбор завершает путешествие. Отдельный сквозной выход противоречил бы смыслу этой проверки.",
+      "en": "A final choice ends travel. An onward passage would defeat the purpose of this endpoint."
+    }
+  },
+  {
+    "area": "ds.sanctuary-garden",
+    "reading": "segment",
+    "basedOn": [
+      "ds.sanctuary-garden.portal"
+    ],
+    "note": {
+      "ru": "Разные предпосылки вместе дают один порог. Второго входа здесь не подтверждено.",
+      "en": "Several prerequisites jointly release one threshold. No second entry confirmed here."
+    }
+  },
+  {
+    "area": "ds.sanctuary",
+    "reading": "segment",
+    "basedOn": [
+      "ds.sanctuary.buffer"
+    ],
+    "note": {
+      "ru": "Участок даёт передышку по пути из сада. Для обхода нужны дополнительные сведения.",
+      "en": "A pause on the way out of the garden. A bypass needs further evidence."
+    }
+  },
+  {
+    "area": "ds.wood",
+    "reading": "state",
+    "basedOn": [
+      "ds.wood.lift"
+    ],
+    "note": {
+      "ru": "Дальняя сторона активирует знакомую остановку после основного пути.",
+      "en": "The far side activates a familiar stop after the main route."
+    }
+  },
+  {
+    "area": "ds.township",
+    "reading": "methods",
+    "basedOn": [
+      "ds.township.light"
+    ],
+    "note": {
+      "ru": "У одной стены работают разные источники света.",
+      "en": "Several light sources work at a single wall."
+    }
+  },
+  {
+    "area": "ds.chasm",
+    "reading": "segment",
+    "basedOn": [
+      "ds.chasm.cat"
+    ],
+    "note": {
+      "ru": "Исчезающий ориентир подсказывает следующее направление. Альтернативная линия не установлена.",
+      "en": "A vanishing landmark hints at the next bearing. No alternate line established."
+    }
+  },
+  {
+    "area": "ds.arena",
+    "reading": "segment",
+    "basedOn": [
+      "ds.arena.trap"
+    ],
+    "note": {
+      "ru": "Люк определяет вход в эпизод. Отдельные боевые варианты не исследованы.",
+      "en": "A hatch defines entry to the episode. Combat variants are outside the study."
+    }
+  },
+  {
+    "area": "bb.dream",
+    "reading": "branches",
+    "basedOn": [
+      "bb.dream.stones"
+    ],
+    "note": {
+      "ru": "Разные надгробия обслуживают разные назначения. Видимые точки проверять после посещения на месте.",
+      "en": "Tombstones serve different destinations. Check activation on location."
+    }
+  },
+  {
+    "area": "bb.clinic",
+    "reading": "state",
+    "basedOn": [
+      "bb.clinic.start",
+      "bb.clinic.back"
+    ],
+    "note": {
+      "ru": "Сначала выйти во двор. Возврат через лес достигает прежнего здания с другой стороны.",
+      "en": "Exit to the yard first. Returning via the woods reaches the building from another side."
+    }
+  },
+  {
+    "area": "bb.central",
+    "reading": "state",
+    "basedOn": [
+      "bb.central.house",
+      "bb.central.coffins"
+    ],
+    "note": {
+      "ru": "Дом замыкает петлю к лампе. Пролом за гробами открывает иную ветвь.",
+      "en": "The house closes a lamp loop. The gap behind coffins opens a different branch."
+    }
+  },
+  {
+    "area": "bb.ward",
+    "reading": "approaches",
+    "basedOn": [
+      "bb.ward.emblem"
+    ],
+    "note": {
+      "ru": "Дверь по эмблеме и спуск через мастерскую дают подходы с разными предпосылками.",
+      "en": "The emblem gate and workshop descent have distinct prerequisites."
+    }
+  },
+  {
+    "area": "bb.church",
+    "reading": "branches",
+    "basedOn": [
+      "bb.church.tower"
+    ],
+    "note": {
+      "ru": "Верхняя дверь и спуск с моста расходятся по назначению.",
+      "en": "Upper door and bridge descent lead to distinct goals."
+    }
+  },
+  {
+    "area": "bb.old-workshop",
+    "reading": "approaches",
+    "basedOn": [
+      "bb.old-workshop.ropes"
+    ],
+    "note": {
+      "ru": "Две точки начала спуска ведут к одному промежуточному уступу.",
+      "en": "Two drop points reach one intermediate ledge."
+    }
+  },
+  {
+    "area": "bb.old",
+    "reading": "state",
+    "basedOn": [
+      "bb.old.first",
+      "bb.old.second"
+    ],
+    "note": {
+      "ru": "Два последовательных среза экономят разную часть пути. Проверить отдельно каждый повторный старт.",
+      "en": "Two sequential shortcuts save different legs. Test each restart separately."
+    }
+  },
+  {
+    "area": "bb.hemwick",
+    "reading": "state",
+    "basedOn": [
+      "bb.hemwick.lift",
+      "bb.hemwick.crossing"
+    ],
+    "note": {
+      "ru": "Верхняя остановка открывает лифт. Приглашение даёт иной способ использовать перекрёсток.",
+      "en": "A high landing enables the lift. An invitation changes how the crossing can be used."
+    }
+  },
+  {
+    "area": "bb.cainhurst",
+    "reading": "branches",
+    "basedOn": [
+      "bb.cainhurst.window",
+      "bb.cainhurst.crown"
+    ],
+    "note": {
+      "ru": "Внешняя кромка и тайник за троном решают разные задачи.",
+      "en": "The outer ledge and hidden chamber behind the throne serve separate goals."
+    }
+  },
+  {
+    "area": "bb.upper",
+    "reading": "segment",
+    "basedOn": [
+      "bb.upper.key"
+    ],
+    "note": {
+      "ru": "Спуск за ключом происходит вне верхней двери. Другой способ снять этот запор не установлен.",
+      "en": "The key drop lies elsewhere. A substitute for this lock is unconfirmed."
+    }
+  },
+  {
+    "area": "bb.altar",
+    "reading": "terminus",
+    "basedOn": [
+      "bb.altar.pane"
+    ],
+    "note": {
+      "ru": "Необязательная встреча в нижнем зале объясняет скрытый спуск после лампы.",
+      "en": "An optional encounter below justifies the concealed descent past the lamp."
+    }
+  },
+  {
+    "area": "bb.woods",
+    "reading": "branches",
+    "basedOn": [
+      "bb.woods.branch",
+      "bb.woods.gate"
+    ],
+    "note": {
+      "ru": "Отдельно проверить возвращение к лечебнице и короткую петлю лесной лампы.",
+      "en": "Separate the clinic return from the forest lamp loop."
+    }
+  },
+  {
+    "area": "bb.college",
+    "reading": "segment",
+    "basedOn": [
+      "bb.college.lunarium"
+    ],
+    "note": {
+      "ru": "За ключом поднимаются, затем возвращаются к нижней двери. Это один открытый путь.",
+      "en": "Ascend for the key and revisit a lower door. This documents a single line."
+    }
+  },
+  {
+    "area": "bb.moon",
+    "reading": "terminus",
+    "basedOn": [
+      "bb.moon.leap"
+    ],
+    "note": {
+      "ru": "Вход в отдельное место встречи завершает движение по балкону. Обычную лестницу из воды не предполагаем.",
+      "en": "A detached encounter ends the balcony trip. No ordinary stair from the water is assumed."
+    }
+  },
+  {
+    "area": "bb.village",
+    "reading": "state",
+    "basedOn": [
+      "bb.village.cell",
+      "bb.village.bowl"
+    ],
+    "note": {
+      "ru": "Ранняя доставка в камеру и поздний перенос с крыши не доступны как одновременная пара.",
+      "en": "Early arrival in a cell and later roof transfer are not a simultaneous pair."
+    }
+  },
+  {
+    "area": "bb.lecture",
+    "reading": "branches",
+    "basedOn": [
+      "bb.lecture.lower",
+      "bb.lecture.upper"
+    ],
+    "note": {
+      "ru": "Разные события приводят на разные этажи с разными выходами.",
+      "en": "Distinct events land on different floors with different exits."
+    }
+  },
+  {
+    "area": "bb.frontier",
+    "reading": "state",
+    "basedOn": [
+      "bb.frontier.swamp"
+    ],
+    "note": {
+      "ru": "Включённая шахта меняет повторное посещение низины.",
+      "en": "Activating the shaft changes the next lowland visit."
+    }
+  },
+  {
+    "area": "bb.mensis",
+    "reading": "branches",
+    "basedOn": [
+      "bb.mensis.loft",
+      "bb.mensis.brain"
+    ],
+    "note": {
+      "ru": "Подъёмник возвращает к лампе. Сход в окно ведёт к управлению угрозой.",
+      "en": "The lift returns to a lamp. The window exit reaches a hazard control."
+    }
+  },
+  {
+    "area": "bb.chalice",
+    "reading": "segment",
+    "basedOn": [
+      "bb.chalice.layers"
+    ],
+    "note": {
+      "ru": "Сопоставлено повторяемое отношение рычага и двери. Варианты подземелий не пересчитаны.",
+      "en": "The repeated lever and door relationship is sampled. Dungeon variants are not enumerated."
+    }
+  },
+  {
+    "area": "bb.hunters",
+    "reading": "segment",
+    "basedOn": [
+      "bb.hunters.eye"
+    ],
+    "note": {
+      "ru": "Захват и наличие предмета действуют совместно. Отдельный вход не установлен.",
+      "en": "Capture and possession are joint conditions. No alternative established."
+    }
+  },
+  {
+    "area": "bb.research",
+    "reading": "state",
+    "basedOn": [
+      "bb.research.stairs",
+      "bb.research.altar"
+    ],
+    "note": {
+      "ru": "Лестничный узел и скрытая кабина меняют разные связи. Проверить их независимо.",
+      "en": "Stair assembly and hidden car change different connections. Check independently."
+    }
+  },
+  {
+    "area": "bb.clock",
+    "reading": "segment",
+    "basedOn": [
+      "bb.clock.dial"
+    ],
+    "note": {
+      "ru": "Для превращения циферблата в выход нужен подходящий предмет.",
+      "en": "A matching item makes the clock face an exit."
+    }
+  },
+  {
+    "area": "bb.hamlet",
+    "reading": "terminus",
+    "basedOn": [
+      "bb.hamlet.well",
+      "bb.hamlet.ladder",
+      "bb.hamlet.hut"
+    ],
+    "note": {
+      "ru": "Спуск за оружием оправдывает локальный тупик. Лестница и лифт сокращают другие участки.",
+      "en": "A weapon justifies the local well spur. Ladder and lift shorten other stretches."
+    }
+  },
+  {
+    "area": "sk.reservoir",
+    "reading": "state",
+    "basedOn": [
+      "sk.reservoir.scale",
+      "sk.reservoir.house"
+    ],
+    "note": {
+      "ru": "Новый навык открывает глубину за прежним ориентиром. Подсказка под хижиной помогает на первом визите.",
+      "en": "A new skill unlocks depth beyond a familiar landmark. The hut clue helps on first arrival."
+    }
+  },
+  {
+    "area": "sk.temple",
+    "reading": "branches",
+    "basedOn": [
+      "sk.temple.memory",
+      "sk.temple.door"
+    ],
+    "note": {
+      "ru": "Один порог ведёт к воспоминанию, другой возвращает к замку.",
+      "en": "One threshold leads to a memory, another reconnects to the castle."
+    }
+  },
+  {
+    "area": "sk.outskirts",
+    "reading": "branches",
+    "basedOn": [
+      "sk.outskirts.gap",
+      "sk.outskirts.cave"
+    ],
+    "note": {
+      "ru": "Путь к храму и вход к удалённому колоколу имеют разные цели.",
+      "en": "The temple approach and distant bell entry have separate goals."
+    }
+  },
+  {
+    "area": "sk.hirata",
+    "reading": "approaches",
+    "basedOn": [
+      "sk.hirata.chimney",
+      "sk.hirata.porch"
+    ],
+    "note": {
+      "ru": "Проверить вход с дороги и из шахты, затем пути через двор и вдоль него по отдельности.",
+      "en": "Compare road with shaft, then the court crossing with its side approach separately."
+    }
+  },
+  {
+    "area": "sk.castle",
+    "reading": "approaches",
+    "basedOn": [
+      "sk.castle.dojo",
+      "sk.castle.roofs"
+    ],
+    "note": {
+      "ru": "Сопоставить зал с путём под лестницей. По обязательности встречи есть разногласие.",
+      "en": "Compare the hall with the path under the stair. Sources dispute the mandatory encounter."
+    }
+  },
+  {
+    "area": "sk.dungeon",
+    "reading": "branches",
+    "basedOn": [
+      "sk.dungeon.waterway",
+      "sk.dungeon.well"
+    ],
+    "note": {
+      "ru": "Колодец и подход от замка связывают разные края подземелья. Общую конечную дверь не предполагаем.",
+      "en": "The well and castle connect different ends of the dungeon. No shared final door assumed."
+    }
+  },
+  {
+    "area": "sk.senpou",
+    "reading": "segment",
+    "basedOn": [
+      "sk.senpou.beam",
+      "sk.senpou.kite"
+    ],
+    "note": {
+      "ru": "Закрытая дверь направляет на балку. Воздушная опора зависит от действия вдали.",
+      "en": "A shut door points to a beam. The aerial anchor depends on a prior distant action."
+    }
+  },
+  {
+    "area": "sk.depths",
+    "reading": "segment",
+    "basedOn": [
+      "sk.depths.fall",
+      "sk.depths.pool",
+      "sk.depths.seal"
+    ],
+    "note": {
+      "ru": "Зацеп в падении и движение над ядом ещё не снимают преграду за низиной.",
+      "en": "Catching a fall and crossing over poison do not remove the far seal."
+    }
+  },
+  {
+    "area": "sk.forest",
+    "reading": "state",
+    "basedOn": [
+      "sk.forest.flute",
+      "sk.forest.clear"
+    ],
+    "note": {
+      "ru": "Услышать источник до входа сверху. После действия прежняя дорога читается иначе.",
+      "en": "Hear the source before entering from above. After action the old route reads differently."
+    }
+  },
+  {
+    "area": "sk.mibu",
+    "reading": "state",
+    "basedOn": [
+      "sk.mibu.mill",
+      "sk.mibu.wedding"
+    ],
+    "note": {
+      "ru": "Знакомый порог становится точкой отправления после выполнения обряда.",
+      "en": "A familiar threshold becomes a departure point after a rite."
+    }
+  },
+  {
+    "area": "sk.sunken",
+    "reading": "segment",
+    "basedOn": [
+      "sk.sunken.gaps",
+      "sk.sunken.key"
+    ],
+    "note": {
+      "ru": "Вариативность движений не заменяет ключ у следующей преграды.",
+      "en": "Movement variety cannot replace the next key."
+    }
+  },
+  {
+    "area": "sk.fountain",
+    "reading": "state",
+    "basedOn": [
+      "sk.fountain.bridge",
+      "sk.fountain.cave"
+    ],
+    "note": {
+      "ru": "Пропавший мост требует смены приёма. Подводный вход в храм сохранять отдельной связью.",
+      "en": "A broken bridge changes movement. Keep underwater temple access as a separate link."
+    }
+  },
+  {
+    "area": "qd.isle",
+    "reading": "state",
+    "basedOn": [
+      "qd.isle.later",
+      "qd.isle.well"
+    ],
+    "note": {
+      "ru": "Одни следы становятся полезны с поздней линзой. Ранний колодец требует проверки выхода.",
+      "en": "Some traces need a later lens. Check egress from the early well."
+    }
+  },
+  {
+    "area": "qd.temple",
+    "reading": "branches",
+    "basedOn": [
+      "qd.temple.slates",
+      "qd.temple.beacon"
+    ],
+    "note": {
+      "ru": "Местные плиты сходятся к храму, огонь обслуживает другую башню.",
+      "en": "Local slabs serve the temple. A beacon serves a different tower."
+    }
+  },
+  {
+    "area": "qd.tower",
+    "reading": "branches",
+    "basedOn": [
+      "qd.tower.align",
+      "qd.tower.pit",
+      "qd.tower.skull"
+    ],
+    "note": {
+      "ru": "Линия к рыцарю, выход через подвал и тайник под подъёмником имеют разные результаты.",
+      "en": "Knight approach, basement exit and lift cache have different outcomes."
+    }
+  },
+  {
+    "area": "qd.deimpo",
+    "reading": "state",
+    "basedOn": [
+      "qd.deimpo.bridge",
+      "qd.deimpo.lever"
+    ],
+    "note": {
+      "ru": "Только после обхода рычаг сокращает путь к начальной двери.",
+      "en": "Only after the detour does the lever shorten access to the starting door."
+    }
+  },
+  {
+    "area": "qd.puwema",
+    "reading": "branches",
+    "basedOn": [
+      "qd.puwema.lens",
+      "qd.puwema.six"
+    ],
+    "note": {
+      "ru": "Получение линзы и открытие гробницы проверять раздельно.",
+      "en": "Check acquiring the lens separately from opening the tomb."
+    }
+  },
+  {
+    "area": "qd.shaft",
+    "reading": "segment",
+    "basedOn": [
+      "qd.shaft.lip",
+      "qd.shaft.tunnel"
+    ],
+    "note": {
+      "ru": "Канал переводит из пещеры в техническую среду. Второй безопасный спуск не установлен.",
+      "en": "A channel links cave to infrastructure. No second safe descent established."
+    }
+  },
+  {
+    "area": "qd.ancient",
+    "reading": "state",
+    "basedOn": [
+      "qd.ancient.stations"
+    ],
+    "note": {
+      "ru": "Три станции разблокируют общий мост. Независимость поиска не убирает общую зависимость.",
+      "en": "Three stations release a common bridge. Independent searching leaves a shared dependency."
+    }
+  },
+  {
+    "area": "qd.castle",
+    "reading": "branches",
+    "basedOn": [
+      "qd.castle.suits",
+      "qd.castle.watch"
+    ],
+    "note": {
+      "ru": "Печати распределяют по дверям. Подсказка ведёт к локальному тайнику.",
+      "en": "Seals route to different doors. A clue leads to a local cache."
+    }
+  },
+  {
+    "area": "qd.underworld",
+    "reading": "segment",
+    "basedOn": [
+      "qd.underworld.false"
+    ],
+    "note": {
+      "ru": "Скрытая граница около точки переноса подтверждает один подход к залам.",
+      "en": "A concealed boundary near transit establishes one approach to the halls."
+    }
+  },
+  {
+    "area": "qd.prison",
+    "reading": "approaches",
+    "basedOn": [
+      "qd.prison.upper",
+      "qd.prison.lift"
+    ],
+    "note": {
+      "ru": "Сравнить вход выше первой камеры и подъём от низины. Проверить момент доступности каждой стороны.",
+      "en": "Compare entry above the first cell with the lift from the lowland. Check when each side is available."
+    }
+  },
+  {
+    "area": "qd.record",
+    "reading": "state",
+    "basedOn": [
+      "qd.record.roots",
+      "qd.record.orbs"
+    ],
+    "note": {
+      "ru": "Сбор у общей двери и появление пути поверх ограды принадлежат разным состояниям.",
+      "en": "Collecting at the shared door and a path above the fence belong to different states."
+    }
+  },
+  {
+    "area": "qd.rot",
+    "reading": "terminus",
+    "basedOn": [
+      "qd.rot.egg",
+      "qd.rot.echo"
+    ],
+    "note": {
+      "ru": "Указанный жестом тайник заканчивается находкой. Поиск местных знаков обслуживает храм отдельно.",
+      "en": "A gesture-led spur ends in a find. Local signs serve the shrine separately."
+    }
+  },
+  {
+    "area": "qd.hollow",
+    "reading": "approaches",
+    "basedOn": [
+      "qd.hollow.grotto"
+    ],
+    "note": {
+      "ru": "Вход через колодец и маршрут через башню различаются моментом и возможностью возврата.",
+      "en": "Well and tower approaches differ in timing and return options."
+    }
+  },
+  {
+    "area": "qd.garden",
+    "reading": "terminus",
+    "basedOn": [
+      "qd.garden.alcove",
+      "qd.garden.slots"
+    ],
+    "note": {
+      "ru": "Боковой поиск заканчивается запасами. Замок со стойками остаётся отдельной задачей.",
+      "en": "The side search ends in supplies. The socket gate is a separate task."
+    }
+  },
+  {
+    "area": "qd.islet",
+    "reading": "methods",
+    "basedOn": [
+      "qd.islet.cross",
+      "qd.islet.sight"
+    ],
+    "note": {
+      "ru": "Перелёт описан для разных наборов. Точного минимального числа рывков не выводим.",
+      "en": "Different loadouts cross the gap. No exact minimum dash count inferred."
+    }
+  },
+  {
+    "area": "dh.coldridge",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.coldridge.disguise",
+      "dh.coldridge.ledger",
+      "dh.coldridge.carry"
+    ],
+    "note": {
+      "ru": "Маскировка и подход с воды заканчиваются внутри. Для освобождения нужны адрес камеры, управление и выход с ношей.",
+      "en": "Disguise and water access get inside. Release needs a cell address, control and loaded return."
+    }
+  },
+  {
+    "area": "dh.sewer",
+    "reading": "segment",
+    "basedOn": [
+      "dh.sewer.crank",
+      "dh.sewer.cache"
+    ],
+    "note": {
+      "ru": "Снять помеху до поворота. Тайник даёт ключ к следующему порогу.",
+      "en": "Clear the obstruction before turning. The cache holds a key for the next threshold."
+    }
+  },
+  {
+    "area": "dh.pub",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.pub.dock",
+      "dh.pub.occupied",
+      "dh.pub.inspection"
+    ],
+    "note": {
+      "ru": "Двери у причала быстро сливаются. При повторном визите верх меняет подход. Вылазка в сток заканчивается осмотром источника угрозы.",
+      "en": "Dock doors quickly merge. Upper access changes the return. A drain spur ends in inspection of a threat."
+    }
+  },
+  {
+    "area": "dh.distillery",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.distillery.light",
+      "dh.distillery.second",
+      "dh.distillery.changed"
+    ],
+    "note": {
+      "ru": "Сравнить снятие питания и обход по высоте у каждого рубежа заново.",
+      "en": "Compare cutting power and height detours anew at each barrier."
+    }
+  },
+  {
+    "area": "dh.overseer",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.overseer.yard",
+      "dh.overseer.sill"
+    ],
+    "note": {
+      "ru": "Выход из канцелярии и вход из переулка соединяются во дворе. Окно обслуживает иной ярус.",
+      "en": "Office and alley meet in the yard. A window serves a different tier."
+    }
+  },
+  {
+    "area": "dh.golden",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.golden.vertical",
+      "dh.golden.water",
+      "dh.golden.rescue"
+    ],
+    "note": {
+      "ru": "Проверить входы на разных отметках и водный ход. Выход со спасённой имеет собственные условия.",
+      "en": "Check stacked entries and the water route. Extraction has separate conditions."
+    }
+  },
+  {
+    "area": "dh.bridge",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.bridge.span",
+      "dh.bridge.chain"
+    ],
+    "note": {
+      "ru": "Настил и верхние связи пересекают воду. Видимое русло не даёт третьего пути.",
+      "en": "Deck and upper structures cross the water. The visible channel supplies no proven third crossing."
+    }
+  },
+  {
+    "area": "dh.sokolov",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.sokolov.cellar",
+      "dh.sokolov.greenhouse"
+    ],
+    "note": {
+      "ru": "Проверить подвал и оранжерею как две локальные задачи с разными подступами.",
+      "en": "Check cellar and greenhouse as two local problems with separate approaches."
+    }
+  },
+  {
+    "area": "dh.boyle",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.boyle.invite",
+      "dh.boyle.fence",
+      "dh.boyle.guard",
+      "dh.boyle.second"
+    ],
+    "note": {
+      "ru": "Два рубежа, общая способность части ходов. Не перемножать количество входов.",
+      "en": "Two boundaries, some approaches sharing an ability. Do not multiply entry counts."
+    }
+  },
+  {
+    "area": "dh.tower",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.tower.vents",
+      "dh.tower.arc"
+    ],
+    "note": {
+      "ru": "Подход снизу и вентиляция сверху расходятся по высоте. Электрический рубеж имеет свои варианты.",
+      "en": "Main entrance and ventilation differ in height. The powered barrier has its own solutions."
+    }
+  },
+  {
+    "area": "dh.flood",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.flood.tank",
+      "dh.flood.box",
+      "dh.flood.store"
+    ],
+    "note": {
+      "ru": "У выхода из склада сравнить затопленный тоннель и прыжок с балкона. Снять питание можно отдельно.",
+      "en": "Compare the submerged tunnel and a balcony jump at the store exit. Power is a separate problem."
+    }
+  },
+  {
+    "area": "dh.fort",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.fort.walls",
+      "dh.fort.lift",
+      "dh.fort.approach"
+    ],
+    "note": {
+      "ru": "Внешнее разделение по портовому и пляжному входам не исключает слияния у подъёмника.",
+      "en": "Port and beach approaches may still converge at a lift."
+    }
+  },
+  {
+    "area": "dh.whale",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.whale.pipe",
+      "dh.whale.gate",
+      "dh.whale.shift"
+    ],
+    "note": {
+      "ru": "Технический путь даёт другой край цеха. Карточку и снятие питания не смешивать.",
+      "en": "The pipe reaches another workshop edge. Separate a work card from disabling power."
+    }
+  },
+  {
+    "area": "dh.legal",
+    "reading": "state",
+    "basedOn": [
+      "dh.legal.timsh",
+      "dh.legal.return",
+      "dh.legal.second"
+    ],
+    "note": {
+      "ru": "Ключ с дальней стороны меняет уход. На подходе важно не потерять вторую дверь.",
+      "en": "A far-side key alters departure. Retain the second door on approach."
+    }
+  },
+  {
+    "area": "dh.hideout",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.hideout.tunnel",
+      "dh.hideout.shaft"
+    ],
+    "note": {
+      "ru": "Нижняя дверь и скрытая щель дают разные варианты у тоннеля. Цепь добавляет боковые остановки.",
+      "en": "Lower door and gap offer distinct tunnel access. The chain adds side stops."
+    }
+  },
+  {
+    "area": "dh.drapers",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.drapers.mill",
+      "dh.drapers.coil"
+    ],
+    "note": {
+      "ru": "У мельницы сначала сравнить проёмы, затем варианты договора или поиска решения.",
+      "en": "Compare mill openings first and negotiation or independent search separately."
+    }
+  },
+  {
+    "area": "dh.brigmore",
+    "reading": "branches",
+    "basedOn": [
+      "dh.brigmore.falls",
+      "dh.brigmore.lamp",
+      "dh.brigmore.crypt"
+    ],
+    "note": {
+      "ru": "Возврат к фасаду, вход в склеп и переход через картину требуют разных предметов.",
+      "en": "Front return, crypt entry and painting transition need different objects."
+    }
+  },
+  {
+    "area": "dh.mystery",
+    "reading": "branches",
+    "basedOn": [
+      "dh.mystery.clues",
+      "dh.mystery.pillar"
+    ],
+    "note": {
+      "ru": "Улики определяют цель. Подъём за побочной находкой решает другую задачу.",
+      "en": "Clues identify the target. A climb for a side find serves another purpose."
+    }
+  },
+  {
+    "area": "dh.burglar",
+    "reading": "state",
+    "basedOn": [
+      "dh.burglar.return",
+      "dh.burglar.lamp"
+    ],
+    "note": {
+      "ru": "Нужен обратный путь после сбора. Этаж без главных целей оправдан тайной комнатой.",
+      "en": "Return after collection is required. A secret room rewards a floor without main targets."
+    }
+  },
+  {
+    "area": "dh.bonfires",
+    "reading": "segment",
+    "basedOn": [
+      "dh.bonfires.beams"
+    ],
+    "note": {
+      "ru": "Для сравнения маршрутов нужна последовательность появления целей. Данных о ней недостаточно.",
+      "en": "Route comparison needs a target sequence that remains unverified."
+    }
+  },
+  {
+    "area": "dh.train",
+    "reading": "branches",
+    "basedOn": [
+      "dh.train.ride",
+      "dh.train.doll"
+    ],
+    "note": {
+      "ru": "Пересадку на поезд и боковую находку оценивать отдельно.",
+      "en": "Test boarding and the nearby find separately."
+    }
+  },
+  {
+    "area": "dh.drop",
+    "reading": "segment",
+    "basedOn": [
+      "dh.drop.drop"
+    ],
+    "note": {
+      "ru": "Направленный спуск в испытании. Обратный маршрут задачей не предусмотрен.",
+      "en": "Directed challenge descent. A return is outside its task."
+    }
+  },
+  {
+    "area": "dh.glass",
+    "reading": "segment",
+    "basedOn": [
+      "dh.glass.pane"
+    ],
+    "note": {
+      "ru": "Подтверждена граница между осмотром и началом отсчёта.",
+      "en": "Evidence covers the boundary between preview and countdown."
+    }
+  },
+  {
+    "area": "dh.alley",
+    "reading": "terminus",
+    "basedOn": [
+      "dh.alley.chain"
+    ],
+    "note": {
+      "ru": "Необязательный подъём по цепям заканчивается поиском куклы.",
+      "en": "An optional chain climb serves a doll search."
+    }
+  },
+  {
+    "area": "dh.assassin",
+    "reading": "terminus",
+    "basedOn": [
+      "dh.assassin.shelf"
+    ],
+    "note": {
+      "ru": "Боковая комната хранит куклу. Выход дальше не заявлен.",
+      "en": "A side room holds a doll. No onward exit claimed."
+    }
+  },
+  {
+    "area": "dh.oil",
+    "reading": "terminus",
+    "basedOn": [
+      "dh.oil.bush"
+    ],
+    "note": {
+      "ru": "Осмотр куста у старта вознаграждается находкой без нового прохода.",
+      "en": "A search by the start rewards inspection without another link."
+    }
+  },
+  {
+    "area": "dh.chain",
+    "reading": "terminus",
+    "basedOn": [
+      "dh.chain.rocks"
+    ],
+    "note": {
+      "ru": "Спуск с края к находке обслуживает сбор. Обратная линия требует проверки.",
+      "en": "The drop to a find supports collection. Return needs checking."
+    }
+  },
+  {
+    "area": "dh.void",
+    "reading": "segment",
+    "basedOn": [
+      "dh.void.platforms"
+    ],
+    "note": {
+      "ru": "Учебная цепочка показывает возможности переноса, запасные подходы не подтверждены.",
+      "en": "A tutorial chain teaches displacement. Alternate approaches unconfirmed."
+    }
+  },
+  {
+    "area": "dh.galvani",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.galvani.front",
+      "dh.galvani.small",
+      "dh.galvani.book"
+    ],
+    "note": {
+      "ru": "Отдельно сравнить входы, движение между этажами и доступ к тайнику при новом посещении.",
+      "en": "Compare ingress, inter-floor access and a revisited cache separately."
+    }
+  },
+  {
+    "area": "dh.brewery",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.brewery.in",
+      "dh.brewery.report"
+    ],
+    "note": {
+      "ru": "Дверь и узкий проход ведут в хозяйственную часть разными средствами. Место отчёта меняется.",
+      "en": "Door and small route differ in access to storage. The reporting point changes."
+    }
+  },
+  {
+    "area": "dh.dealer",
+    "reading": "approaches",
+    "basedOn": [
+      "dh.dealer.balcony"
+    ],
+    "note": {
+      "ru": "Вход по ключу или верхний балкон. Ключ внутри не считать начальным.",
+      "en": "Keyed entry or upper balcony. An inside key cannot count as an initial resource."
+    }
+  },
+  {
+    "area": "dh2.training",
+    "reading": "segment",
+    "basedOn": [
+      "dh2.training.dive",
+      "dh2.training.roofs"
+    ],
+    "note": {
+      "ru": "Уроки разделяют вертикальный доступ, горизонтальное продолжение и смену среды.",
+      "en": "Lessons distinguish ascent, onward movement and medium changes."
+    }
+  },
+  {
+    "area": "dh2.tower",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.tower.power",
+      "dh2.tower.escape"
+    ],
+    "note": {
+      "ru": "При повторном визите можно сравнить лифт с подачей питания и верхний обход.",
+      "en": "On return compare a repowered lift with a high detour."
+    }
+  },
+  {
+    "area": "dh2.streets",
+    "reading": "state",
+    "basedOn": [
+      "dh2.streets.alley",
+      "dh2.streets.wagon",
+      "dh2.streets.gate"
+    ],
+    "note": {
+      "ru": "Вылазка от дворца и возвращение к нему используют разные опоры у ворот.",
+      "en": "Leaving and approaching the palace use different gate supports."
+    }
+  },
+  {
+    "area": "dh2.wale",
+    "reading": "segment",
+    "basedOn": [
+      "dh2.wale.hatch"
+    ],
+    "note": {
+      "ru": "Окно сообщает о люке. Для входа нужен обход через палубу.",
+      "en": "A window reveals a hatch. Access requires going round via the deck."
+    }
+  },
+  {
+    "area": "dh2.edge",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.edge.wind",
+      "dh2.edge.rail"
+    ],
+    "note": {
+      "ru": "Обход через дом и выключение защиты решают одно препятствие. Проход по рельсам зависит от услуги.",
+      "en": "House detour and shutdown solve one barrier. Rail access depends on a favour."
+    }
+  },
+  {
+    "area": "dh2.addermire",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.addermire.fourth",
+      "dh2.addermire.lobby"
+    ],
+    "note": {
+      "ru": "Одну высоту обслуживают лестница и лифт. Балкон над защитой обслуживает другую задачу.",
+      "en": "Stairs and lift serve one elevation. The balcony over the barrier serves a different task."
+    }
+  },
+  {
+    "area": "dh2.aventa",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.aventa.car",
+      "dh2.aventa.station"
+    ],
+    "note": {
+      "ru": "Проезд по коду и пеший подход сходятся у цели. Не считать номер обязательным для обоих.",
+      "en": "Coded transit and walking converge. A number need not gate both."
+    }
+  },
+  {
+    "area": "dh2.clockwork",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.clockwork.glass",
+      "dh2.clockwork.walls",
+      "dh2.clockwork.plates",
+      "dh2.clockwork.burden",
+      "dh2.clockwork.recess"
+    ],
+    "note": {
+      "ru": "Сравнить обычную перестройку и обход за оболочкой. Возврат из камеры проверить с пленником.",
+      "en": "Compare reconfiguration and backstage access. Test chamber return carrying the captive."
+    }
+  },
+  {
+    "area": "dh2.gardens",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.gardens.roofs",
+      "dh2.gardens.prototype"
+    ],
+    "note": {
+      "ru": "Высокий путь к переулку обходит порог. Съём устройства требует отдельного доступа к панели.",
+      "en": "The high route bypasses a threshold. Device removal needs separate panel access."
+    }
+  },
+  {
+    "area": "dh2.conservatory",
+    "reading": "state",
+    "basedOn": [
+      "dh2.conservatory.roof",
+      "dh2.conservatory.occupation",
+      "dh2.conservatory.curator"
+    ],
+    "note": {
+      "ru": "Вход с крыши и допуск через подвал относятся к разным посещениям занятого здания.",
+      "en": "Roof entry and basement admission belong to different visits."
+    }
+  },
+  {
+    "area": "dh2.dust",
+    "reading": "methods",
+    "basedOn": [
+      "dh2.dust.neutral",
+      "dh2.dust.offices",
+      "dh2.dust.permit"
+    ],
+    "note": {
+      "ru": "Несколько источников дают ответ для одного замка. Договор влияет также на посещение лагеря.",
+      "en": "Several sources answer one lock. A deal also changes access to a camp."
+    }
+  },
+  {
+    "area": "dh2.stilton",
+    "reading": "state",
+    "basedOn": [
+      "dh2.stilton.shift",
+      "dh2.stilton.wheel",
+      "dh2.stilton.changed"
+    ],
+    "note": {
+      "ru": "Переключение периода и изменение будущего требуют разных проверок обратимости.",
+      "en": "Switching period and rewriting the future need separate reversibility tests."
+    }
+  },
+  {
+    "area": "dh2.ravina",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.ravina.house",
+      "dh2.ravina.boat"
+    ],
+    "note": {
+      "ru": "Вход через дом обходит границу. Разговор у лодки даёт сведения о ключе.",
+      "en": "House access bypasses a barrier. A conversation near the boat gives key information."
+    }
+  },
+  {
+    "area": "dh2.palace",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.palace.garden",
+      "dh2.palace.kitchen",
+      "dh2.palace.flood"
+    ],
+    "note": {
+      "ru": "Три подхода к сокровищнице имеют общий ключ. Выход через балкон не считать ранним входом.",
+      "en": "Three vault approaches share a key. The balcony exit is not an early entry."
+    }
+  },
+  {
+    "area": "dh2.baths",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.baths.payment",
+      "dh2.baths.pipes"
+    ],
+    "note": {
+      "ru": "К верхнему ярусу ведут оплата у двери и технический ход по трубам.",
+      "en": "Pay at the door or use pipes for the upper tier."
+    }
+  },
+  {
+    "area": "dh2.upper",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.upper.tattoo",
+      "dh2.upper.side"
+    ],
+    "note": {
+      "ru": "Знак требуется у проверяемой двери. Проход через соседний дом не требует того же знака.",
+      "en": "A seal is required at the checked door. The next building bypasses that requirement."
+    }
+  },
+  {
+    "area": "dh2.shan",
+    "reading": "branches",
+    "basedOn": [
+      "dh2.shan.knock",
+      "dh2.shan.service",
+      "dh2.shan.voice"
+    ],
+    "note": {
+      "ru": "Разные сигналы открывают порог дома, подъёмник и сейф. У них нет единой цели.",
+      "en": "House, lift and safe accept different proofs for different goals."
+    }
+  },
+  {
+    "area": "dh2.bank",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.bank.service",
+      "dh2.bank.roof",
+      "dh2.bank.two"
+    ],
+    "note": {
+      "ru": "Три способа попасть внутрь банка. Для конечного контейнера два ключа действуют совместно.",
+      "en": "Three ways into the bank. The final container needs a pair of keys."
+    }
+  },
+  {
+    "area": "dh2.quarry",
+    "reading": "approaches",
+    "basedOn": [
+      "dh2.quarry.lift",
+      "dh2.quarry.ledge"
+    ],
+    "note": {
+      "ru": "Ключ от подъёмника заменяет подход по времени. Последняя щель остаётся отдельным сужением.",
+      "en": "A lift key avoids timed access. A final gap remains a separate bottleneck."
+    }
+  },
+  {
+    "area": "dh2.void",
+    "reading": "branches",
+    "basedOn": [
+      "dh2.void.eye",
+      "dh2.void.dwelling"
+    ],
+    "note": {
+      "ru": "Переход к обряду и поиск личной комнаты ведут к разным исходам. Выход проверен частично.",
+      "en": "Ritual access and a private room lead to different outcomes. Return only partially known."
+    }
+  },
+  {
+    "area": "prey.neuromod",
+    "reading": "approaches",
+    "basedOn": [
+      "prey.neuromod.break"
+    ],
+    "note": {
+      "ru": "Выход через окно или аквариум разрывает повтор обстановки в разных точках.",
+      "en": "Window and tank break the repeating setting at different points."
+    }
+  },
+  {
+    "area": "prey.lobby",
+    "reading": "approaches",
+    "basedOn": [
+      "prey.lobby.security",
+      "prey.lobby.cross"
+    ],
+    "note": {
+      "ru": "Получение карты сравнить с ходом по трубе. Проверить, где сходятся у поста.",
+      "en": "Compare card retrieval with the pipe and check convergence at security."
+    }
+  },
+  {
+    "area": "prey.labs",
+    "reading": "approaches",
+    "basedOn": [
+      "prey.labs.shop",
+      "prey.labs.breach"
+    ],
+    "note": {
+      "ru": "Разные подходы к мастерской ещё не дают пути к цели за повреждённой оболочкой.",
+      "en": "Several workshop approaches do not yet reach the target past the broken hull."
+    }
+  },
+  {
+    "area": "prey.psych",
+    "reading": "approaches",
+    "basedOn": [
+      "prey.psych.wash",
+      "prey.psych.armory"
+    ],
+    "note": {
+      "ru": "Две раздевалки оставляют общий барьер. Отдельно сравнить способы доступа к оружейной.",
+      "en": "Two changing rooms retain a common gate. Compare armoury access separately."
+    }
+  },
+  {
+    "area": "prey.guts",
+    "reading": "approaches",
+    "basedOn": [
+      "prey.guts.fault",
+      "prey.guts.fan"
+    ],
+    "note": {
+      "ru": "Сравнить вмешательство в источник угрозы с временным перемещением через вентилятор.",
+      "en": "Compare intervention at the hazard with temporary passage through the fan."
+    }
+  },
+  {
+    "area": "prey.arboretum",
+    "reading": "state",
+    "basedOn": [
+      "prey.arboretum.lift",
+      "prey.arboretum.zero"
+    ],
+    "note": {
+      "ru": "Запуск лифта и потеря тяжести относятся к разным изменениям сада.",
+      "en": "Lift recovery and loss of gravity are separate garden changes."
+    }
+  },
+  {
+    "area": "prey.crew",
+    "reading": "state",
+    "basedOn": [
+      "prey.crew.freezer",
+      "prey.crew.vent",
+      "prey.crew.samples"
+    ],
+    "note": {
+      "ru": "Перекрытие обычной двери делает важной вентиляцию. Записи голоса нужны для другого рубежа.",
+      "en": "The shut door makes the vent relevant. Voice samples serve a different gate."
+    }
+  },
+  {
+    "area": "prey.archive",
+    "reading": "approaches",
+    "basedOn": [
+      "prey.archive.office",
+      "prey.archive.command",
+      "prey.archive.eject"
+    ],
+    "note": {
+      "ru": "Карта и окно ведут к одному терминалу. Для эвакуации нужен другой пуск.",
+      "en": "Card and window reach one terminal. Ejection requires a separate trigger."
+    }
+  },
+  {
+    "area": "prey.exterior",
+    "reading": "state",
+    "basedOn": [
+      "prey.exterior.dock",
+      "prey.exterior.rescue"
+    ],
+    "note": {
+      "ru": "Один причал допускает обычную доставку и действие в срок. Только второе служит спасению.",
+      "en": "A dock supports ordinary delivery or a timed rescue. Only timely arrival can save the passenger."
+    }
+  },
+  {
+    "area": "prey.cargo",
+    "reading": "methods",
+    "basedOn": [
+      "prey.cargo.ready"
+    ],
+    "note": {
+      "ru": "Сбор установок и работа с терминалом меняют доступ через одну створку.",
+      "en": "Collecting devices and using a terminal alter access at a single door."
+    }
+  },
+  {
+    "area": "prey.life",
+    "reading": "state",
+    "basedOn": [
+      "prey.life.fault"
+    ],
+    "note": {
+      "ru": "Сначала увидеть запрет, затем снять причину вдали и вернуться к исходной точке.",
+      "en": "See denial first, remove its remote cause and return to the same place."
+    }
+  },
+  {
+    "area": "prey.power",
+    "reading": "methods",
+    "basedOn": [
+      "prey.power.repair",
+      "prey.power.reboot"
+    ],
+    "note": {
+      "ru": "Два способа восстановить компонент, единый запуск и один общий результат для сети.",
+      "en": "Two ways to fix a component converge on one restart and network outcome."
+    }
+  },
+  {
+    "area": "prey.shuttle",
+    "reading": "branches",
+    "basedOn": [
+      "prey.shuttle.pod",
+      "prey.shuttle.pilot"
+    ],
+    "note": {
+      "ru": "Помощь капсуле и отлёт с пилотом относятся к разным пассажирам и исходам.",
+      "en": "Helping a pod and leaving with a pilot serve different passengers and outcomes."
+    }
+  },
+  {
+    "area": "prey.bridge",
+    "reading": "branches",
+    "basedOn": [
+      "prey.bridge.confluence",
+      "prey.bridge.remote"
+    ],
+    "note": {
+      "ru": "Несколько задач используют мостик. Удалённая команда не создаёт путь к челноку.",
+      "en": "Several tasks use the bridge. A remote command creates no path to the shuttle."
+    }
+  },
+  {
+    "area": "dx.training",
+    "reading": "segment",
+    "basedOn": [
+      "dx.training.step"
+    ],
+    "note": {
+      "ru": "Разобран подъём по переставляемой ступени. Полный набор упражнений не исследован.",
+      "en": "Movable step sampled. Full training set unstudied."
+    }
+  },
+  {
+    "area": "dx.liberty",
+    "reading": "approaches",
+    "basedOn": [
+      "dx.liberty.front",
+      "dx.liberty.back",
+      "dx.liberty.rescue"
+    ],
+    "note": {
+      "ru": "Ключ от передней двери или подъём по грузу меняют уровень входа. Пленник ниже основной цели.",
+      "en": "Front key or cargo climb changes entry height. The prisoner is below the main goal."
+    }
+  },
+  {
+    "area": "dx.unatco",
+    "reading": "state",
+    "basedOn": [
+      "dx.unatco.office",
+      "dx.unatco.exit"
+    ],
+    "note": {
+      "ru": "После смены задачи знакомое место становится путём побега.",
+      "en": "With a changed objective the familiar site becomes an escape route."
+    }
+  },
+  {
+    "area": "dx.battery",
+    "reading": "branches",
+    "basedOn": [
+      "dx.battery.machine",
+      "dx.battery.shaft",
+      "dx.battery.booth"
+    ],
+    "note": {
+      "ru": "Тайный тоннель, верхний обзор и назначенная встреча имеют разные локальные цели.",
+      "en": "A concealed tunnel, upper view and meeting serve different local goals."
+    }
+  },
+  {
+    "area": "dx.hell",
+    "reading": "approaches",
+    "basedOn": [
+      "dx.hell.bar",
+      "dx.hell.hotel"
+    ],
+    "note": {
+      "ru": "Проверять две двери бара отдельно от подъёма в гостиницу.",
+      "en": "Test the two bar doors separately from the hotel ascent."
+    }
+  },
+  {
+    "area": "dx.warehouse",
+    "reading": "approaches",
+    "basedOn": [
+      "dx.warehouse.up",
+      "dx.warehouse.around"
+    ],
+    "note": {
+      "ru": "Сравнить коридор с высоким подходом и проверить обход закрытой двери.",
+      "en": "Compare corridor and high approach and check the locked-door bypass."
+    }
+  },
+  {
+    "area": "dx.station",
+    "reading": "branches",
+    "basedOn": [
+      "dx.station.water",
+      "dx.station.split"
+    ],
+    "note": {
+      "ru": "Вода даёт сведения о тайном ходе. Проход поверх лучей решает другую задачу.",
+      "en": "Water earns information about a hidden way. Passing above beams solves a separate task."
+    }
+  },
+  {
+    "area": "dx.airfield",
+    "reading": "branches",
+    "basedOn": [
+      "dx.airfield.dock",
+      "dx.airfield.brick",
+      "dx.airfield.hangar"
+    ],
+    "note": {
+      "ru": "Различить обход к причалу, скрытый привод и путь к ангару.",
+      "en": "Distinguish dock detour, hidden control and hangar route."
+    }
+  },
+  {
+    "area": "dx.hq",
+    "reading": "methods",
+    "basedOn": [
+      "dx.hq.dish",
+      "dx.hq.gas"
+    ],
+    "note": {
+      "ru": "Навык и сведения дают разные способы работы у цели. Верхний ориентир может потребовать спуска.",
+      "en": "Skill and information support different solutions. An upper landmark may require descent."
+    }
+  },
+  {
+    "area": "dx.majestic",
+    "reading": "branches",
+    "basedOn": [
+      "dx.majestic.cells",
+      "dx.majestic.ward",
+      "dx.majestic.beneath"
+    ],
+    "note": {
+      "ru": "Отдельно проверять камеры, подход к медицинской части и выход из комплекса.",
+      "en": "Check cells, medical wing access and complex exit separately."
+    }
+  },
+  {
+    "area": "dx.helibase",
+    "reading": "state",
+    "basedOn": [
+      "dx.helibase.release"
+    ],
+    "note": {
+      "ru": "Верхнее действие меняет нижний выход только после возвращения к пилоту.",
+      "en": "Upper action changes the low exit only with a return to the pilot."
+    }
+  },
+  {
+    "area": "dx.wan",
+    "reading": "branches",
+    "basedOn": [
+      "dx.wan.boat",
+      "dx.wan.lantern",
+      "dx.wan.club"
+    ],
+    "note": {
+      "ru": "Доставка по воде, панель и оплата клуба относятся к разным направлениям.",
+      "en": "Water crossing, panel and club fee serve different bearings."
+    }
+  },
+  {
+    "area": "dx.chow",
+    "reading": "segment",
+    "basedOn": [
+      "dx.chow.panel"
+    ],
+    "note": {
+      "ru": "Один скрытый механизм узнаётся по другому дому. Второй вход к той же цели не установлен.",
+      "en": "A hidden control echoes a previous site. No second approach to that goal established."
+    }
+  },
+  {
+    "area": "dx.versa",
+    "reading": "state",
+    "basedOn": [
+      "dx.versa.hand",
+      "dx.versa.tunnel"
+    ],
+    "note": {
+      "ru": "Два посещения дают доступ к разным границам здания.",
+      "en": "Two visits reach different boundaries of the building."
+    }
+  },
+  {
+    "area": "dx.naval",
+    "reading": "branches",
+    "basedOn": [
+      "dx.naval.yard",
+      "dx.naval.roofs"
+    ],
+    "note": {
+      "ru": "Цепь ключей и осмотр крыш связывают разные части верфи.",
+      "en": "A key sequence and rooftop survey link different parts of the yard."
+    }
+  },
+  {
+    "area": "dx.freighter",
+    "reading": "approaches",
+    "basedOn": [
+      "dx.freighter.ramps",
+      "dx.freighter.seams"
+    ],
+    "note": {
+      "ru": "Две сходни сходятся у люка. Работы по корпусу распределены глубже.",
+      "en": "Two gangways merge at a hatch. Hull tasks lie farther inside."
+    }
+  },
+  {
+    "area": "dx.cemetery",
+    "reading": "state",
+    "basedOn": [
+      "dx.cemetery.call",
+      "dx.cemetery.crypt"
+    ],
+    "note": {
+      "ru": "Вызов даёт вход, после встречи лестница выводит за другим ориентиром.",
+      "en": "Calling grants entry. After the meeting a stair exits by a different landmark."
+    }
+  },
+  {
+    "area": "dx.catacombs",
+    "reading": "approaches",
+    "basedOn": [
+      "dx.catacombs.emerge",
+      "dx.catacombs.escort"
+    ],
+    "note": {
+      "ru": "Сравнить выходы на площадь. Возможность вывести группу проверять отдельно.",
+      "en": "Compare plaza exits. Check group extraction separately."
+    }
+  },
+  {
+    "area": "dx.paris",
+    "reading": "approaches",
+    "basedOn": [
+      "dx.paris.entry",
+      "dx.paris.lead"
+    ],
+    "note": {
+      "ru": "Разные подходы к входу и разные источники сведений требуют двух подсчётов.",
+      "en": "Entry options and information sources require separate counts."
+    }
+  },
+  {
+    "area": "dx.chateau",
+    "reading": "branches",
+    "basedOn": [
+      "dx.chateau.lift",
+      "dx.chateau.picture",
+      "dx.chateau.candle"
+    ],
+    "note": {
+      "ru": "Служебная связь и два тайника ведут к разным частям дома.",
+      "en": "Service connection and two secrets lead to distinct parts of the house."
+    }
+  },
+  {
+    "area": "dx.cathedral",
+    "reading": "state",
+    "basedOn": [
+      "dx.cathedral.gate",
+      "dx.cathedral.skylight",
+      "dx.cathedral.terrace"
+    ],
+    "note": {
+      "ru": "За верхним окном лежит ключ от парадной двери. Прыжок на террасу не обязателен.",
+      "en": "The upper opening leads to the front door key. A terrace jump is optional."
+    }
+  },
+  {
+    "area": "dx.everett",
+    "reading": "terminus",
+    "basedOn": [
+      "dx.everett.aquarium"
+    ],
+    "note": {
+      "ru": "Подводное ответвление к запасам оправдано добычей. Отлёт решается вне него.",
+      "en": "An underwater spur pays off in supplies. Departure is separate."
+    }
+  },
+  {
+    "area": "dx.vandenberg",
+    "reading": "approaches",
+    "basedOn": [
+      "dx.vandenberg.flood"
+    ],
+    "note": {
+      "ru": "Защититься для пересечения воды или оставаться на цепочке сухих опор.",
+      "en": "Protect against the water or stay on a chain of dry supports."
+    }
+  },
+  {
+    "area": "dx.garage",
+    "reading": "branches",
+    "basedOn": [
+      "dx.garage.drain",
+      "dx.garage.ceiling"
+    ],
+    "note": {
+      "ru": "Снизу выходят к комплексу, сверху исследуют помещение. Совпадение конечных точек не установлено.",
+      "en": "A low route reaches the site. A high one explores a room. Convergence unconfirmed."
+    }
+  },
+  {
+    "area": "dx.sub",
+    "reading": "state",
+    "basedOn": [
+      "dx.sub.shed"
+    ],
+    "note": {
+      "ru": "Люк даёт доступ к ключам от двери изнутри. Первый вход через эту дверь не предполагается.",
+      "en": "The hatch gives access to keys inside. Initial door entry is not assumed."
+    }
+  },
+  {
+    "area": "dx.ocean",
+    "reading": "branches",
+    "basedOn": [
+      "dx.ocean.module",
+      "dx.ocean.swim"
+    ],
+    "note": {
+      "ru": "Видимый жилой отсек нужен для продолжения. Наружное плавание даёт отдельный обзор.",
+      "en": "Crew quarters allow continuation. An outside swim gives a separate view."
+    }
+  },
+  {
+    "area": "dx.silo",
+    "reading": "approaches",
+    "basedOn": [
+      "dx.silo.hatch",
+      "dx.silo.floors"
+    ],
+    "note": {
+      "ru": "Тоннель и спуск через люк различаются риском и точкой прибытия. Лифт и верхний выход проверять как последующие пороги.",
+      "en": "Tunnel and hatch descent differ in exposure and arrival level. Check the lift and surface exit as subsequent thresholds."
+    }
+  },
+  {
+    "area": "dx.area",
+    "reading": "branches",
+    "basedOn": [
+      "dx.area.hub",
+      "dx.area.pair",
+      "dx.area.reactors",
+      "dx.area.four"
+    ],
+    "note": {
+      "ru": "Разные финальные действия дают разные исходы. Это выбор цели за общим подходом.",
+      "en": "Different final acts produce distinct outcomes after shared access."
+    }
+  },
+  {
+    "area": "thief.training",
+    "reading": "terminus",
+    "basedOn": [
+      "thief.training.court"
+    ],
+    "note": {
+      "ru": "Скрытая площадка служит шуткой в учебном месте. Дальнейшая ветвь не требуется.",
+      "en": "A hidden court is a tutorial joke. No onward branch is needed."
+    }
+  },
+  {
+    "area": "thief.bafford",
+    "reading": "approaches",
+    "basedOn": [
+      "thief.bafford.covers",
+      "thief.bafford.sound",
+      "thief.bafford.well"
+    ],
+    "note": {
+      "ru": "Несколько подходов к домику. Ключ от него остаётся следующей общей проверкой.",
+      "en": "Several approaches to the well house. Its key is a separate shared check."
+    }
+  },
+  {
+    "area": "thief.crag",
+    "reading": "state",
+    "basedOn": [
+      "thief.crag.hill",
+      "thief.crag.freight",
+      "thief.crag.basso"
+    ],
+    "note": {
+      "ru": "Верхний выход не доказан как первый вход. Возврат с человеком проверить отдельно.",
+      "en": "The high exit is not proven as first access. Test carrying someone back separately."
+    }
+  },
+  {
+    "area": "thief.bone",
+    "reading": "terminus",
+    "basedOn": [
+      "thief.bone.torches",
+      "thief.bone.horn"
+    ],
+    "note": {
+      "ru": "Необязательная реликвия оправдывает боковой поиск. Проверить сложность и слышимость цели.",
+      "en": "An optional relic rewards a side search. Check difficulty and audibility."
+    }
+  },
+  {
+    "area": "thief.ramirez",
+    "reading": "approaches",
+    "basedOn": [
+      "thief.ramirez.square",
+      "thief.ramirez.balcony"
+    ],
+    "note": {
+      "ru": "Наружную петлю площади отличать от входов по лестнице и с крыши.",
+      "en": "Distinguish the square loop from stair and rooftop entries."
+    }
+  },
+  {
+    "area": "thief.thieves",
+    "reading": "state",
+    "basedOn": [
+      "thief.thieves.roulette",
+      "thief.thieves.inside"
+    ],
+    "note": {
+      "ru": "После закрытия есть независимое управление изнутри. Снаружи открытие можно повторить.",
+      "en": "An inside release survives closure. Outside activation is repeatable."
+    }
+  },
+  {
+    "area": "thief.constantine",
+    "reading": "state",
+    "basedOn": [
+      "thief.constantine.sealed",
+      "thief.constantine.caves"
+    ],
+    "note": {
+      "ru": "При побеге часть прежних помещений недоступна. Общие ориентиры ещё помогают.",
+      "en": "Parts of the original house are lost during escape. Landmarks still help."
+    }
+  },
+  {
+    "area": "thief.cathedral",
+    "reading": "state",
+    "basedOn": [
+      "thief.cathedral.seal",
+      "thief.cathedral.armory"
+    ],
+    "note": {
+      "ru": "Изменение входа требует печатей. Поручение открывает отдельную оружейную.",
+      "en": "A changed entry requires seals. An errand releases the armoury separately."
+    }
+  },
+  {
+    "area": "thief.towers",
+    "reading": "state",
+    "basedOn": [
+      "thief.towers.small",
+      "thief.towers.lever",
+      "thief.towers.walkway"
+    ],
+    "note": {
+      "ru": "Внутренний рычаг спасает от запирания в малой комнате. Два выхода после ключа проверять отдельно.",
+      "en": "An inside lever prevents entrapment in the small room. Test exits after the key separately."
+    }
+  },
+  {
+    "area": "thief.lost",
+    "reading": "approaches",
+    "basedOn": [
+      "thief.lost.tower",
+      "thief.lost.leap"
+    ],
+    "note": {
+      "ru": "Дальний прыжок в Gold сокращает часть поиска. Хранить отдельно от обычного прохождения.",
+      "en": "A long jump in Gold skips part of the search. Keep it separate from normal progress."
+    }
+  },
+  {
+    "area": "thief.opera",
+    "reading": "approaches",
+    "basedOn": [
+      "thief.opera.air",
+      "thief.opera.stage"
+    ],
+    "note": {
+      "ru": "Два водных хода сходятся в тоннеле. Проверить доступ к воздуху до слияния.",
+      "en": "Two underwater approaches merge in one tunnel. Check air access before convergence."
+    }
+  },
+  {
+    "area": "thief.hammer",
+    "reading": "approaches",
+    "basedOn": [
+      "thief.hammer.platform",
+      "thief.hammer.locks"
+    ],
+    "note": {
+      "ru": "Способы достичь площадки зависят от снаряжения, сложности и навыка. Для открытия клетки по-прежнему нужны пять переключателей.",
+      "en": "Ledge approaches depend on tools, difficulty and skill. The cage still needs the five controls."
+    }
+  },
+  {
+    "area": "thief.maw",
+    "reading": "terminus",
+    "basedOn": [
+      "thief.maw.exchange",
+      "thief.maw.overlook"
+    ],
+    "note": {
+      "ru": "Центр служит конечной подмене с отходом. Мост даёт вид на спуск без доказанного прыжка.",
+      "en": "The centre serves a final exchange and withdrawal. A bridge overlooks a descent without proving a jump."
+    }
+  },
+  {
+    "area": "thief.bonus",
+    "reading": "index",
+    "basedOn": [],
+    "note": {
+      "ru": "Для внесценарного показа не подтверждён отдельный исследуемый маршрут.",
+      "en": "A standalone route through the bonus showcase is unverified."
+    }
+  }
+]

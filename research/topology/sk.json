@@ -1,0 +1,1428 @@
+{
+  "game": "sk",
+  "indexSources": [
+    "ref.1gr8yvp",
+    "ref.zappuy",
+    "ref.15ia8yp"
+  ],
+  "areas": [
+    {
+      "id": "sk.reservoir",
+      "name": {
+        "en": "Ashina Reservoir",
+        "ru": "Водохранилище Асина"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.ahdtd3"
+      ]
+    },
+    {
+      "id": "sk.temple",
+      "name": {
+        "en": "Dilapidated Temple",
+        "ru": "Разрушенный храм"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1w6bm8c",
+        "ref.1wti1hj"
+      ]
+    },
+    {
+      "id": "sk.outskirts",
+      "name": {
+        "en": "Ashina Outskirts",
+        "ru": "Окраины Асина"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1w6bm8c"
+      ]
+    },
+    {
+      "id": "sk.hirata",
+      "name": {
+        "en": "Hirata Estate",
+        "ru": "Поместье Хирата"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1kiv2xf"
+      ]
+    },
+    {
+      "id": "sk.castle",
+      "name": {
+        "en": "Ashina Castle",
+        "ru": "Замок Асина"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.v95ylo",
+        "ref.1b2sqve",
+        "ref.1knlk9c",
+        "ref.1a7ilaa",
+        "ref.1a62yex"
+      ]
+    },
+    {
+      "id": "sk.dungeon",
+      "name": {
+        "en": "Abandoned Dungeon",
+        "ru": "Заброшенное подземелье"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1g63auy",
+        "ref.tnqlwe"
+      ]
+    },
+    {
+      "id": "sk.senpou",
+      "name": {
+        "en": "Senpou Temple, Mt. Kongo",
+        "ru": "Храм Сэмпо на горе Конго"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1kvrzse"
+      ]
+    },
+    {
+      "id": "sk.depths",
+      "name": {
+        "en": "Ashina Depths",
+        "ru": "Глубины Асина"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.tnqlwe",
+        "ref.1fiek1t"
+      ]
+    },
+    {
+      "id": "sk.forest",
+      "name": {
+        "en": "Hidden Forest",
+        "ru": "Тайный лес"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.tnqlwe"
+      ]
+    },
+    {
+      "id": "sk.mibu",
+      "name": {
+        "en": "Mibu Village",
+        "ru": "Деревня Мибу"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.tnqlwe",
+        "ref.6unlyc"
+      ]
+    },
+    {
+      "id": "sk.sunken",
+      "name": {
+        "en": "Sunken Valley",
+        "ru": "Опустившаяся долина"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1mpgpsn"
+      ]
+    },
+    {
+      "id": "sk.fountain",
+      "name": {
+        "en": "Fountainhead Palace",
+        "ru": "Дворец Первоисточника"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.6unlyc",
+        "ref.14t0zo3"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "sk.reservoir.house",
+      "area": "sk.reservoir",
+      "from": {
+        "ru": "под хижиной",
+        "en": "under hut"
+      },
+      "to": {
+        "ru": "проём в скале",
+        "en": "cliff opening"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Под полом хижины можно услышать о проломе со стороны обрыва. Подсказка направляет к непривычной грани здания.",
+        "en": "Listening under a hut identifies a breach on the cliff side of the next building."
+      },
+      "patterns": [
+        "overhear",
+        "off-axis"
+      ],
+      "sources": [
+        "ref.ahdtd3"
+      ]
+    },
+    {
+      "id": "sk.reservoir.passage",
+      "area": "sk.reservoir",
+      "from": {
+        "ru": "под мостом",
+        "en": "underside of bridge"
+      },
+      "to": {
+        "ru": "дверь побега",
+        "en": "escape door"
+      },
+      "vertical": "down",
+      "role": "threshold",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "heir-called"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Под мостом есть обход к скрытому выходу. Свист у двери собирает разделённых спутников перед уходом.",
+        "en": "A route beneath the bridge leads to an escape door. A whistle there reunites separated travellers."
+      },
+      "patterns": [
+        "underside",
+        "rendezvous"
+      ],
+      "sources": [
+        "ref.ahdtd3"
+      ]
+    },
+    {
+      "id": "sk.reservoir.scale",
+      "area": "sk.reservoir",
+      "from": {
+        "ru": "идол у резервуара",
+        "en": "reservoir idol"
+      },
+      "to": {
+        "ru": "подводный проём",
+        "en": "submerged opening"
+      },
+      "vertical": "down",
+      "role": "revisit",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "dive"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "При позднем визите нырок за знакомым идолом открывает проход за чешуёй. Основная цель первого визита его не требовала.",
+        "en": "Diving behind the familiar idol on a later visit exposes a passage to a scale unnecessary on the initial escape."
+      },
+      "patterns": [
+        "submerge"
+      ],
+      "sources": [
+        "ref.1oqg6ic"
+      ]
+    },
+    {
+      "id": "sk.temple.memory",
+      "area": "sk.temple",
+      "from": {
+        "ru": "алтарь храма",
+        "en": "temple altar"
+      },
+      "to": {
+        "ru": "воспоминание о поместье",
+        "en": "estate memory"
+      },
+      "vertical": "unknown",
+      "role": "lock",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "bell-offered"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Колокольчик с окраины, поднесённый у резчика, даёт доступ к воспоминанию об усадьбе.",
+        "en": "Offering an outskirts bell at the sculptor's temple opens a memory of the estate."
+      },
+      "patterns": [
+        "fitted-token",
+        "memory"
+      ],
+      "sources": [
+        "ref.1w6bm8c"
+      ]
+    },
+    {
+      "id": "sk.temple.door",
+      "area": "sk.temple",
+      "from": {
+        "ru": "комната замка",
+        "en": "castle room"
+      },
+      "to": {
+        "ru": "храм",
+        "en": "temple"
+      },
+      "vertical": "unknown",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "castle-side"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Поворотная стена соединяет помещение в замке с ранним убежищем. Переход скрыт внутри обычного интерьера.",
+        "en": "A pivot wall links a castle room with the early refuge, hiding a long return in ordinary interior fabric."
+      },
+      "patterns": [
+        "layer-loop",
+        "latch"
+      ],
+      "sources": [
+        "ref.1wti1hj"
+      ]
+    },
+    {
+      "id": "sk.outskirts.gap",
+      "area": "sk.outskirts",
+      "from": {
+        "ru": "сломанный мост",
+        "en": "broken bridge"
+      },
+      "to": {
+        "ru": "ветви над оврагом",
+        "en": "ravine branches"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "grapple"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Обломок моста направляет взгляд к далёкому храму. Реальная опора находится ниже и левее края.",
+        "en": "The broken span frames a distant temple. The next anchor is down and left of the edge."
+      },
+      "patterns": [
+        "below-edge",
+        "landmark"
+      ],
+      "sources": [
+        "ref.1w6bm8c"
+      ]
+    },
+    {
+      "id": "sk.outskirts.cave",
+      "area": "sk.outskirts",
+      "from": {
+        "ru": "пещера Безголового",
+        "en": "Headless cave"
+      },
+      "to": {
+        "ru": "храм Демонического колокола",
+        "en": "Bell Demon's Temple"
+      },
+      "vertical": "unknown",
+      "role": "alternate",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "wall-pressed"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За опасным боковым участком вращается стена. Это ранний подход к Колоколу демона из другого района.",
+        "en": "A pivot wall beyond a dangerous side area gives early access to the Demon Bell from another district."
+      },
+      "patterns": [
+        "hidden-region",
+        "bypass"
+      ],
+      "sources": [
+        "ref.1wti1hj"
+      ]
+    },
+    {
+      "id": "sk.outskirts.valley",
+      "area": "sk.outskirts",
+      "from": {
+        "ru": "ледяной уступ",
+        "en": "icy ledge"
+      },
+      "to": {
+        "ru": "паланкин",
+        "en": "palanquin"
+      },
+      "vertical": "mixed",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "В ущелье узкая кромка под сосульками приводит к паланкину, где можно переждать опасность перед следующим рывком.",
+        "en": "A ledge below icicles leads to a palanquin where exposure can be interrupted before the next move."
+      },
+      "patterns": [
+        "exposure",
+        "refuge"
+      ],
+      "sources": [
+        "ref.1w6bm8c"
+      ]
+    },
+    {
+      "id": "sk.hirata.island",
+      "area": "sk.hirata",
+      "from": {
+        "ru": "мост при входе",
+        "en": "arrival bridge"
+      },
+      "to": {
+        "ru": "торговец в кувшине",
+        "en": "pot merchant"
+      },
+      "vertical": "down",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "В воде сбоку от моста есть маленький остров с торговцем. Ответвление предлагает услугу вместо обычного сундука.",
+        "en": "An island off the approach bridge rewards a side trip with a trader."
+      },
+      "patterns": [
+        "vertical-pocket"
+      ],
+      "sources": [
+        "ref.1kiv2xf"
+      ]
+    },
+    {
+      "id": "sk.hirata.chimney",
+      "area": "sk.hirata",
+      "from": {
+        "ru": "дно пещеры",
+        "en": "cave bottom"
+      },
+      "to": {
+        "ru": "жилой квартал",
+        "en": "residential quarter"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "wall-jump"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Вместо прохода по дороге в жилую часть ведёт подъём от стен пещеры. Смена способа движения отмечает границу.",
+        "en": "Wall jumps in a cave deliver the player to the residential area from below the normal street level."
+      },
+      "patterns": [
+        "chimney"
+      ],
+      "sources": [
+        "ref.1kiv2xf"
+      ]
+    },
+    {
+      "id": "sk.hirata.porch",
+      "area": "sk.hirata",
+      "from": {
+        "ru": "горящий двор",
+        "en": "burning court"
+      },
+      "to": {
+        "ru": "подход к залу приёмов",
+        "en": "audience approach"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Можно идти через открытый двор или через боковое строение выйти на крыльцо. На подходе меняются линии обзора.",
+        "en": "Cross the open court or emerge onto a porch through the side building. The approaches differ in exposure."
+      },
+      "patterns": [
+        "through-house",
+        "exposure"
+      ],
+      "sources": [
+        "ref.1kiv2xf"
+      ]
+    },
+    {
+      "id": "sk.hirata.temple",
+      "area": "sk.hirata",
+      "from": {
+        "ru": "зал приёмов",
+        "en": "audience room"
+      },
+      "to": {
+        "ru": "потайная дверь",
+        "en": "hidden door"
+      },
+      "vertical": "down",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "owl-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Ключ, вручённый раньше во дворе, нужен только в конце внутреннего спуска из приёмного зала.",
+        "en": "A key handed over earlier is needed at a door below the audience chamber."
+      },
+      "patterns": [
+        "favour"
+      ],
+      "sources": [
+        "ref.1kiv2xf"
+      ]
+    },
+    {
+      "id": "sk.hirata.again",
+      "area": "sk.hirata",
+      "from": {
+        "ru": "алтарь храма",
+        "en": "temple altar"
+      },
+      "to": {
+        "ru": "изменённое поместье",
+        "en": "changed estate"
+      },
+      "vertical": "unknown",
+      "role": "revisit",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "father-bell"
+        ]
+      ],
+      "changes": [
+        "memory-changed"
+      ],
+      "observed": {
+        "ru": "Другой колокольчик открывает изменённое воспоминание. Повторно используются мост и горящий двор, меняются встречи на пути.",
+        "en": "A second bell accesses a different memory. The bridge and burning yard persist with different encounters."
+      },
+      "patterns": [
+        "memory"
+      ],
+      "sources": [
+        "ref.1i217qu",
+        "ref.10dpkyc"
+      ]
+    },
+    {
+      "id": "sk.castle.roofs",
+      "area": "sk.castle",
+      "from": {
+        "ru": "главная лестница",
+        "en": "main steps"
+      },
+      "to": {
+        "ru": "верхнее окно",
+        "en": "upper window"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "grapple"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Высокая центральная башня держит направление. По кровлям сбоку от лестницы можно подняться к окну верхнего яруса.",
+        "en": "The tallest tower supplies a bearing. Roofs beside the main stairs lead to an upper window."
+      },
+      "patterns": [
+        "roof-chain",
+        "window",
+        "landmark"
+      ],
+      "sources": [
+        "ref.v95ylo",
+        "ref.1b2sqve"
+      ]
+    },
+    {
+      "id": "sk.castle.dojo",
+      "area": "sk.castle",
+      "from": {
+        "ru": "идол в додзё",
+        "en": "dojo idol"
+      },
+      "to": {
+        "ru": "крыша",
+        "en": "roof"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "screen-broken"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Кроме подъёма через зал есть путь вниз от идола и через разрушаемую перегородку. Обход возвращает к кровлям.",
+        "en": "Instead of continuing through the dojo, descend from its idol and break a screen for a longer route to the roofs."
+      },
+      "patterns": [
+        "breach",
+        "bypass"
+      ],
+      "sources": [
+        "ref.1b2sqve",
+        "ref.1knlk9c",
+        "ref.1a7ilaa"
+      ]
+    },
+    {
+      "id": "sk.castle.raid",
+      "area": "sk.castle",
+      "from": {
+        "ru": "вход в подземелье",
+        "en": "dungeon entrance"
+      },
+      "to": {
+        "ru": "захваченный замок",
+        "en": "occupied castle"
+      },
+      "vertical": "mixed",
+      "role": "revisit",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "invasion"
+        ]
+      ],
+      "changes": [
+        "castle-stops-offline"
+      ],
+      "observed": {
+        "ru": "При вторжении прежние точки прибытия в замке недоступны. От входа в подземелье приходится заново подойти к воротам и крышам.",
+        "en": "An invasion disables familiar castle arrival points. The dungeon entrance becomes a place to rebuild the approach on foot."
+      },
+      "patterns": [
+        "lost-network"
+      ],
+      "sources": [
+        "ref.1oqg6ic",
+        "ref.1a62yex"
+      ]
+    },
+    {
+      "id": "sk.dungeon.waterway",
+      "area": "sk.dungeon",
+      "from": {
+        "ru": "мост замка",
+        "en": "castle bridge"
+      },
+      "to": {
+        "ru": "храмовый подъёмник",
+        "en": "temple lift"
+      },
+      "vertical": "mixed",
+      "role": "first",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "swim"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "От моста замка путь идёт вниз к воде, затем по подземному руслу к лифту монастыря. Служебное место связывает разные ландшафты.",
+        "en": "Descending from the castle bridge gives way to swimming through an underground channel and a lift to the temple."
+      },
+      "patterns": [
+        "service",
+        "transition"
+      ],
+      "sources": [
+        "ref.1g63auy"
+      ]
+    },
+    {
+      "id": "sk.dungeon.well",
+      "area": "sk.dungeon",
+      "from": {
+        "ru": "колодец у резервуара",
+        "en": "reservoir well"
+      },
+      "to": {
+        "ru": "бездонная дыра",
+        "en": "bottomless hole"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "well-cleared",
+          "swim"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Повторный вход в колодец у водохранилища выводит через воду к другому краю подземелья.",
+        "en": "Revisiting the reservoir well leads through water to another end of the dungeon."
+      },
+      "patterns": [
+        "layer-loop",
+        "service"
+      ],
+      "sources": [
+        "ref.tnqlwe"
+      ]
+    },
+    {
+      "id": "sk.senpou.beam",
+      "area": "sk.senpou",
+      "from": {
+        "ru": "дверь храма",
+        "en": "temple door"
+      },
+      "to": {
+        "ru": "верхний проём",
+        "en": "upper opening"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "grapple",
+          "wall-jump"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У закрытых створок есть доступная балка. Захват и отталкивание от стены позволяют обойти дверь сверху.",
+        "en": "A reachable beam beside shut doors allows a grapple followed by a wall jump to enter above."
+      },
+      "patterns": [
+        "window",
+        "chimney"
+      ],
+      "sources": [
+        "ref.1kvrzse"
+      ]
+    },
+    {
+      "id": "sk.senpou.branch",
+      "area": "sk.senpou",
+      "from": {
+        "ru": "разрушенный мост",
+        "en": "ruined bridge"
+      },
+      "to": {
+        "ru": "идол Сюгэндо",
+        "en": "Shugendo idol"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "grapple"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Слева от разрушенного моста ветка ведёт к идолу. Разрыв указывает на смену направления.",
+        "en": "A branch to the left of the broken bridge leads to the next idol, using a break to cue a turn."
+      },
+      "patterns": [
+        "below-edge"
+      ],
+      "sources": [
+        "ref.1kvrzse"
+      ]
+    },
+    {
+      "id": "sk.senpou.kite",
+      "area": "sk.senpou",
+      "from": {
+        "ru": "верхняя ветка",
+        "en": "high branch"
+      },
+      "to": {
+        "ru": "дальний утёс",
+        "en": "far cliff"
+      },
+      "vertical": "flat",
+      "role": "detour",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "kite-raised",
+          "grapple"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Поднятый заранее воздушный змей становится целью захвата с верхней ветви на другом участке пути.",
+        "en": "A kite raised earlier becomes a grapple target from a high branch elsewhere on the route."
+      },
+      "patterns": [
+        "deploy-anchor",
+        "remote-release"
+      ],
+      "sources": [
+        "ref.v07r4w"
+      ]
+    },
+    {
+      "id": "sk.depths.fall",
+      "area": "sk.depths",
+      "from": {
+        "ru": "бездонная дыра",
+        "en": "bottomless hole"
+      },
+      "to": {
+        "ru": "уступ для приземления",
+        "en": "landing shelf"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "grapple"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Во время падения нужно зацепиться за уступ. Доступность полки зависит от действия в воздухе.",
+        "en": "A grapple during the fall catches a shelf. Reaching the landing is an airborne action."
+      },
+      "patterns": [
+        "catch-fall"
+      ],
+      "sources": [
+        "ref.tnqlwe",
+        "ref.1fiek1t"
+      ]
+    },
+    {
+      "id": "sk.depths.pool",
+      "area": "sk.depths",
+      "from": {
+        "ru": "ядовитая купель",
+        "en": "poison pool"
+      },
+      "to": {
+        "ru": "статуя",
+        "en": "statue"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "grapple"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Через отравленную низину можно перемещаться по деревьям к статуе, сохраняя высоту над поверхностью.",
+        "en": "Trees provide a chain of footholds above the poison, ending on a statue."
+      },
+      "patterns": [
+        "perch"
+      ],
+      "sources": [
+        "ref.tnqlwe"
+      ]
+    },
+    {
+      "id": "sk.depths.seal",
+      "area": "sk.depths",
+      "from": {
+        "ru": "ядовитая купель",
+        "en": "poison pool"
+      },
+      "to": {
+        "ru": "пещера дальше",
+        "en": "cave beyond"
+      },
+      "vertical": "flat",
+      "role": "switch",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "guardian-defeated"
+        ]
+      ],
+      "changes": [
+        "fog-gate-gone"
+      ],
+      "observed": {
+        "ru": "Пелена в тоннеле за противником исчезает после победы. Высокий подход к статуе не отменяет этого общего ограничения.",
+        "en": "Victory removes a barrier in the cave. The high statue approach does not bypass this common requirement."
+      },
+      "patterns": [
+        "release-event"
+      ],
+      "sources": [
+        "ref.tnqlwe"
+      ]
+    },
+    {
+      "id": "sk.forest.flute",
+      "area": "sk.forest",
+      "from": {
+        "ru": "поляна в тумане",
+        "en": "mist clearing"
+      },
+      "to": {
+        "ru": "крыша храма",
+        "en": "temple roof"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "grapple"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За деревьями слышна флейта. К её источнику ведёт цепь ветвей, последняя выводит на крышу.",
+        "en": "A flute supplies a bearing through the fog. A series of branches ends on the source building's roof."
+      },
+      "patterns": [
+        "sound",
+        "roof-chain"
+      ],
+      "sources": [
+        "ref.tnqlwe"
+      ]
+    },
+    {
+      "id": "sk.forest.clear",
+      "area": "sk.forest",
+      "from": {
+        "ru": "крыша",
+        "en": "roof"
+      },
+      "to": {
+        "ru": "источник тумана",
+        "en": "mist source"
+      },
+      "vertical": "down",
+      "role": "switch",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "noble-defeated"
+        ]
+      ],
+      "changes": [
+        "fog-cleared"
+      ],
+      "observed": {
+        "ru": "Спуск через верх здания позволяет устранить источник тумана. Меняется читаемость всего окружающего пути.",
+        "en": "Dropping in from above exposes the source of the fog. Removing it changes legibility across the surrounding area."
+      },
+      "patterns": [
+        "remove-hazard",
+        "release-event"
+      ],
+      "sources": [
+        "ref.tnqlwe"
+      ]
+    },
+    {
+      "id": "sk.mibu.mill",
+      "area": "sk.mibu",
+      "from": {
+        "ru": "деревня",
+        "en": "village"
+      },
+      "to": {
+        "ru": "водяная мельница",
+        "en": "water mill"
+      },
+      "vertical": "flat",
+      "role": "first",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Путь через застройку приводит к мельнице и месту отдыха. Сразу за ним появляется играющая на инструменте фигура.",
+        "en": "The settlement route leads to the watermill and a rest point, with a musician just beyond."
+      },
+      "patterns": [
+        "landmark"
+      ],
+      "sources": [
+        "ref.tnqlwe"
+      ]
+    },
+    {
+      "id": "sk.mibu.wedding",
+      "area": "sk.mibu",
+      "from": {
+        "ru": "свадебная пещера",
+        "en": "wedding cave"
+      },
+      "to": {
+        "ru": "подход ко дворцу",
+        "en": "palace approach"
+      },
+      "vertical": "up",
+      "role": "revisit",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "ritual-ready"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В знакомую пещеру у свадебного паланкина возвращаются после выполнения условий обряда. Она становится входом к дворцу.",
+        "en": "The familiar wedding cave becomes a gateway to the palace on return after the ritual conditions are met."
+      },
+      "patterns": [
+        "portal-surface",
+        "deferred-door"
+      ],
+      "sources": [
+        "ref.6unlyc"
+      ]
+    },
+    {
+      "id": "sk.sunken.gaps",
+      "area": "sk.sunken",
+      "from": {
+        "ru": "тропа на скале",
+        "en": "cliff path"
+      },
+      "to": {
+        "ru": "оружейный форт",
+        "en": "gun fort"
+      },
+      "vertical": "mixed",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "grapple"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Переход к стрелковому форту сочетает зацепы вдоль обрыва и пробег по повреждённому мосту. На мосту есть разрыв.",
+        "en": "The approach combines cliff anchors with a run over a bridge with missing decking."
+      },
+      "patterns": [
+        "reach-chain",
+        "exposure"
+      ],
+      "sources": [
+        "ref.1mpgpsn"
+      ]
+    },
+    {
+      "id": "sk.sunken.key",
+      "area": "sk.sunken",
+      "from": {
+        "ru": "статуя в святилище",
+        "en": "shrine statue"
+      },
+      "to": {
+        "ru": "ворота",
+        "en": "gate"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "library-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За статуей путь прерывает дверь. Ключ берут в библиотеке другого региона после разговора.",
+        "en": "A gate behind the statue depends on a key from a library in a different district."
+      },
+      "patterns": [
+        "deferred-door"
+      ],
+      "sources": [
+        "ref.1mpgpsn"
+      ]
+    },
+    {
+      "id": "sk.fountain.bridge",
+      "area": "sk.fountain",
+      "from": {
+        "ru": "сцена с цветами",
+        "en": "flower stage"
+      },
+      "to": {
+        "ru": "дальний берег",
+        "en": "far bank"
+      },
+      "vertical": "flat",
+      "role": "switch",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "carp-event"
+        ]
+      ],
+      "changes": [
+        "bridge-broken"
+      ],
+      "observed": {
+        "ru": "Когда мост ломается, зацепы позволяют преодолеть разрыв. Потерянная связь получает другую форму.",
+        "en": "After the bridge breaks, grapple anchors span the resulting gap."
+      },
+      "patterns": [
+        "break-link"
+      ],
+      "sources": [
+        "ref.6unlyc",
+        "ref.14t0zo3"
+      ]
+    },
+    {
+      "id": "sk.fountain.tree",
+      "area": "sk.fountain",
+      "from": {
+        "ru": "берег озера",
+        "en": "lake edge"
+      },
+      "to": {
+        "ru": "источник молний",
+        "en": "lightning source"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "source-defeated"
+        ]
+      ],
+      "changes": [
+        "water-safer"
+      ],
+      "observed": {
+        "ru": "Перед погружением можно подняться к источнику удара над озером. Опасность внизу зависит от события наверху.",
+        "en": "Ascending to the source of lightning addresses a threat to swimming below."
+      },
+      "patterns": [
+        "remove-hazard",
+        "release-event"
+      ],
+      "sources": [
+        "ref.6unlyc"
+      ]
+    },
+    {
+      "id": "sk.fountain.cave",
+      "area": "sk.fountain",
+      "from": {
+        "ru": "озеро",
+        "en": "lake"
+      },
+      "to": {
+        "ru": "тыльная сторона храма",
+        "en": "back of temple"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "dive"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Подводная пещера приводит за закрытую дверь храма. Обход использует объём озера, видимый с берега.",
+        "en": "A submerged cave reaches the back of a locked temple, using the lake already visible from shore."
+      },
+      "patterns": [
+        "submerge",
+        "back-entry"
+      ],
+      "sources": [
+        "ref.6unlyc"
+      ]
+    },
+    {
+      "id": "sk.fountain.feed",
+      "area": "sk.fountain",
+      "from": {
+        "ru": "территория дворца",
+        "en": "palace grounds"
+      },
+      "to": {
+        "ru": "колокол для кормления",
+        "en": "feeding bell"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "grapple"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "С крыши можно добраться до площадки с колоколом для кормления карпа. Служебное ответвление живёт выше основного пути.",
+        "en": "The roof gives access to a feeding bell platform above the main route."
+      },
+      "patterns": [
+        "roof-chain"
+      ],
+      "sources": [
+        "ref.6unlyc"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref.ahdtd3",
+      "title": "Sekiro Shadows Die Twice - Ashina Reservoir Walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-ashina-reservoir-walkthrough/",
+      "publication": "powerpyx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1oqg6ic",
+      "title": "Sekiro: Shadows Die Twice Ashina Castle (Invaded) Walkthrough - Items, Enemies, Secrets - PlayStation Universe",
+      "url": "https://www.psu.com/news/sekiro-shadows-die-twice-ashina-castle-invaded-walkthrough/",
+      "publication": "psu.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1w6bm8c",
+      "title": "Sekiro Shadows Die Twice - Ashina Outskirts Walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-ashina-outskirts-walkthrough/",
+      "publication": "powerpyx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1wti1hj",
+      "title": "Sekiro - 10 SECRETS To Get You Playing Again - Gameranx",
+      "url": "https://gameranx.com/features/id/503342/article/sekiro-10-secrets-to-get-you-playing-again/",
+      "publication": "gameranx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1kiv2xf",
+      "title": "Sekiro Shadows Die Twice - Hirata Estate Walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-hirata-estate-walkthrough/",
+      "publication": "powerpyx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1i217qu",
+      "title": "Sekiro Shadows Die Twice: Purification ending - gamepressure.com",
+      "url": "https://www.gamepressure.com/sekiro-shadows-die-twice/purification/z6c1a1",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.10dpkyc",
+      "title": "Hirata Estate: the Father's Bell memory – Sekiro: Shadows Die Twice 100% Guide | Hundopath",
+      "url": "https://hundopath.com/games/sekiro-shadows-die-twice/guide/hirata-estate-fathers-bell",
+      "publication": "hundopath.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.v95ylo",
+      "title": "Sekiro Shadows Die Twice - Ashina Castle Walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-ashina-castle-walkthrough/",
+      "publication": "powerpyx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1b2sqve",
+      "title": "Sekiro Shadows Die Twice: Ashina Castle Walkthrough - gamepressure.com",
+      "url": "https://www.gamepressure.com/sekiro-shadows-die-twice/ashina-castle/z8c0da",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1knlk9c",
+      "title": "Ashina Elite - Jinsuke Saze - Sekiro: Shadows Die Twice",
+      "url": "https://www.supercheats.com/sekiro-walkthrough-guide/ashina-elite-jinsuke-saze",
+      "publication": "supercheats.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1a7ilaa",
+      "title": "Sekiro Shadows Die Twice: Ashina Elite - Jinsuke Saze Boss Fight - gamepressure.com",
+      "url": "https://www.gamepressure.com/sekiro-shadows-die-twice/ashina-elite-jinsuke-saze/zfc174",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1a62yex",
+      "title": "Sekiro: Shadows Die Twice 100% Guide – Section 30 | Hundopath",
+      "url": "https://hundopath.com/games/sekiro-shadows-die-twice/guide/sculptors-idols",
+      "publication": "hundopath.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1g63auy",
+      "title": "Sekiro Shadows Die Twice - Abandoned Dungeon Walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-abandoned-dungeon-walkthrough/",
+      "publication": "powerpyx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.tnqlwe",
+      "title": "Sekiro Shadows Die Twice - Ashina Depths Walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-ashina-depths-walkthrough/",
+      "publication": "powerpyx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1kvrzse",
+      "title": "Sekiro Shadows Die Twice – Senpou Temple, Mt. Kongo Walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-senpou-temple-mt-kongo-walkthrough/",
+      "publication": "powerpyx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.v07r4w",
+      "title": "Sekiro: Shadows Die Twice Great Serpent Boss Guide - Senpou Temple, Mt. Kongo - PlayStation Universe",
+      "url": "https://www.psu.com/news/sekiro-shadows-die-twice-great-serpent-boss-guide-senpou-temple-mt-kongo/",
+      "publication": "psu.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1fiek1t",
+      "title": "Sekiro Shadows Die Twice: Where is the entrance to Ashina Depths? - gamepressure.com",
+      "url": "https://www.gamepressure.com/sekiro-shadows-die-twice/where-is-the-entrance-to-ashina-depths/zcc0f3",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.6unlyc",
+      "title": "Sekiro Shadows Die Twice - Fountainhead Palace Walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-fountainhead-palace-walkthrough/",
+      "publication": "powerpyx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1mpgpsn",
+      "title": "Sekiro Shadows Die Twice - Sunken Valley Walkthrough",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-sunken-valley-walkthrough/",
+      "publication": "powerpyx.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.14t0zo3",
+      "title": "Sekiro: Shadows Die Twice - Fountainhead Palace Walkthrough - SAMURAI GAMERS",
+      "url": "https://samurai-gamers.com/sekiro-shadows-die-twice/fountainhead-palace-walkthrough/",
+      "publication": "samurai-gamers.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1gr8yvp",
+      "title": "Sekiro Shadows Die Twice Full Walkthrough - All Areas",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-full-walkthrough-all-areas/",
+      "publication": "powerpyx.com",
+      "type": "area-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.zappuy",
+      "title": "Our Full Hidetaka Miyazaki Sekiro: Shadows Die Twice Interview",
+      "url": "https://gameinformer.com/2019/01/25/hidetaka-miyazaki-on-the-inspirations-behind-sekiro-avoiding-stagnation-and-the",
+      "publication": "gameinformer.com",
+      "type": "interview",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.15ia8yp",
+      "title": "Sekiro area maps: idols, bosses, items, enemy scaling",
+      "url": "https://coremined.com/sekiro/map/",
+      "publication": "coremined.com",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    }
+  ]
+}

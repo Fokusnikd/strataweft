@@ -3,7 +3,7 @@ const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 
-const VERSION = '2.2.0', SCHEMA = 'strataweft.';
+const VERSION = '2.3.0', SCHEMA = 'strataweft.';
 const kind = s => SCHEMA + s + '/2';
 const ASSETS = path.resolve(__dirname, '../assets');
 const read = f => JSON.parse(fs.readFileSync(f,'utf8').replace(/^\ufeff/,''));

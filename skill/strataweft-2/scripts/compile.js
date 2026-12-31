@@ -107,7 +107,8 @@ function snapshot(s,db,layout,i,L=library()){
   B.s.player=s.player;
   return B.done();
 }
-function compile(s,L=library(),placement=null){
+function compile(s,L=library(),placement=null,{previewOnly=false}={}){
+  if(s.exploration&&!s.exploration.generated)s=require('./intent').complete(s,L).source;
   if(s.meaning&&s.sites.some(z=>z.history.some(h=>!h.reading))||(s.journey||s.knowledge||s.charters)&&(s.links===undefined||s.actions===undefined||s.knowledge&&s.sites.some(z=>z.history.some(h=>h.use==='stewardship'&&!h.skillRecord))||s.charters?.some(c=>!s.sites.some(z=>z.history.some(h=>h.mandate===c.id)))))s=require('./intent').complete(s,L).source;
   const db=checkStory(s,L),obligations=require('./obligations');
   obligations.validatePurpose(s);
@@ -169,7 +170,13 @@ function compile(s,L=library(),placement=null){
         sources:c.sources.map(key=>L.sources[c.chapter][key]).map(({title,publisher,url})=>({title,publisher,url}))};
     }
   }
+  // Only the playable present has a mission. Historical surveys keep the
+  // original surfaces, even when the latest building uses the same name.
+  const exploration=s.exploration&&!previewOnly?require('./route-compile').generate(s,last,L):null;
+  if(exploration&&placement?.repair)exploration.repair={...placement.repair,moved:placement.repair.moved.map(row=>
+    ({...row,after:layout[row.site].center})).filter(row=>digest(row.before)!==digest(row.after))};
   return {schema:kind('world'),version:VERSION,lock:L.lock,title:s.title,language:s.language,
+    ...(exploration?{exploration}:{}),
     ...require('./ledger').catalog(s,L),
     walks,citations,contribution,journey:s.journey||null,story:s.story,digest:digest(s),seed:s.seed,unit:'H',axes:'X east / Y south / Z up',layout,phases:s.phases,
     cultures:s.cultures,charters:s.charters||[],knowledge:s.knowledge||[],snapshots,bindings:s.bindings||{},mission:s.mission||null};

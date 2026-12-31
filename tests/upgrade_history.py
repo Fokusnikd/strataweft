@@ -1,4 +1,4 @@
-"""Optional end-to-end check against real 2.0/2.1 skill trees, no previous code executed."""
+"""Exercise update and rollback with archived skill trees, no previous code executed."""
 from __future__ import annotations
 
 import json
@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT))
 import install  # noqa: E402
 
 
-def check(archives: Path):
+def check(archives: Path, versions=("2.0.0", "2.1.0")):
     with tempfile.TemporaryDirectory(prefix="strataweft-upgrade-") as tmp:
         root = Path(tmp)
         backup = root / "saves"
@@ -25,7 +25,7 @@ def check(archives: Path):
             subprocess.run([*commands, *flags], check=True, cwd=ROOT, stdout=subprocess.PIPE,
                            env={**os.environ, "PYTHONUTF8": "1"})
 
-        for app, v in (("codex", "2.0.0"), ("claude", "2.1.0")):
+        for app, v in zip(("codex", "claude"), versions, strict=True):
             dest = root / app / "skills" / install.NAME
             commands.extend(["--" + app + "-root", str(dest.parent)])
             prefix = f"strataweft-{v}/skill/{install.NAME}/"
@@ -56,4 +56,8 @@ def check(archives: Path):
 
 
 if __name__ == "__main__":
-    print(json.dumps(check(Path(sys.argv[1]).resolve())))
+    source = Path(sys.argv[1]).resolve()
+    result = check(source)
+    if (source / "strataweft-2.2.0.zip").exists():
+        result["from22"] = check(source, ("2.2.0", "2.2.0"))
+    print(json.dumps(result))

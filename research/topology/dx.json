@@ -1,0 +1,2810 @@
+{
+  "game": "dx",
+  "indexSources": [
+    "ref.an3s2a",
+    "ref.33icm9",
+    "ref.18lu92u",
+    "ref.xzoncd",
+    "ref.1e959b6"
+  ],
+  "areas": [
+    {
+      "id": "dx.training",
+      "name": {
+        "en": "Training course",
+        "ru": "Учебный комплекс"
+      },
+      "edition": "base",
+      "coverage": "partial",
+      "sources": [
+        "ref.1606zi8"
+      ],
+      "limit": "Проверены начальные упражнения с опорами. / Opening movement exercises only."
+    },
+    {
+      "id": "dx.liberty",
+      "name": {
+        "en": "Liberty Island · statue",
+        "ru": "Остров Свободы · статуя"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1vls5ug",
+        "ref.33icm9",
+        "ref.18lu92u",
+        "ref.xzoncd"
+      ]
+    },
+    {
+      "id": "dx.unatco",
+      "name": {
+        "en": "UNATCO Headquarters",
+        "ru": "Штаб UNATCO"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.4142ch",
+        "ref.1xvc4nz"
+      ]
+    },
+    {
+      "id": "dx.battery",
+      "name": {
+        "en": "Battery Park · Castle Clinton and subway",
+        "ru": "Бэттери-парк · Касл-Клинтон и метро"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.fy8azv",
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.hell",
+      "name": {
+        "en": "Hell’s Kitchen · streets and hotel",
+        "ru": "Адская кухня · улицы и гостиница"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.e0svie",
+        "ref.1j5jmo5",
+        "ref.1qsqh5y"
+      ]
+    },
+    {
+      "id": "dx.warehouse",
+      "name": {
+        "en": "NSF generator warehouse",
+        "ru": "Склад с генератором"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.e0svie"
+      ]
+    },
+    {
+      "id": "dx.station",
+      "name": {
+        "en": "Brooklyn Bridge Station and Mole tunnels",
+        "ru": "Станция Бруклинского моста и подземное поселение"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.airfield",
+      "name": {
+        "en": "LaGuardia · helibase, airfield and hangar",
+        "ru": "Ла-Гуардия · терминал, аэродром и ангар"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.hq",
+      "name": {
+        "en": "NSF headquarters",
+        "ru": "Штаб NSF"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1j5jmo5"
+      ]
+    },
+    {
+      "id": "dx.majestic",
+      "name": {
+        "en": "Majestic 12 · detention below headquarters",
+        "ru": "Объект MJ12 под штабом"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1xvc4nz"
+      ]
+    },
+    {
+      "id": "dx.helibase",
+      "name": {
+        "en": "Hong Kong · MJ12 helibase",
+        "ru": "Гонконг · вертолётная база"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.wan",
+      "name": {
+        "en": "Wan Chai · market, canals and Lucky Money",
+        "ru": "Ваньчай · рынок, каналы и клуб"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.chow",
+      "name": {
+        "en": "Maggie Chow’s residence",
+        "ru": "Резиденция Мэгги Чоу"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.versa",
+      "name": {
+        "en": "VersaLife · offices and laboratories",
+        "ru": "VersaLife · конторы и лаборатории"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.8qsxjb",
+        "ref.1l8lucf"
+      ]
+    },
+    {
+      "id": "dx.naval",
+      "name": {
+        "en": "Brooklyn Naval Shipyards",
+        "ru": "Военные верфи Бруклина"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1b5r9ct"
+      ]
+    },
+    {
+      "id": "dx.freighter",
+      "name": {
+        "en": "PRCS Wall Cloud",
+        "ru": "Грузовой корабль"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1b5r9ct"
+      ]
+    },
+    {
+      "id": "dx.cemetery",
+      "name": {
+        "en": "Lower East Side Cemetery",
+        "ru": "Кладбище Нижнего Ист-Сайда"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.ysjem8"
+      ]
+    },
+    {
+      "id": "dx.catacombs",
+      "name": {
+        "en": "Paris · catacombs and Silhouette bunker",
+        "ru": "Париж · катакомбы и убежище"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.4d4jl0"
+      ]
+    },
+    {
+      "id": "dx.paris",
+      "name": {
+        "en": "Paris · streets and La Porte de l’Enfer",
+        "ru": "Париж · улицы и ночной клуб"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.4d4jl0"
+      ]
+    },
+    {
+      "id": "dx.chateau",
+      "name": {
+        "en": "Château DuClare",
+        "ru": "Замок Дюклер"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.d9pnyr"
+      ]
+    },
+    {
+      "id": "dx.cathedral",
+      "name": {
+        "en": "Cathedral of the Knights Templar",
+        "ru": "Собор тамплиеров"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.72fvkn"
+      ]
+    },
+    {
+      "id": "dx.everett",
+      "name": {
+        "en": "Morgan Everett’s home",
+        "ru": "Дом Моргана Эверетта"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.13hmqmu"
+      ]
+    },
+    {
+      "id": "dx.vandenberg",
+      "name": {
+        "en": "Vandenberg · command and labs",
+        "ru": "Ванденберг · командный комплекс"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1j8rj3p",
+        "ref.4k8bqm"
+      ]
+    },
+    {
+      "id": "dx.garage",
+      "name": {
+        "en": "Abandoned gas station",
+        "ru": "Заброшенная заправка"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.v6wvji",
+        "ref.1j8rj3p"
+      ]
+    },
+    {
+      "id": "dx.sub",
+      "name": {
+        "en": "MJ12 submarine base",
+        "ru": "Подводная база MJ12"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.15fgtb8"
+      ]
+    },
+    {
+      "id": "dx.ocean",
+      "name": {
+        "en": "Ocean Lab",
+        "ru": "Океаническая лаборатория"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.15fgtb8"
+      ]
+    },
+    {
+      "id": "dx.silo",
+      "name": {
+        "en": "Missile silo",
+        "ru": "Ракетная шахта"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.15fgtb8",
+        "ref.zoaxly",
+        "ref.1e959b6"
+      ]
+    },
+    {
+      "id": "dx.area",
+      "name": {
+        "en": "Area 51",
+        "ru": "Зона 51"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.rmzvhp",
+        "ref.ce3n9g",
+        "ref.9nn4x",
+        "ref.r1sl8"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "dx.training.step",
+      "area": "dx.training",
+      "from": {
+        "ru": "склад",
+        "en": "supply room"
+      },
+      "to": {
+        "ru": "другая сторона",
+        "en": "far side"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "small-crate"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Только небольшой ящик можно поднять. Его перемещают, чтобы сделать промежуточную ступень к следующему участку.",
+        "en": "Only the small crate can be lifted. It supplies an intermediate step for the next section."
+      },
+      "patterns": [
+        "deploy-anchor",
+        "tool-hint"
+      ],
+      "sources": [
+        "ref.1606zi8"
+      ]
+    },
+    {
+      "id": "dx.liberty.front",
+      "area": "dx.liberty",
+      "from": {
+        "ru": "северная пристань",
+        "en": "north dock"
+      },
+      "to": {
+        "ru": "парадный вход",
+        "en": "front entrance"
+      },
+      "vertical": "flat",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "contact-met"
+        ]
+      ],
+      "changes": [
+        "front-key"
+      ],
+      "observed": {
+        "ru": "Контакт на пристани выдаёт ключ к главному входу. Поход за ним уводит от прямой оси к памятнику.",
+        "en": "A dock contact supplies the front key. Meeting him pulls the player away from the direct line to the monument."
+      },
+      "patterns": [
+        "perimeter-key"
+      ],
+      "sources": [
+        "ref.1vls5ug"
+      ]
+    },
+    {
+      "id": "dx.liberty.back",
+      "area": "dx.liberty",
+      "from": {
+        "ru": "грузовой двор",
+        "en": "shipping yard"
+      },
+      "to": {
+        "ru": "верхний вход в статую",
+        "en": "upper statue entry"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "stacked-crates"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Переставляемые ящики помогают подняться по крупным контейнерам к другому входу в основание статуи.",
+        "en": "Movable crates turn larger containers into steps to another way into the pedestal."
+      },
+      "patterns": [
+        "deploy-anchor",
+        "climb-around"
+      ],
+      "sources": [
+        "ref.1vls5ug"
+      ]
+    },
+    {
+      "id": "dx.liberty.rescue",
+      "area": "dx.liberty",
+      "from": {
+        "ru": "развилка лестницы",
+        "en": "stair fork"
+      },
+      "to": {
+        "ru": "место заключения",
+        "en": "detention room"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "На развилке наверх ведёт основная цель, вниз — поиск пленника. Вентиляция даёт подход мимо лучей.",
+        "en": "At the fork the main objective is above and a captive below. A duct gives an approach past the beams."
+      },
+      "patterns": [
+        "service",
+        "reverse-goal"
+      ],
+      "sources": [
+        "ref.1vls5ug"
+      ]
+    },
+    {
+      "id": "dx.liberty.dock",
+      "area": "dx.liberty",
+      "from": {
+        "ru": "пирс",
+        "en": "pier"
+      },
+      "to": {
+        "ru": "затонувший склад",
+        "en": "sunken store"
+      },
+      "vertical": "down",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "underwater-entry"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Под водой у пирса есть отдельный груз. При осмотре приходится учитывать возвращение за воздухом.",
+        "en": "A submerged stash at the pier calls for an allowance to resurface."
+      },
+      "patterns": [
+        "submerge"
+      ],
+      "sources": [
+        "ref.1vls5ug"
+      ]
+    },
+    {
+      "id": "dx.unatco.office",
+      "area": "dx.unatco",
+      "from": {
+        "ru": "холл",
+        "en": "hall"
+      },
+      "to": {
+        "ru": "кабинет директора",
+        "en": "director office"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "visitor-gone"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Доступ к кабинету открывается после ухода посетителя. Внутри есть ключ от другого помещения.",
+        "en": "The director’s office is accessible after a visitor leaves. A key to a different room is inside."
+      },
+      "patterns": [
+        "temporary"
+      ],
+      "sources": [
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.unatco.exit",
+      "area": "dx.unatco",
+      "from": {
+        "ru": "подземный комплекс",
+        "en": "underground facility"
+      },
+      "to": {
+        "ru": "вертолётная площадка",
+        "en": "helipad"
+      },
+      "vertical": "up",
+      "role": "revisit",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "ally-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "При побеге знакомый штаб становится последним рубежом перед вертолётной площадкой. Один путь открывает ключ от союзника.",
+        "en": "During escape the familiar headquarters becomes the last barrier before the helipad. An ally’s key enables one way out."
+      },
+      "patterns": [
+        "earned-exit",
+        "favour"
+      ],
+      "sources": [
+        "ref.1xvc4nz"
+      ]
+    },
+    {
+      "id": "dx.battery.machine",
+      "area": "dx.battery",
+      "from": {
+        "ru": "причалы",
+        "en": "docks"
+      },
+      "to": {
+        "ru": "тоннель замка",
+        "en": "castle tunnel"
+      },
+      "vertical": "down",
+      "role": "reveal",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "code-known"
+        ]
+      ],
+      "changes": [
+        "tunnel-open"
+      ],
+      "observed": {
+        "ru": "У ребёнка на причале можно выменять подсказку о тоннеле. За подвижным автоматом начинается путь внутрь укрепления.",
+        "en": "A child at the docks trades a tunnel lead. A moving vending machine covers a route into the fort."
+      },
+      "patterns": [
+        "bargain",
+        "disguised-control"
+      ],
+      "sources": [
+        "ref.fy8azv"
+      ]
+    },
+    {
+      "id": "dx.battery.shaft",
+      "area": "dx.battery",
+      "from": {
+        "ru": "на поверхности станции",
+        "en": "station surface"
+      },
+      "to": {
+        "ru": "платформа",
+        "en": "platform"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Сеть пара даёт подход над платформой. Решётка позволяет осмотреть низ раньше, чем спускаться.",
+        "en": "Steam ducts approach the platform from above. A grate previews the lower area before descent."
+      },
+      "patterns": [
+        "service",
+        "preview"
+      ],
+      "sources": [
+        "ref.fy8azv"
+      ]
+    },
+    {
+      "id": "dx.battery.booth",
+      "area": "dx.battery",
+      "from": {
+        "ru": "метро",
+        "en": "subway"
+      },
+      "to": {
+        "ru": "нижний тоннель",
+        "en": "lower tunnel"
+      },
+      "vertical": "down",
+      "role": "revisit",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "booth-code"
+        ]
+      ],
+      "changes": [
+        "lift-down"
+      ],
+      "observed": {
+        "ru": "Переданный через контакт пароль ведёт к коду спуска. Телефонная будка на станции сама становится лифтом.",
+        "en": "A contact recognises a passphrase and supplies the code. The phone booth itself descends at the station."
+      },
+      "patterns": [
+        "spoken-gate",
+        "disguised-control"
+      ],
+      "sources": [
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.hell.bar",
+      "area": "dx.hell",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "бар",
+        "en": "bar"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "both",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "У бара есть задняя и парадная двери. Вернуться на улицу можно через любую.",
+        "en": "The bar offers front and rear doors. Either returns the visitor to the street."
+      },
+      "patterns": [
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.e0svie"
+      ]
+    },
+    {
+      "id": "dx.hell.hotel",
+      "area": "dx.hell",
+      "from": {
+        "ru": "переулок",
+        "en": "alley"
+      },
+      "to": {
+        "ru": "квартира",
+        "en": "apartment"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "small-crate"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Переставляемый ящик у наружной лестницы помогает попасть через окно в квартиру, обойдя холл гостиницы.",
+        "en": "A crate by the exterior ladder helps reach an apartment window beyond the hotel lobby."
+      },
+      "patterns": [
+        "deploy-anchor",
+        "window"
+      ],
+      "sources": [
+        "ref.e0svie"
+      ]
+    },
+    {
+      "id": "dx.hell.choice",
+      "area": "dx.hell",
+      "from": {
+        "ru": "квартира",
+        "en": "apartment"
+      },
+      "to": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "vertical": "down",
+      "role": "revisit",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "window-exit"
+        ]
+      ],
+      "changes": [
+        "companion-lost"
+      ],
+      "observed": {
+        "ru": "Во время повторного визита уход через окно связывают с гибелью оставшегося союзника. Важна последовательность выхода, включая ожидание в укрытии.",
+        "en": "On a return visit the guide associates leaving by the window with loss of an ally. Exit order, including waiting in hiding, matters."
+      },
+      "patterns": [
+        "exit-choice",
+        "commit"
+      ],
+      "sources": [
+        "ref.1j5jmo5"
+      ]
+    },
+    {
+      "id": "dx.hell.password",
+      "area": "dx.hell",
+      "from": {
+        "ru": "бар",
+        "en": "bar"
+      },
+      "to": {
+        "ru": "контрабандист",
+        "en": "smuggler"
+      },
+      "vertical": "unknown",
+      "role": "revisit",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "phrase-known"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Пароль из разговора в баре пригоден и при позднем возвращении к торговцу.",
+        "en": "A phrase acquired in the bar remains useful at the supplier on a later visit."
+      },
+      "patterns": [
+        "spoken-gate"
+      ],
+      "sources": [
+        "ref.e0svie",
+        "ref.1qsqh5y"
+      ]
+    },
+    {
+      "id": "dx.warehouse.up",
+      "area": "dx.warehouse",
+      "from": {
+        "ru": "складской квартал",
+        "en": "warehouse district"
+      },
+      "to": {
+        "ru": "подход к генератору",
+        "en": "generator approach"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "lift-code"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Вместо коридора к генератору можно добраться до лифта с кодом, затем связать крыши перепадами и лестницами.",
+        "en": "Instead of the hall leading to the generator, a coded lift reaches a roof sequence linked by drops and ladders."
+      },
+      "patterns": [
+        "roof-chain",
+        "knowledge"
+      ],
+      "sources": [
+        "ref.e0svie"
+      ]
+    },
+    {
+      "id": "dx.warehouse.around",
+      "area": "dx.warehouse",
+      "from": {
+        "ru": "запертый подход",
+        "en": "locked approach"
+      },
+      "to": {
+        "ru": "смежная комната",
+        "en": "adjoining room"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Рядом с одним закрытым входом есть обход к незапертой двери той же комнаты.",
+        "en": "An unlocked door into the same room is reachable around a locked approach."
+      },
+      "patterns": [
+        "bypass"
+      ],
+      "sources": [
+        "ref.e0svie"
+      ]
+    },
+    {
+      "id": "dx.station.water",
+      "area": "dx.station",
+      "from": {
+        "ru": "станция",
+        "en": "station"
+      },
+      "to": {
+        "ru": "служебный проход",
+        "en": "service passage"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "valves-set",
+          "reported"
+        ]
+      ],
+      "changes": [
+        "water-restored",
+        "code-learned"
+      ],
+      "observed": {
+        "ru": "Два вентиля возвращают воду. Человек на станции после отчёта сообщает код от тайного прохода.",
+        "en": "Two valves restore water. Reporting back to a resident yields the code to a concealed passage."
+      },
+      "patterns": [
+        "favour",
+        "distributed-signal"
+      ],
+      "sources": [
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.station.split",
+      "area": "dx.station",
+      "from": {
+        "ru": "входные тоннели",
+        "en": "access tunnels"
+      },
+      "to": {
+        "ru": "дальняя преграда",
+        "en": "far barrier"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "crate",
+          "enhancement"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В засечённом препятствиями тоннеле ящик и усиленный прыжок позволяют перейти лучи по высоте.",
+        "en": "In the obstructed tunnel a crate and an enhanced jump let the player pass above beams."
+      },
+      "patterns": [
+        "deploy-anchor",
+        "reach-chain"
+      ],
+      "sources": [
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.airfield.dock",
+      "area": "dx.airfield",
+      "from": {
+        "ru": "кабинет",
+        "en": "office"
+      },
+      "to": {
+        "ru": "проход к докам",
+        "en": "dock passage"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "У конторы путь мимо дорогой запертой двери ведёт к другим помещениям и выходу к причалу.",
+        "en": "Bypassing a costly locked door in the offices leads to other rooms and a route towards the docks."
+      },
+      "patterns": [
+        "off-axis"
+      ],
+      "sources": [
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.airfield.brick",
+      "area": "dx.airfield",
+      "from": {
+        "ru": "казармы",
+        "en": "barracks"
+      },
+      "to": {
+        "ru": "тайная комната",
+        "en": "hidden room"
+      },
+      "vertical": "flat",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "protrusion-used"
+        ]
+      ],
+      "changes": [
+        "compartment-open"
+      ],
+      "observed": {
+        "ru": "Выступающий кирпич открывает комнату с ключом и припасами.",
+        "en": "A protruding brick opens a compartment holding a key and supplies."
+      },
+      "patterns": [
+        "disguised-control"
+      ],
+      "sources": [
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.airfield.hangar",
+      "area": "dx.airfield",
+      "from": {
+        "ru": "казармы",
+        "en": "barracks"
+      },
+      "to": {
+        "ru": "самолёт",
+        "en": "aircraft"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "hangar-code"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Цифры из шкафчика связывают казарму, запертый переход и путь на борт.",
+        "en": "A number in a locker connects the barracks to the locked walkway leading aboard."
+      },
+      "patterns": [
+        "knowledge"
+      ],
+      "sources": [
+        "ref.4142ch"
+      ]
+    },
+    {
+      "id": "dx.hq.dish",
+      "area": "dx.hq",
+      "from": {
+        "ru": "гараж",
+        "en": "garage"
+      },
+      "to": {
+        "ru": "передатчик на крыше",
+        "en": "roof transmitter"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "terminal-skill"
+        ],
+        [
+          "basement-credentials"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "К видимой антенне можно идти с навыком доступа или начать со спуска за сведениями для пульта.",
+        "en": "The visible dish supports direct terminal expertise or a descent for information before climbing."
+      },
+      "patterns": [
+        "substitute",
+        "reverse-goal"
+      ],
+      "sources": [
+        "ref.1j5jmo5"
+      ]
+    },
+    {
+      "id": "dx.hq.hatch",
+      "area": "dx.hq",
+      "from": {
+        "ru": "гараж",
+        "en": "garage"
+      },
+      "to": {
+        "ru": "подвал",
+        "en": "basement"
+      },
+      "vertical": "down",
+      "role": "switch",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "terminal-used"
+        ]
+      ],
+      "changes": [
+        "hatch-open"
+      ],
+      "observed": {
+        "ru": "Круг на полу выдаёт будущий вход. Другой терминал открывает уже замеченный люк.",
+        "en": "A floor circle marks the entrance in advance. A separate terminal opens that hatch."
+      },
+      "patterns": [
+        "remote-release",
+        "preview"
+      ],
+      "sources": [
+        "ref.1j5jmo5"
+      ]
+    },
+    {
+      "id": "dx.hq.gas",
+      "area": "dx.hq",
+      "from": {
+        "ru": "окно",
+        "en": "window"
+      },
+      "to": {
+        "ru": "помещение с газом",
+        "en": "gas room"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "suit"
+        ],
+        [
+          "ventilation-on"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Через стекло видно газ. Доступ поддерживает защитный костюм либо включение вентиляции.",
+        "en": "Gas is visible through glazing. A protective suit or ventilation can make crossing viable."
+      },
+      "patterns": [
+        "remedy",
+        "preview"
+      ],
+      "sources": [
+        "ref.1j5jmo5"
+      ]
+    },
+    {
+      "id": "dx.majestic.cells",
+      "area": "dx.majestic",
+      "from": {
+        "ru": "место заключения",
+        "en": "detention"
+      },
+      "to": {
+        "ru": "выход из блока",
+        "en": "cell block exit"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "block-code"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Одна запись сообщает разные коды камер и секции. Освобождение соседа и выход из блока разделены.",
+        "en": "A single record supplies separate cell and block codes. Releasing another prisoner and leaving the block are distinct actions."
+      },
+      "patterns": [
+        "serial-boundary"
+      ],
+      "sources": [
+        "ref.1xvc4nz"
+      ]
+    },
+    {
+      "id": "dx.majestic.ward",
+      "area": "dx.majestic",
+      "from": {
+        "ru": "решётка",
+        "en": "grate"
+      },
+      "to": {
+        "ru": "хирургическое отделение",
+        "en": "surgery ward"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "grate-open"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За решёткой спуск по вентиляции приводит прямо в хирургическое отделение.",
+        "en": "A duct and ladder beyond a grate reach the surgery ward directly."
+      },
+      "patterns": [
+        "service"
+      ],
+      "sources": [
+        "ref.1xvc4nz"
+      ]
+    },
+    {
+      "id": "dx.majestic.beneath",
+      "area": "dx.majestic",
+      "from": {
+        "ru": "выход из комплекса",
+        "en": "facility exit"
+      },
+      "to": {
+        "ru": "штаб",
+        "en": "headquarters"
+      },
+      "vertical": "up",
+      "role": "reveal",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "exit-code"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Выход из подземного комплекса раскрывает его связь с уже посещённым штабом.",
+        "en": "Emerging from the facility reveals its connection to headquarters visited earlier."
+      },
+      "patterns": [
+        "layer-loop"
+      ],
+      "sources": [
+        "ref.1xvc4nz"
+      ]
+    },
+    {
+      "id": "dx.helibase.locker",
+      "area": "dx.helibase",
+      "from": {
+        "ru": "место посадки",
+        "en": "landing bay"
+      },
+      "to": {
+        "ru": "раздевалка",
+        "en": "locker room"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Из вентиляции можно спуститься в раздевалку. Этот обход связывает два уровня базы с местом хранения ключей.",
+        "en": "A ventilation drop into the locker room connects the landing area with a source of base keys."
+      },
+      "patterns": [
+        "service",
+        "drop-after"
+      ],
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.helibase.release",
+      "area": "dx.helibase",
+      "from": {
+        "ru": "диспетчерская",
+        "en": "flight control"
+      },
+      "to": {
+        "ru": "ангар",
+        "en": "hangar"
+      },
+      "vertical": "down",
+      "role": "switch",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "controls-enabled",
+          "pilot-present"
+        ]
+      ],
+      "changes": [
+        "doors-breached"
+      ],
+      "observed": {
+        "ru": "После работы на верхнем пульте нужно вернуться к вертолёту. Пилот открывает путь через преграду.",
+        "en": "Operating flight controls is followed by a return to the helicopter. The pilot clears the obstruction."
+      },
+      "patterns": [
+        "remote-release"
+      ],
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.wan.boat",
+      "area": "dx.wan",
+      "from": {
+        "ru": "мост через канал",
+        "en": "canal bridge"
+      },
+      "to": {
+        "ru": "баржа",
+        "en": "barge"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "На соседнюю баржу можно спуститься с моста. Высота связывает воду и движение над ней.",
+        "en": "A bridge allows a drop onto the neighbouring barge, connecting travel over and on the canal."
+      },
+      "patterns": [
+        "drop-after"
+      ],
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.wan.lantern",
+      "area": "dx.wan",
+      "from": {
+        "ru": "трюм баржи",
+        "en": "barge hold"
+      },
+      "to": {
+        "ru": "скрытый объём",
+        "en": "hidden space"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "lantern-used",
+          "box-cleared"
+        ]
+      ],
+      "changes": [
+        "channel-clear"
+      ],
+      "observed": {
+        "ru": "Бумажный фонарь открывает панель в трюме. Отдельно нужно освободить сам проход от коробки.",
+        "en": "A paper lantern opens a panel in the hold. A box still obstructs the actual passage."
+      },
+      "patterns": [
+        "disguised-control",
+        "obstruction"
+      ],
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.wan.club",
+      "area": "dx.wan",
+      "from": {
+        "ru": "рынок",
+        "en": "market"
+      },
+      "to": {
+        "ru": "клуб",
+        "en": "club"
+      },
+      "vertical": "down",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "fee-paid"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Для описанного входа в клуб нужно спуститься от рынка и заплатить за вход.",
+        "en": "The documented club approach descends from the market and charges admission."
+      },
+      "patterns": [
+        "price-bypass"
+      ],
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.chow.panel",
+      "area": "dx.chow",
+      "from": {
+        "ru": "квартира",
+        "en": "apartment"
+      },
+      "to": {
+        "ru": "потайной ход",
+        "en": "secret passage"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "lantern-used"
+        ]
+      ],
+      "changes": [
+        "panel-open"
+      ],
+      "observed": {
+        "ru": "В жилых комнатах вновь встречается фонарь, связанный со скрытой панелью. Тот же бытовой предмет служил управлением на воде.",
+        "en": "Another paper lantern in a residence reveals a passage. The household object repeats a control encountered on the water."
+      },
+      "patterns": [
+        "disguised-control",
+        "repeat-cell"
+      ],
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.versa.hand",
+      "area": "dx.versa",
+      "from": {
+        "ru": "офисный лифт",
+        "en": "office lift"
+      },
+      "to": {
+        "ru": "коридоры лаборатории",
+        "en": "laboratory corridors"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "access-granted"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За крупной скульптурой руки в лабораторном комплексе расходятся коридоры. Она отмечает точку выбора после лифта.",
+        "en": "A large hand sculpture marks the split in the lab corridors beyond the elevator."
+      },
+      "patterns": [
+        "landmark"
+      ],
+      "sources": [
+        "ref.8qsxjb",
+        "ref.1l8lucf"
+      ]
+    },
+    {
+      "id": "dx.versa.tunnel",
+      "area": "dx.versa",
+      "from": {
+        "ru": "Кэнал-роуд",
+        "en": "Canal Road"
+      },
+      "to": {
+        "ru": "вторая лаборатория",
+        "en": "second laboratory"
+      },
+      "vertical": "down",
+      "role": "revisit",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "service-code",
+          "grate-open"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "При следующем задании союзник направляет к служебной двери в тоннеле и сообщает код. За дверью маршрут уходит в канализацию.",
+        "en": "A later objective introduces a coded maintenance door through a tunnel and then a sewer, on an ally’s directions."
+      },
+      "patterns": [
+        "service",
+        "back-entry"
+      ],
+      "sources": [
+        "ref.8qsxjb"
+      ]
+    },
+    {
+      "id": "dx.naval.yard",
+      "area": "dx.naval",
+      "from": {
+        "ru": "главные ворота",
+        "en": "main gate"
+      },
+      "to": {
+        "ru": "кабинет",
+        "en": "office"
+      },
+      "vertical": "flat",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "gate-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У проходной можно получить ключ. В конторе есть другой ключ к складам по ту сторону двора.",
+        "en": "A key serves the yard entrance. The office then supplies another for storage beyond the yard."
+      },
+      "patterns": [
+        "perimeter-key"
+      ],
+      "sources": [
+        "ref.1b5r9ct"
+      ]
+    },
+    {
+      "id": "dx.naval.roofs",
+      "area": "dx.naval",
+      "from": {
+        "ru": "служебные постройки",
+        "en": "service sheds"
+      },
+      "to": {
+        "ru": "самая высокая постройка",
+        "en": "highest shed"
+      },
+      "vertical": "up",
+      "role": "reward",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Ступенчатые крыши складских построек поощряют забраться на самый высокий объём ради исследования.",
+        "en": "Stepped shed roofs lead to exploration credit for reaching the tallest one."
+      },
+      "patterns": [
+        "roof-chain"
+      ],
+      "sources": [
+        "ref.1b5r9ct"
+      ]
+    },
+    {
+      "id": "dx.freighter.ramps",
+      "area": "dx.freighter",
+      "from": {
+        "ru": "носовая палуба",
+        "en": "foredeck"
+      },
+      "to": {
+        "ru": "люк",
+        "en": "hatch"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Две сходни на носу приводят к общему люку. Проверять независимость нужно уже за ними.",
+        "en": "Two ramps at the bow lead to one hatch. Their independence ends at the hatch."
+      },
+      "patterns": [
+        "converge"
+      ],
+      "sources": [
+        "ref.1b5r9ct"
+      ]
+    },
+    {
+      "id": "dx.freighter.desk",
+      "area": "dx.freighter",
+      "from": {
+        "ru": "верхние палубы",
+        "en": "upper decks"
+      },
+      "to": {
+        "ru": "нижние палубы",
+        "en": "lower decks"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "below-decks-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У одного стола добываются ключ от спуска и сведения об управлении мостом в машинном отделении.",
+        "en": "One desk yields both lower-deck access and information about operating a bridge in engineering."
+      },
+      "patterns": [
+        "perimeter-key",
+        "knowledge"
+      ],
+      "sources": [
+        "ref.1b5r9ct"
+      ]
+    },
+    {
+      "id": "dx.freighter.seams",
+      "area": "dx.freighter",
+      "from": {
+        "ru": "машинное отделение",
+        "en": "engineering"
+      },
+      "to": {
+        "ru": "стыки корпуса",
+        "en": "hull joints"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Стыки корпуса образуют несколько точек одной задачи в нижних помещениях корабля.",
+        "en": "Hull joints turn multiple locations in the ship’s lower spaces into targets of one task."
+      },
+      "patterns": [
+        "distributed-signal"
+      ],
+      "sources": [
+        "ref.1b5r9ct"
+      ]
+    },
+    {
+      "id": "dx.cemetery.call",
+      "area": "dx.cemetery",
+      "from": {
+        "ru": "ограда кладбища",
+        "en": "cemetery fence"
+      },
+      "to": {
+        "ru": "сторожка",
+        "en": "gatehouse"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "call-answered"
+        ]
+      ],
+      "changes": [
+        "gate-open"
+      ],
+      "observed": {
+        "ru": "Кнопка вызова у ворот вызывает человека, который разрешает вход.",
+        "en": "A call button at the perimeter summons someone who admits the visitor."
+      },
+      "patterns": [
+        "rendezvous"
+      ],
+      "sources": [
+        "ref.ysjem8"
+      ]
+    },
+    {
+      "id": "dx.cemetery.crypt",
+      "area": "dx.cemetery",
+      "from": {
+        "ru": "сторожка",
+        "en": "gatehouse"
+      },
+      "to": {
+        "ru": "склеп и поверхность",
+        "en": "crypt and surface"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "От строения у ворот проход уходит в склеп. После встречи лестница возвращает на поверхность среди могил.",
+        "en": "A passage descends from the gatehouse into a crypt. After the meeting a ladder returns among the graves."
+      },
+      "patterns": [
+        "layer-loop"
+      ],
+      "sources": [
+        "ref.ysjem8"
+      ]
+    },
+    {
+      "id": "dx.catacombs.contact",
+      "area": "dx.catacombs",
+      "from": {
+        "ru": "катакомбы",
+        "en": "catacombs"
+      },
+      "to": {
+        "ru": "бункер",
+        "en": "bunker"
+      },
+      "vertical": "down",
+      "role": "reveal",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "contact-met"
+        ]
+      ],
+      "changes": [
+        "blast-key",
+        "map"
+      ],
+      "observed": {
+        "ru": "Найденное в катакомбах укрытие снабжает картой и ключом от следующего рубежа.",
+        "en": "A hideout reached through the catacombs supplies a map and a key for a further boundary."
+      },
+      "patterns": [
+        "hidden-region",
+        "favour"
+      ],
+      "sources": [
+        "ref.4d4jl0"
+      ]
+    },
+    {
+      "id": "dx.catacombs.escort",
+      "area": "dx.catacombs",
+      "from": {
+        "ru": "бункер",
+        "en": "bunker"
+      },
+      "to": {
+        "ru": "укрытие",
+        "en": "refuge"
+      },
+      "vertical": "mixed",
+      "role": "revisit",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "hostages-freed"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Освобождённые люди возвращаются к укрытию. Их обратный путь делает знакомую систему тоннелей маршрутом вывода.",
+        "en": "Freed hostages return towards safety. Their path gives the familiar tunnels an evacuation role."
+      },
+      "patterns": [
+        "escort"
+      ],
+      "sources": [
+        "ref.4d4jl0"
+      ]
+    },
+    {
+      "id": "dx.catacombs.emerge",
+      "area": "dx.catacombs",
+      "from": {
+        "ru": "канализация",
+        "en": "sewer"
+      },
+      "to": {
+        "ru": "площадь",
+        "en": "square"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "lockpicks"
+        ],
+        [
+          "free-ladder"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "На площадь ведут разные лестницы. Удалённый выход требует затрат, а бесплатный выводит в более открытое место.",
+        "en": "Two ladders emerge in the square. The remote exit costs tools and the free one exposes the traveller."
+      },
+      "patterns": [
+        "exit-choice"
+      ],
+      "sources": [
+        "ref.4d4jl0"
+      ]
+    },
+    {
+      "id": "dx.paris.lead",
+      "area": "dx.paris",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "клуб",
+        "en": "club"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Два разговора в разных местах указывают на один клуб. Подсказки дублируют направление без нового физического входа.",
+        "en": "Two separate conversations point to the same club. They duplicate information without adding entrances."
+      },
+      "patterns": [
+        "breadcrumb"
+      ],
+      "sources": [
+        "ref.4d4jl0"
+      ]
+    },
+    {
+      "id": "dx.paris.entry",
+      "area": "dx.paris",
+      "from": {
+        "ru": "фасад клуба",
+        "en": "club frontage"
+      },
+      "to": {
+        "ru": "внутри клуба",
+        "en": "interior"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "fee"
+        ],
+        [
+          "vent-open"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Можно заплатить, пройти через вентиляцию до туалета либо взять ключ по дороге через тот же канал.",
+        "en": "Payment competes with a duct to the washroom. A key can also be collected along that duct."
+      },
+      "patterns": [
+        "price-bypass",
+        "service"
+      ],
+      "sources": [
+        "ref.4d4jl0"
+      ]
+    },
+    {
+      "id": "dx.chateau.lift",
+      "area": "dx.chateau",
+      "from": {
+        "ru": "кухня",
+        "en": "kitchen"
+      },
+      "to": {
+        "ru": "спальня",
+        "en": "bedroom"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Кухонный подъёмник выводит в спальню. Ключ от обычной двери можно получить уже после посещения этой комнаты.",
+        "en": "A dumbwaiter reaches a bedroom whose regular key can be acquired after visiting it."
+      },
+      "patterns": [
+        "inside-key",
+        "service"
+      ],
+      "sources": [
+        "ref.d9pnyr"
+      ]
+    },
+    {
+      "id": "dx.chateau.picture",
+      "area": "dx.chateau",
+      "from": {
+        "ru": "спальня",
+        "en": "bedroom"
+      },
+      "to": {
+        "ru": "подвал",
+        "en": "basement"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "painting-open"
+        ]
+      ],
+      "changes": [
+        "basement-key"
+      ],
+      "observed": {
+        "ru": "За картиной в спальне спрятан ключ от подвальной двери у кухни. Поиск связывает личные и хозяйственные помещения.",
+        "en": "A bedroom painting conceals a key for the basement door by the kitchen. Searching links private and service spaces."
+      },
+      "patterns": [
+        "disguised-control",
+        "perimeter-key"
+      ],
+      "sources": [
+        "ref.d9pnyr"
+      ]
+    },
+    {
+      "id": "dx.chateau.candle",
+      "area": "dx.chateau",
+      "from": {
+        "ru": "подвал",
+        "en": "basement"
+      },
+      "to": {
+        "ru": "тайный ход",
+        "en": "secret passage"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "candelabrum-used"
+        ]
+      ],
+      "changes": [
+        "hidden-access"
+      ],
+      "observed": {
+        "ru": "Подвал содержит ещё один порог за подсвечником, служащим управлением прохода.",
+        "en": "Inside the basement a candelabrum operates another concealed passage."
+      },
+      "patterns": [
+        "disguised-control"
+      ],
+      "sources": [
+        "ref.d9pnyr"
+      ]
+    },
+    {
+      "id": "dx.cathedral.gate",
+      "area": "dx.cathedral",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "ворота",
+        "en": "gate"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "keeper-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Через окно и балку можно подняться за ключом привратника и применить его у ворот.",
+        "en": "A window and beam reach the gatekeeper’s key for later use at the gate."
+      },
+      "patterns": [
+        "climb-around",
+        "perimeter-key"
+      ],
+      "sources": [
+        "ref.72fvkn"
+      ]
+    },
+    {
+      "id": "dx.cathedral.skylight",
+      "area": "dx.cathedral",
+      "from": {
+        "ru": "крыша",
+        "en": "roof"
+      },
+      "to": {
+        "ru": "библиотека",
+        "en": "library"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "skylight-broken"
+        ]
+      ],
+      "changes": [
+        "main-key"
+      ],
+      "observed": {
+        "ru": "Вход сквозь верхнее окно даёт ключ от парадной двери в библиотеке под ним.",
+        "en": "Entering through a skylight gives access to the main door key in the library below."
+      },
+      "patterns": [
+        "drop-after",
+        "inside-key"
+      ],
+      "sources": [
+        "ref.72fvkn"
+      ]
+    },
+    {
+      "id": "dx.cathedral.terrace",
+      "area": "dx.cathedral",
+      "from": {
+        "ru": "крыша",
+        "en": "roof"
+      },
+      "to": {
+        "ru": "боковая терраса",
+        "en": "side terrace"
+      },
+      "vertical": "stacked",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "high-enhancement"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Усиленный прыжок позволяет дополнительно проверить соседнюю террасу. Для входа через верхнее окно этот переход не нужен.",
+        "en": "A high jump upgrade reaches a neighbouring terrace. Entering through the skylight does not require that jump."
+      },
+      "patterns": [
+        "reach-chain"
+      ],
+      "sources": [
+        "ref.72fvkn"
+      ]
+    },
+    {
+      "id": "dx.everett.aquarium",
+      "area": "dx.everett",
+      "from": {
+        "ru": "люк аквариума",
+        "en": "aquarium hatch"
+      },
+      "to": {
+        "ru": "соседняя ёмкость",
+        "en": "adjacent tank"
+      },
+      "vertical": "down",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "hatch-key",
+          "swim"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Люк ведёт в аквариум. Подводное соединение со вторым резервуаром служит ответвлением за припасами.",
+        "en": "An aquarium hatch and a submerged passage to another tank form a supply detour."
+      },
+      "patterns": [
+        "submerge"
+      ],
+      "sources": [
+        "ref.13hmqmu"
+      ]
+    },
+    {
+      "id": "dx.everett.heli",
+      "area": "dx.everett",
+      "from": {
+        "ru": "место встречи",
+        "en": "meeting"
+      },
+      "to": {
+        "ru": "лестница к вертолёту",
+        "en": "helipad stair"
+      },
+      "vertical": "up",
+      "role": "shortcut",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "stair-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Ключ, выданный после встречи, открывает лестницу к отлёту рядом с началом посещения.",
+        "en": "A key from the meeting opens the departure stair near the start of the visit."
+      },
+      "patterns": [
+        "earned-exit",
+        "reverse-goal"
+      ],
+      "sources": [
+        "ref.13hmqmu"
+      ]
+    },
+    {
+      "id": "dx.vandenberg.reset",
+      "area": "dx.vandenberg",
+      "from": {
+        "ru": "вентиляция на крыше",
+        "en": "rooftop vent"
+      },
+      "to": {
+        "ru": "нижний ярус",
+        "en": "lower level"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "reset"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Из вентиляции можно спуститься на крышу лифта и оттуда запустить движение вниз.",
+        "en": "A vent drops onto a lift roof where a reset sends the car down."
+      },
+      "patterns": [
+        "under-lift"
+      ],
+      "sources": [
+        "ref.1j8rj3p"
+      ]
+    },
+    {
+      "id": "dx.vandenberg.flood",
+      "area": "dx.vandenberg",
+      "from": {
+        "ru": "лаборатория под напряжением",
+        "en": "live lab"
+      },
+      "to": {
+        "ru": "припасы",
+        "en": "supplies"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "suit"
+        ],
+        [
+          "barrel-crossing"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Опасная вода оставляет выбор между защитой и цепочкой сухих бочек.",
+        "en": "Dangerous water leaves a choice between protection and a chain of dry barrels."
+      },
+      "patterns": [
+        "remedy",
+        "perch"
+      ],
+      "sources": [
+        "ref.1j8rj3p"
+      ]
+    },
+    {
+      "id": "dx.garage.drain",
+      "area": "dx.garage",
+      "from": {
+        "ru": "канализация",
+        "en": "sewer"
+      },
+      "to": {
+        "ru": "двор с отходами",
+        "en": "refuse yard"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "К заправке можно подняться из канализации в ограждённую хозяйственную часть.",
+        "en": "A sewer ladder reaches an enclosed refuse area at the station."
+      },
+      "patterns": [
+        "service"
+      ],
+      "sources": [
+        "ref.v6wvji"
+      ]
+    },
+    {
+      "id": "dx.garage.ceiling",
+      "area": "dx.garage",
+      "from": {
+        "ru": "служебный канал",
+        "en": "service duct"
+      },
+      "to": {
+        "ru": "помещения гаража",
+        "en": "garage rooms"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "duct-open"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Вентиляция и лестница выводят выше потолка, откуда можно попасть в нижнее помещение.",
+        "en": "A duct and a ladder reach the space above the ceiling for a drop inside."
+      },
+      "patterns": [
+        "drop-after",
+        "service"
+      ],
+      "sources": [
+        "ref.v6wvji",
+        "ref.1j8rj3p"
+      ]
+    },
+    {
+      "id": "dx.sub.shed",
+      "area": "dx.sub",
+      "from": {
+        "ru": "наружные трубы",
+        "en": "outside pipes"
+      },
+      "to": {
+        "ru": "сарай",
+        "en": "shed"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Трубы и люк ведут в сарай с ключами от его двери и командного модуля.",
+        "en": "Pipes and a roof hatch lead into a shed containing keys to its own door and to the command module."
+      },
+      "patterns": [
+        "climb-line",
+        "inside-key"
+      ],
+      "sources": [
+        "ref.15fgtb8"
+      ]
+    },
+    {
+      "id": "dx.ocean.code",
+      "area": "dx.ocean",
+      "from": {
+        "ru": "пропущенная кодовая панель",
+        "en": "bypassed keypad"
+      },
+      "to": {
+        "ru": "тоннель",
+        "en": "tunnel"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "tunnel-code"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Найденные дальше сведения заставляют вернуться к ранее оставленной панели тоннеля.",
+        "en": "Information acquired farther in gives purpose to an earlier tunnel keypad."
+      },
+      "patterns": [
+        "deferred-door"
+      ],
+      "sources": [
+        "ref.15fgtb8"
+      ]
+    },
+    {
+      "id": "dx.ocean.module",
+      "area": "dx.ocean",
+      "from": {
+        "ru": "окно",
+        "en": "window"
+      },
+      "to": {
+        "ru": "производственный этаж",
+        "en": "production floor"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "crew-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Окно показывает жилой модуль, откуда нужен спуск на производственный уровень. Доступ к модулю получают по пути.",
+        "en": "A window previews the crew module and its lift to manufacturing. Access to the module is earned en route."
+      },
+      "patterns": [
+        "preview",
+        "lift-loop"
+      ],
+      "sources": [
+        "ref.15fgtb8"
+      ]
+    },
+    {
+      "id": "dx.ocean.swim",
+      "area": "dx.ocean",
+      "from": {
+        "ru": "мини-субмарина",
+        "en": "mini-sub"
+      },
+      "to": {
+        "ru": "снаружи комплекса",
+        "en": "exterior"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "swim"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Перед отбытием можно отплыть от аппарата и увидеть лабораторию снаружи.",
+        "en": "Before departure an optional swim reveals the exterior of the lab."
+      },
+      "patterns": [
+        "submerge",
+        "changed-view"
+      ],
+      "sources": [
+        "ref.15fgtb8"
+      ]
+    },
+    {
+      "id": "dx.silo.hatch",
+      "area": "dx.silo",
+      "from": {
+        "ru": "вход в тоннель",
+        "en": "tunnel entrance"
+      },
+      "to": {
+        "ru": "затопленное основание",
+        "en": "flooded base"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "hatch-open"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В начале длинного тоннеля можно свернуть под пол через люк. Наклонная шахта спускает в воду у нижней остановки лифта, минуя опасный коридор.",
+        "en": "At the tunnel mouth a floor hatch leads down a sloping shaft. Water receives the player near the low lift stop, bypassing the exposed corridor."
+      },
+      "patterns": [
+        "drop-after",
+        "safe-fall"
+      ],
+      "sources": [
+        "ref.zoaxly",
+        "ref.1e959b6"
+      ]
+    },
+    {
+      "id": "dx.silo.floors",
+      "area": "dx.silo",
+      "from": {
+        "ru": "лифт шахты",
+        "en": "silo lift"
+      },
+      "to": {
+        "ru": "люк на поверхность",
+        "en": "surface hatch"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "launch-changed"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После смены задачи лифт даёт промежуточную высадку на втором ярусе. Возвращение на поверхность идёт через шестой ярус, лестницу и люк.",
+        "en": "After the objective changes, a lift provides a stop at level two. The surface exit continues from level six via a ladder and hatch."
+      },
+      "patterns": [
+        "mid-exit"
+      ],
+      "sources": [
+        "ref.15fgtb8",
+        "ref.zoaxly",
+        "ref.1e959b6"
+      ]
+    },
+    {
+      "id": "dx.area.hatch",
+      "area": "dx.area",
+      "from": {
+        "ru": "уступ",
+        "en": "ledge"
+      },
+      "to": {
+        "ru": "крыша командного пункта",
+        "en": "command roof"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "С уступа можно перепрыгнуть на крышу командной постройки и попасть внутрь через люк.",
+        "en": "A ledge gives a jump to the command building roof and entry by a hatch."
+      },
+      "patterns": [
+        "window",
+        "climb-around"
+      ],
+      "sources": [
+        "ref.rmzvhp"
+      ]
+    },
+    {
+      "id": "dx.area.hub",
+      "area": "dx.area",
+      "from": {
+        "ru": "управление «Аквинатом»",
+        "en": "Aquinas control"
+      },
+      "to": {
+        "ru": "четвёртый сектор",
+        "en": "sector four"
+      },
+      "vertical": "mixed",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "contact-made"
+        ]
+      ],
+      "changes": [
+        "passage-enabled"
+      ],
+      "observed": {
+        "ru": "После разговора в верхней части узла союзник открывает двери четвёртого сектора при подходе.",
+        "en": "An encounter high in the hub makes an ally open sector four on approach."
+      },
+      "patterns": [
+        "favour"
+      ],
+      "sources": [
+        "ref.rmzvhp"
+      ]
+    },
+    {
+      "id": "dx.area.pair",
+      "area": "dx.area",
+      "from": {
+        "ru": "пультовая",
+        "en": "control room"
+      },
+      "to": {
+        "ru": "каналы",
+        "en": "channels"
+      },
+      "vertical": "flat",
+      "role": "switch",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "both-channels-engaged"
+        ]
+      ],
+      "changes": [
+        "computer-enabled"
+      ],
+      "observed": {
+        "ru": "В одной финальной ветви сначала работают с устройствами по обе стороны зала, затем возвращаются к компьютеру.",
+        "en": "One end branch calls for controls on both sides of a hall before the computer step."
+      },
+      "patterns": [
+        "distributed-signal"
+      ],
+      "sources": [
+        "ref.9nn4x"
+      ]
+    },
+    {
+      "id": "dx.area.reactors",
+      "area": "dx.area",
+      "from": {
+        "ru": "основания реакторов",
+        "en": "reactor bases"
+      },
+      "to": {
+        "ru": "соседний реактор",
+        "en": "other reactor"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "На другой ветви выключатели внизу двух реакторов соединены поперечным тоннелем.",
+        "en": "A different branch links controls at the bases of two reactors by a lateral tunnel."
+      },
+      "patterns": [
+        "distributed-signal",
+        "connector"
+      ],
+      "sources": [
+        "ref.r1sl8"
+      ]
+    },
+    {
+      "id": "dx.area.four",
+      "area": "dx.area",
+      "from": {
+        "ru": "термоядерные установки",
+        "en": "fusion devices"
+      },
+      "to": {
+        "ru": "центральная пультовая",
+        "en": "central control"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "four-disabled"
+        ]
+      ],
+      "changes": [
+        "final-switch"
+      ],
+      "observed": {
+        "ru": "Третий вариант собирает четыре отключения до последнего действия в пультовой.",
+        "en": "A third option requires four shutdowns before the final control-room action."
+      },
+      "patterns": [
+        "accumulate"
+      ],
+      "sources": [
+        "ref.ce3n9g"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref.1606zi8",
+      "title": "Training - Deus Ex: Game of the Year Edition",
+      "url": "https://deusexgoty.weebly.com/training.html",
+      "publication": "deusexgoty.weebly.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1vls5ug",
+      "title": "Deus Ex Walkthrough Liberty Island",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Liberty-Island.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.33icm9",
+      "title": "Groping The Map: Liberty Island, Part 1. – Groping The Elephant",
+      "url": "https://gropingtheelephant.com/blog/?p=2545",
+      "publication": "gropingtheelephant.com",
+      "type": "analysis",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.18lu92u",
+      "title": "Level Design Analysis: Deus Ex's Liberty Island - Part 1",
+      "url": "https://www.gamedeveloper.com/design/level-design-analysis-deus-ex-s-liberty-island-part-1",
+      "publication": "gamedeveloper.com",
+      "type": "analysis",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.xzoncd",
+      "title": "Deus Ex · Liberty Island walkthrough and keyed map",
+      "url": "https://www.gamebanshee.com/deusex/locations/libertyisland.php",
+      "publication": "gamebanshee.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.4142ch",
+      "title": "Deus Ex Walkthrough NSF Airfield",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/NSF-Airfield.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1xvc4nz",
+      "title": "Deus Ex Walkthrough Majestic 12",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Majestic-12.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.fy8azv",
+      "title": "Deus Ex Walkthrough Battery Park",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Battery-Park.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.e0svie",
+      "title": "Deus Ex Walkthrough Hell's Kitchen",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Hells-Kitchen.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1j5jmo5",
+      "title": "Deus Ex Walkthrough Hell's Kitchen 2",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Hells-Kitchen-2.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1qsqh5y",
+      "title": "Deus Ex Walkthrough Hell's Kitchen 3",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Hells-Kitchen-3.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.8qsxjb",
+      "title": "Deus Ex Walkthrough Hong Kong",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Hong-Kong.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1l8lucf",
+      "title": "Deus Ex Walkthrough – VersaLife :: lspeed.org",
+      "url": "https://lspeed.org/deus-ex-walkthrough/versalife/",
+      "publication": "lspeed.org",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1b5r9ct",
+      "title": "Deus Ex Walkthrough Naval Shipyards",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Naval-Shipyards.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.ysjem8",
+      "title": "Deus Ex Walkthrough – Cemetary :: lspeed.org",
+      "url": "https://lspeed.org/deus-ex-walkthrough/cemetary/",
+      "publication": "lspeed.org",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.4d4jl0",
+      "title": "Deus Ex Walkthrough Paris",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Paris.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.d9pnyr",
+      "title": "Deus Ex Walkthrough Chateau DuClare",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Chateau-DuClare.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.72fvkn",
+      "title": "Deus Ex Walkthrough Cathedral",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Cathedral.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.13hmqmu",
+      "title": "Deus Ex Walkthrough Morgan Everett's Home",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Morgan-Everetts-Home.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1j8rj3p",
+      "title": "Deus Ex Walkthrough Vandenberg",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Vandenberg.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.4k8bqm",
+      "title": "Deus Ex · Vandenberg walkthrough and keyed map",
+      "url": "https://www.gamebanshee.com/deusex/locations/vandenburgbase.php",
+      "publication": "gamebanshee.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.v6wvji",
+      "title": "Deus Ex Walkthrough – Gas Station :: lspeed.org",
+      "url": "https://lspeed.org/deus-ex-walkthrough/gas-station/",
+      "publication": "lspeed.org",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.15fgtb8",
+      "title": "Deus Ex Walkthrough MJ12 Sub Base",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/MJ12-Sub-Base.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.zoaxly",
+      "title": "Deus Ex Walkthrough – Missile Silo :: lspeed.org",
+      "url": "https://lspeed.org/deus-ex-walkthrough/missile-silo/",
+      "publication": "lspeed.org",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1e959b6",
+      "title": "Deus Ex Walkthrough v1.0",
+      "url": "https://gamechronicles.com/guides/deusex/deustext.htm",
+      "publication": "gamechronicles.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.rmzvhp",
+      "title": "Deus Ex Walkthrough Area 51",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Area-51.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.ce3n9g",
+      "title": "Deus Ex Walkthrough Ending 1 - Join The Illuminati",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Ending-1-Join-The-Illuminati.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.9nn4x",
+      "title": "Deus Ex Walkthrough Ending 2 - Merge with Helios AI",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/Ending-2-Merge-with-Helios-AI.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.r1sl8",
+      "title": "Deus Ex Walkthrough New Dark Age",
+      "url": "https://portforward.com/games/walkthroughs/Deus-Ex/New-Dark-Age.htm",
+      "publication": "portforward.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.an3s2a",
+      "title": "Postmortem: Ion Storm's Deus Ex",
+      "url": "https://www.gamedeveloper.com/design/postmortem-ion-storm-s-i-deus-ex-i-",
+      "publication": "gamedeveloper.com",
+      "type": "developer",
+      "checked": "2026-12-29"
+    }
+  ]
+}

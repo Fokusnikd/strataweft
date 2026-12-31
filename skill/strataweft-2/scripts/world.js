@@ -9,16 +9,18 @@ const {html}=require('./bundle');
 const help=`Strataweft ${VERSION} · Node.js 18+ · local / локально
   movement                                 isolated ability tests / проверка навыков
   catalog [TEXT] [--id ID | --chapter GROUP | --lens 1..84 | --concepts | --inheritance | --audit]
+  catalog --routes [TEXT | --id ID | --concepts | --audit]
   interview STORY.txt --out draft.json [--title TITLE] [--seed N] [--en]
   questions draft.json                     one author batch / все вопросы
-  example [ID] [--out story.json]           list or export an independent example
+  example [ID] [--routes] [--out story.json] list or export an independent example
   review draft.json|story.json|design.json --out review.json [--against previous.design.json] [--view preview.html]
   approve review.json --out design.json     only after author acceptance
   build design.json --out world.json [--view scene.html]
   inspect world.json [--id ID | --audit | --why RECORD] [--site SITE] [--phase ID]
+  inspect world.json --routes [--id PATTERN] [--site SITE]
   check FILE.json                          world, design, draft, review or story
   viewer world.json --out scene.html        offline HTML
-  demo [ID] --out scene.html                all examples if no ID
+  demo [ID] [--routes] --out scene.html     default collection or route studies
   --replace on JSON only with a matching approved predecessor. Use fresh filenames for HTML.
 Форматы 1.7 остаются в world.py и strataweft-3d-1.7.html.`;
 function parse(argv){
@@ -26,7 +28,7 @@ function parse(argv){
  for(let i=0;i<argv.length;i++){
    const key=argv[i];
    if(!key.startsWith('--'))a.push(key);
-   else if(['--en','--help','--replace','--audit','--version','--concepts','--inheritance'].includes(key))opts[key.slice(2)]=true;
+   else if(['--en','--help','--replace','--audit','--version','--concepts','--inheritance','--routes'].includes(key))opts[key.slice(2)]=true;
    else if(['--out','--title','--id','--phase','--chapter','--lens','--against','--why','--site','--seed','--view','--limit'].includes(key)){
      check(argv[i+1]&&!argv[i+1].startsWith('--'),key,'Требуется значение / Missing value');opts[key.slice(2)]=argv[++i];
    }else check(false,key,'Неизвестный флаг / Unknown option');
@@ -62,9 +64,14 @@ function write(files,replace=false,prior=null,input=null){
  }
  return [...used];
 }
-function example(id){
- const m=asset('../examples/index').find(x=>x.id===id);
+function collection(routes=false){return asset(routes?'../examples/routes':'../examples/index')}
+function manifest(id){
+ const m=collection().find(x=>x.id===id)||collection(true).find(x=>x.id===id);
  check(m,id,'Нет такого примера / Unknown example');
+ return m;
+}
+function example(id){
+ const m=manifest(id);
  const s=asset('../examples/'+m.story);
  if(m.patch){
    const p=m.patch.path.split('.'),k=p.pop(),o=p.reduce((x,key)=>x[key],s);
@@ -73,13 +80,25 @@ function example(id){
  }
  return s;
 }
-function demos(id){
- return asset('../examples/index').filter(r=>!id||r.id===id).map(r=>{
+function demos(id,routes=false){
+ return (id?[manifest(id)]:collection(routes)).map(r=>{
    const w=build(approve(review(example(r.id))));
    return {...w,label:r.label};
  });
 }
 function catalog(L,term,o){
+ if(o.routes){
+   const {patterns,vocabulary,traits}=L.topology;
+   if(o.audit)return {library:L.lock.topology,patterns:patterns.length,families:[...new Set(patterns.map(r=>r.family))],
+     conditions:Object.keys(vocabulary).length,traits:Object.keys(traits).length};
+   if(o.concepts)return {traits,vocabulary};
+   if(o.id){
+     const row=patterns.find(r=>r.id===o.id);
+     check(row,o.id,'Неизвестный приём / Unknown pattern');return row;
+   }
+   return patterns.filter(r=>!term||JSON.stringify(r).toLowerCase().includes(term.toLowerCase()))
+     .map(({id,family,slot,title})=>({id,family,slot,title}));
+ }
  if(o.inheritance)return L.inheritance;
  if(o.concepts){
    const E=require('./evidence'),needle=(term||'').toLowerCase();
@@ -113,11 +132,11 @@ function main(argv){
  if(cmd==='movement')return log(require('./traversal').exercise());
  if(cmd==='catalog')return log(catalog(L,a.slice(1).join(' '),o));
  if(cmd==='example'){
-   if(!input)return log(asset('../examples/index').map(({id,label})=>({id,label})));
+   if(!input)return log(collection(o.routes).map(({id,label})=>({id,label})));
    const s=example(input);
    return log(o.out?write([[o.out,s]]):s);
  }
- if(cmd==='demo')return log(write([[o.out,html(demos(input))]]));
+ if(cmd==='demo')return log(write([[o.out,html(demos(input,o.routes))]]));
  check(input,'input',help);
  if(cmd==='interview'){
    const draft=propose(fs.readFileSync(input,'utf8').replace(/^\ufeff/,''),{language:o.en?'en':'ru',seed:o.seed==null?37:Number(o.seed),title:o.title});
@@ -137,7 +156,7 @@ function main(argv){
    }
    return log({proposal:write(files,false,null,input),questions:proposal.brief.questions,conflicts:proposal.conflicts,resolutions:proposal.resolutions,
       assessment:proposal.brief.review,suggestions:proposal.brief.suggestions,assumptions:proposal.brief.assumptions,phases:proposal.geometries,protection:proposal.protection,
-      diff:proposal.changes,unapplied:proposal.unapplied,approved:false});
+      routes:proposal.brief.routes,diff:proposal.changes,unapplied:proposal.unapplied,approved:false});
  }
  if(cmd==='approve'){
    const design=approve(data);
@@ -153,6 +172,10 @@ function main(argv){
    if(cmd==='viewer')return log(write([[o.out,html([data])]],false,null,input));
    const s=o.phase?data.snapshots.find(x=>x.phase.id===o.phase):data.snapshots.at(-1);
    check(s,o.phase,'Неизвестный период / Unknown phase');
+   if(o.routes){
+     check(data.exploration?.phase===s.phase.id,'routes','Выберите игровой срез 2.3 / Choose a playable 2.3 snapshot');
+     return log(require('./route-compile').describe(data.exploration,o.site,o.id));
+   }
     if(o.why){
       const why=require('./explain');
       const site=o.site||s.sites[0].id;

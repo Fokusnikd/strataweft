@@ -10,7 +10,7 @@ const {compile}=require(scripts+'compile');
 const {specimen}=require('./coverage');
 function context(){
  const code=['scripts/motion.js','viewer/raster.js','viewer/mesh.js','viewer/session.js'].map(p=>fs.readFileSync(path.join(__dirname,base,p),'utf8')).join('\n');
- const core=vm.runInNewContext(code+'\n;({Studio,Session,Motion})',Object.create(null));
+ const core=vm.runInNewContext(code+'\n;({Studio,Session,Motion,Draw3D})',Object.create(null));
  return core;
 }
 function test(){

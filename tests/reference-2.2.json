@@ -1,0 +1,486 @@
+{
+  "version": "2.2.0",
+  "library": {
+    "version": "2.2.0",
+    "compiler": "12a95056e2d5cea1fadb97cc099307b75149a7de3218ce16acbb2a11aebdb881",
+    "library": "f3b1fdc5e20188c470602f0167a55f6348290e6d1ce7c020fe4fc83acd99f6ee"
+  },
+  "items": {
+    "cups": {
+      "source": "8846e45aeb715b30feb5c2e4ca44a4b8da39e99f621e364ed2637524c463c815",
+      "narrative": "b0cf301bb559db134c889a2c6655a8d61f7915cca8a345acb22c9171098c1d48",
+      "snapshots": [
+        {
+          "phase": "forge",
+          "history": "ad86f11eb5975569a2a6007299d3a2fc9124a7b7a9c378026a7363b5e8c6dc47",
+          "geometry": "a34fa398da02d410f8a06930dd73ddd886c1b34049b5e34118afa066e138fabe",
+          "objects": 39,
+          "parts": 1138
+        },
+        {
+          "phase": "closure",
+          "history": "63e6f0f1d8e9bfaf3e0de423e12e220f49e7ae2f4ad441f12c833ad857d76b19",
+          "geometry": "9be71829f6d33f18c40834c3686de2823f6f8a4a4f3fa9dc3a94fc1722ad1388",
+          "objects": 64,
+          "parts": 1294
+        },
+        {
+          "phase": "vow",
+          "history": "e3cd6d653119e8d1fba9ce3591d6f942cf398c770680033f2f910c83aeb4a994",
+          "geometry": "1fd7479577a4b49ca71b8e4d851f44d1288a4c654c74eaca5b142d59184c669b",
+          "objects": 94,
+          "parts": 2038
+        },
+        {
+          "phase": "shrine",
+          "history": "fb16fc6e42a17a2c4aef70db1df3bdeec2bbcf50a7ecb8ad35bc1dfd08240d8a",
+          "geometry": "f9fa0a15825bd1b4b95d6e4ecebc3f13f4f6c1cc55717da6aba2b87fa242eddd",
+          "objects": 114,
+          "parts": 2862
+        },
+        {
+          "phase": "court",
+          "history": "5263cbd1bb5e6446c385765142b1ff6fdfed9f58847516f6babdaf1acba2e98e",
+          "geometry": "99d3e70ed2fdb512221ab51b8a1191cae3ff742d2b2bbe5fbfd0fd47209ae81e",
+          "objects": 170,
+          "parts": 3448
+        },
+        {
+          "phase": "breach",
+          "history": "ba856b72516747623aaaae60142d07edca1847a5d60d87272f9cd75a20a38c27",
+          "geometry": "0f8b1e2fe35c75b655914c160c646c22c2dbb38d744c655dca1a8deac5e0bd29",
+          "objects": 160,
+          "parts": 3463
+        }
+      ],
+      "walks": [
+        436.6111,
+        302.3874
+      ],
+      "trials": [
+        {
+          "via": "bridge",
+          "closed": "channel",
+          "distance": 274.1227,
+          "controls": [
+            "use:sluice",
+            "use:valve"
+          ],
+          "unsafe": 0
+        },
+        {
+          "via": "channel",
+          "closed": "bridge",
+          "distance": 302.6138,
+          "controls": [
+            "use:sluice",
+            "use:valve"
+          ],
+          "unsafe": 0
+        }
+      ]
+    },
+    "river": {
+      "source": "319b1ca11f37f4cde900486babab2eaac6dc5e58f7a6e30e9708d746110af1aa",
+      "narrative": "4e781c0a25cabc3c46b593ffd25d8b957c1f66cb05d1b720baee303c7190c275",
+      "snapshots": [
+        {
+          "phase": "grid",
+          "history": "d4207facad35645767180e30ebfbc498d682d294a0297e2ad2051b779a05271a",
+          "geometry": "8ff1fd10f9959212052b2ae16eb43e644f904e16b8b162ca4673be2ac73e01be",
+          "objects": 98,
+          "parts": 1722
+        },
+        {
+          "phase": "ruin",
+          "history": "65bad9a85d8c821f2f3e0efd7b15ae182db4adcb5982edcda44dae0c9e4b5374",
+          "geometry": "a26817acff066b4c253d45863de6e7fb5587c39b1ee8752890e7297537fd16df",
+          "objects": 50,
+          "parts": 1240
+        },
+        {
+          "phase": "now",
+          "history": "c96ff6f8fb5ae20869e92ccab7c7c0eb7639c82006c621130b802cf9903a47aa",
+          "geometry": "e89d5b7f8ba8d2c0024a6c40cfc3cefeba0b605d870c6ae73eac8407e867854d",
+          "objects": 95,
+          "parts": 1660
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "permit": {
+      "source": "415b9d6edc68fc818467f94403f98174f414df414791c19ec2d31f8c9c9edb7e",
+      "narrative": "4e781c0a25cabc3c46b593ffd25d8b957c1f66cb05d1b720baee303c7190c275",
+      "snapshots": [
+        {
+          "phase": "grid",
+          "history": "d4207facad35645767180e30ebfbc498d682d294a0297e2ad2051b779a05271a",
+          "geometry": "8ff1fd10f9959212052b2ae16eb43e644f904e16b8b162ca4673be2ac73e01be",
+          "objects": 98,
+          "parts": 1722
+        },
+        {
+          "phase": "ruin",
+          "history": "65bad9a85d8c821f2f3e0efd7b15ae182db4adcb5982edcda44dae0c9e4b5374",
+          "geometry": "a26817acff066b4c253d45863de6e7fb5587c39b1ee8752890e7297537fd16df",
+          "objects": 50,
+          "parts": 1240
+        },
+        {
+          "phase": "now",
+          "history": "c96ff6f8fb5ae20869e92ccab7c7c0eb7639c82006c621130b802cf9903a47aa",
+          "geometry": "0fec6470833cefd6c5fb354d90e68ce75233ad8d83bf5cb8748c6a9f21421079",
+          "objects": 92,
+          "parts": 1612
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "dry": {
+      "source": "921dd06da576d6dd85814e85f7820acb2df50399aea1253d4eb095e7917f7794",
+      "narrative": "4e781c0a25cabc3c46b593ffd25d8b957c1f66cb05d1b720baee303c7190c275",
+      "snapshots": [
+        {
+          "phase": "grid",
+          "history": "d4207facad35645767180e30ebfbc498d682d294a0297e2ad2051b779a05271a",
+          "geometry": "5f7bc9ab03debe2c147c13c7a316c5bf31940aa0038368a5fae11caca4c6e3aa",
+          "objects": 98,
+          "parts": 1720
+        },
+        {
+          "phase": "ruin",
+          "history": "65bad9a85d8c821f2f3e0efd7b15ae182db4adcb5982edcda44dae0c9e4b5374",
+          "geometry": "46d4d3cd74eb066e8c12998c030c408366216ff830b0c5d4e1cfbb8804cef42c",
+          "objects": 50,
+          "parts": 1238
+        },
+        {
+          "phase": "now",
+          "history": "c96ff6f8fb5ae20869e92ccab7c7c0eb7639c82006c621130b802cf9903a47aa",
+          "geometry": "56d28ab8011df39c6d7ea4a9f9112341d9cc7788eea8061fbc71ac7616be18d7",
+          "objects": 95,
+          "parts": 1658
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "valley": {
+      "source": "63fbe5feab7511ef8ad8a13957ebd4b4743b04bb4d089b0c0556ed669f963d4e",
+      "narrative": "a778449530a8f5f121d59a712d1e09238a6fccbaec564b5fd010a74bc84af7e9",
+      "snapshots": [
+        {
+          "phase": "law",
+          "history": "ea81f68aa58b0509e4605964cddc81325c1822062012406c3d09f350c12476b5",
+          "geometry": "5d61e137c95417dfa7d1e27824762d58feb7aa6eafd5372d0cbf6c5b84d0a26f",
+          "objects": 70,
+          "parts": 949
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "gardens": {
+      "source": "cb77e66c7d1b2ee6bba0cf1b0bde87a245e52f959b2282f17159932f45b3ae48",
+      "narrative": "a778449530a8f5f121d59a712d1e09238a6fccbaec564b5fd010a74bc84af7e9",
+      "snapshots": [
+        {
+          "phase": "law",
+          "history": "ea81f68aa58b0509e4605964cddc81325c1822062012406c3d09f350c12476b5",
+          "geometry": "fa3755f427ac72441bd941258380546880b6a4fbbee70d31f8294d8171d207ac",
+          "objects": 68,
+          "parts": 963
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "court": {
+      "source": "128fdc4ef42a4af30dcf042b192006f68769bcc83d3ad1a6f11ddd1392efd9e4",
+      "narrative": "a778449530a8f5f121d59a712d1e09238a6fccbaec564b5fd010a74bc84af7e9",
+      "snapshots": [
+        {
+          "phase": "law",
+          "history": "ea81f68aa58b0509e4605964cddc81325c1822062012406c3d09f350c12476b5",
+          "geometry": "a01d73f55b5258cf82d7483a2df2ace0d0452e61aa4e057442df42ba3836cc25",
+          "objects": 68,
+          "parts": 938
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "enclosure": {
+      "source": "4bb7a326ffd7a19ed7e4a8105f1e736a9f258d95a45b3b772375e431e4e8490e",
+      "narrative": "3f927724c605136a1c962a413e2423c33ac5dcbb900805151d70e560306e6488",
+      "snapshots": [
+        {
+          "phase": "first",
+          "history": "8b4d92884ac0cd75f82cf1ff845a73d1ead4cb086d849b8b333dcc1e9dbfe4e1",
+          "geometry": "5f680edde014dd510020f6dc1186e44bf4bf0d2e18a82dbbb04a88c882d1066a",
+          "objects": 12,
+          "parts": 575
+        },
+        {
+          "phase": "court",
+          "history": "714da5d6035a35366c0748d486be3d0420947935263c6b2d5321ae77b9abe0c5",
+          "geometry": "d29e0b2342cfddd1c3091128c0471e721119c66ce20057ea7dfd55bd35bb46f0",
+          "objects": 17,
+          "parts": 638
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "embassy": {
+      "source": "2b7d71d753dad868cc10cd79f9c0f0e24d7f95e30d15a2cd17e0cdccecdef7b8",
+      "narrative": "2ca9fe131a181e2c5b24bed15183b50d0fccdb4d803d438442c9b8ba441e2a37",
+      "snapshots": [
+        {
+          "phase": "court",
+          "history": "6c7af7fd884af72cc8f4efcdb6d46948fca252450c01459666c1b59bd46b6a0e",
+          "geometry": "2ccd431bde59beb4b47b8e9541381c04bd5b844d8516d3144e6b150354f905ba",
+          "objects": 19,
+          "parts": 617
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "ridge": {
+      "source": "7bc8e98204df20d252302f65dfa1fe0f362180372747ecb3c5eebfcee85fb9a1",
+      "narrative": "1df475ce2746eb27cea8fc4e74d1bcbd86d22f05d821b276ec5a9fad500970b3",
+      "snapshots": [
+        {
+          "phase": "first",
+          "history": "613c3c1af243999b40a2f2f55fe3814ffd45b0f00c6205ffab027f7f685899b5",
+          "geometry": "86ace03bd21b4579f287903de8f67e75634b4bd74eaedcfeffbb285ca9c9354b",
+          "objects": 29,
+          "parts": 466
+        },
+        {
+          "phase": "court",
+          "history": "84c2efb69c1bb37dd759ed1b2610e424070f94f1b8b75a81d9b7e21ab11e773e",
+          "geometry": "c3ce475573177f945cb9b2a1105af64ab7194be0233f662d2638596d8695462d",
+          "objects": 31,
+          "parts": 474
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "marsh": {
+      "source": "d45373c1ff784e36d00a550604108255e86ab8fd3d80d7938274d1cd69e75632",
+      "narrative": "b61dbf7863aff7d610dc8a63bd3ad81e3ad58cff9fc7924039ecd54dff2848ef",
+      "snapshots": [
+        {
+          "phase": "first",
+          "history": "76e02bb72094faf8c5a1aae30b03f291803e59cc63852a13549b618185e26527",
+          "geometry": "797f168c2b4adc2758c7209d32bff411ecb94c4f368ebb6aaa919d6216df6810",
+          "objects": 14,
+          "parts": 809
+        },
+        {
+          "phase": "court",
+          "history": "0f3e6249c622c134710bd82d5dc5d328290a70e6c7cc51a91e346bc5a22cbeb6",
+          "geometry": "39296b58f18d762984bee93d65d412837a99415ea89bfdf6f988bc18c533e4bf",
+          "objects": 17,
+          "parts": 887
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "quarry": {
+      "source": "465515166514ce8a066d14bfb5475a755e55866ce175076fd565f8a5d12b52ac",
+      "narrative": "979b0498772e3801a8744e0b4532006327b54f29a199d89136e7d8c8f5686d82",
+      "snapshots": [
+        {
+          "phase": "sheds",
+          "history": "147b17a41bcc6b6ca1f60cf8e6602a6105728533e43749c4b1ec7a60c0c05f67",
+          "geometry": "f8541f7e0168b4cd5e1b4d79aa3826c6a2e16eddd33baeae1b2ab397e29a6174",
+          "objects": 60,
+          "parts": 1013
+        },
+        {
+          "phase": "charter",
+          "history": "0c18df0d4ef37ce766cdb5040c641e616b8152ddc45c9fa6ef2c9c0dba72d26e",
+          "geometry": "2dbe2c2e664d91fc632eea21827d1f2a5b76273d29d1b27321447134538d9e1f",
+          "objects": 73,
+          "parts": 1420
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "salt": {
+      "source": "0c1872e5abdd619e121c1669416d960cbe42c7b0258dd78b5fa9c5f18e13827a",
+      "narrative": "3171cdebe5cfae250208b0ec1064533f41d3267396bda809cca66d226c89c7d5",
+      "snapshots": [
+        {
+          "phase": "gift",
+          "history": "f260909362e74a0c7f2a0c3b7b01246f157b96d3ac8a99981aea3ff530522785",
+          "geometry": "8244531317f3f36c37e5acf0b463f4c21890c836fa230b6d03d7670dfd8b971c",
+          "objects": 59,
+          "parts": 1437
+        },
+        {
+          "phase": "ration",
+          "history": "37725ac10e4eaf6eeac202e3b35f24d2d812177b78644c56f4c8929e8726aeb6",
+          "geometry": "d9517a08471fbeb1c915fc4d578b1243f41e9c931f3d50f58b5be5d0a20a9ddb",
+          "objects": 60,
+          "parts": 1408
+        }
+      ],
+      "walks": [
+        350.858
+      ],
+      "trials": []
+    },
+    "voice": {
+      "source": "d6a9b9b4baa39554b2e85a0649b7d2eafd31e112613a8a91e0ac99a5150a504b",
+      "narrative": "26d60a5c2a7457cba9a745267daf6843802683fd2cfba482dc98ebf993ec6c5e",
+      "snapshots": [
+        {
+          "phase": "network",
+          "history": "ddc07702c9e35e17ad8d3b46839b6f90766d7ef22e254a751ba31fa436ddd984",
+          "geometry": "eb92f508c835d287e5ee58df26073fec4d2fa3b5cb37550de8fd45744c77e53b",
+          "objects": 131,
+          "parts": 2657
+        },
+        {
+          "phase": "break",
+          "history": "b82c7279b6502646071c9ff0574e439f0c28d0c73eecec30646285a8032317de",
+          "geometry": "91c1d4173fadcabc64dcf9f69a1151a6114a48ed6d57a6b0329b27120626ca37",
+          "objects": 81,
+          "parts": 2020
+        },
+        {
+          "phase": "oath",
+          "history": "8889aa1a3ae7266ee988370c39152e32ee76d05bfd950b8e0a00ac1f3727b71b",
+          "geometry": "c49eb0889ff73957d56bb1991d33462f6008e84a4418fdeb3276779bc8bb2322",
+          "objects": 124,
+          "parts": 2391
+        }
+      ],
+      "walks": [
+        250.4911
+      ],
+      "trials": []
+    },
+    "relic": {
+      "source": "932ca2cd5551cbff24b09eef5bb4132d1f0b6d9afb369ac387b48888a96a4f7c",
+      "narrative": "26d60a5c2a7457cba9a745267daf6843802683fd2cfba482dc98ebf993ec6c5e",
+      "snapshots": [
+        {
+          "phase": "network",
+          "history": "ddc07702c9e35e17ad8d3b46839b6f90766d7ef22e254a751ba31fa436ddd984",
+          "geometry": "eb92f508c835d287e5ee58df26073fec4d2fa3b5cb37550de8fd45744c77e53b",
+          "objects": 131,
+          "parts": 2657
+        },
+        {
+          "phase": "break",
+          "history": "b82c7279b6502646071c9ff0574e439f0c28d0c73eecec30646285a8032317de",
+          "geometry": "91c1d4173fadcabc64dcf9f69a1151a6114a48ed6d57a6b0329b27120626ca37",
+          "objects": 81,
+          "parts": 2020
+        },
+        {
+          "phase": "oath",
+          "history": "a641549cc5c0783418fe74c526513b5e7eb59890c3c0d7675c2c8ae56c33b22d",
+          "geometry": "060638eeb7ea27271f76775f844e4251e9546f1914be92b42c75248830d810ed",
+          "objects": 119,
+          "parts": 2230
+        }
+      ],
+      "walks": [
+        252.8921
+      ],
+      "trials": []
+    },
+    "orchards": {
+      "source": "4d1920327d2f3523ff8ba3f129e303a99447c78225a61d5946ce0a212cc9b57b",
+      "narrative": "85c88f2c46dcde31df3d64e1a7bfed416e7b7c1540686d72824bf371080fd501",
+      "snapshots": [
+        {
+          "phase": "gather",
+          "history": "4f8eefffbc79a0c485dc4e1d2b480a435e31c890aa5cb25281cc4273c6486df9",
+          "geometry": "fdcc7e6dd61de6cdc0f5487aebb61b940ab913e4e4537652ac761f95d05e9f69",
+          "objects": 135,
+          "parts": 3333
+        }
+      ],
+      "walks": [
+        376.6217,
+        481.9769
+      ],
+      "trials": [
+        {
+          "via": "route.1",
+          "closed": "bypass",
+          "distance": 376.7789,
+          "controls": [
+            "use:goal"
+          ],
+          "unsafe": 0
+        },
+        {
+          "via": "bypass",
+          "closed": "route.1",
+          "distance": 482.0724,
+          "controls": [
+            "use:goal"
+          ],
+          "unsafe": 0
+        }
+      ]
+    },
+    "ford": {
+      "source": "40e8651955193af815a1b21538e988c6a8c077388f8f5e3cae212144b77f42ab",
+      "narrative": "9d2cc39e2a3bd3e395d8672094cf0079783072815e1983ef50df73e662cc1a06",
+      "snapshots": [
+        {
+          "phase": "court",
+          "history": "ab537e7b33f26ccc23a5d0ab9ac57e12f5e9e48b258cdccd073ea9b6177d987e",
+          "geometry": "7a988adc493ac869c8a455b9cf3e8af9b70056795021877e173edbe9c8125765",
+          "objects": 81,
+          "parts": 1727
+        },
+        {
+          "phase": "oath",
+          "history": "1bd6479ab07ebf6b4c852a2353f257b4dc2f39487cf92c0f2d08e268c029f81c",
+          "geometry": "06deb472748608e3c27d5c2b59db579e2408b53c8b55db6b517646d28f564f8c",
+          "objects": 83,
+          "parts": 1737
+        }
+      ],
+      "walks": [],
+      "trials": []
+    },
+    "bell": {
+      "source": "326bd43f0b63ff034c28d10ae289b9279dcaf4f2a8117da025969574851aca8e",
+      "narrative": "c645c2c22180fa4443061f5ee110c3d4a900a18fa72b693df0d832313f036721",
+      "snapshots": [
+        {
+          "phase": "watch",
+          "history": "ed3df4d4417a590a5de1d9b38f27584ea64685e34795f4afa92f6c4c016b08fe",
+          "geometry": "579db938a5112605270721fd3e9784086511c6cc972fdbe8edcb489edc925ec2",
+          "objects": 49,
+          "parts": 651
+        },
+        {
+          "phase": "loss",
+          "history": "ebf2fbc04a6a3520712d816e3638c7098c8fff5666dd3deb598e6e93a90c531e",
+          "geometry": "b81793cec5f58ed1f99a61f5f9a321ace4eb990792001efbe0df92318d0fe679",
+          "objects": 48,
+          "parts": 631
+        }
+      ],
+      "walks": [],
+      "trials": []
+    }
+  }
+}

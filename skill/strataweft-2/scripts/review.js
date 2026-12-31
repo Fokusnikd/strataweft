@@ -64,7 +64,13 @@ function checkWorld(w,exercise=true){
         walk.end(w.mission?.goal);
       }
     }
-    report.push({id:s.phase.id,entities:Object.keys(s.entities).length,paths:s.edges.length,parts:s.parts.length,actions:flags.size,surfaces});
+    let routes;
+    if(w.exploration&&i===w.snapshots.length-1){
+      check(w.exploration.phase===s.phase.id&&w.exploration.library===w.lock.topology,s.phase.id,'Срез и версия маршрутов / Route version mismatch');
+      const r=exercise?require('./route-compile').recheck(s,w.exploration):w.exploration.summary;
+      routes={status:r.status,verified:r.verified.length,states:r.worldStates,local:r.localStates,shortcuts:r.shortcuts};
+    }else check(!w.lock.topology||!w.signature||i!==w.snapshots.length-1,'routes','Нет проверки маршрутов / Missing route proof');
+    report.push({id:s.phase.id,entities:Object.keys(s.entities).length,paths:s.edges.length,parts:s.parts.length,actions:flags.size,surfaces,...routes?{routes}:{}});
   }
   return report;
 }
@@ -93,12 +99,17 @@ function fingerprint(world){
     const shapes=Object.create(null);
     for(const p of s.parts)(shapes[p.owner]??=[]).push(p);
     for(const p of s.terrain)(shapes[p.owner]??=[]).push(p);
-    return Object.values(s.entities).map(e=>{
+    const rows=Object.values(s.entities).map(e=>{
       const props={...e};delete props.children;
       const data={record:digest(props),geometry:digest(shapes[e.id]||[]),paths:digest(s.edges.filter(y=>y.owner===e.id)),
         use:digest(Object.values(s.actions).filter(y=>y.owner===e.id))};
       return [s.phase.id+'/'+e.id,data];
     });
+    if(world.exploration?.phase===s.phase.id)for(const r of [world.exploration.main,...world.exploration.districts]){
+      rows.push(['exploration/routes:'+(r.id||r.site),{record:digest([r.plan,r.traits,r.exception,r.elements]),
+        geometry:digest([r.nodes,r.parts,r.terrain]),paths:digest([r.initial,r.edges,r.finish]),use:digest([r.marks,r.training])}]);
+    }
+    return rows;
   }));
 }
 function compare(old,newer){
@@ -142,6 +153,10 @@ function retain(previous,next){
         touched.push({path:k,before:old[key],after:target[key]});
       }
     }
+  }
+  if(previous.exploration){
+    next.exploration??={};
+    keepFields(previous.exploration,next.exploration,'exploration',['facts','abilities']);
   }
   for(const z of previous.sites){
     const target=next.sites.find(a=>a.id===z.id);
@@ -217,15 +232,21 @@ function review(input,prior=null,L=library()){
   let world,geometries,placement;
   if(!conflicts.length){
     const inspect=()=>{
-      placement=require('./revision').inherit(s,prior,L);
-      const w=compile(s,L,placement);
-      return {world:w,geometries:checkWorld(w)};
+      const saved=require('./revision').inherit(s,prior,L);
+      return require('./route-repair').solve(s,L,saved,project=>{
+        const w=compile(s,L,project);
+        const geometries=checkWorld(w);
+        placement=project;
+        return {world:w,geometries};
+      });
     };
     ({world,geometries}=adapt.physical(s,L,resolutions,conflicts,inspect));
   }
   if(world)conflicts.push(...require('./decisions').obligations(s,world,L));
   const info=brief(s,draft?{...draft,answers}:null,L,answers);
   info.suggestions=suggestions;
+  const routes=world?.exploration;
+  if(routes)info.routes=require('./route-compile').describe(routes);
   if(world?.meaning)info.review=require('./ledger').report(world);
   if(conflicts.length){
     const preview=adapt.inspection(s,conflicts,L);
@@ -275,7 +296,7 @@ function approve(proposal,L=library()){
   const world=compile(source,L,proposal.placement);
   check(digest(world)===geometryDigest,'geometry','Предпросмотр устарел / Review changed');
   const design={schema:kind('design'),source,authored:proposal.authored,resolutions:proposal.resolutions,answers,chosen,decisions,unapplied,assumptions:proposal.brief.assumptions,
-    suggestions:proposal.brief.suggestions,lock,geometryDigest,replaces,placement:proposal.placement,layout:world.layout,summary:fingerprint(world)};
+    suggestions:proposal.brief.suggestions,routes:proposal.brief.routes,lock,geometryDigest,replaces,placement:proposal.placement,layout:world.layout,summary:fingerprint(world)};
   design.signature=seal(design);return design;
 }
 function build(design,L=library()){

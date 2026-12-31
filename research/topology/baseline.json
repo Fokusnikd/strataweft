@@ -1,0 +1,982 @@
+{
+  "baseline": "v2.2.0",
+  "revision": "976fe3aa0e0e76a218baaad81647db870a308c56",
+  "paths": {
+    "legacy": "legacy/skill/strataweft/assets/evidence.json",
+    "wayfinding": "skill/strataweft-2/assets/wayfinding.json",
+    "context": "skill/strataweft-2/assets/rules.json"
+  },
+  "areas": [
+    {
+      "row": "ds.01",
+      "oldName": "Northern Undead Asylum",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.asylum",
+      "observations": [
+        "ds.asylum.flight",
+        "ds.asylum.boulder",
+        "ds.asylum.return"
+      ]
+    },
+    {
+      "row": "ds.02",
+      "oldName": "Firelink Shrine",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "dm0",
+      "area": "ds.firelink",
+      "observations": [
+        "ds.firelink.spokes",
+        "ds.firelink.nest"
+      ]
+    },
+    {
+      "row": "ds.03",
+      "oldName": "Undead Burg",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_undead_burg",
+      "area": "ds.burg",
+      "observations": [
+        "ds.burg.ladder",
+        "ds.burg.bridge"
+      ]
+    },
+    {
+      "row": "ds.04",
+      "oldName": "Undead Parish",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "dm1",
+      "area": "ds.parish",
+      "observations": [
+        "ds.parish.portcullis",
+        "ds.parish.elevator"
+      ]
+    },
+    {
+      "row": "ds.05",
+      "oldName": "Lower Undead Burg",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_depths",
+      "area": "ds.lower",
+      "observations": [
+        "ds.lower.basement",
+        "ds.lower.aqueduct"
+      ]
+    },
+    {
+      "row": "ds.06",
+      "oldName": "The Depths",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_depths",
+      "area": "ds.depths",
+      "observations": [
+        "ds.depths.kitchen",
+        "ds.depths.slide"
+      ]
+    },
+    {
+      "row": "ds.07",
+      "oldName": "Blighttown",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.blight",
+      "observations": [
+        "ds.blight.wheel",
+        "ds.blight.hollow"
+      ]
+    },
+    {
+      "row": "ds.08",
+      "oldName": "Quelaag's Domain",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.quelaag",
+      "observations": [
+        "ds.quelaag.shrine"
+      ]
+    },
+    {
+      "row": "ds.09",
+      "oldName": "The Great Hollow",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.hollow",
+      "observations": [
+        "ds.hollow.branches",
+        "ds.hollow.descent"
+      ]
+    },
+    {
+      "row": "ds.10",
+      "oldName": "Ash Lake",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_ash_lake",
+      "area": "ds.ash",
+      "observations": [
+        "ds.ash.shore"
+      ]
+    },
+    {
+      "row": "ds.11",
+      "oldName": "Darkroot Garden",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_darkroot_garden",
+      "area": "ds.garden",
+      "observations": [
+        "ds.garden.crest",
+        "ds.garden.fire"
+      ]
+    },
+    {
+      "row": "ds.12",
+      "oldName": "Darkroot Basin",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_darkroot_basin",
+      "area": "ds.basin",
+      "observations": [
+        "ds.basin.tower",
+        "ds.basin.cave"
+      ]
+    },
+    {
+      "row": "ds.13",
+      "oldName": "Valley of Drakes",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_valley_of_drakes",
+      "area": "ds.valley",
+      "observations": [
+        "ds.valley.junction",
+        "ds.valley.ladder"
+      ]
+    },
+    {
+      "row": "ds.14",
+      "oldName": "New Londo Ruins",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "dsalt0",
+      "area": "ds.londo",
+      "observations": [
+        "ds.londo.drain",
+        "ds.londo.skip",
+        "ds.londo.gate",
+        "ds.londo.outlet"
+      ]
+    },
+    {
+      "row": "ds.15",
+      "oldName": "The Abyss",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.abyss",
+      "observations": [
+        "ds.abyss.floor",
+        "ds.abyss.rest"
+      ]
+    },
+    {
+      "row": "ds.16",
+      "oldName": "The Catacombs",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.catacombs",
+      "observations": [
+        "ds.catacombs.spikes",
+        "ds.catacombs.warning",
+        "ds.catacombs.fall"
+      ]
+    },
+    {
+      "row": "ds.17",
+      "oldName": "Tomb of the Giants",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_tomb_of_the_giants",
+      "area": "ds.tomb",
+      "observations": [
+        "ds.tomb.ledge",
+        "ds.tomb.lamp"
+      ]
+    },
+    {
+      "row": "ds.18",
+      "oldName": "Sen's Fortress",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.sen",
+      "observations": [
+        "ds.sen.boulder",
+        "ds.sen.fill",
+        "ds.sen.cage"
+      ]
+    },
+    {
+      "row": "ds.19",
+      "oldName": "Anor Londo",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.anor",
+      "observations": [
+        "ds.anor.rafters",
+        "ds.anor.rotor"
+      ]
+    },
+    {
+      "row": "ds.20",
+      "oldName": "Painted World of Ariamis",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_painted_world_of_ariamis",
+      "area": "ds.painting",
+      "observations": [
+        "ds.painting.frame",
+        "ds.painting.valve",
+        "ds.painting.statue"
+      ]
+    },
+    {
+      "row": "ds.21",
+      "oldName": "The Duke's Archives",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.archives",
+      "observations": [
+        "ds.archives.key",
+        "ds.archives.stairs",
+        "ds.archives.shelf"
+      ]
+    },
+    {
+      "row": "ds.22",
+      "oldName": "Crystal Cave",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_crystal_cave",
+      "area": "ds.cave",
+      "observations": [
+        "ds.cave.snow",
+        "ds.cave.marker"
+      ]
+    },
+    {
+      "row": "ds.23",
+      "oldName": "Demon Ruins",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "ds1",
+      "area": "ds.demon",
+      "observations": [
+        "ds.demon.cool",
+        "ds.demon.fog"
+      ]
+    },
+    {
+      "row": "ds.24",
+      "oldName": "Lost Izalith",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_lost_izalith",
+      "area": "ds.izalith",
+      "observations": [
+        "ds.izalith.rank",
+        "ds.izalith.tower"
+      ]
+    },
+    {
+      "row": "ds.25",
+      "oldName": "Kiln of the First Flame",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_kiln_of_the_first_flame",
+      "area": "ds.kiln",
+      "observations": [
+        "ds.kiln.ending"
+      ]
+    },
+    {
+      "row": "ds.26",
+      "oldName": "Oolacile Sanctuary",
+      "oldScope": "selected route/state",
+      "oldEdition": "DLC",
+      "oldSource": "area_oolacile_sanctuary",
+      "area": "ds.sanctuary",
+      "observations": [
+        "ds.sanctuary.buffer"
+      ]
+    },
+    {
+      "row": "ds.27",
+      "oldName": "Royal Wood",
+      "oldScope": "selected route/state",
+      "oldEdition": "DLC",
+      "oldSource": "darea0",
+      "area": "ds.wood",
+      "observations": [
+        "ds.wood.lift"
+      ]
+    },
+    {
+      "row": "ds.28",
+      "oldName": "Oolacile Township",
+      "oldScope": "index only",
+      "oldEdition": "DLC",
+      "oldSource": "ds1",
+      "area": "ds.township",
+      "observations": [
+        "ds.township.light",
+        "ds.township.gazebo"
+      ]
+    },
+    {
+      "row": "ds.29",
+      "oldName": "Chasm of the Abyss",
+      "oldScope": "selected route/state",
+      "oldEdition": "DLC",
+      "oldSource": "area_chasm_of_the_abyss",
+      "area": "ds.chasm",
+      "observations": [
+        "ds.chasm.cat"
+      ]
+    },
+    {
+      "row": "bb.01",
+      "oldName": "Hunter's Dream",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "areaB1",
+      "area": "bb.dream",
+      "observations": [
+        "bb.dream.stones"
+      ]
+    },
+    {
+      "row": "bb.02",
+      "oldName": "Central Yharnam",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "bbw0",
+      "area": "bb.central",
+      "observations": [
+        "bb.central.lamp",
+        "bb.central.house",
+        "bb.central.coffins"
+      ]
+    },
+    {
+      "row": "bb.03",
+      "oldName": "Cathedral Ward",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "barea1",
+      "area": "bb.ward",
+      "observations": [
+        "bb.ward.emblem",
+        "bb.ward.tomb",
+        "bb.ward.phrase"
+      ]
+    },
+    {
+      "row": "bb.04",
+      "oldName": "Upper Cathedral Ward",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_upper_cathedral_ward",
+      "area": "bb.upper",
+      "observations": [
+        "bb.upper.key"
+      ]
+    },
+    {
+      "row": "bb.05",
+      "oldName": "Old Yharnam",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "areaB1",
+      "area": "bb.old",
+      "observations": [
+        "bb.old.first",
+        "bb.old.second",
+        "bb.old.cover"
+      ]
+    },
+    {
+      "row": "bb.06",
+      "oldName": "Hemwick Charnel Lane",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_hemwick_charnel_lane",
+      "area": "bb.hemwick",
+      "observations": [
+        "bb.hemwick.lift",
+        "bb.hemwick.crossing"
+      ]
+    },
+    {
+      "row": "bb.07",
+      "oldName": "Forsaken Castle Cainhurst",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "areaB1",
+      "area": "bb.cainhurst",
+      "observations": [
+        "bb.cainhurst.window",
+        "bb.cainhurst.crown"
+      ]
+    },
+    {
+      "row": "bb.08",
+      "oldName": "Forbidden Woods",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "areaB1",
+      "area": "bb.woods",
+      "observations": [
+        "bb.woods.branch",
+        "bb.woods.gate"
+      ]
+    },
+    {
+      "row": "bb.09",
+      "oldName": "Byrgenwerth",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_byrgenwerth",
+      "area": "bb.college",
+      "observations": [
+        "bb.college.lunarium"
+      ]
+    },
+    {
+      "row": "bb.10",
+      "oldName": "Yahar'gul, Unseen Village",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "bbalt1",
+      "area": "bb.village",
+      "observations": [
+        "bb.village.cell",
+        "bb.village.bowl"
+      ]
+    },
+    {
+      "row": "bb.11",
+      "oldName": "Lecture Building",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "area_lecture_building",
+      "area": "bb.lecture",
+      "observations": [
+        "bb.lecture.lower",
+        "bb.lecture.upper"
+      ]
+    },
+    {
+      "row": "bb.12",
+      "oldName": "Nightmare Frontier",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "areaB1",
+      "area": "bb.frontier",
+      "observations": [
+        "bb.frontier.swamp"
+      ]
+    },
+    {
+      "row": "bb.13",
+      "oldName": "Nightmare of Mensis",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "areaB1",
+      "area": "bb.mensis",
+      "observations": [
+        "bb.mensis.loft",
+        "bb.mensis.brain"
+      ]
+    },
+    {
+      "row": "bb.14",
+      "oldName": "Hunter's Nightmare",
+      "oldScope": "index only",
+      "oldEdition": "DLC",
+      "oldSource": "areaB1",
+      "area": "bb.hunters",
+      "observations": [
+        "bb.hunters.eye"
+      ]
+    },
+    {
+      "row": "bb.15",
+      "oldName": "Research Hall",
+      "oldScope": "index only",
+      "oldEdition": "DLC",
+      "oldSource": "areaB1",
+      "area": "bb.research",
+      "observations": [
+        "bb.research.stairs",
+        "bb.research.altar",
+        "bb.research.key"
+      ]
+    },
+    {
+      "row": "bb.16",
+      "oldName": "Fishing Hamlet",
+      "oldScope": "index only",
+      "oldEdition": "DLC",
+      "oldSource": "areaB1",
+      "area": "bb.hamlet",
+      "observations": [
+        "bb.hamlet.ladder",
+        "bb.hamlet.well",
+        "bb.hamlet.hut"
+      ]
+    },
+    {
+      "row": "qd.01",
+      "oldName": "Isle of Neasied",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "webgame0",
+      "area": "qd.isle",
+      "observations": [
+        "qd.isle.wood",
+        "qd.isle.later",
+        "qd.isle.well"
+      ]
+    },
+    {
+      "row": "qd.02",
+      "oldName": "Obmuer Temple",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "qm0",
+      "area": "qd.temple",
+      "observations": [
+        "qd.temple.slates",
+        "qd.temple.beacon"
+      ]
+    },
+    {
+      "row": "qd.03",
+      "oldName": "Tower of Knowledge",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "areaQ3",
+      "area": "qd.tower",
+      "observations": [
+        "qd.tower.gems",
+        "qd.tower.pit",
+        "qd.tower.skull",
+        "qd.tower.upper",
+        "qd.tower.keeper",
+        "qd.tower.books",
+        "qd.tower.align",
+        "qd.tower.plaques"
+      ]
+    },
+    {
+      "row": "qd.04",
+      "oldName": "Deimpo Mausoleum",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "webgame0",
+      "area": "qd.deimpo",
+      "observations": [
+        "qd.deimpo.bridge",
+        "qd.deimpo.lever",
+        "qd.deimpo.tunnel"
+      ]
+    },
+    {
+      "row": "qd.05",
+      "oldName": "Ancient World",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "webgame0",
+      "area": "qd.ancient",
+      "observations": [
+        "qd.ancient.stations",
+        "qd.ancient.terrace"
+      ]
+    },
+    {
+      "row": "qd.06",
+      "oldName": "Ventilation Shaft",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "webgame0",
+      "area": "qd.shaft",
+      "observations": [
+        "qd.shaft.lip",
+        "qd.shaft.tunnel"
+      ]
+    },
+    {
+      "row": "qd.07",
+      "oldName": "Siraatsu Castle",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "area_siraatsu-castle",
+      "area": "qd.castle",
+      "observations": [
+        "qd.castle.suits",
+        "qd.castle.watch"
+      ]
+    },
+    {
+      "row": "qd.08",
+      "oldName": "Underworld",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "qi5",
+      "area": "qd.underworld",
+      "observations": [
+        "qd.underworld.false"
+      ]
+    },
+    {
+      "row": "qd.09",
+      "oldName": "Forgotten Dungeon",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "qi5",
+      "area": "qd.prison",
+      "observations": [
+        "qd.prison.upper",
+        "qd.prison.lift",
+        "qd.prison.hole",
+        "qd.prison.cells"
+      ]
+    },
+    {
+      "row": "qd.10",
+      "oldName": "Record of Sin",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "qi5",
+      "area": "qd.record",
+      "observations": [
+        "qd.record.orbs",
+        "qd.record.roots"
+      ]
+    },
+    {
+      "row": "qd.11",
+      "oldName": "Rotting Cavern",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "area_rotting-cavern",
+      "area": "qd.rot",
+      "observations": [
+        "qd.rot.echo",
+        "qd.rot.egg"
+      ]
+    },
+    {
+      "row": "qd.12",
+      "oldName": "Verdant Hollow",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "qi5",
+      "area": "qd.hollow",
+      "observations": [
+        "qd.hollow.grotto",
+        "qd.hollow.shrine"
+      ]
+    },
+    {
+      "row": "qd.13",
+      "oldName": "Puwema's Temple",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "qi5",
+      "area": "qd.puwema",
+      "observations": [
+        "qd.puwema.lens",
+        "qd.puwema.six"
+      ]
+    },
+    {
+      "row": "qd.14",
+      "oldName": "Petrified Garden",
+      "oldScope": "area description",
+      "oldEdition": "base",
+      "oldSource": "qi5",
+      "area": "qd.garden",
+      "observations": [
+        "qd.garden.slots",
+        "qd.garden.alcove"
+      ]
+    },
+    {
+      "row": "qd.15",
+      "oldName": "Umbada's Islet",
+      "oldScope": "index only",
+      "oldEdition": "base",
+      "oldSource": "qi5",
+      "area": "qd.islet",
+      "observations": [
+        "qd.islet.cross",
+        "qd.islet.keys",
+        "qd.islet.sight",
+        "qd.islet.rim"
+      ]
+    },
+    {
+      "row": "sk.01",
+      "oldName": "Ashina Reservoir",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "areaS8",
+      "area": "sk.reservoir",
+      "observations": [
+        "sk.reservoir.house",
+        "sk.reservoir.passage",
+        "sk.reservoir.scale"
+      ]
+    },
+    {
+      "row": "sk.02",
+      "oldName": "Ashina Outskirts",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "areaS11",
+      "area": "sk.outskirts",
+      "observations": [
+        "sk.outskirts.gap",
+        "sk.outskirts.cave",
+        "sk.outskirts.valley"
+      ]
+    },
+    {
+      "row": "sk.03",
+      "oldName": "Hirata Estate",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "sHirata",
+      "area": "sk.hirata",
+      "observations": [
+        "sk.hirata.island",
+        "sk.hirata.chimney",
+        "sk.hirata.porch",
+        "sk.hirata.temple",
+        "sk.hirata.again"
+      ]
+    },
+    {
+      "row": "sk.04",
+      "oldName": "Ashina Castle",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "sw0",
+      "area": "sk.castle",
+      "observations": [
+        "sk.castle.roofs",
+        "sk.castle.dojo"
+      ]
+    },
+    {
+      "row": "sk.05",
+      "oldName": "Ashina Castle • invaded",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "sw3",
+      "area": "sk.castle",
+      "observations": [
+        "sk.castle.raid"
+      ]
+    },
+    {
+      "row": "sk.06",
+      "oldName": "Abandoned Dungeon",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "areaS3",
+      "area": "sk.dungeon",
+      "observations": [
+        "sk.dungeon.waterway",
+        "sk.dungeon.well"
+      ]
+    },
+    {
+      "row": "sk.07",
+      "oldName": "Senpou Temple",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "sSenpou",
+      "area": "sk.senpou",
+      "observations": [
+        "sk.senpou.beam",
+        "sk.senpou.branch",
+        "sk.senpou.kite"
+      ]
+    },
+    {
+      "row": "sk.08",
+      "oldName": "Ashina Depths",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "areaS0",
+      "area": "sk.depths",
+      "observations": [
+        "sk.depths.fall",
+        "sk.depths.pool",
+        "sk.depths.seal"
+      ]
+    },
+    {
+      "row": "sk.09",
+      "oldName": "Sunken Valley",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "areaS2",
+      "area": "sk.sunken",
+      "observations": [
+        "sk.sunken.gaps",
+        "sk.sunken.key"
+      ]
+    },
+    {
+      "row": "sk.10",
+      "oldName": "Fountainhead Palace",
+      "oldScope": "selected route/state",
+      "oldEdition": "base",
+      "oldSource": "areaS9",
+      "area": "sk.fountain",
+      "observations": [
+        "sk.fountain.bridge",
+        "sk.fountain.tree",
+        "sk.fountain.cave",
+        "sk.fountain.feed"
+      ]
+    }
+  ],
+  "legacyRules": [
+    {
+      "id": "ground.rest",
+      "mode": "logic",
+      "effect": "safe shelf"
+    },
+    {
+      "id": "hub.levels",
+      "mode": "space",
+      "effect": "overpass"
+    },
+    {
+      "id": "return.release",
+      "mode": "logic",
+      "effect": "return gate"
+    },
+    {
+      "id": "water.open",
+      "mode": "logic",
+      "effect": "sluice"
+    },
+    {
+      "id": "layer.echo",
+      "mode": "author",
+      "effect": "persistent landmark"
+    },
+    {
+      "id": "reveal.late",
+      "mode": "author",
+      "effect": "silhouette"
+    },
+    {
+      "id": "house.cross",
+      "mode": "space",
+      "effect": "side entry"
+    },
+    {
+      "id": "lock.identity",
+      "mode": "logic",
+      "effect": "lock"
+    },
+    {
+      "id": "move.landing",
+      "mode": "logic",
+      "effect": "landing"
+    },
+    {
+      "id": "look.beacon",
+      "mode": "space",
+      "effect": "landmark"
+    },
+    {
+      "id": "reward.side",
+      "mode": "space",
+      "effect": "cache"
+    },
+    {
+      "id": "move.drop",
+      "mode": "logic",
+      "effect": "safe shelf"
+    },
+    {
+      "id": "secret.teach",
+      "mode": "space",
+      "effect": "panel"
+    },
+    {
+      "id": "inspect.floor",
+      "mode": "display",
+      "effect": "floor filter"
+    }
+  ],
+  "wayfinding": [
+    "crossing.reveal",
+    "route.latch",
+    "route.pause",
+    "route.lower",
+    "route.height",
+    "secret.seam",
+    "depth.read",
+    "route.gallery"
+  ],
+  "context": [
+    "repair.open",
+    "repair.house",
+    "water.convey",
+    "water.loss",
+    "time.common",
+    "care.shared",
+    "witness.water",
+    "fabric.fill",
+    "fabric.clear",
+    "fabric.reopen",
+    "fabric.over",
+    "fabric.patch",
+    "vow.path",
+    "vow.scale",
+    "route.slope",
+    "route.bank",
+    "roof.snow",
+    "roof.heat",
+    "guild.sign",
+    "testimony.old",
+    "vow.walk",
+    "keep.old",
+    "keep.corner",
+    "keep.guest",
+    "keep.ridge",
+    "keep.wharf",
+    "keep.stop"
+  ]
+}

@@ -1,4 +1,6 @@
-# Strataweft 2.2.0
+# Strataweft 2.3.0
+
+**Локальная версия в разработке.** Откройте [руководство по пяти примерам](skill/strataweft-2/references/routes.ru.md). Выполните из корня проекта `node skill/strataweft-2/scripts/world.js demo --routes --out routes.html`. Откройте файл и выберите **Анализ**. Отключите умение или действие и сравните пути. Публичные ссылки на сайт и скачивание ниже ведут к 2.2.0.
 
 [English](README.md) · [Демонстрационный сайт](https://fokusnikd.github.io/strataweft/?lang=ru) · [Скачать автономный комплект](https://github.com/Fokusnikd/strataweft/releases/download/v2.2.0/strataweft-2.2.0-offline.zip) · [Руководство](docs/guide.ru.md) · [Что нового](CHANGELOG.ru.md)
 

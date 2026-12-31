@@ -1,0 +1,2756 @@
+{
+  "game": "ds",
+  "indexSources": [
+    "ref.t8hzog",
+    "ref.1tw84hx",
+    "ref.vcj1or"
+  ],
+  "areas": [
+    {
+      "id": "ds.asylum",
+      "name": {
+        "en": "Northern Undead Asylum",
+        "ru": "Северное Прибежище нежити"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.111tcfw",
+        "ref.7fv4hz"
+      ]
+    },
+    {
+      "id": "ds.firelink",
+      "name": {
+        "en": "Firelink Shrine",
+        "ru": "Храм Огня"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.92y08f",
+        "ref.7fv4hz"
+      ]
+    },
+    {
+      "id": "ds.burg",
+      "name": {
+        "en": "Undead Burg",
+        "ru": "Город Нежити"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1mpoot5"
+      ]
+    },
+    {
+      "id": "ds.lower",
+      "name": {
+        "en": "Lower Undead Burg",
+        "ru": "Нижний Город Нежити"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1mpoot5"
+      ]
+    },
+    {
+      "id": "ds.parish",
+      "name": {
+        "en": "Undead Parish",
+        "ru": "Уезд Нежити"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.mu10si"
+      ]
+    },
+    {
+      "id": "ds.depths",
+      "name": {
+        "en": "The Depths",
+        "ru": "Глубины"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.y7xwln"
+      ]
+    },
+    {
+      "id": "ds.blight",
+      "name": {
+        "en": "Blighttown",
+        "ru": "Чумной Город"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1uqc5mj",
+        "ref.1iva7xh"
+      ]
+    },
+    {
+      "id": "ds.quelaag",
+      "name": {
+        "en": "Quelaag's Domain",
+        "ru": "Владения Квилег"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.135ovig",
+        "ref.riocko"
+      ]
+    },
+    {
+      "id": "ds.hollow",
+      "name": {
+        "en": "The Great Hollow",
+        "ru": "Полость"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.18iyg10"
+      ]
+    },
+    {
+      "id": "ds.ash",
+      "name": {
+        "en": "Ash Lake",
+        "ru": "Озеро Золы"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.14gij1x"
+      ]
+    },
+    {
+      "id": "ds.garden",
+      "name": {
+        "en": "Darkroot Garden",
+        "ru": "Сад Тёмных Корней"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.bw5nf5",
+        "ref.riocko"
+      ]
+    },
+    {
+      "id": "ds.basin",
+      "name": {
+        "en": "Darkroot Basin",
+        "ru": "Озеро Тёмных Корней"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.gwzpol"
+      ]
+    },
+    {
+      "id": "ds.valley",
+      "name": {
+        "en": "Valley of Drakes",
+        "ru": "Долина Драконов"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1o5m199"
+      ]
+    },
+    {
+      "id": "ds.londo",
+      "name": {
+        "en": "New Londo Ruins",
+        "ru": "Руины Нового Лондо"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.w49352",
+        "ref.1o8v0y3",
+        "ref.1qanc4f"
+      ]
+    },
+    {
+      "id": "ds.abyss",
+      "name": {
+        "en": "The Abyss",
+        "ru": "Бездна"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.15rq6ad",
+        "ref.1o8v0y3",
+        "ref.1qanc4f"
+      ]
+    },
+    {
+      "id": "ds.catacombs",
+      "name": {
+        "en": "The Catacombs",
+        "ru": "Катакомбы"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.5812y6",
+        "ref.xlu0us"
+      ]
+    },
+    {
+      "id": "ds.tomb",
+      "name": {
+        "en": "Tomb of the Giants",
+        "ru": "Склеп Великанов"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1032bba"
+      ]
+    },
+    {
+      "id": "ds.sen",
+      "name": {
+        "en": "Sen's Fortress",
+        "ru": "Крепость Сена"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.t0ppm",
+        "ref.jd728o"
+      ]
+    },
+    {
+      "id": "ds.anor",
+      "name": {
+        "en": "Anor Londo",
+        "ru": "Анор Лондо"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.ha40um"
+      ]
+    },
+    {
+      "id": "ds.painting",
+      "name": {
+        "en": "Painted World of Ariamis",
+        "ru": "Нарисованный мир Ариамиса"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1w1kfum"
+      ]
+    },
+    {
+      "id": "ds.archives",
+      "name": {
+        "en": "The Duke's Archives",
+        "ru": "Архивы Герцога"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1l1s5i4",
+        "ref.3hqhs9"
+      ]
+    },
+    {
+      "id": "ds.cave",
+      "name": {
+        "en": "Crystal Cave",
+        "ru": "Кристальный грот"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1cugeax"
+      ]
+    },
+    {
+      "id": "ds.demon",
+      "name": {
+        "en": "Demon Ruins",
+        "ru": "Руины Демонов"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1pkj7q6"
+      ]
+    },
+    {
+      "id": "ds.izalith",
+      "name": {
+        "en": "Lost Izalith",
+        "ru": "Забытый Изалит"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.uthwoz",
+        "ref.riocko",
+        "ref.u4co9w"
+      ]
+    },
+    {
+      "id": "ds.altar",
+      "name": {
+        "en": "Firelink Altar",
+        "ru": "Алтарь Огня"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1rums90"
+      ]
+    },
+    {
+      "id": "ds.kiln",
+      "name": {
+        "en": "Kiln of the First Flame",
+        "ru": "Горнило Первого Пламени"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.12sdgi8"
+      ]
+    },
+    {
+      "id": "ds.sanctuary-garden",
+      "name": {
+        "en": "Sanctuary Garden",
+        "ru": "Сад Святилища"
+      },
+      "edition": "aota",
+      "coverage": "sampled",
+      "sources": [
+        "ref.kbzryd"
+      ]
+    },
+    {
+      "id": "ds.sanctuary",
+      "name": {
+        "en": "Oolacile Sanctuary",
+        "ru": "Святилище Олачиля"
+      },
+      "edition": "aota",
+      "coverage": "sampled",
+      "sources": [
+        "ref.16swvmg"
+      ]
+    },
+    {
+      "id": "ds.wood",
+      "name": {
+        "en": "Royal Wood",
+        "ru": "Королевский лес"
+      },
+      "edition": "aota",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1tiwety"
+      ]
+    },
+    {
+      "id": "ds.township",
+      "name": {
+        "en": "Oolacile Township",
+        "ru": "Посёлок Олачиль"
+      },
+      "edition": "aota",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1po9zsc"
+      ]
+    },
+    {
+      "id": "ds.chasm",
+      "name": {
+        "en": "Chasm of the Abyss",
+        "ru": "Ущелье Бездны"
+      },
+      "edition": "aota",
+      "coverage": "sampled",
+      "sources": [
+        "ref.aj93qa"
+      ]
+    },
+    {
+      "id": "ds.arena",
+      "name": {
+        "en": "Battle of Stoicism",
+        "ru": "Битва стоиков"
+      },
+      "edition": "aota",
+      "coverage": "sampled",
+      "sources": [
+        "ref.12s1xvx"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "ds.asylum.flight",
+      "area": "ds.asylum",
+      "from": {
+        "ru": "двор",
+        "en": "courtyard"
+      },
+      "to": {
+        "ru": "боковой коридор",
+        "en": "side corridor"
+      },
+      "vertical": "flat",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [
+        "gate-shut"
+      ],
+      "observed": {
+        "ru": "Во дворе можно уйти в боковую дверь. За беглецом створка закрывается и отрезает преследование.",
+        "en": "A side door offers escape from the arena and closes once the player crosses it."
+      },
+      "patterns": [
+        "commit",
+        "earned-exit"
+      ],
+      "sources": [
+        "ref.111tcfw"
+      ]
+    },
+    {
+      "id": "ds.asylum.boulder",
+      "area": "ds.asylum",
+      "from": {
+        "ru": "лестница",
+        "en": "stairs"
+      },
+      "to": {
+        "ru": "камера рыцаря",
+        "en": "knight cell"
+      },
+      "vertical": "up",
+      "role": "reveal",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "rock-released"
+        ]
+      ],
+      "changes": [
+        "wall-broken"
+      ],
+      "observed": {
+        "ru": "Скатившийся по лестнице шар пробивает стену у её подножия. В знакомой точке появляется комната рыцаря.",
+        "en": "The rolling trap breaches the stair foot, revealing a knight in an adjoining cell."
+      },
+      "patterns": [
+        "breach"
+      ],
+      "sources": [
+        "ref.111tcfw"
+      ]
+    },
+    {
+      "id": "ds.asylum.return",
+      "area": "ds.asylum",
+      "from": {
+        "ru": "гнездо",
+        "en": "nest"
+      },
+      "to": {
+        "ru": "прежняя арена",
+        "en": "former arena"
+      },
+      "vertical": "down",
+      "role": "revisit",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "nest-used",
+          "floor-crossed"
+        ]
+      ],
+      "changes": [
+        "floor-broken"
+      ],
+      "observed": {
+        "ru": "При возвращении через гнездо середина уже знакомого двора проваливается на нижний этаж.",
+        "en": "Returning via the nest turns the centre of the old arena into a drop to a lower encounter."
+      },
+      "patterns": [
+        "changed-floor",
+        "release-floor"
+      ],
+      "sources": [
+        "ref.111tcfw",
+        "ref.92y08f"
+      ]
+    },
+    {
+      "id": "ds.firelink.spokes",
+      "area": "ds.firelink",
+      "from": {
+        "ru": "костёр",
+        "en": "fire"
+      },
+      "to": {
+        "ru": "уезд, акведук, кладбище, руины",
+        "en": "parish, aqueduct, graveyard, ruins"
+      },
+      "vertical": "mixed",
+      "role": "hub",
+      "returnPath": "both",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "У общего огня расходятся верхняя дорога, кладбище и спуск к руинам. Позднее церковный лифт меняет роль двора.",
+        "en": "A common fire connects an uphill road, graves and a descent to ruins. The parish lift changes the court on return."
+      },
+      "patterns": [
+        "hub",
+        "tiers"
+      ],
+      "sources": [
+        "ref.92y08f",
+        "ref.1tw84hx"
+      ]
+    },
+    {
+      "id": "ds.firelink.nest",
+      "area": "ds.firelink",
+      "from": {
+        "ru": "церковный лифт",
+        "en": "church lift"
+      },
+      "to": {
+        "ru": "воронье гнездо",
+        "en": "crow nest"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "lift-active"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Сход с движущейся платформы до конечной остановки выводит к опоре, откуда можно добраться до гнезда.",
+        "en": "Leaving the lift between stops gives access to a support and eventually the crow's nest."
+      },
+      "patterns": [
+        "mid-exit",
+        "perch"
+      ],
+      "sources": [
+        "ref.92y08f",
+        "ref.7fv4hz"
+      ]
+    },
+    {
+      "id": "ds.burg.ladder",
+      "area": "ds.burg",
+      "from": {
+        "ru": "лестница у моста",
+        "en": "bridge stairs"
+      },
+      "to": {
+        "ru": "костёр",
+        "en": "bonfire"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "bridge-side"
+        ]
+      ],
+      "changes": [
+        "ladder-down"
+      ],
+      "observed": {
+        "ru": "Снизу виден конец недоступной лестницы. Спустив её со стороны моста, игрок возвращается прямо к огню.",
+        "en": "A ladder seen from the fire can be kicked down from the bridge stairs to close the loop."
+      },
+      "patterns": [
+        "latch",
+        "climb-line"
+      ],
+      "sources": [
+        "ref.1mpoot5"
+      ]
+    },
+    {
+      "id": "ds.burg.bridge",
+      "area": "ds.burg",
+      "from": {
+        "ru": "подступ к мосту",
+        "en": "bridge approach"
+      },
+      "to": {
+        "ru": "уезд",
+        "en": "parish"
+      },
+      "vertical": "stacked",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Вместо открытого пролёта под драконом можно уйти под мост и подняться к приходу с другой стороны.",
+        "en": "The exposed deck and the passage underneath offer different approaches to the parish."
+      },
+      "patterns": [
+        "over-under",
+        "exposure"
+      ],
+      "sources": [
+        "ref.1mpoot5",
+        "ref.mu10si"
+      ]
+    },
+    {
+      "id": "ds.lower.basement",
+      "area": "ds.lower",
+      "from": {
+        "ru": "мост с драконом",
+        "en": "dragon bridge"
+      },
+      "to": {
+        "ru": "нижняя улица",
+        "en": "lower street"
+      },
+      "vertical": "down",
+      "role": "lock",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "basement-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Найденный позже ключ заставляет вспомнить запертую дверь у начала моста. За ней начинается спуск в отдельный квартал.",
+        "en": "A basement key gives a remembered door at the bridge a new role as the descent to a second district."
+      },
+      "patterns": [
+        "deferred-door"
+      ],
+      "sources": [
+        "ref.1mpoot5"
+      ]
+    },
+    {
+      "id": "ds.lower.aqueduct",
+      "area": "ds.lower",
+      "from": {
+        "ru": "коридор торговки",
+        "en": "merchant corridor"
+      },
+      "to": {
+        "ru": "акведук у Храма Огня",
+        "en": "Firelink aqueduct"
+      },
+      "vertical": "flat",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "lower-side"
+        ]
+      ],
+      "changes": [
+        "gate-open"
+      ],
+      "observed": {
+        "ru": "У торговки подземный коридор упирается в обратную сторону решётки знакомого водовода. Открытие связывает квартал с храмом.",
+        "en": "The merchant passage reaches the back of the aqueduct grille, opening a direct return to the shrine."
+      },
+      "patterns": [
+        "latch",
+        "service"
+      ],
+      "sources": [
+        "ref.1mpoot5"
+      ]
+    },
+    {
+      "id": "ds.parish.portcullis",
+      "area": "ds.parish",
+      "from": {
+        "ru": "двор с вепрем",
+        "en": "boar court"
+      },
+      "to": {
+        "ru": "другая сторона ворот",
+        "en": "far side of gate"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "loop",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Можно успеть за ворота до их падения. При опущенной решётке остаётся обход через помещения сбоку.",
+        "en": "Beat the closing portcullis or take the side rooms around the shut gate."
+      },
+      "patterns": [
+        "timed-gate",
+        "bypass"
+      ],
+      "sources": [
+        "ref.mu10si"
+      ]
+    },
+    {
+      "id": "ds.parish.elevator",
+      "area": "ds.parish",
+      "from": {
+        "ru": "церковь",
+        "en": "church"
+      },
+      "to": {
+        "ru": "Храм Огня",
+        "en": "Firelink"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "parish-side"
+        ]
+      ],
+      "changes": [
+        "lift-active"
+      ],
+      "observed": {
+        "ru": "Из церкви кабина спускается прямо в раннее убежище. Знакомые этажи оказываются гораздо ближе, чем казалось по длине обхода.",
+        "en": "A church lift folds a long approach back onto the early refuge, exposing vertical proximity."
+      },
+      "patterns": [
+        "lift-loop"
+      ],
+      "sources": [
+        "ref.mu10si"
+      ]
+    },
+    {
+      "id": "ds.depths.kitchen",
+      "area": "ds.depths",
+      "from": {
+        "ru": "стол мясника",
+        "en": "butcher table"
+      },
+      "to": {
+        "ru": "уступ с крысой",
+        "en": "rat ledge"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "crates-cleared"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За ящиками у рабочего стола находится провал. Он выводит на уступ над залом большой крысы.",
+        "en": "A concealed chute behind the butcher's workspace lands above the giant rat chamber."
+      },
+      "patterns": [
+        "drop-cover",
+        "service"
+      ],
+      "sources": [
+        "ref.y7xwln"
+      ]
+    },
+    {
+      "id": "ds.depths.slide",
+      "area": "ds.depths",
+      "from": {
+        "ru": "наклонный сток",
+        "en": "sloping drain"
+      },
+      "to": {
+        "ru": "нижняя канализация",
+        "en": "lower sewers"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Смещение к левому краю стока даёт иной выход при спуске и позволяет миновать опасный нижний участок.",
+        "en": "Keeping to the left edge of the spillway changes the landing and bypasses the lower hazard."
+      },
+      "patterns": [
+        "split-slide"
+      ],
+      "sources": [
+        "ref.y7xwln"
+      ]
+    },
+    {
+      "id": "ds.blight.wheel",
+      "area": "ds.blight",
+      "from": {
+        "ru": "болото",
+        "en": "swamp"
+      },
+      "to": {
+        "ru": "выход в долину",
+        "en": "valley exit"
+      },
+      "vertical": "up",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "От болота можно подняться по движущимся площадкам колеса и лестницам к долине. Возвращение по верхним лесам необязательно.",
+        "en": "Wheel platforms and ladders connect the swamp to the valley without retracing the upper scaffold route."
+      },
+      "patterns": [
+        "moving-step",
+        "climb-line",
+        "bypass"
+      ],
+      "sources": [
+        "ref.1uqc5mj",
+        "ref.1o5m199"
+      ]
+    },
+    {
+      "id": "ds.blight.hollow",
+      "area": "ds.blight",
+      "from": {
+        "ru": "дерево на болоте",
+        "en": "swamp tree"
+      },
+      "to": {
+        "ru": "дупло",
+        "en": "hollow trunk"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "first-wall",
+          "second-wall"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Первая стена в корне прячет сундук. Следующая стена за добычей скрывает вход в целую область.",
+        "en": "The first false wall conceals a chest. Another behind the reward conceals an entire region."
+      },
+      "patterns": [
+        "double-secret"
+      ],
+      "sources": [
+        "ref.1uqc5mj",
+        "ref.1iva7xh"
+      ]
+    },
+    {
+      "id": "ds.quelaag.shrine",
+      "area": "ds.quelaag",
+      "from": {
+        "ru": "лестница у колокола",
+        "en": "bell stair"
+      },
+      "to": {
+        "ru": "боковое святилище",
+        "en": "side sanctuary"
+      },
+      "vertical": "down",
+      "role": "reveal",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "wall-hit"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Под площадкой колокола ложная стена отделяет убежище с костром и хранительницей от дороги в руины.",
+        "en": "Below the bell, an illusory partition hides a keeper and fire beside the route to the ruins."
+      },
+      "patterns": [
+        "hidden-retreat"
+      ],
+      "sources": [
+        "ref.135ovig",
+        "ref.riocko"
+      ]
+    },
+    {
+      "id": "ds.hollow.branches",
+      "area": "ds.hollow",
+      "from": {
+        "ru": "верхние корни",
+        "en": "upper roots"
+      },
+      "to": {
+        "ru": "полка на ветвях",
+        "en": "branch shelf"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "К части поперечных корней нужно спрыгнуть сверху. Целью становится видимая ветвь, а не самое дно дерева.",
+        "en": "Some branches are reached by dropping from higher roots onto an intermediate shelf."
+      },
+      "patterns": [
+        "drop-cover",
+        "perch"
+      ],
+      "sources": [
+        "ref.18iyg10"
+      ]
+    },
+    {
+      "id": "ds.hollow.descent",
+      "area": "ds.hollow",
+      "from": {
+        "ru": "сплетение корней",
+        "en": "root canopy"
+      },
+      "to": {
+        "ru": "нижние корни",
+        "en": "lower roots"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Чередование ветвей и пар лестниц даёт точки смены направления при спуске внутри ствола.",
+        "en": "Root paths alternate with ladders, changing direction at successive layers inside the trunk."
+      },
+      "patterns": [
+        "tiers",
+        "climb-line"
+      ],
+      "sources": [
+        "ref.18iyg10"
+      ]
+    },
+    {
+      "id": "ds.ash.shore",
+      "area": "ds.ash",
+      "from": {
+        "ru": "выход из дупла",
+        "en": "hollow exit"
+      },
+      "to": {
+        "ru": "каменный дракон",
+        "en": "stone dragon"
+      },
+      "vertical": "flat",
+      "role": "detour",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Длинный необязательный берег заканчивается у дракона. По концам участка есть места отдыха.",
+        "en": "A long optional shore ends at the dragon, with rest points near both ends."
+      },
+      "patterns": [
+        "terminus",
+        "refuge"
+      ],
+      "sources": [
+        "ref.14gij1x",
+        "ref.1tw84hx"
+      ]
+    },
+    {
+      "id": "ds.garden.crest",
+      "area": "ds.garden",
+      "from": {
+        "ru": "вход в сад",
+        "en": "garden entrance"
+      },
+      "to": {
+        "ru": "глубина леса",
+        "en": "forest interior"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "crest"
+        ],
+        [
+          "waterfall-ladder"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Платная печать открывает прямой вход. К той же стороне леса ведёт подъём у водопада со стороны озера.",
+        "en": "The crest buys a direct entrance. A waterfall ladder from the lake reaches the forest from behind."
+      },
+      "patterns": [
+        "price-bypass",
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.bw5nf5"
+      ]
+    },
+    {
+      "id": "ds.garden.fire",
+      "area": "ds.garden",
+      "from": {
+        "ru": "дверь с гербом",
+        "en": "crest door"
+      },
+      "to": {
+        "ru": "скрытая передышка",
+        "en": "hidden rest"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "wall-hit"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Костёр за стеной стоит рядом с заметной запертой дверью. Поиск у препятствия вознаграждается местом отдыха.",
+        "en": "A rest spot behind a false wall rewards inspection beside a conspicuously locked door."
+      },
+      "patterns": [
+        "hidden-retreat",
+        "threshold-cache"
+      ],
+      "sources": [
+        "ref.bw5nf5",
+        "ref.riocko"
+      ]
+    },
+    {
+      "id": "ds.basin.tower",
+      "area": "ds.basin",
+      "from": {
+        "ru": "озеро",
+        "en": "lake"
+      },
+      "to": {
+        "ru": "башня города",
+        "en": "burg tower"
+      },
+      "vertical": "up",
+      "role": "lock",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "tower-key"
+        ],
+        [
+          "master-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Ключ от подвала и отмычка открывают один и тот же путь через башню. Это две возможности открыть одну дверь.",
+        "en": "A basement key and the master key open the same tower route. Two credentials share one physical doorway."
+      },
+      "patterns": [
+        "substitute"
+      ],
+      "sources": [
+        "ref.gwzpol"
+      ]
+    },
+    {
+      "id": "ds.basin.cave",
+      "area": "ds.basin",
+      "from": {
+        "ru": "пещера у озера",
+        "en": "basin cave"
+      },
+      "to": {
+        "ru": "долина",
+        "en": "valley"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Пещера у края чаши содержит спуск в долину. Переход меняет и высоту, и адрес выхода.",
+        "en": "A lift inside the basin cave connects the lip of the hollow to the valley below."
+      },
+      "patterns": [
+        "lift-loop"
+      ],
+      "sources": [
+        "ref.gwzpol"
+      ]
+    },
+    {
+      "id": "ds.valley.junction",
+      "area": "ds.valley",
+      "from": {
+        "ru": "долина",
+        "en": "valley"
+      },
+      "to": {
+        "ru": "озеро, Чумной город, Новый Лондо",
+        "en": "Basin, Blighttown, New Londo"
+      },
+      "vertical": "mixed",
+      "role": "hub",
+      "returnPath": "both",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Узкая долина связывает вход в лес, болотные леса и ворота руин. Её ценность меняется по мере открытия соседних проходов.",
+        "en": "A narrow valley links the forest lift, swamp exit and ruins gate. Its value grows as neighbouring connections unlock."
+      },
+      "patterns": [
+        "connector"
+      ],
+      "sources": [
+        "ref.1o5m199",
+        "ref.1tw84hx",
+        "ref.gwzpol"
+      ]
+    },
+    {
+      "id": "ds.valley.ladder",
+      "area": "ds.valley",
+      "from": {
+        "ru": "ворота с драконами",
+        "en": "drake gate"
+      },
+      "to": {
+        "ru": "площадка с кольцом",
+        "en": "ring platform"
+      },
+      "vertical": "up",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Подъём за кольцом у ворот быстро уводит от опасности внизу. Обратный спуск возвращает в ту же опасную точку.",
+        "en": "A ladder offers rapid escape to a ring, but descent returns to the same exposed foot."
+      },
+      "patterns": [
+        "exposed-return"
+      ],
+      "sources": [
+        "ref.1o5m199"
+      ]
+    },
+    {
+      "id": "ds.londo.drain",
+      "area": "ds.londo",
+      "from": {
+        "ru": "верхние руины",
+        "en": "upper ruins"
+      },
+      "to": {
+        "ru": "нижние улицы",
+        "en": "lower streets"
+      },
+      "vertical": "down",
+      "role": "switch",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "seal-key"
+        ]
+      ],
+      "changes": [
+        "drained"
+      ],
+      "observed": {
+        "ru": "Рычаг в башне осушает руины. Одно действие открывает улицы внизу и меняет связь с долиной.",
+        "en": "A tower control drains the ruins, exposing lower streets and a connection to the valley."
+      },
+      "patterns": [
+        "drain",
+        "common-control"
+      ],
+      "sources": [
+        "ref.w49352",
+        "ref.1o8v0y3",
+        "ref.1qanc4f"
+      ]
+    },
+    {
+      "id": "ds.londo.skip",
+      "area": "ds.londo",
+      "from": {
+        "ru": "верхний уступ",
+        "en": "upper ledge"
+      },
+      "to": {
+        "ru": "нижние руины",
+        "en": "lower ruins"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "drained"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После осушения с верхних улиц можно срезать путь вниз. Видимый уступ приобретает новую функцию.",
+        "en": "After drainage a drop from the upper route becomes a shortcut to the lower streets."
+      },
+      "patterns": [
+        "drop-after",
+        "state-bypass"
+      ],
+      "sources": [
+        "ref.w49352"
+      ]
+    },
+    {
+      "id": "ds.londo.gate",
+      "area": "ds.londo",
+      "from": {
+        "ru": "долина",
+        "en": "valley"
+      },
+      "to": {
+        "ru": "верхняя дверь",
+        "en": "upper door"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "valley-key"
+        ],
+        [
+          "master-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У верхнего прохода между руинами и долиной действуют местный ключ или универсальная отмычка. Осушение не служит ключом от этой двери.",
+        "en": "The upper valley door accepts a local key or the master key. Draining the city does not supply this door’s key."
+      },
+      "patterns": [
+        "substitute",
+        "typed-lock"
+      ],
+      "sources": [
+        "ref.w49352",
+        "ref.1qanc4f"
+      ]
+    },
+    {
+      "id": "ds.londo.outlet",
+      "area": "ds.londo",
+      "from": {
+        "ru": "нижние руины",
+        "en": "lower ruins"
+      },
+      "to": {
+        "ru": "шлюз в долину",
+        "en": "valley floodgate"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "drained"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Доступ к долине через нижние ворота связан с отводом воды. Открытая верхняя дверь сама по себе не осушает низ.",
+        "en": "The lower connection to the valley depends on drainage. Opening the high door does not drain the lower ruins."
+      },
+      "patterns": [
+        "state-bypass",
+        "drain"
+      ],
+      "sources": [
+        "ref.w49352",
+        "ref.1qanc4f"
+      ]
+    },
+    {
+      "id": "ds.abyss.floor",
+      "area": "ds.abyss",
+      "from": {
+        "ru": "винтовая лестница",
+        "en": "spiral stairs"
+      },
+      "to": {
+        "ru": "Бездна",
+        "en": "Abyss"
+      },
+      "vertical": "down",
+      "role": "lock",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "artorias-ring-equipped"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Перед прыжком с оборванной лестницы кольцо нужно надеть. Оно меняет возможность стоять на дне.",
+        "en": "The ring must be worn before the leap. The requirement concerns support at the landing."
+      },
+      "patterns": [
+        "support-gate"
+      ],
+      "sources": [
+        "ref.15rq6ad",
+        "ref.1o8v0y3",
+        "ref.1qanc4f"
+      ]
+    },
+    {
+      "id": "ds.abyss.rest",
+      "area": "ds.abyss",
+      "from": {
+        "ru": "арена",
+        "en": "arena"
+      },
+      "to": {
+        "ru": "костёр",
+        "en": "bonfire"
+      },
+      "vertical": "unknown",
+      "role": "switch",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "kings-defeated"
+        ]
+      ],
+      "changes": [
+        "refuge"
+      ],
+      "observed": {
+        "ru": "После победы внизу появляется костёр. Новая точка выхода завершает односторонний спуск.",
+        "en": "Victory establishes a fire at the bottom, giving the one-way descent an exit."
+      },
+      "patterns": [
+        "earned-exit",
+        "release-event"
+      ],
+      "sources": [
+        "ref.15rq6ad"
+      ]
+    },
+    {
+      "id": "ds.catacombs.spikes",
+      "area": "ds.catacombs",
+      "from": {
+        "ru": "управление мостом",
+        "en": "bridge control"
+      },
+      "to": {
+        "ru": "противоположный уступ",
+        "en": "opposite ledge"
+      },
+      "vertical": "flat",
+      "role": "switch",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "switch-used"
+        ]
+      ],
+      "changes": [
+        "safe-deck"
+      ],
+      "observed": {
+        "ru": "Мост со штырями поворачивается по команде с отдельной площадки. Та же поверхность становится пригодна для перехода.",
+        "en": "Operating a remote switch turns a spike bridge over to present a walkable face."
+      },
+      "patterns": [
+        "invert-deck",
+        "remote-release"
+      ],
+      "sources": [
+        "ref.5812y6",
+        "ref.xlu0us"
+      ]
+    },
+    {
+      "id": "ds.catacombs.warning",
+      "area": "ds.catacombs",
+      "from": {
+        "ru": "ряд статуй",
+        "en": "statue line"
+      },
+      "to": {
+        "ru": "коридор с ловушками",
+        "en": "trap corridor"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "У опасных статуй есть общее расположение масок. Повторяемая деталь позволяет отличить их от безопасных.",
+        "en": "The arrangement of masks distinguishes darting statues from harmless neighbours."
+      },
+      "patterns": [
+        "hazard-code"
+      ],
+      "sources": [
+        "ref.5812y6"
+      ]
+    },
+    {
+      "id": "ds.catacombs.fall",
+      "area": "ds.catacombs",
+      "from": {
+        "ru": "верх спирали",
+        "en": "upper spiral"
+      },
+      "to": {
+        "ru": "обломок пролёта",
+        "en": "broken span"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Срезка по уступам у винтового спуска выводит на остаток моста. Возможность сократить спуск не доказывает путь наверх.",
+        "en": "A series of drops near the spiral reaches a broken span without implying an ascent."
+      },
+      "patterns": [
+        "drop-cover"
+      ],
+      "sources": [
+        "ref.5812y6"
+      ]
+    },
+    {
+      "id": "ds.tomb.ledge",
+      "area": "ds.tomb",
+      "from": {
+        "ru": "уступ Лоскутика",
+        "en": "Patches ledge"
+      },
+      "to": {
+        "ru": "костёр",
+        "en": "bonfire"
+      },
+      "vertical": "down",
+      "role": "reveal",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "С кромки около Лоскутика виден костёр ниже. Искать спуск можно уже со знанием цели.",
+        "en": "A ledge near Patches exposes the lower fire before the player locates the ladder."
+      },
+      "patterns": [
+        "preview",
+        "perch"
+      ],
+      "sources": [
+        "ref.1032bba"
+      ]
+    },
+    {
+      "id": "ds.tomb.lamp",
+      "area": "ds.tomb",
+      "from": {
+        "ru": "яма",
+        "en": "pit"
+      },
+      "to": {
+        "ru": "тёмный проход",
+        "en": "dark passage"
+      },
+      "vertical": "up",
+      "role": "reward",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "pit-entered"
+        ]
+      ],
+      "changes": [
+        "skull-lantern"
+      ],
+      "observed": {
+        "ru": "В яме с добычей лежит фонарь. Затруднённая видимость получает местное средство преодоления.",
+        "en": "A lantern found in the pit addresses the very visibility problem experienced on the way in."
+      },
+      "patterns": [
+        "remedy",
+        "vertical-pocket"
+      ],
+      "sources": [
+        "ref.1032bba"
+      ]
+    },
+    {
+      "id": "ds.sen.boulder",
+      "area": "ds.sen",
+      "from": {
+        "ru": "распределитель",
+        "en": "distributor"
+      },
+      "to": {
+        "ru": "заваленная комната",
+        "en": "blocked chamber"
+      },
+      "vertical": "down",
+      "role": "switch",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "lever-turned"
+        ]
+      ],
+      "changes": [
+        "direction-changed",
+        "wall-broken"
+      ],
+      "observed": {
+        "ru": "Направление шаров можно изменить у распределителя. Удар в кладку открывает боковую комнату.",
+        "en": "A distributor redirects the hazard into masonry, opening a side chamber."
+      },
+      "patterns": [
+        "redirect",
+        "breach"
+      ],
+      "sources": [
+        "ref.t0ppm",
+        "ref.jd728o"
+      ]
+    },
+    {
+      "id": "ds.sen.fill",
+      "area": "ds.sen",
+      "from": {
+        "ru": "скат для шаров",
+        "en": "boulder run"
+      },
+      "to": {
+        "ru": "кольцо",
+        "en": "ring"
+      },
+      "vertical": "flat",
+      "role": "reward",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "pit-filled"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Если дать шарам заполнить яму у нижней лестницы, по ним можно пройти за кольцом.",
+        "en": "Repeated boulders fill the gap beneath a stair and turn it into a crossing to a ring."
+      },
+      "patterns": [
+        "accumulate"
+      ],
+      "sources": [
+        "ref.t0ppm"
+      ]
+    },
+    {
+      "id": "ds.sen.cage",
+      "area": "ds.sen",
+      "from": {
+        "ru": "верхняя площадка",
+        "en": "upper landing"
+      },
+      "to": {
+        "ru": "вход",
+        "en": "entrance"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "cage-key"
+        ]
+      ],
+      "changes": [
+        "cage-open"
+      ],
+      "observed": {
+        "ru": "Добытый наверху ключ превращает подвесную клетку в средство возвращения ко входу.",
+        "en": "An upper key turns a suspended cage into a return lift to the entrance."
+      },
+      "patterns": [
+        "lift-loop",
+        "deferred-door"
+      ],
+      "sources": [
+        "ref.t0ppm"
+      ]
+    },
+    {
+      "id": "ds.anor.rafters",
+      "area": "ds.anor",
+      "from": {
+        "ru": "боковая крыша",
+        "en": "side roof"
+      },
+      "to": {
+        "ru": "поворотная башня",
+        "en": "rotating tower"
+      },
+      "vertical": "mixed",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Первый подход к башне проходит через боковую часть здания, лестницу и балки над залом.",
+        "en": "The first approach to the tower runs through the side of the building and across rafters over a hall."
+      },
+      "patterns": [
+        "off-axis",
+        "catwalk"
+      ],
+      "sources": [
+        "ref.ha40um"
+      ]
+    },
+    {
+      "id": "ds.anor.rotor",
+      "area": "ds.anor",
+      "from": {
+        "ru": "рукоять",
+        "en": "crank"
+      },
+      "to": {
+        "ru": "уровни моста",
+        "en": "bridge levels"
+      },
+      "vertical": "stacked",
+      "role": "switch",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "crank-turned"
+        ]
+      ],
+      "changes": [
+        "lower-alignment"
+      ],
+      "observed": {
+        "ru": "Центральная рукоять меняет уровень примыкания. Дополнительный поворот открывает доступ к нижнему месту отдыха.",
+        "en": "A crank changes which height the tower serves. One more turn exposes the lowest rest spot."
+      },
+      "patterns": [
+        "indexer",
+        "hidden-retreat"
+      ],
+      "sources": [
+        "ref.ha40um"
+      ]
+    },
+    {
+      "id": "ds.painting.frame",
+      "area": "ds.painting",
+      "from": {
+        "ru": "картина",
+        "en": "painting"
+      },
+      "to": {
+        "ru": "заснеженный двор",
+        "en": "snow courtyard"
+      },
+      "vertical": "unknown",
+      "role": "lock",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "peculiar-doll"
+        ]
+      ],
+      "changes": [
+        "inside-painting"
+      ],
+      "observed": {
+        "ru": "Предмет из другой области разрешает вход в картину. Вход сразу не служит обратным выходом.",
+        "en": "A token from another area admits the player into the painting. The entrance does not offer an immediate return."
+      },
+      "patterns": [
+        "commit"
+      ],
+      "sources": [
+        "ref.1w1kfum",
+        "ref.1tw84hx"
+      ]
+    },
+    {
+      "id": "ds.painting.valve",
+      "area": "ds.painting",
+      "from": {
+        "ru": "двор",
+        "en": "courtyard"
+      },
+      "to": {
+        "ru": "колесо в подвале",
+        "en": "basement wheel"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "loop",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "К подвалу с механизмом ведут разные спуски из окрестностей двора. Дальнейшая задача у них общая.",
+        "en": "Different descents around the courtyard reach the same basement objective."
+      },
+      "patterns": [
+        "dual-descent"
+      ],
+      "sources": [
+        "ref.1w1kfum"
+      ]
+    },
+    {
+      "id": "ds.painting.statue",
+      "area": "ds.painting",
+      "from": {
+        "ru": "подвал",
+        "en": "basement"
+      },
+      "to": {
+        "ru": "центральный путь",
+        "en": "central path"
+      },
+      "vertical": "up",
+      "role": "switch",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "wheel-used"
+        ]
+      ],
+      "changes": [
+        "passage-open"
+      ],
+      "observed": {
+        "ru": "Колесо внизу открывает путь у уже знакомой статуи во дворе. Ценность действия видна при возвращении.",
+        "en": "A basement wheel unlocks the route beside the familiar courtyard statue. The effect is read on returning."
+      },
+      "patterns": [
+        "remote-release",
+        "common-control"
+      ],
+      "sources": [
+        "ref.1w1kfum"
+      ]
+    },
+    {
+      "id": "ds.archives.key",
+      "area": "ds.archives",
+      "from": {
+        "ru": "тюремная башня",
+        "en": "prison tower"
+      },
+      "to": {
+        "ru": "верхняя дверь",
+        "en": "top door"
+      },
+      "vertical": "up",
+      "role": "lock",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "giant-door-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Верхняя дверь башни заперта. Продолжение подъёма требует поиска ключа ниже.",
+        "en": "The tower exit lies above, but finding its key takes the player down first."
+      },
+      "patterns": [
+        "reverse-goal"
+      ],
+      "sources": [
+        "ref.1l1s5i4"
+      ]
+    },
+    {
+      "id": "ds.archives.stairs",
+      "area": "ds.archives",
+      "from": {
+        "ru": "ось лестницы",
+        "en": "stair pivot"
+      },
+      "to": {
+        "ru": "книжные галереи",
+        "en": "book galleries"
+      },
+      "vertical": "stacked",
+      "role": "switch",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "crank-turned"
+        ]
+      ],
+      "changes": [
+        "other-alignment"
+      ],
+      "observed": {
+        "ru": "Рукоять на самой лестнице меняет её примыкание к этажам библиотеки. Игрок перемещается вместе с опорой.",
+        "en": "The wheel sits on the stair itself. Rotating the stair changes its gallery connection while carrying the player."
+      },
+      "patterns": [
+        "indexer"
+      ],
+      "sources": [
+        "ref.1l1s5i4",
+        "ref.3hqhs9"
+      ]
+    },
+    {
+      "id": "ds.archives.shelf",
+      "area": "ds.archives",
+      "from": {
+        "ru": "подножие лестницы",
+        "en": "ladder foot"
+      },
+      "to": {
+        "ru": "восточный зал",
+        "en": "east hall"
+      },
+      "vertical": "flat",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "lever-used"
+        ]
+      ],
+      "changes": [
+        "shelf-open"
+      ],
+      "observed": {
+        "ru": "Рычаг у конца лестницы открывает скрытую дверь в основной зал. Она сокращает повторный поход из зала.",
+        "en": "A lever at the ladder foot uncovers a door back into the main eastern hall."
+      },
+      "patterns": [
+        "latch"
+      ],
+      "sources": [
+        "ref.1l1s5i4"
+      ]
+    },
+    {
+      "id": "ds.cave.snow",
+      "area": "ds.cave",
+      "from": {
+        "ru": "край кристалла",
+        "en": "crystal edge"
+      },
+      "to": {
+        "ru": "невидимая дорожка",
+        "en": "invisible path"
+      },
+      "vertical": "mixed",
+      "role": "reveal",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Снежинки отмечают поверхность невидимого настила. По движущимся частицам читается неподвижная опора.",
+        "en": "Falling flakes disclose the surface of otherwise invisible bridges."
+      },
+      "patterns": [
+        "trace"
+      ],
+      "sources": [
+        "ref.1cugeax"
+      ]
+    },
+    {
+      "id": "ds.cave.marker",
+      "area": "ds.cave",
+      "from": {
+        "ru": "начало пути",
+        "en": "path entrance"
+      },
+      "to": {
+        "ru": "дальний кристалл",
+        "en": "far crystal"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "prism-stones"
+        ],
+        [
+          "soapstone"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Призменные камни или собственные надписи помогают отметить уже найденную опору. Они не создают нового моста.",
+        "en": "Placed stones or signs record discovered footing for later traversal. Both aids refer to the same bridge."
+      },
+      "patterns": [
+        "breadcrumb"
+      ],
+      "sources": [
+        "ref.1cugeax"
+      ]
+    },
+    {
+      "id": "ds.demon.cool",
+      "area": "ds.demon",
+      "from": {
+        "ru": "поле лавы",
+        "en": "lava field"
+      },
+      "to": {
+        "ru": "нижние руины",
+        "en": "lower ruins"
+      },
+      "vertical": "down",
+      "role": "switch",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "ceaseless-defeated"
+        ]
+      ],
+      "changes": [
+        "cooled"
+      ],
+      "observed": {
+        "ru": "После победы над Неутомимым Воином остывший участок лавового поля пропускает вглубь руин.",
+        "en": "Defeating Ceaseless Discharge leaves a traversable strip across the former lava field."
+      },
+      "patterns": [
+        "drain",
+        "release-event"
+      ],
+      "sources": [
+        "ref.1pkj7q6"
+      ]
+    },
+    {
+      "id": "ds.demon.fog",
+      "area": "ds.demon",
+      "from": {
+        "ru": "руины",
+        "en": "ruins"
+      },
+      "to": {
+        "ru": "внутренний проход",
+        "en": "inner passage"
+      },
+      "vertical": "unknown",
+      "role": "lock",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "vessel-placed"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Золотая преграда реагирует на установку чаши в другой части мира. Решение находится за пределами видимой улицы.",
+        "en": "A golden barrier depends on placing the Lordvessel elsewhere, outside the current district."
+      },
+      "patterns": [
+        "remote-release"
+      ],
+      "sources": [
+        "ref.1pkj7q6"
+      ]
+    },
+    {
+      "id": "ds.izalith.rank",
+      "area": "ds.izalith",
+      "from": {
+        "ru": "Руины Демонов",
+        "en": "Demon Ruins"
+      },
+      "to": {
+        "ru": "мост Изалита",
+        "en": "Izalith bridge"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "chaos-servant-rank-two"
+        ]
+      ],
+      "changes": [
+        "shortcut-unsealed"
+      ],
+      "observed": {
+        "ru": "Ранг в ковенанте позволяет открыть дверь в обход лавового маршрута. Право доступа материализуется в проходе.",
+        "en": "Covenant standing opens the door to a bypass of the lava approach."
+      },
+      "patterns": [
+        "affiliation",
+        "state-bypass"
+      ],
+      "sources": [
+        "ref.uthwoz"
+      ]
+    },
+    {
+      "id": "ds.izalith.tower",
+      "area": "ds.izalith",
+      "from": {
+        "ru": "двор с лавой",
+        "en": "lava court"
+      },
+      "to": {
+        "ru": "укрытие в башне",
+        "en": "tower refuge"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "wall-hit"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В основании одной из похожих башен скрыт костёр. Повторяющийся силуэт задаёт масштаб поиска.",
+        "en": "One repeated tower base conceals a bonfire behind an illusory wall."
+      },
+      "patterns": [
+        "hidden-retreat"
+      ],
+      "sources": [
+        "ref.uthwoz",
+        "ref.riocko",
+        "ref.u4co9w"
+      ]
+    },
+    {
+      "id": "ds.altar.pit",
+      "area": "ds.altar",
+      "from": {
+        "ru": "яма святилища",
+        "en": "shrine pit"
+      },
+      "to": {
+        "ru": "алтарь",
+        "en": "altar"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "lordvessel"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "К алтарю доставляет змей. После получения чаши можно и самостоятельно спрыгнуть в проём у храма.",
+        "en": "A serpent provides transport. After acquiring the vessel, the player can also enter via the pit."
+      },
+      "patterns": [
+        "bypass",
+        "drop-after"
+      ],
+      "sources": [
+        "ref.1rums90"
+      ]
+    },
+    {
+      "id": "ds.altar.converge",
+      "area": "ds.altar",
+      "from": {
+        "ru": "алтарь",
+        "en": "altar"
+      },
+      "to": {
+        "ru": "врата горнила",
+        "en": "kiln gate"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "lords-offered"
+        ]
+      ],
+      "changes": [
+        "kiln-open"
+      ],
+      "observed": {
+        "ru": "Несколько удалённых ветвей сходятся у чаши. Для полного открытия следующего участка нужны результаты всех этих поездок.",
+        "en": "Several distant objectives feed one vessel. The next passage waits for the whole set."
+      },
+      "patterns": [
+        "compound-key",
+        "converge"
+      ],
+      "sources": [
+        "ref.1rums90",
+        "ref.12sdgi8"
+      ]
+    },
+    {
+      "id": "ds.kiln.ending",
+      "area": "ds.kiln",
+      "from": {
+        "ru": "последний костёр",
+        "en": "last bonfire"
+      },
+      "to": {
+        "ru": "финал",
+        "en": "ending"
+      },
+      "vertical": "unknown",
+      "role": "threshold",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "gwyn-defeated"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После последней битвы взаимодействие с огнём и уход из области приводят к разным исходам.",
+        "en": "After the final battle using the fire and walking out are two spatially distinct decisions."
+      },
+      "patterns": [
+        "exit-choice"
+      ],
+      "sources": [
+        "ref.12sdgi8"
+      ]
+    },
+    {
+      "id": "ds.sanctuary-garden.portal",
+      "area": "ds.sanctuary-garden",
+      "from": {
+        "ru": "углубление у озера",
+        "en": "basin recess"
+      },
+      "to": {
+        "ru": "сад",
+        "en": "garden"
+      },
+      "vertical": "unknown",
+      "role": "lock",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "dusk-freed",
+          "broken-pendant"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Освобождение Зари у озера и получение обломка в Архивах связывают разные районы с повторным посещением берега.",
+        "en": "Freeing Dusk by the lake and getting the pendant in the Archives make a return to the shore significant."
+      },
+      "patterns": [
+        "compound-key",
+        "deferred-door"
+      ],
+      "sources": [
+        "ref.kbzryd"
+      ]
+    },
+    {
+      "id": "ds.sanctuary.buffer",
+      "area": "ds.sanctuary",
+      "from": {
+        "ru": "врата сада",
+        "en": "garden gate"
+      },
+      "to": {
+        "ru": "лесные ворота",
+        "en": "wood gate"
+      },
+      "vertical": "flat",
+      "role": "first",
+      "returnPath": "both",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Между садом и лесом стоит тихий участок с костром у входа. Отдых предшествует следующему разветвлению.",
+        "en": "A quiet stretch between garden and wood provides a fire on entry before exploration resumes."
+      },
+      "patterns": [
+        "refuge"
+      ],
+      "sources": [
+        "ref.16swvmg"
+      ]
+    },
+    {
+      "id": "ds.wood.lift",
+      "area": "ds.wood",
+      "from": {
+        "ru": "дальняя площадка",
+        "en": "far landing"
+      },
+      "to": {
+        "ru": "поляна у первого моста",
+        "en": "first bridge clearing"
+      },
+      "vertical": "mixed",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "far-side"
+        ]
+      ],
+      "changes": [
+        "lift-active"
+      ],
+      "observed": {
+        "ru": "Сразу за мостом виден лифт, включаемый с другого конца. Поляна получает второй смысл при возвращении.",
+        "en": "The clearing beyond the first bridge contains a lift enabled at its far end."
+      },
+      "patterns": [
+        "lift-loop",
+        "preview"
+      ],
+      "sources": [
+        "ref.1tiwety"
+      ]
+    },
+    {
+      "id": "ds.township.light",
+      "area": "ds.township",
+      "from": {
+        "ru": "надпись",
+        "en": "inscription"
+      },
+      "to": {
+        "ru": "потайная ниша",
+        "en": "hidden alcove"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "spell"
+        ],
+        [
+          "lantern"
+        ],
+        [
+          "sunlight-maggot"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Надпись предлагает осветить стену. Подходят заклинание, фонарь или светящийся головной убор.",
+        "en": "A written hint calls for illumination. A spell, lantern or luminous headgear can supply it."
+      },
+      "patterns": [
+        "tool-hint",
+        "substitute"
+      ],
+      "sources": [
+        "ref.1po9zsc"
+      ]
+    },
+    {
+      "id": "ds.township.gazebo",
+      "area": "ds.township",
+      "from": {
+        "ru": "верхняя беседка",
+        "en": "upper gazebo"
+      },
+      "to": {
+        "ru": "нижний квартал",
+        "en": "lower district"
+      },
+      "vertical": "stacked",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "far-side"
+        ]
+      ],
+      "changes": [
+        "lift-active"
+      ],
+      "observed": {
+        "ru": "Пустая беседка на верхнем пути впоследствии становится остановкой короткого спуска.",
+        "en": "A gazebo on the upper path later serves as a shortcut stop for the descent."
+      },
+      "patterns": [
+        "preview",
+        "lift-loop"
+      ],
+      "sources": [
+        "ref.1po9zsc"
+      ]
+    },
+    {
+      "id": "ds.chasm.cat",
+      "area": "ds.chasm",
+      "from": {
+        "ru": "тёмный уступ",
+        "en": "dark ledge"
+      },
+      "to": {
+        "ru": "тайная стена",
+        "en": "hidden wall"
+      },
+      "vertical": "down",
+      "role": "reveal",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Исчезающий силуэт кошки появляется дальше по ходу и подводит к скрытой стене и короткому пути.",
+        "en": "A cat reappears farther away with each approach, drawing attention to a hidden partition and a shortcut."
+      },
+      "patterns": [
+        "breadcrumb"
+      ],
+      "sources": [
+        "ref.aj93qa"
+      ]
+    },
+    {
+      "id": "ds.arena.trap",
+      "area": "ds.arena",
+      "from": {
+        "ru": "площадка ожидания",
+        "en": "waiting deck"
+      },
+      "to": {
+        "ru": "арена",
+        "en": "arena"
+      },
+      "vertical": "down",
+      "role": "threshold",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "match-ready"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Участники выбирают люк на площадке ожидания. При начале матча пол становится способом входа на арену.",
+        "en": "Selecting a hatch in the waiting area commits a player to a drop as the match starts."
+      },
+      "patterns": [
+        "release-floor"
+      ],
+      "sources": [
+        "ref.12s1xvx"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref.111tcfw",
+      "title": "Undead Asylum - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/undead-asylum",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.7fv4hz",
+      "title": "Dark Souls: Returning to Undead Asylum (Optional) - Dark Souls Remastered full walkthrough guide - Page 9 | GamesRadar+",
+      "url": "https://www.gamesradar.com/dark-souls-walkthrough/9/",
+      "publication": "gamesradar.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.92y08f",
+      "title": "Firelink Shrine - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/firelink-shrine",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1tw84hx",
+      "title": "Areas - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/areas",
+      "publication": "darksouls.wikidot.com",
+      "type": "area-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1mpoot5",
+      "title": "Undead Burg - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/undead-burg",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.mu10si",
+      "title": "Undead Parish - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/undead-parish",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.y7xwln",
+      "title": "Depths - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/depths",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1uqc5mj",
+      "title": "Blighttown - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/blighttown",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1iva7xh",
+      "title": "Dark Souls: Blighttown's Swamp (Optional) - Dark Souls Remastered full walkthrough guide - Page 12 | GamesRadar+",
+      "url": "https://www.gamesradar.com/dark-souls-walkthrough/12/",
+      "publication": "gamesradar.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1o5m199",
+      "title": "Valley of Drakes - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/valley-of-drakes",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.135ovig",
+      "title": "Quelaag's Domain - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/quelaag-s-domain",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.riocko",
+      "title": "Dark Souls Remastered Illusory Walls Locations - Guide | Push Square",
+      "url": "https://www.pushsquare.com/news/2018/05/guide_dark_souls_remastered_illusory_walls_locations",
+      "publication": "pushsquare.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.18iyg10",
+      "title": "The Great Hollow - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/the-great-hollow",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.14gij1x",
+      "title": "Ash Lake - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/ash-lake",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.bw5nf5",
+      "title": "Darkroot Garden - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/darkroot-garden",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.gwzpol",
+      "title": "Darkroot Basin - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/darkroot-basin",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.w49352",
+      "title": "New Londo Ruins - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/new-londo-ruins",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1o8v0y3",
+      "title": "Dark Souls: New Londo Ruins - Dark Souls Remastered full walkthrough guide - Page 25 | GamesRadar+",
+      "url": "https://www.gamesradar.com/dark-souls-walkthrough/25/",
+      "publication": "gamesradar.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1qanc4f",
+      "title": "New Londo Ruins Map: How to Get There & Area Connections – Dark Souls Remastered | DS Map",
+      "url": "https://dsmap.link/ds1/new-londo-ruins/",
+      "publication": "dsmap.link",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.15rq6ad",
+      "title": "The Abyss - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/the-abyss",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.5812y6",
+      "title": "The Catacombs - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/the-catacombs",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.xlu0us",
+      "title": "Dark Souls: The Catacombs - Dark Souls Remastered full walkthrough guide - Page 26 | GamesRadar+",
+      "url": "https://www.gamesradar.com/dark-souls-walkthrough/26/",
+      "publication": "gamesradar.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1032bba",
+      "title": "Tomb of the Giants - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/tomb-of-the-giants",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.t0ppm",
+      "title": "Sen's Fortress - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/sen-s-fortress",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.jd728o",
+      "title": "Dark Souls: Sen's Fortress Part 1 - Dark Souls Remastered full walkthrough guide - Page 17 | GamesRadar+",
+      "url": "https://www.gamesradar.com/dark-souls-walkthrough/17/",
+      "publication": "gamesradar.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.ha40um",
+      "title": "Anor Londo - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/anor-londo",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1w1kfum",
+      "title": "Painted World of Ariamis - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/painted-world-of-ariamis",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1l1s5i4",
+      "title": "The Duke's Archives - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/the-duke-s-archives",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.3hqhs9",
+      "title": "Dark Souls: Duke's Archives - Dark Souls Remastered full walkthrough guide - Page 30 | GamesRadar+",
+      "url": "https://www.gamesradar.com/dark-souls-walkthrough/30/",
+      "publication": "gamesradar.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1cugeax",
+      "title": "Crystal Cave - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/crystal-cave",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1pkj7q6",
+      "title": "Demon Ruins - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/demon-ruins",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.uthwoz",
+      "title": "Lost Izalith - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/lost-izalith",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.u4co9w",
+      "title": "Dark Souls: Lost Izalith - Dark Souls Remastered full walkthrough guide - Page 35 | GamesRadar+",
+      "url": "https://www.gamesradar.com/dark-souls-walkthrough/35/",
+      "publication": "gamesradar.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1rums90",
+      "title": "Firelink Altar - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/firelink-altar",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.12sdgi8",
+      "title": "Kiln of the First Flame - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/kiln-of-the-first-flame",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.kbzryd",
+      "title": "Sanctuary Garden - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/sanctuary-garden",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.16swvmg",
+      "title": "Oolacile Sanctuary - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/oolacile-sanctuary",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1tiwety",
+      "title": "Royal Wood - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/royal-wood",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1po9zsc",
+      "title": "Oolacile Township - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/oolacile-township",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.aj93qa",
+      "title": "Chasm of the Abyss - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/chasm-of-the-abyss",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.12s1xvx",
+      "title": "Battle of Stoicism - Dark Souls Wiki",
+      "url": "https://darksouls.wikidot.com/battle-of-stoicism",
+      "publication": "darksouls.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.t8hzog",
+      "title": "Dark Souls Remastered Interactive 3D Map | DS Map",
+      "url": "https://dsmap.link/",
+      "publication": "dsmap.link",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.vcj1or",
+      "title": "Dark Souls Design Works",
+      "url": "https://www.barnardtranslations.com/post/dark-souls-design-works",
+      "publication": "Dark Souls Design Works · Barnard translation",
+      "type": "interview",
+      "checked": "2026-12-29"
+    }
+  ]
+}

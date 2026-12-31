@@ -1,0 +1,131 @@
+{
+  "schema": "strataweft.story/2",
+  "seed": 310,
+  "title": "The weighers’ compact",
+  "story": "Two river towns honour the same pledge. The guild at the customs house issues two-part permits. A load from the warehouse keeps the last lift running. A fragile span may be cut to stop a raid.",
+  "language": "en",
+  "cultures": [
+    {
+      "id": "local",
+      "name": "Signers of the compact",
+      "motive": "Keep an honest measure available on both banks."
+    }
+  ],
+  "phases": [
+    {
+      "id": "present",
+      "name": "The year of the embargo",
+      "year": 398,
+      "horizon": "print",
+      "culture": "local",
+      "event": "A levy split the mercantile guild."
+    }
+  ],
+  "sites": [
+    {
+      "id": "office",
+      "name": "Office of weights",
+      "region": "South March",
+      "terrain": "terrace",
+      "height": 3,
+      "purpose": "The two guilds split access between a charter and its physical key.",
+      "history": [
+        {
+          "from": "present",
+          "name": "Office of weights",
+          "purpose": "trade",
+          "change": "found",
+          "reason": "The two guilds split access between a charter and its physical key.",
+          "type": "arch.bazaar"
+        }
+      ]
+    },
+    {
+      "id": "stock",
+      "name": "Emergency stores",
+      "region": "South March",
+      "terrain": "bank",
+      "height": 1,
+      "purpose": "A single crate is heavy enough to drive the lift.",
+      "history": [
+        {
+          "from": "present",
+          "name": "Emergency stores",
+          "purpose": "store",
+          "change": "found",
+          "reason": "A single crate is heavy enough to drive the lift.",
+          "type": "arch.roadstore"
+        }
+      ]
+    },
+    {
+      "id": "safe",
+      "name": "Archive of measures",
+      "region": "South March",
+      "terrain": "slope",
+      "height": 5,
+      "purpose": "The head weigher kept the legal measure on the far bank.",
+      "history": [
+        {
+          "from": "present",
+          "name": "Archive of measures",
+          "purpose": "knowledge",
+          "change": "found",
+          "reason": "The head weigher kept the legal measure on the far bank.",
+          "type": "form.archive",
+          "access": "key"
+        }
+      ]
+    }
+  ],
+  "player": {
+    "start": "office",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "journey": {
+    "objective": "relic",
+    "destination": "safe",
+    "approaches": 2,
+    "return": true,
+    "name": "Bring back the legal measure",
+    "reason": "The levy expires only when the true measure returns."
+  },
+  "exploration": {
+    "facts": [
+      {
+        "site": "office",
+        "from": "present",
+        "traits": [
+          "order",
+          "keys",
+          "authority",
+          "documents"
+        ],
+        "reason": "The guild seal is useful only with the key kept across the court."
+      },
+      {
+        "site": "stock",
+        "from": "present",
+        "traits": [
+          "cargo",
+          "staff",
+          "goods",
+          "store"
+        ],
+        "reason": "The winch operator takes a crate from the store to charge the counterweight."
+      },
+      {
+        "site": "safe",
+        "from": "present",
+        "traits": [
+          "collapse",
+          "bridge",
+          "ledge"
+        ],
+        "reason": "The old gangway can be sacrificed. An inspection ledge remains beneath it."
+      }
+    ],
+    "abilities": []
+  }
+}

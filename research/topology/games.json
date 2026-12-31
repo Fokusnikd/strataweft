@@ -1,0 +1,878 @@
+[
+  {
+    "id": "ds",
+    "title": "Dark Souls Remastered",
+    "file": "ds.json",
+    "editions": [
+      {
+        "code": "base",
+        "label": "Dark Souls Remastered",
+        "kind": "campaign"
+      },
+      {
+        "code": "aota",
+        "label": "Artorias of the Abyss",
+        "kind": "expansion"
+      }
+    ],
+    "scope": {
+      "ru": "Для основного мира и дополнения зафиксированы подходы и состояния. Описания оригинала используются для общей геометрии. Сетевые арены учтены по доступу, без правил боя и сравнений патчей.",
+      "en": "Main-world and expansion approaches and states. Original guides support shared geometry. Arena access only, without combat or patch comparisons."
+    },
+    "sources": [
+      "ref.t8hzog",
+      "ref.1tw84hx",
+      "ref.vcj1or"
+    ]
+  },
+  {
+    "id": "bb",
+    "title": "Bloodborne",
+    "file": "bb.json",
+    "editions": [
+      {
+        "code": "base",
+        "label": "Bloodborne",
+        "kind": "campaign"
+      },
+      {
+        "code": "old-hunters",
+        "label": "The Old Hunters",
+        "kind": "expansion"
+      }
+    ],
+    "scope": {
+      "ru": "Учитываем обе части Яаар’гула и связанные ярусы как повторные состояния. Чаши описаны на уровне повторяемой структуры. Конкретные случайные варианты не входят в счёт.",
+      "en": "Visits to Yahar’gul and its linked levels share a place. Chalices are treated as a recurring structure. Individual random variants are outside the count."
+    },
+    "sources": [
+      "ref.1gzpayx",
+      "ref.18xxoeb",
+      "ref.pqual9",
+      "ref.1h0570"
+    ]
+  },
+  {
+    "id": "sk",
+    "title": "Sekiro: Shadows Die Twice",
+    "file": "sk.json",
+    "editions": [
+      {
+        "code": "base",
+        "label": "Sekiro: Shadows Die Twice",
+        "kind": "campaign"
+      }
+    ],
+    "scope": {
+      "ru": "Основной мир, возвращение в замок и версии воспоминания. Не восстановлены все комбинации концовок и повторных боёв.",
+      "en": "Campaign, return to the castle and memory variants. Ending permutations and repeat combat omitted."
+    },
+    "sources": [
+      "ref.1gr8yvp",
+      "ref.zappuy",
+      "ref.15ia8yp"
+    ]
+  },
+  {
+    "id": "qd",
+    "title": "Queen’s Domain",
+    "file": "qd.json",
+    "editions": [
+      {
+        "code": "base",
+        "label": "Queen’s Domain",
+        "kind": "campaign"
+      }
+    ],
+    "scope": {
+      "ru": "Сопоставлены двенадцать региональных карт, текстовые прохождения и интервью. Святилище, шахта и островок выделены отдельно по маршруту. Комплекты снаряжения и версии игры различаются.",
+      "en": "Twelve regional maps, walkthroughs and interview compared. The shrine, shaft and islet have distinct route records. Loadouts and game builds vary."
+    },
+    "sources": [
+      "ref.ok0xyt",
+      "ref.nn3mre",
+      "ref.t05nrg",
+      "ref.7k3p3v",
+      "ref.t0odu9",
+      "ref.1ue1k69",
+      "ref.5plwta"
+    ]
+  },
+  {
+    "id": "dh",
+    "title": "Dishonored",
+    "file": "dh.json",
+    "editions": [
+      {
+        "code": "base",
+        "label": "Dishonored · Definitive Edition",
+        "kind": "campaign"
+      },
+      {
+        "code": "knife",
+        "label": "The Knife of Dunwall",
+        "kind": "expansion"
+      },
+      {
+        "code": "brigmore",
+        "label": "The Brigmore Witches",
+        "kind": "expansion"
+      },
+      {
+        "code": "trials",
+        "label": "Dunwall City Trials",
+        "kind": "challenge-pack"
+      }
+    ],
+    "scope": {
+      "ru": "Кампания, два сюжетных дополнения и десять испытаний. В испытаниях выделены отдельные маршруты, условия и находки. Уровни сложности, медали и боевые волны не моделировались.",
+      "en": "Campaign, two story expansions and ten trials. Selected paths, conditions and finds in trials. Difficulty variants, medals and combat waves excluded."
+    },
+    "sources": [
+      "ref.jgds2e",
+      "ref.a2s9hr",
+      "ref.1oxnpw4",
+      "ref.57ngw4",
+      "ref.1bz27io"
+    ],
+    "episodes": [
+      {
+        "edition": "base",
+        "key": "preview",
+        "name": "Returning Home",
+        "observations": [
+          "dh.tower.arrival"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "1",
+        "name": "Dishonored",
+        "observations": [
+          "dh.coldridge.meal",
+          "dh.coldridge.breach",
+          "dh.sewer.crank",
+          "dh.sewer.cache"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "between",
+        "name": "Hound Pits and the Void",
+        "observations": [
+          "dh.pub.dock",
+          "dh.pub.oil",
+          "dh.void.platforms"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "2",
+        "name": "High Overseer Campbell",
+        "observations": [
+          "dh.distillery.light",
+          "dh.distillery.second",
+          "dh.galvani.front",
+          "dh.galvani.small",
+          "dh.brewery.in",
+          "dh.overseer.talk",
+          "dh.overseer.yard",
+          "dh.overseer.sill"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "3",
+        "name": "House of Pleasure",
+        "observations": [
+          "dh.pub.inspection",
+          "dh.distillery.changed",
+          "dh.galvani.book",
+          "dh.brewery.report",
+          "dh.golden.vertical",
+          "dh.golden.hotel",
+          "dh.golden.water",
+          "dh.golden.rescue",
+          "dh.golden.trade",
+          "dh.dealer.balcony"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "4",
+        "name": "The Royal Physician",
+        "observations": [
+          "dh.bridge.chain",
+          "dh.bridge.span",
+          "dh.sokolov.cellar",
+          "dh.sokolov.greenhouse"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "5",
+        "name": "Lady Boyle’s Last Party",
+        "observations": [
+          "dh.boyle.invite",
+          "dh.boyle.fence",
+          "dh.boyle.guard",
+          "dh.boyle.second"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "6",
+        "name": "Return to the Tower",
+        "observations": [
+          "dh.tower.lock",
+          "dh.tower.arc",
+          "dh.tower.key",
+          "dh.tower.vents"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "7",
+        "name": "The Flooded District",
+        "observations": [
+          "dh.flood.high",
+          "dh.flood.tank",
+          "dh.flood.key",
+          "dh.flood.box",
+          "dh.flood.store",
+          "dh.hideout.paths",
+          "dh.hideout.tunnel",
+          "dh.hideout.shaft"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "8",
+        "name": "The Loyalists",
+        "observations": [
+          "dh.pub.occupied",
+          "dh.pub.pylon"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "9",
+        "name": "The Light at the End",
+        "observations": [
+          "dh.fort.walls",
+          "dh.fort.lift",
+          "dh.fort.approach"
+        ]
+      },
+      {
+        "edition": "knife",
+        "key": "1",
+        "name": "A Captain of Industry",
+        "observations": [
+          "dh.whale.gate",
+          "dh.whale.pipe",
+          "dh.whale.shift"
+        ]
+      },
+      {
+        "edition": "knife",
+        "key": "2",
+        "name": "Eminent Domain",
+        "observations": [
+          "dh.legal.vent",
+          "dh.legal.timsh",
+          "dh.legal.return",
+          "dh.legal.second"
+        ]
+      },
+      {
+        "edition": "knife",
+        "key": "3",
+        "name": "The Surge",
+        "observations": [
+          "dh.hideout.window"
+        ]
+      },
+      {
+        "edition": "brigmore",
+        "key": "1",
+        "name": "A Stay of Execution for Lizzy",
+        "observations": [
+          "dh.coldridge.disguise",
+          "dh.coldridge.ledger",
+          "dh.coldridge.carry"
+        ]
+      },
+      {
+        "edition": "brigmore",
+        "key": "2",
+        "name": "A Dead Eels Job",
+        "observations": [
+          "dh.drapers.mill",
+          "dh.drapers.coil"
+        ]
+      },
+      {
+        "edition": "brigmore",
+        "key": "3",
+        "name": "Delilah’s Masterwork",
+        "observations": [
+          "dh.brigmore.falls",
+          "dh.brigmore.lamp",
+          "dh.brigmore.crypt"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "mystery",
+        "name": "Mystery Foe",
+        "observations": [
+          "dh.mystery.clues",
+          "dh.mystery.pillar"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "burglar",
+        "name": "Burglar",
+        "observations": [
+          "dh.burglar.return",
+          "dh.burglar.lamp"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "bonfires",
+        "name": "Bonfires",
+        "observations": [
+          "dh.bonfires.beams"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "train",
+        "name": "Train Runner",
+        "observations": [
+          "dh.train.ride",
+          "dh.train.doll"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "drop",
+        "name": "Kill Cascade",
+        "observations": [
+          "dh.drop.drop"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "glass",
+        "name": "Bend Time Massacre",
+        "observations": [
+          "dh.glass.pane"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "alley",
+        "name": "Back Alley Brawl",
+        "observations": [
+          "dh.alley.chain"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "assassin",
+        "name": "Assassin's Run",
+        "observations": [
+          "dh.assassin.shelf"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "oil",
+        "name": "Oil Drop",
+        "observations": [
+          "dh.oil.bush"
+        ]
+      },
+      {
+        "edition": "trials",
+        "key": "chain",
+        "name": "Kill Chain Massacre",
+        "observations": [
+          "dh.chain.rocks"
+        ]
+      }
+    ],
+    "otherContent": [
+      {
+        "name": "Void Walker’s Arsenal",
+        "source": "ref.1bz27io",
+        "note": {
+          "ru": "Комплекты и бонусы. Отдельный маршрут не установлен.",
+          "en": "Bundles and bonuses. No separate route established."
+        }
+      }
+    ]
+  },
+  {
+    "id": "dh2",
+    "title": "Dishonored 2 · Death of the Outsider",
+    "file": "dh2.json",
+    "editions": [
+      {
+        "code": "base",
+        "label": "Dishonored 2",
+        "kind": "campaign"
+      },
+      {
+        "code": "outsider",
+        "label": "Dishonored: Death of the Outsider",
+        "kind": "standalone"
+      }
+    ],
+    "scope": {
+      "ru": "Девять миссий и обучение второй игры. Отдельная игра о Билли Лёрк учтена собственным набором пяти миссий. Общие места сохраняют идентичность. Режимы и экипировка не добавляют места в счёт.",
+      "en": "Nine missions and the tutorial of the second game. The standalone Billie Lurk game has its own five missions. Shared places retain identity. Modes and equipment add no counted places."
+    },
+    "sources": [
+      "ref.p1nqd2",
+      "ref.tftk0a",
+      "ref.17snjvk",
+      "ref.83wuzw",
+      "ref.19435o9",
+      "ref.14j2cm9",
+      "ref.ihrkdj",
+      "ref.87vnlo"
+    ],
+    "episodes": [
+      {
+        "edition": "base",
+        "key": "tutorial",
+        "name": "A Long Day in Dunwall · training",
+        "observations": [
+          "dh2.training.dive",
+          "dh2.training.roofs"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "1",
+        "name": "A Long Day in Dunwall",
+        "observations": [
+          "dh2.tower.escape",
+          "dh2.tower.seal",
+          "dh2.streets.alley"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "between",
+        "name": "The Dreadful Wale",
+        "observations": [
+          "dh2.wale.hatch"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "2",
+        "name": "Edge of the World",
+        "observations": [
+          "dh2.edge.hands",
+          "dh2.edge.wind",
+          "dh2.edge.balcony",
+          "dh2.edge.rail"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "3",
+        "name": "The Good Doctor",
+        "observations": [
+          "dh2.addermire.lobby",
+          "dh2.addermire.pipe",
+          "dh2.addermire.fourth",
+          "dh2.addermire.embark"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "4",
+        "name": "The Clockwork Mansion",
+        "observations": [
+          "dh2.aventa.station",
+          "dh2.aventa.car",
+          "dh2.aventa.cellar",
+          "dh2.clockwork.glass",
+          "dh2.clockwork.walls",
+          "dh2.clockwork.in-motion",
+          "dh2.clockwork.plates",
+          "dh2.clockwork.burden",
+          "dh2.clockwork.power",
+          "dh2.clockwork.recess"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "5",
+        "name": "The Royal Conservatory",
+        "observations": [
+          "dh2.gardens.roofs",
+          "dh2.gardens.prototype",
+          "dh2.conservatory.roof",
+          "dh2.conservatory.lenses"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "6",
+        "name": "Dust District",
+        "observations": [
+          "dh2.dust.neutral",
+          "dh2.dust.offices",
+          "dh2.dust.permit"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "7",
+        "name": "A Crack in the Slab",
+        "observations": [
+          "dh2.stilton.shift",
+          "dh2.stilton.wheel",
+          "dh2.stilton.changed"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "8",
+        "name": "The Grand Palace",
+        "observations": [
+          "dh2.ravina.house",
+          "dh2.ravina.boat",
+          "dh2.palace.garden",
+          "dh2.palace.kitchen",
+          "dh2.palace.flood",
+          "dh2.palace.exit"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "9",
+        "name": "Death to the Empress",
+        "observations": [
+          "dh2.streets.wagon",
+          "dh2.streets.gate",
+          "dh2.tower.power"
+        ]
+      },
+      {
+        "edition": "outsider",
+        "key": "1",
+        "name": "One Last Fight",
+        "observations": [
+          "dh2.baths.payment",
+          "dh2.baths.pipes",
+          "dh2.baths.key"
+        ]
+      },
+      {
+        "edition": "outsider",
+        "key": "2",
+        "name": "Follow the Ink",
+        "observations": [
+          "dh2.upper.tattoo",
+          "dh2.upper.side",
+          "dh2.upper.message",
+          "dh2.shan.knock",
+          "dh2.shan.service",
+          "dh2.shan.voice"
+        ]
+      },
+      {
+        "edition": "outsider",
+        "key": "3",
+        "name": "The Bank Job",
+        "observations": [
+          "dh2.bank.service",
+          "dh2.bank.roof",
+          "dh2.bank.speaker",
+          "dh2.bank.travel",
+          "dh2.bank.fall",
+          "dh2.bank.two"
+        ]
+      },
+      {
+        "edition": "outsider",
+        "key": "4",
+        "name": "The Stolen Archive",
+        "observations": [
+          "dh2.conservatory.occupation",
+          "dh2.conservatory.curator",
+          "dh2.conservatory.projector"
+        ]
+      },
+      {
+        "edition": "outsider",
+        "key": "5",
+        "name": "A Hole in the World",
+        "observations": [
+          "dh2.quarry.lift",
+          "dh2.quarry.ledge",
+          "dh2.void.eye",
+          "dh2.void.dwelling"
+        ]
+      }
+    ],
+    "otherContent": [
+      {
+        "name": "Imperial Assassin’s Pack · Mission+ · Black and White",
+        "source": "ref.ihrkdj",
+        "note": {
+          "ru": "Предметы, переигрывание и вариант показа уже известных мест. Не добавляем вторые копии.",
+          "en": "Equipment, replay and presentation options for existing locations. No duplicate sites counted."
+        }
+      }
+    ]
+  },
+  {
+    "id": "prey",
+    "title": "Prey",
+    "file": "prey.json",
+    "editions": [
+      {
+        "code": "base",
+        "label": "Prey (2017) · Talos I",
+        "kind": "campaign"
+      }
+    ],
+    "scope": {
+      "ru": "Станция и её наружная поверхность в основной кампании. Выделены участки, для которых есть маршрут или состояние. Mooncrash и Typhon Hunter относятся к другим сценариям и не исследовались.",
+      "en": "Base campaign station and exterior. Sections with route or state evidence are indexed. Mooncrash and Typhon Hunter are separate scenarios outside this study."
+    },
+    "sources": [
+      "ref.9dl4ns",
+      "ref.gzyroa",
+      "ref.59yqa6",
+      "ref.1cfvnql",
+      "ref.1cegk22",
+      "ref.n49jxw"
+    ]
+  },
+  {
+    "id": "dx",
+    "title": "Deus Ex",
+    "file": "dx.json",
+    "editions": [
+      {
+        "code": "base",
+        "label": "Deus Ex (2000) · original campaign / GOTY",
+        "kind": "campaign"
+      }
+    ],
+    "scope": {
+      "ru": "Оригинальная кампания по общим местам прохождений игры и издания GOTY. Иные версии и модификации, включая Revision, не обобщаются. Некоторые города объединяют соседние улицы и здания.",
+      "en": "Original campaign locations shared by original and GOTY guides. No claims about other versions or mods including Revision. Some city records group nearby streets and buildings."
+    },
+    "sources": [
+      "ref.an3s2a",
+      "ref.33icm9",
+      "ref.18lu92u",
+      "ref.xzoncd",
+      "ref.1e959b6"
+    ]
+  },
+  {
+    "id": "thief",
+    "title": "Thief Gold",
+    "file": "thief.json",
+    "editions": [
+      {
+        "code": "base",
+        "label": "Thief Gold · shared missions with The Dark Project",
+        "kind": "campaign"
+      },
+      {
+        "code": "gold",
+        "label": "Thief Gold · added missions",
+        "kind": "edition-extra"
+      },
+      {
+        "code": "bonus",
+        "label": "Thief Gold · bonus",
+        "kind": "bonus"
+      }
+    ],
+    "scope": {
+      "ru": "Сверяем с The Dark Project там, где источник явно различает версии. Дополнительные задания Gold учтены отдельно. Внесценарный материал оставлен в указателе.",
+      "en": "Cross-checked against The Dark Project where sources distinguish editions. Gold additions listed separately. Bonus material is index-only."
+    },
+    "sources": [
+      "ref.1a97wws",
+      "ref.akqbpo",
+      "ref.1nu7qgh"
+    ],
+    "episodes": [
+      {
+        "edition": "base",
+        "key": "training",
+        "name": "A Keeper’s Training",
+        "observations": [
+          "thief.training.court",
+          "thief.training.pool"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "1",
+        "name": "Lord Bafford’s Manor",
+        "observations": [
+          "thief.bafford.covers",
+          "thief.bafford.sound",
+          "thief.bafford.well"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "2",
+        "name": "Break from Cragscleft Prison",
+        "observations": [
+          "thief.crag.hill",
+          "thief.crag.freight",
+          "thief.crag.basso"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "3",
+        "name": "Down in the Bonehoard",
+        "observations": [
+          "thief.bone.trap",
+          "thief.bone.torches",
+          "thief.bone.horn"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "4",
+        "name": "Assassins!",
+        "observations": [
+          "thief.ramirez.square",
+          "thief.ramirez.balcony"
+        ]
+      },
+      {
+        "edition": "gold",
+        "key": "5",
+        "name": "Thieves’ Guild",
+        "observations": [
+          "thief.thieves.layers",
+          "thief.thieves.roulette",
+          "thief.thieves.inside"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "6",
+        "name": "The Sword",
+        "observations": [
+          "thief.constantine.balcony",
+          "thief.constantine.sword"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "7",
+        "name": "The Haunted Cathedral",
+        "observations": [
+          "thief.cathedral.grid",
+          "thief.cathedral.beam"
+        ]
+      },
+      {
+        "edition": "gold",
+        "key": "8",
+        "name": "The Mage Towers",
+        "observations": [
+          "thief.towers.small",
+          "thief.towers.lever",
+          "thief.towers.shelf",
+          "thief.towers.walkway"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "9",
+        "name": "The Lost City",
+        "observations": [
+          "thief.lost.river",
+          "thief.lost.tower",
+          "thief.lost.leap"
+        ]
+      },
+      {
+        "edition": "gold",
+        "key": "10",
+        "name": "Song of the Caverns",
+        "observations": [
+          "thief.opera.watch",
+          "thief.opera.air",
+          "thief.opera.stage"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "11",
+        "name": "Undercover",
+        "observations": [
+          "thief.hammer.scroll",
+          "thief.hammer.platform",
+          "thief.hammer.locks"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "12",
+        "name": "Return to the Cathedral",
+        "observations": [
+          "thief.cathedral.seal",
+          "thief.cathedral.levels",
+          "thief.cathedral.armory"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "13",
+        "name": "Escape!",
+        "observations": [
+          "thief.constantine.sealed",
+          "thief.constantine.caves"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "14",
+        "name": "Strange Bedfellows",
+        "observations": [
+          "thief.hammer.ruin",
+          "thief.hammer.secret",
+          "thief.hammer.bridge",
+          "thief.hammer.raft"
+        ]
+      },
+      {
+        "edition": "base",
+        "key": "15",
+        "name": "Into the Maw of Chaos",
+        "observations": [
+          "thief.maw.slide",
+          "thief.maw.overlook",
+          "thief.maw.fall",
+          "thief.maw.exchange"
+        ]
+      }
+    ]
+  }
+]

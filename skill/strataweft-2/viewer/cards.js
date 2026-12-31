@@ -407,7 +407,9 @@ function describe(u){
      h+=note(left.event,(left.year??u.past+1)+'  /  '+left.name,'gold')+note(phase.event,(phase.year??u.i+1)+'  /  '+phase.name);
      h+=p(t('Сдвиньте разделитель. Слева выберите другую дату, справа останется выбранный период.','Drag the divider. Select another date on the left. The right side keeps the timeline selection.'));
    }else if(u.i===w.snapshots.length-1){
-     if(w.walks?.length)h+=section(t('Проверенные пути','Verified walks'),w.walks.map((q,i)=>btn('replay:'+i,q.name+'  ·  '+asNum(q.length)+' H','play','soft')+
+     if(w.exploration)h+=section(t('Проверенные пути','Verified paths'),btn('mode:routes',t('Открыть анализ прохождения','Open traversal analysis'),'route','soft')+
+       p(t('Изменяйте условия и проверяйте обе ветви на готовой геометрии.','Change conditions and replay both approaches on the built model.')));
+     else if(w.walks?.length)h+=section(t('Проверенные пути','Verified walks'),w.walks.map((q,i)=>btn('replay:'+i,q.name+'  ·  '+asNum(q.length)+' H','play','soft')+
         (q.closed?pair(t('Перекрыто','Closed'),s.links.find(l=>l.id===q.closed)?.name):'')).join('')+
        p(t('Запись программной проверки движения по поверхности.','Recorded verification using the movement controller.')));
      h+=stateControls();

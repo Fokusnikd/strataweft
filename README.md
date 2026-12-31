@@ -1,4 +1,6 @@
-# Strataweft 2.2.0
+# Strataweft 2.3.0
+
+**Local development version.** Try the [five route examples](skill/strataweft-2/references/routes.md). Run `node skill/strataweft-2/scripts/world.js demo --routes --out routes.html` at the repository root. Open the file, select **Analysis**, disable a skill or action and compare the paths. Public downloads and live demos below still refer to 2.2.0.
 
 [Русский](README.ru.md) · [Live demos](https://fokusnikd.github.io/strataweft/?lang=en) · [Download the offline kit](https://github.com/Fokusnikd/strataweft/releases/download/v2.2.0/strataweft-2.2.0-offline.zip) · [Guide](docs/guide.md) · [Release notes](CHANGELOG.md)
 

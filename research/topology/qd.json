@@ -1,0 +1,1876 @@
+{
+  "game": "qd",
+  "indexSources": [
+    "ref.ok0xyt",
+    "ref.nn3mre",
+    "ref.t05nrg",
+    "ref.7k3p3v",
+    "ref.t0odu9",
+    "ref.1ue1k69",
+    "ref.5plwta"
+  ],
+  "areas": [
+    {
+      "id": "qd.isle",
+      "name": {
+        "en": "Isle of Neasied",
+        "ru": "Остров Неасиед"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1gbtg3d",
+        "ref.2xlzgr",
+        "ref.1b2dgf4",
+        "ref.3vv28q"
+      ]
+    },
+    {
+      "id": "qd.temple",
+      "name": {
+        "en": "Obmuer Temple",
+        "ru": "Храм Обмуэр"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.mnp01m",
+        "ref.1vdys13",
+        "ref.2xlzgr",
+        "ref.6e0y8l",
+        "ref.1ue1k69"
+      ]
+    },
+    {
+      "id": "qd.tower",
+      "name": {
+        "en": "Tower of Knowledge",
+        "ru": "Башня знаний"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1ux77ym",
+        "ref.1oc9g81",
+        "ref.16mwd87",
+        "ref.2xlzgr",
+        "ref.1c3fjwz",
+        "ref.1ue1k69"
+      ]
+    },
+    {
+      "id": "qd.deimpo",
+      "name": {
+        "en": "Deimpo Mausoleum",
+        "ru": "Мавзолей Деймпо"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1asqdmr",
+        "ref.16alte2",
+        "ref.1wp0rby"
+      ]
+    },
+    {
+      "id": "qd.puwema",
+      "name": {
+        "en": "Puwema's Shrine",
+        "ru": "Святилище Пувемы"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1lnp8ql",
+        "ref.2xlzgr"
+      ]
+    },
+    {
+      "id": "qd.shaft",
+      "name": {
+        "en": "Ventilation Shaft",
+        "ru": "Вентиляционная шахта"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.2xlzgr",
+        "ref.tkppyw"
+      ]
+    },
+    {
+      "id": "qd.ancient",
+      "name": {
+        "en": "Ancient World",
+        "ru": "Древний мир"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.78klbz",
+        "ref.tkppyw",
+        "ref.177a4fm",
+        "ref.ijvwxg"
+      ]
+    },
+    {
+      "id": "qd.castle",
+      "name": {
+        "en": "Siraatsu Castle",
+        "ru": "Замок Сираацу"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.hg0iyw",
+        "ref.177a4fm",
+        "ref.flki4m"
+      ]
+    },
+    {
+      "id": "qd.underworld",
+      "name": {
+        "en": "Underworld",
+        "ru": "Подземный мир"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1664wbr",
+        "ref.t0odu9",
+        "ref.12r9k49"
+      ]
+    },
+    {
+      "id": "qd.prison",
+      "name": {
+        "en": "Forgotten Dungeon",
+        "ru": "Забытая темница"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1664wbr",
+        "ref.10alui0",
+        "ref.mwjvrk"
+      ]
+    },
+    {
+      "id": "qd.record",
+      "name": {
+        "en": "Record of Sin",
+        "ru": "Летопись греха"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.10bdu36",
+        "ref.x8akeg",
+        "ref.nb26n9",
+        "ref.1kqrtnf"
+      ]
+    },
+    {
+      "id": "qd.rot",
+      "name": {
+        "en": "Rotting Cavern",
+        "ru": "Гниющая пещера"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.2pxh20",
+        "ref.t0odu9",
+        "ref.3o8pmw"
+      ]
+    },
+    {
+      "id": "qd.hollow",
+      "name": {
+        "en": "Verdant Hollow",
+        "ru": "Зелёная котловина"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.10alui0",
+        "ref.t0odu9",
+        "ref.wt3ppv"
+      ]
+    },
+    {
+      "id": "qd.garden",
+      "name": {
+        "en": "Petrified Garden",
+        "ru": "Окаменевший сад"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1j0dmhr",
+        "ref.t0odu9",
+        "ref.vw5lwh"
+      ]
+    },
+    {
+      "id": "qd.islet",
+      "name": {
+        "en": "Umbada's Islet",
+        "ru": "Островок Умбады"
+      },
+      "edition": "base",
+      "coverage": "partial",
+      "sources": [
+        "ref.1wymcb3",
+        "ref.oyja99",
+        "ref.i54s2d"
+      ],
+      "limit": "Число рывков зависит от набора предметов и методики. Фиксированной дальности нет. / Dash counts vary with equipment and technique. No fixed distance is inferred."
+    }
+  ],
+  "observations": [
+    {
+      "id": "qd.isle.wood",
+      "area": "qd.isle",
+      "from": {
+        "ru": "место выдачи оружия",
+        "en": "weapon giver"
+      },
+      "to": {
+        "ru": "деревянные ворота",
+        "en": "wooden gate"
+      },
+      "vertical": "flat",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "blade-equipped"
+        ]
+      ],
+      "changes": [
+        "gate-broken"
+      ],
+      "observed": {
+        "ru": "Первое оружие даёт способ разбить деревянную преграду рядом с отправной точкой.",
+        "en": "The first blade also breaks a wooden gate close to its giver."
+      },
+      "patterns": [
+        "breach"
+      ],
+      "sources": [
+        "ref.1b2dgf4"
+      ]
+    },
+    {
+      "id": "qd.isle.later",
+      "area": "qd.isle",
+      "from": {
+        "ru": "лестница лагеря",
+        "en": "camp stairs"
+      },
+      "to": {
+        "ru": "запечатанная ниша",
+        "en": "sealed niche"
+      },
+      "vertical": "down",
+      "role": "revisit",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "mask",
+          "puwema-lens"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Подземелье у раннего лагеря можно посетить сразу. Для части рунических стен понадобятся маска и найденная позднее линза.",
+        "en": "The camp dungeon can be visited early. Its rune barriers reward returning with a mask and a later lens."
+      },
+      "patterns": [
+        "deferred-door",
+        "wearable"
+      ],
+      "sources": [
+        "ref.2xlzgr"
+      ]
+    },
+    {
+      "id": "qd.isle.well",
+      "area": "qd.isle",
+      "from": {
+        "ru": "колодец лагеря",
+        "en": "camp well"
+      },
+      "to": {
+        "ru": "Зелёная котловина",
+        "en": "Verdant Hollow"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "boards-broken"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Доски над колодцем скрывают ранний спуск в далёкую зону. Прохождение предупреждает о трудном выходе при раннем посещении.",
+        "en": "Breakable boards conceal an early descent into another region. The guide warns that exiting early can be difficult."
+      },
+      "patterns": [
+        "early-entry",
+        "vertical-pocket"
+      ],
+      "sources": [
+        "ref.10alui0",
+        "ref.t0odu9"
+      ]
+    },
+    {
+      "id": "qd.temple.slates",
+      "area": "qd.temple",
+      "from": {
+        "ru": "лагерь Аганми",
+        "en": "Aganmi's Camp"
+      },
+      "to": {
+        "ru": "врата храма",
+        "en": "temple door"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "four-slates"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Четыре плиты в окрестностях лагеря сходятся к одному храмовому входу. Отдельные поиски не создают четыре входа.",
+        "en": "Four nearby slates feed one temple door. Separate searches do not imply four entrances."
+      },
+      "patterns": [
+        "local-set"
+      ],
+      "sources": [
+        "ref.1vdys13",
+        "ref.2xlzgr",
+        "ref.1ue1k69"
+      ]
+    },
+    {
+      "id": "qd.temple.beacon",
+      "area": "qd.temple",
+      "from": {
+        "ru": "лагерь",
+        "en": "camp"
+      },
+      "to": {
+        "ru": "верхний маяк",
+        "en": "high beacon"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "azure-torch"
+        ]
+      ],
+      "changes": [
+        "beacon-lit"
+      ],
+      "observed": {
+        "ru": "Третий из огней удалённой башни стоит над лагерем у храма. Подъём здесь обслуживает проход на другом участке.",
+        "en": "The third beacon for a distant tower stands above the temple camp. Climbing here contributes to access elsewhere."
+      },
+      "patterns": [
+        "distributed-signal"
+      ],
+      "sources": [
+        "ref.2xlzgr",
+        "ref.1oc9g81",
+        "ref.1ue1k69"
+      ]
+    },
+    {
+      "id": "qd.tower.gems",
+      "area": "qd.tower",
+      "from": {
+        "ru": "маяки острова",
+        "en": "island beacons"
+      },
+      "to": {
+        "ru": "дверь башни",
+        "en": "tower door"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "three-beacons"
+        ]
+      ],
+      "changes": [
+        "door-ready"
+      ],
+      "observed": {
+        "ru": "Зажжённые огни меняют вид камней над дверью башни. Общий порог показывает прогресс удалённых действий.",
+        "en": "Lighting distant beacons changes the gems over the tower entrance. The threshold displays remote progress."
+      },
+      "patterns": [
+        "distributed-signal",
+        "feedback"
+      ],
+      "sources": [
+        "ref.2xlzgr",
+        "ref.t0odu9"
+      ]
+    },
+    {
+      "id": "qd.tower.pit",
+      "area": "qd.tower",
+      "from": {
+        "ru": "нижняя лестница",
+        "en": "lower stairs"
+      },
+      "to": {
+        "ru": "подвал",
+        "en": "basement"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Люк в нижней части башни уводит в подземелье. Через него можно выйти к пещерам и другому району.",
+        "en": "A trapdoor near the lower stairs drops into the dungeon and connects onward to caves in another district."
+      },
+      "patterns": [
+        "release-floor",
+        "layer-loop"
+      ],
+      "sources": [
+        "ref.1oc9g81",
+        "ref.10alui0",
+        "ref.1664wbr"
+      ]
+    },
+    {
+      "id": "qd.tower.skull",
+      "area": "qd.tower",
+      "from": {
+        "ru": "зал лифта",
+        "en": "lift room"
+      },
+      "to": {
+        "ru": "приямок лифта",
+        "en": "lift pit"
+      },
+      "vertical": "down",
+      "role": "reward",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "lift-raised"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Если отправить площадку вверх и сойти, под ней обнаруживается серебряный череп. Находка занимает место стоянки лифта.",
+        "en": "Sending the lift up without riding it exposes a silver skull in the space normally occupied by the platform."
+      },
+      "patterns": [
+        "under-lift",
+        "vertical-pocket"
+      ],
+      "sources": [
+        "ref.1oc9g81"
+      ]
+    },
+    {
+      "id": "qd.tower.upper",
+      "area": "qd.tower",
+      "from": {
+        "ru": "третий этаж",
+        "en": "third floor"
+      },
+      "to": {
+        "ru": "алтарь крыла",
+        "en": "wing altar"
+      },
+      "vertical": "up",
+      "role": "shortcut",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "altar-registered"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В ходе восхождения становится доступен алтарь быстрого перемещения. Он сокращает следующий визит в башню.",
+        "en": "An altar reached during the ascent turns the tower into a future fast-travel stop."
+      },
+      "patterns": [
+        "register"
+      ],
+      "sources": [
+        "ref.16mwd87",
+        "ref.1c3fjwz"
+      ]
+    },
+    {
+      "id": "qd.tower.keeper",
+      "area": "qd.tower",
+      "from": {
+        "ru": "раненый рыцарь",
+        "en": "wounded knight"
+      },
+      "to": {
+        "ru": "архив",
+        "en": "archives"
+      },
+      "vertical": "up",
+      "role": "lock",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "knight-met"
+        ]
+      ],
+      "changes": [
+        "archive-key"
+      ],
+      "observed": {
+        "ru": "Раненый рыцарь передаёт ключ от верхних архивов. Помещение с персонажем теперь связано с будущей развилкой.",
+        "en": "A wounded knight supplies the upper archive key, tying an inhabited room to a later branch."
+      },
+      "patterns": [
+        "favour"
+      ],
+      "sources": [
+        "ref.2xlzgr",
+        "ref.1ue1k69"
+      ]
+    },
+    {
+      "id": "qd.tower.books",
+      "area": "qd.tower",
+      "from": {
+        "ru": "полки в разных областях",
+        "en": "regional shelves"
+      },
+      "to": {
+        "ru": "загадка архива",
+        "en": "archive puzzle"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "six-books"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Для одной полки собирают книги из разных мест. Часть книг лежит на просматриваемых маршрутах, одна зависит от рассказа о существах.",
+        "en": "One shelf brings books from several areas together. Some are found en route and one depends on reporting creature discoveries."
+      },
+      "patterns": [
+        "converge"
+      ],
+      "sources": [
+        "ref.2xlzgr",
+        "ref.16mwd87"
+      ]
+    },
+    {
+      "id": "qd.tower.align",
+      "area": "qd.tower",
+      "from": {
+        "ru": "галерея самоцветов",
+        "en": "gem gallery"
+      },
+      "to": {
+        "ru": "лифт у рыцаря",
+        "en": "knight lift"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "dash",
+          "remote-switch"
+        ]
+      ],
+      "changes": [
+        "stairs-aligned"
+      ],
+      "observed": {
+        "ru": "До пульта поворота лестницы добираются рывком. Лестница ведёт вверх, а следующая остановка у рыцаря требует спуска на лифте.",
+        "en": "A dash reaches the stair control. The stairs lead up, yet the next step is a lift down to the knight."
+      },
+      "patterns": [
+        "indexer",
+        "reverse-goal"
+      ],
+      "sources": [
+        "ref.1ue1k69"
+      ]
+    },
+    {
+      "id": "qd.tower.plaques",
+      "area": "qd.tower",
+      "from": {
+        "ru": "таблички",
+        "en": "plaques"
+      },
+      "to": {
+        "ru": "балкон",
+        "en": "balcony"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "correct-pair"
+        ]
+      ],
+      "changes": [
+        "mechanism-solved"
+      ],
+      "observed": {
+        "ru": "Таблички, в том числе среди обломков, дают способ выбрать нужную пару из пронумерованных статуй на балконе.",
+        "en": "Plaques including one in rubble give a way to choose a pair among the numbered statues on a balcony."
+      },
+      "patterns": [
+        "distributed-clue",
+        "local-set"
+      ],
+      "sources": [
+        "ref.1ue1k69"
+      ]
+    },
+    {
+      "id": "qd.deimpo.bridge",
+      "area": "qd.deimpo",
+      "from": {
+        "ru": "обрушенный пролёт",
+        "en": "broken span"
+      },
+      "to": {
+        "ru": "подход к мавзолею",
+        "en": "mausoleum approach"
+      },
+      "vertical": "flat",
+      "role": "first",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "glide-chain"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Руководство пересекает разрушенный пролёт серией планирований. Точная дистанция и предельная дальность из описания неизвестны.",
+        "en": "The guide strings glides across a broken span. Its description does not establish a metric gap or maximum range."
+      },
+      "patterns": [
+        "reach-chain"
+      ],
+      "sources": [
+        "ref.16alte2"
+      ]
+    },
+    {
+      "id": "qd.deimpo.lever",
+      "area": "qd.deimpo",
+      "from": {
+        "ru": "нижний этаж",
+        "en": "bottom floor"
+      },
+      "to": {
+        "ru": "первый вход",
+        "en": "first entrance"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "inside-lever"
+        ]
+      ],
+      "changes": [
+        "door-open"
+      ],
+      "observed": {
+        "ru": "После обхода доступен рычаг у входной двери на нижнем этаже. Через неё можно вернуться к исходному месту.",
+        "en": "The lower floor reaches an inside lever by the original door, reconnecting to the approach."
+      },
+      "patterns": [
+        "latch"
+      ],
+      "sources": [
+        "ref.16alte2"
+      ]
+    },
+    {
+      "id": "qd.deimpo.tunnel",
+      "area": "qd.deimpo",
+      "from": {
+        "ru": "центральная лестница",
+        "en": "central stairs"
+      },
+      "to": {
+        "ru": "тайник",
+        "en": "cache"
+      },
+      "vertical": "down",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Под центральной лестницей узкая полость скрывает разрушаемые бочки с припасами.",
+        "en": "A narrow space below the central stair holds breakable supply barrels."
+      },
+      "patterns": [
+        "underside",
+        "obstruction"
+      ],
+      "sources": [
+        "ref.16alte2"
+      ]
+    },
+    {
+      "id": "qd.puwema.lens",
+      "area": "qd.puwema",
+      "from": {
+        "ru": "комната Пехи",
+        "en": "Peha's room"
+      },
+      "to": {
+        "ru": "стены с рунами",
+        "en": "rune walls"
+      },
+      "vertical": "unknown",
+      "role": "reveal",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "mask",
+          "puwema-lens"
+        ]
+      ],
+      "changes": [
+        "runes-visible"
+      ],
+      "observed": {
+        "ru": "Линза, полученная в комнате отдыха, вставляется в маску. На уже существующих стенах становятся различимы символы.",
+        "en": "A lens from the resting chamber fits the mask. Symbols become legible on existing walls."
+      },
+      "patterns": [
+        "wearable",
+        "fitted-token"
+      ],
+      "sources": [
+        "ref.1lnp8ql",
+        "ref.2xlzgr"
+      ]
+    },
+    {
+      "id": "qd.puwema.six",
+      "area": "qd.puwema",
+      "from": {
+        "ru": "настенные руны",
+        "en": "wall runes"
+      },
+      "to": {
+        "ru": "гробница",
+        "en": "tomb"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "six-runes"
+        ]
+      ],
+      "changes": [
+        "tomb-open"
+      ],
+      "observed": {
+        "ru": "Для входа в гробницу нужно активировать шесть знаков. У входа можно следить за выполнением задачи.",
+        "en": "Activating six marks grants tomb access. The gate displays progress."
+      },
+      "patterns": [
+        "local-set",
+        "feedback"
+      ],
+      "sources": [
+        "ref.1lnp8ql",
+        "ref.2xlzgr"
+      ]
+    },
+    {
+      "id": "qd.shaft.lip",
+      "area": "qd.shaft",
+      "from": {
+        "ru": "расщелина за пещерой короля",
+        "en": "king's fissure"
+      },
+      "to": {
+        "ru": "дно шахты",
+        "en": "shaft floor"
+      },
+      "vertical": "down",
+      "role": "threshold",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Разрыв за пещерой короля выводит к трубам и бетонному борту. Длинное падение здесь безопасно, внизу есть точка сохранения.",
+        "en": "Pipes beyond the king's fissure lead to a concrete rim. The long fall here is safe and a save point follows."
+      },
+      "patterns": [
+        "safe-fall",
+        "transition"
+      ],
+      "sources": [
+        "ref.2xlzgr"
+      ]
+    },
+    {
+      "id": "qd.shaft.tunnel",
+      "area": "qd.shaft",
+      "from": {
+        "ru": "монумент в шахте",
+        "en": "shaft monument"
+      },
+      "to": {
+        "ru": "простор древнего мира",
+        "en": "ancient landscape"
+      },
+      "vertical": "flat",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "За точкой сохранения из тесного туннеля выходят к простору древнего мира. Шахта связывает очень разные среды.",
+        "en": "A tunnel beyond the save point opens into the Ancient World. The shaft mediates a marked change in setting."
+      },
+      "patterns": [
+        "transition"
+      ],
+      "sources": [
+        "ref.tkppyw",
+        "ref.2xlzgr"
+      ]
+    },
+    {
+      "id": "qd.ancient.stations",
+      "area": "qd.ancient",
+      "from": {
+        "ru": "станции питания",
+        "en": "power stations"
+      },
+      "to": {
+        "ru": "стеклянный мост",
+        "en": "glass bridge"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "three-stations-off"
+        ]
+      ],
+      "changes": [
+        "bridge-open"
+      ],
+      "observed": {
+        "ru": "Отключение трёх станций открывает единственный стеклянный мост к следующей цели. Все ветви зависят от одного итогового условия.",
+        "en": "Shutting down three stations opens one glass bridge. The separate trips share a single final requirement."
+      },
+      "patterns": [
+        "converge",
+        "common-control"
+      ],
+      "sources": [
+        "ref.177a4fm"
+      ]
+    },
+    {
+      "id": "qd.ancient.terrace",
+      "area": "qd.ancient",
+      "from": {
+        "ru": "терраса с видом на котловину",
+        "en": "overlook basin"
+      },
+      "to": {
+        "ru": "здание телепорта",
+        "en": "teleporter building"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "За горшками на круглой террасе начинается подъём к зданию переноса. Фонари и цвет предметов помогают опознать начало.",
+        "en": "The teleporter stair starts behind pots on a circular terrace. Lamps and colour identify the start of the climb."
+      },
+      "patterns": [
+        "false-end",
+        "landmark"
+      ],
+      "sources": [
+        "ref.2xlzgr"
+      ]
+    },
+    {
+      "id": "qd.castle.suits",
+      "area": "qd.castle",
+      "from": {
+        "ru": "фойе",
+        "en": "foyer"
+      },
+      "to": {
+        "ru": "коридоры с печатями",
+        "en": "sealed corridors"
+      },
+      "vertical": "stacked",
+      "role": "revisit",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "cups-seal"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Из фойе попадают в коридоры с дверями разных мастей. Найденная печать чаш подходит к верхней двери, но часть соседних остаётся закрыта.",
+        "en": "Doors off the foyer use different suits. The cups seal serves one upper door while adjacent locks remain closed."
+      },
+      "patterns": [
+        "typed-lock",
+        "deferred-door"
+      ],
+      "sources": [
+        "ref.hg0iyw"
+      ]
+    },
+    {
+      "id": "qd.castle.watch",
+      "area": "qd.castle",
+      "from": {
+        "ru": "сундук чаш",
+        "en": "cups chest"
+      },
+      "to": {
+        "ru": "тайная стена напротив",
+        "en": "false wall opposite"
+      },
+      "vertical": "flat",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Напротив находки с печатью скелет направляет взгляд на стену. Скрытая дверь за ней ведёт к часам.",
+        "en": "A skeleton opposite the seal find points towards a wall. Its hidden door conceals a pocket watch."
+      },
+      "patterns": [
+        "gesture",
+        "false-end"
+      ],
+      "sources": [
+        "ref.hg0iyw",
+        "ref.t05nrg"
+      ]
+    },
+    {
+      "id": "qd.underworld.false",
+      "area": "qd.underworld",
+      "from": {
+        "ru": "пещера первого телепорта",
+        "en": "first teleporter cave"
+      },
+      "to": {
+        "ru": "залы во тьме",
+        "en": "Halls Shrouded in Darkness"
+      },
+      "vertical": "down",
+      "role": "reveal",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "wall-open"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Рядом с первым переносом на острове за стеной пещеры находится вход в подземные залы. Привычный сервис служит ориентиром.",
+        "en": "A cave wall near the island's first teleporter hides an entry to underground halls. A familiar service marks the search area."
+      },
+      "patterns": [
+        "hidden-region"
+      ],
+      "sources": [
+        "ref.1664wbr",
+        "ref.t0odu9"
+      ]
+    },
+    {
+      "id": "qd.prison.upper",
+      "area": "qd.prison",
+      "from": {
+        "ru": "люк башни",
+        "en": "tower hatch"
+      },
+      "to": {
+        "ru": "верхний коридор темницы",
+        "en": "upper prison walk"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "wind-dash"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Через люк башни и уступы грота можно выйти над первым тюремным помещением. Уже при входе игрок видит нижний ярус.",
+        "en": "A tower hatch and a series of grotto ledges lead to a high walk above the first prison chamber."
+      },
+      "patterns": [
+        "tiers",
+        "reach-chain"
+      ],
+      "sources": [
+        "ref.1664wbr"
+      ]
+    },
+    {
+      "id": "qd.prison.lift",
+      "area": "qd.prison",
+      "from": {
+        "ru": "Зелёная котловина",
+        "en": "Verdant Hollow"
+      },
+      "to": {
+        "ru": "тюремный сектор",
+        "en": "prison sector"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "У обрыва в зелёной низине можно подняться на лифте и получить доступ к тюремному участку с другой стороны.",
+        "en": "A lift near the cliff edge in the hollow gives a second approach to the prison sector."
+      },
+      "patterns": [
+        "multi-entry",
+        "lift-loop"
+      ],
+      "sources": [
+        "ref.1664wbr"
+      ]
+    },
+    {
+      "id": "qd.prison.hole",
+      "area": "qd.prison",
+      "from": {
+        "ru": "круглая башня",
+        "en": "round tower"
+      },
+      "to": {
+        "ru": "тюремный сектор",
+        "en": "prison sector"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Повреждённый пол круглой башни у моста даёт ещё один спуск к темнице.",
+        "en": "A broken floor in the round tower along the bridge provides another descent to the prison sector."
+      },
+      "patterns": [
+        "early-entry",
+        "multi-entry"
+      ],
+      "sources": [
+        "ref.1664wbr"
+      ]
+    },
+    {
+      "id": "qd.prison.cells",
+      "area": "qd.prison",
+      "from": {
+        "ru": "камеры темницы",
+        "en": "prison cells"
+      },
+      "to": {
+        "ru": "потайные комнаты",
+        "en": "hidden rooms"
+      },
+      "vertical": "flat",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Некоторые камеры продолжаются за задней стеной. Маска помогает распознать дополнительные помещения.",
+        "en": "Some cells continue past their back walls. A mask helps detect these hidden rooms."
+      },
+      "patterns": [
+        "false-end"
+      ],
+      "sources": [
+        "ref.1664wbr",
+        "ref.10alui0"
+      ]
+    },
+    {
+      "id": "qd.record.orbs",
+      "area": "qd.record",
+      "from": {
+        "ru": "тёмные стеллажи",
+        "en": "dark stacks"
+      },
+      "to": {
+        "ru": "три гнезда",
+        "en": "three sockets"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "three-orbs"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У места сохранения видны три гнезда и запертая дверь. Сломанные полки помогают вспомнить выход при поиске сфер в темноте.",
+        "en": "Three sockets and a locked door sit near a save point. Broken shelves mark the way back from the dark search for orbs."
+      },
+      "patterns": [
+        "local-set",
+        "landmark"
+      ],
+      "sources": [
+        "ref.x8akeg"
+      ]
+    },
+    {
+      "id": "qd.record.roots",
+      "area": "qd.record",
+      "from": {
+        "ru": "преображённый архив",
+        "en": "transformed archive"
+      },
+      "to": {
+        "ru": "огороженная площадка",
+        "en": "fenced platform"
+      },
+      "vertical": "up",
+      "role": "revisit",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "egg-released"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После освобождения яйца в архиве прорастают деревья. По стволу можно перейти через ограду и спуститься. Для возвращения через ограду описан рывок с верхней лозы. Кристалл позволяет уйти иначе.",
+        "en": "After the egg is released, trees grow in the archive. A trunk crosses the fence and leads down. The documented crossing back uses Wind Dash from a high vine. A Travel Crystal offers another exit."
+      },
+      "patterns": [
+        "grown-link",
+        "changed-floor"
+      ],
+      "sources": [
+        "ref.x8akeg",
+        "ref.1kqrtnf"
+      ]
+    },
+    {
+      "id": "qd.rot.echo",
+      "area": "qd.rot",
+      "from": {
+        "ru": "пещера",
+        "en": "cavern"
+      },
+      "to": {
+        "ru": "храм",
+        "en": "temple"
+      },
+      "vertical": "unknown",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "four-dark-slates"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В скрытой пещере повторяется знакомое условие входа в храм. Здесь нужен другой комплект тёмных треугольных плит.",
+        "en": "The optional cavern repeats the earlier temple threshold with a distinct set of dark triangular slates."
+      },
+      "patterns": [
+        "repeat-cell",
+        "local-set"
+      ],
+      "sources": [
+        "ref.2pxh20",
+        "ref.1vdys13"
+      ]
+    },
+    {
+      "id": "qd.rot.egg",
+      "area": "qd.rot",
+      "from": {
+        "ru": "тёмный коридор",
+        "en": "dark corridor"
+      },
+      "to": {
+        "ru": "ниша с яйцом",
+        "en": "egg niche"
+      },
+      "vertical": "flat",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Один из трёх скелетов у стены показывает в противоположную сторону, где находится скрытая дверь к яйцу.",
+        "en": "One of three skeletons points across the corridor to a concealed door and an egg."
+      },
+      "patterns": [
+        "gesture"
+      ],
+      "sources": [
+        "ref.2pxh20",
+        "ref.t05nrg"
+      ]
+    },
+    {
+      "id": "qd.hollow.grotto",
+      "area": "qd.hollow",
+      "from": {
+        "ru": "подвал башни",
+        "en": "tower basement"
+      },
+      "to": {
+        "ru": "лесная котловина",
+        "en": "forest hollow"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Вместо колодца можно прийти через люк башни и багровый грот. Подход приводит к другим находкам на пути к той же области.",
+        "en": "An approach through the tower basement and the Crimson Grotto reaches the same underground forest with different finds en route."
+      },
+      "patterns": [
+        "multi-entry",
+        "layer-loop"
+      ],
+      "sources": [
+        "ref.10alui0",
+        "ref.t0odu9"
+      ]
+    },
+    {
+      "id": "qd.hollow.shrine",
+      "area": "qd.hollow",
+      "from": {
+        "ru": "храм в котловине",
+        "en": "hollow temple"
+      },
+      "to": {
+        "ru": "кузница",
+        "en": "forge"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "eight-seals"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Поздний сбор печатей возвращает смысл храму в низине, куда можно было попасть гораздо раньше.",
+        "en": "A late set of seals gives the temple a new function in a region reachable much earlier."
+      },
+      "patterns": [
+        "converge"
+      ],
+      "sources": [
+        "ref.t0odu9"
+      ]
+    },
+    {
+      "id": "qd.garden.slots",
+      "area": "qd.garden",
+      "from": {
+        "ru": "сад",
+        "en": "garden"
+      },
+      "to": {
+        "ru": "гнёзда трезубцев",
+        "en": "trident locks"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "five-trident-keys"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После получения местного ключа остаётся задача у гнёзд для пяти трезубцев. Местная победа даёт только часть решения.",
+        "en": "The local key contributes to five trident sockets. Winning the local encounter alone cannot satisfy the set."
+      },
+      "patterns": [
+        "converge",
+        "typed-lock"
+      ],
+      "sources": [
+        "ref.1j0dmhr"
+      ]
+    },
+    {
+      "id": "qd.garden.alcove",
+      "area": "qd.garden",
+      "from": {
+        "ru": "спуск в саду",
+        "en": "garden descent"
+      },
+      "to": {
+        "ru": "тайник с едой",
+        "en": "meal cache"
+      },
+      "vertical": "down",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Боковая скрытая дверь на спуске ведёт за припасами. Это самостоятельная награда за осмотр стены.",
+        "en": "A concealed side door on a descent rewards inspection with provisions rather than another through route."
+      },
+      "patterns": [
+        "vertical-pocket"
+      ],
+      "sources": [
+        "ref.1j0dmhr"
+      ]
+    },
+    {
+      "id": "qd.islet.cross",
+      "area": "qd.islet",
+      "from": {
+        "ru": "крыша мавзолея",
+        "en": "mausoleum roof"
+      },
+      "to": {
+        "ru": "монумент на островке",
+        "en": "islet monument"
+      },
+      "vertical": "flat",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "air-reach"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "С крыши мавзолея на остров добираются по воздуху. Описания раннего перелёта расходятся о числе рывков. Позднее оружие облегчает переход.",
+        "en": "The mausoleum roof is the launch point. Early dash counts differ between reports. A late weapon makes the crossing easier."
+      },
+      "patterns": [
+        "reach-chain"
+      ],
+      "sources": [
+        "ref.oyja99",
+        "ref.1wymcb3",
+        "ref.i54s2d"
+      ]
+    },
+    {
+      "id": "qd.islet.keys",
+      "area": "qd.islet",
+      "from": {
+        "ru": "страж",
+        "en": "sentinel"
+      },
+      "to": {
+        "ru": "торговый пост",
+        "en": "trading post"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "outpost-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У торгового поста разные требования. У стража на подходе берут ключ от двери, а у торговца можно заслужить отдельный ключ от жёлтых сундуков.",
+        "en": "The sentinel carries the key to the trading post. Patronage earns a separate cargo key for yellow chests."
+      },
+      "patterns": [
+        "typed-lock"
+      ],
+      "sources": [
+        "ref.1wymcb3",
+        "ref.oyja99",
+        "ref.i54s2d"
+      ]
+    },
+    {
+      "id": "qd.islet.sight",
+      "area": "qd.islet",
+      "from": {
+        "ru": "крест на крыше",
+        "en": "roof cross"
+      },
+      "to": {
+        "ru": "острая крыша",
+        "en": "pointed roof"
+      },
+      "vertical": "down",
+      "role": "reveal",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "За крестом на крыше спускаются к точке старта. Дом с острой крышей на острове даёт дальний ориентир.",
+        "en": "A lower platform behind the roof cross marks takeoff. A pointed roof gives a distant bearing."
+      },
+      "patterns": [
+        "landmark",
+        "preview"
+      ],
+      "sources": [
+        "ref.oyja99"
+      ]
+    },
+    {
+      "id": "qd.islet.rim",
+      "area": "qd.islet",
+      "from": {
+        "ru": "торговый пост",
+        "en": "trading post"
+      },
+      "to": {
+        "ru": "уступ за зданием",
+        "en": "rear shelf"
+      },
+      "vertical": "stacked",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Обход вокруг торгового поста приводит к узкой полке за стеной с отдельной находкой. Её можно проверить до входа в дом.",
+        "en": "Circling the trading post reaches a narrow shelf and a collectible behind the building. It can be checked before entering."
+      },
+      "patterns": [
+        "below-edge",
+        "off-axis"
+      ],
+      "sources": [
+        "ref.oyja99",
+        "ref.i54s2d"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref.1gbtg3d",
+      "title": "Isle of Neasied map in Queen's Domain: monuments, bosses and items",
+      "url": "https://allthings.how/queens-domain/map/isle-of-neasied/",
+      "publication": "allthings.how",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.2xlzgr",
+      "title": "Queen’s Domain Walkthrough: Isle of Neasied to the Record of Sin, Area by Area",
+      "url": "https://allthings.how/queens-domain-walkthrough/",
+      "publication": "allthings.how",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1b2dgf4",
+      "title": "Endu Shrine - Part One - Queen's Domain Walkthrough - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/endu-shrine-part-one-walkthrough",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.3vv28q",
+      "title": "Isle of Neasied Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/isle-of-neasied/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.10alui0",
+      "title": "Verdant Hollow - Part Sixteen - Queen's Domain Walkthrough - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/verdant-hollow-part-sixteen-queens-domain",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.t0odu9",
+      "title": "Queen's Domain Map Order & Progression Walkthrough",
+      "url": "https://queensdomainmap.wiki/guides/map-order-walkthrough/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.mnp01m",
+      "title": "Obmuer Temple map in Queen's Domain: monuments, bosses and items",
+      "url": "https://allthings.how/queens-domain/map/obmuer-temple/",
+      "publication": "allthings.how",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1vdys13",
+      "title": "Four Triangular Slate Locations - Part Three - Queen's Domain - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/triangular-slate-part-three-walkthrough",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.6e0y8l",
+      "title": "Obmuer Temple Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/obmuer-temple/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ue1k69",
+      "title": "Queen’s Domain Walkthrough: Every Area in Order | Output Lag",
+      "url": "https://outputlag.com/guides/queens-domain-progression-route-where-to-go-next-and-in-what-order-start-to-mausoleum/",
+      "publication": "outputlag.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1oc9g81",
+      "title": "Tower Of Knowledge - Part Five - Queen's Domain Walkthrough - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/tower-of-knowledge-part-five",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ux77ym",
+      "title": "Tower of Knowledge map in Queen's Domain: monuments, bosses and items",
+      "url": "https://allthings.how/queens-domain/map/tower-of-knowledge/",
+      "publication": "allthings.how",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.16mwd87",
+      "title": "Forbidden Archives - Tower Of Knowledge - Part Six - Queen's Domain - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/tower-of-knowledge-forbidden-archives-part-six",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1c3fjwz",
+      "title": "Tower of Knowledge Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/tower-of-knowledge/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1664wbr",
+      "title": "Queen's Domain Forgotten Dungeon & Underworld: How to Enter",
+      "url": "https://queensdomainmap.wiki/guides/underworld-and-forgotten-dungeon/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1asqdmr",
+      "title": "Deimpo Mausoleum map in Queen's Domain: monuments, bosses and items",
+      "url": "https://allthings.how/queens-domain/map/deimpo-mausoleum/",
+      "publication": "allthings.how",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.16alte2",
+      "title": "Deimpo Mausoleum - Part Eight - Queen's Domain - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/deimpo-mausoleum-part-eight-queens-domain",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1wp0rby",
+      "title": "Deimpo Mausoleum Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/deimpo-mausoleum/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1lnp8ql",
+      "title": "Shrine Of Puwema - Deimpo Mausoleum - Part Nine - Queen's Domain Walkthrough - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/shrine-of-puwema-part-nine-queens-domain",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.tkppyw",
+      "title": "Ancient World: Finding the Seal Breakers - Part Ten - Queen's Domain Walkthrough - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/ancient-world-part-ten-queens-domain",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.78klbz",
+      "title": "Ancient World map in Queen's Domain: monuments, bosses and items",
+      "url": "https://allthings.how/queens-domain/map/ancient-world/",
+      "publication": "allthings.how",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.177a4fm",
+      "title": "Power Stations - Ancient World - Part Eleven - Queen's Domain Walkthrough - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/power-stations-ancient-world-part-eleven-queens-domain",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.ijvwxg",
+      "title": "Ancient World Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/ancient-world/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.hg0iyw",
+      "title": "Siraatsu Castle - Part Twelve - Queen's Domain Walkthrough - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/siraatsu-castle-part-twelve-queens-domain",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.flki4m",
+      "title": "Siraatsu Castle Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/siraatsu-castle/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.t05nrg",
+      "title": "How the design of Queen’s Domain created a vast, secret-filled world – PlayStation.Blog",
+      "url": "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
+      "publication": "blog.playstation.com",
+      "type": "interview",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.12r9k49",
+      "title": "Underworld Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/underworld/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.mwjvrk",
+      "title": "Forgotten Dungeon Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/forgotten-dungeon/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.10bdu36",
+      "title": "Record of Sin map in Queen's Domain: monuments, bosses and items",
+      "url": "https://allthings.how/queens-domain/map/record-of-sin/",
+      "publication": "allthings.how",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.x8akeg",
+      "title": "Record Of Sin - Part Fourteen - Queen's Domain - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/record-of-sin-part-fourteen-queens-domain",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.nb26n9",
+      "title": "Record of Sin Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/record-of-sin/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1kqrtnf",
+      "title": "Queen's Domain Record of Sin Walkthrough: All 3 Okbujo's Orbs | FinalBoss.io",
+      "url": "https://finalboss.io/queen-s-domain-record-of-sin-walkthrough-all-3-okbujo-s-orbs",
+      "publication": "finalboss.io",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.2pxh20",
+      "title": "Rotting Cavern - Part Thirteen - Queen's Domain Walkthrough - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/rotting-cavern-part-thirteen-queens-domain",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.3o8pmw",
+      "title": "Rotting Cavern Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/rotting-cavern/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.wt3ppv",
+      "title": "Verdant Hollow Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/verdant-hollow/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1j0dmhr",
+      "title": "Petrified Garden - Part Fifteen - Queen's Domain Walkthrough - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain/petrified-garden-part-fifteen-queens-domain",
+      "publication": "digitaltq.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.vw5lwh",
+      "title": "Petrified Garden Interactive Map — Queen's Domain Map",
+      "url": "https://queensdomainmap.wiki/maps/petrified-garden/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1wymcb3",
+      "title": "Steam Community :: Guide :: Queen’s Domain — The 100% Guide & Atlas",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3834454334",
+      "publication": "steamcommunity.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.oyja99",
+      "title": "Queen’s Domain Umbada’s Islet: crossing, keys and Mr Quackers | Queen's Domain Guide",
+      "url": "https://gamehandbooks.com/queens-domain/guides/umbadas-islet-walkthrough/",
+      "publication": "gamehandbooks.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.i54s2d",
+      "title": "Queen's Domain Umbada's Islet — How to Reach It",
+      "url": "https://queensdomain.co/umbadas-islet",
+      "publication": "queensdomain.co",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.ok0xyt",
+      "title": "Queen's Domain Interactive Map",
+      "url": "https://allthings.how/queens-domain/map/",
+      "publication": "allthings.how",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.nn3mre",
+      "title": "Queen's Domain Map — Interactive Maps, Wiki & Bestiary",
+      "url": "https://queensdomainmap.wiki/",
+      "publication": "queensdomainmap.wiki",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.7k3p3v",
+      "title": "Queen's Domain - Walkthrough and Game Guide - DigitalTQ",
+      "url": "https://www.digitaltq.com/game/queens-domain",
+      "publication": "digitaltq.com",
+      "type": "area-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.5plwta",
+      "title": "World map | Queen’s Domain Wiki",
+      "url": "https://gamewikistation.com/games/queens-domain/reference/map/",
+      "publication": "gamewikistation.com",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    }
+  ]
+}

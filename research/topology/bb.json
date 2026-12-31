@@ -1,0 +1,1957 @@
+{
+  "game": "bb",
+  "indexSources": [
+    "ref.1gzpayx",
+    "ref.18xxoeb",
+    "ref.pqual9",
+    "ref.1h0570"
+  ],
+  "areas": [
+    {
+      "id": "bb.dream",
+      "name": {
+        "en": "Hunter's Dream",
+        "ru": "Сон охотника"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.cmchbx",
+        "ref.1gzpayx"
+      ]
+    },
+    {
+      "id": "bb.clinic",
+      "name": {
+        "en": "Iosefka's Clinic",
+        "ru": "Лечебница Йозефки"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1u6yjg6"
+      ]
+    },
+    {
+      "id": "bb.central",
+      "name": {
+        "en": "Central Yharnam",
+        "ru": "Центральный Ярнам"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.15qngnv",
+        "ref.1prmrha",
+        "ref.xk8sbs"
+      ]
+    },
+    {
+      "id": "bb.ward",
+      "name": {
+        "en": "Cathedral Ward",
+        "ru": "Соборный округ"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.18ryn4p"
+      ]
+    },
+    {
+      "id": "bb.church",
+      "name": {
+        "en": "Healing Church Workshop",
+        "ru": "Мастерская Церкви исцеления"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1sbhls5",
+        "ref.p2whcx"
+      ]
+    },
+    {
+      "id": "bb.old-workshop",
+      "name": {
+        "en": "Abandoned Old Workshop",
+        "ru": "Заброшенная старая мастерская"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.p2whcx"
+      ]
+    },
+    {
+      "id": "bb.old",
+      "name": {
+        "en": "Old Yharnam",
+        "ru": "Старый Ярнам"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.195o35c"
+      ]
+    },
+    {
+      "id": "bb.hemwick",
+      "name": {
+        "en": "Hemwick Charnel Lane",
+        "ru": "Молельный переулок Хемвик"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1sb4klx",
+        "ref.1bjnrio"
+      ]
+    },
+    {
+      "id": "bb.cainhurst",
+      "name": {
+        "en": "Forsaken Castle Cainhurst",
+        "ru": "Покинутый замок Кейнхёрст"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1c4s7t4"
+      ]
+    },
+    {
+      "id": "bb.upper",
+      "name": {
+        "en": "Upper Cathedral Ward",
+        "ru": "Верхний Соборный округ"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.vfe301",
+        "ref.4mmzjj"
+      ]
+    },
+    {
+      "id": "bb.altar",
+      "name": {
+        "en": "Altar of Despair",
+        "ru": "Алтарь Отчаяния"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.hfkcl8"
+      ]
+    },
+    {
+      "id": "bb.woods",
+      "name": {
+        "en": "Forbidden Woods",
+        "ru": "Запретный лес"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1vl8rfn",
+        "ref.hf7a5x",
+        "ref.7vpcfy"
+      ]
+    },
+    {
+      "id": "bb.college",
+      "name": {
+        "en": "Byrgenwerth",
+        "ru": "Бюргенверт"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.19uqjb5"
+      ]
+    },
+    {
+      "id": "bb.moon",
+      "name": {
+        "en": "Moonside Lake",
+        "ru": "Лунное озеро"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.19uqjb5",
+        "ref.1gzpayx"
+      ]
+    },
+    {
+      "id": "bb.village",
+      "name": {
+        "en": "Yahar'gul, Unseen Village",
+        "ru": "Невидимая деревня Яаар’гул"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1qkmm81",
+        "ref.2q4blf",
+        "ref.4mmzjj",
+        "ref.1uy2lg3",
+        "ref.1no9yas"
+      ]
+    },
+    {
+      "id": "bb.lecture",
+      "name": {
+        "en": "Lecture Building",
+        "ru": "Лекционный корпус"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1yf0mi",
+        "ref.tatkrq",
+        "ref.qq7smw"
+      ]
+    },
+    {
+      "id": "bb.frontier",
+      "name": {
+        "en": "Nightmare Frontier",
+        "ru": "Граница Кошмара"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1cs8amc"
+      ]
+    },
+    {
+      "id": "bb.mensis",
+      "name": {
+        "en": "Nightmare of Mensis",
+        "ru": "Кошмар Менсиса"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.u55jpm",
+        "ref.jywo3k"
+      ]
+    },
+    {
+      "id": "bb.chalice",
+      "name": {
+        "en": "Chalice Dungeons",
+        "ru": "Подземелья чаш"
+      },
+      "edition": "base",
+      "coverage": "partial",
+      "sources": [
+        "ref.1152jn4"
+      ],
+      "limit": "Рассмотрена общая структура слоёв. Отдельные комбинации подземелий не переписаны. / Layer structure only. Individual generated combinations are outside the inventory."
+    },
+    {
+      "id": "bb.hunters",
+      "name": {
+        "en": "Hunter's Nightmare",
+        "ru": "Кошмар охотника"
+      },
+      "edition": "old-hunters",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1ehsx6l"
+      ]
+    },
+    {
+      "id": "bb.research",
+      "name": {
+        "en": "Research Hall",
+        "ru": "Зал исследований"
+      },
+      "edition": "old-hunters",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1pc36s0",
+        "ref.1iglqz5",
+        "ref.ikbbmt"
+      ]
+    },
+    {
+      "id": "bb.clock",
+      "name": {
+        "en": "Astral Clocktower",
+        "ru": "Астральная часовая башня"
+      },
+      "edition": "old-hunters",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1tzfn9r",
+        "ref.1gzpayx"
+      ]
+    },
+    {
+      "id": "bb.hamlet",
+      "name": {
+        "en": "Fishing Hamlet",
+        "ru": "Рыбацкая деревня"
+      },
+      "edition": "old-hunters",
+      "coverage": "sampled",
+      "sources": [
+        "ref.sgstdb",
+        "ref.1tzfn9r"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "bb.dream.stones",
+      "area": "bb.dream",
+      "from": {
+        "ru": "мастерская",
+        "en": "workshop"
+      },
+      "to": {
+        "ru": "места пробуждения",
+        "en": "awake destinations"
+      },
+      "vertical": "unknown",
+      "role": "hub",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "visited-lamp"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Камни рядом с мастерской группируют места пробуждения. Зажжённая на месте лампа расширяет доступный выбор.",
+        "en": "Headstones beside the workshop group destinations. Lighting a local lamp makes that stop available."
+      },
+      "patterns": [
+        "relay",
+        "register"
+      ],
+      "sources": [
+        "ref.cmchbx",
+        "ref.1gzpayx"
+      ]
+    },
+    {
+      "id": "bb.clinic.start",
+      "area": "bb.clinic",
+      "from": {
+        "ru": "палата",
+        "en": "sickroom"
+      },
+      "to": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "vertical": "flat",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "За спиной запертая дверь. Доступный выход ведёт через двор в город и оставляет часть лечебницы за пределами первого визита.",
+        "en": "A locked door behind the starting bed withholds part of the clinic while the yard leads into town."
+      },
+      "patterns": [
+        "deferred-door"
+      ],
+      "sources": [
+        "ref.1u6yjg6"
+      ]
+    },
+    {
+      "id": "bb.clinic.back",
+      "area": "bb.clinic",
+      "from": {
+        "ru": "лесная пещера",
+        "en": "forest cave"
+      },
+      "to": {
+        "ru": "задний вход в клинику",
+        "en": "clinic rear"
+      },
+      "vertical": "up",
+      "role": "revisit",
+      "returnPath": "loop",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Из леса пещера и высокая лестница возвращают к стартовой постройке с другой стороны. Там находится приглашение.",
+        "en": "A forest cave and long climb approach the starting building from behind, placing a summons in a newly accessible room."
+      },
+      "patterns": [
+        "back-entry",
+        "layer-loop"
+      ],
+      "sources": [
+        "ref.hf7a5x",
+        "ref.1u6yjg6"
+      ]
+    },
+    {
+      "id": "bb.central.lamp",
+      "area": "bb.central",
+      "from": {
+        "ru": "рычаг во дворе",
+        "en": "courtyard lever"
+      },
+      "to": {
+        "ru": "первая улица",
+        "en": "first street"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "lever-used"
+        ]
+      ],
+      "changes": [
+        "ladder-down"
+      ],
+      "observed": {
+        "ru": "Рычаг рядом с экипажем опускает лестницу к первой лампе. Средство подъёма появляется в поле зрения.",
+        "en": "A street lever drops a ladder to the first lamp, bringing the ascent into view."
+      },
+      "patterns": [
+        "remote-release",
+        "climb-line"
+      ],
+      "sources": [
+        "ref.15qngnv",
+        "ref.1prmrha",
+        "ref.xk8sbs"
+      ]
+    },
+    {
+      "id": "bb.central.house",
+      "area": "bb.central",
+      "from": {
+        "ru": "мост",
+        "en": "bridge"
+      },
+      "to": {
+        "ru": "боковая калитка у лампы",
+        "en": "lamp side gate"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "house-crossed"
+        ]
+      ],
+      "changes": [
+        "grille-open"
+      ],
+      "observed": {
+        "ru": "Можно пройти сквозь тёмный дом между мостом и калиткой у лампы. Нижняя дверь обслуживает внешнюю сеть улиц.",
+        "en": "The two-storey dark house links a bridge to the gate by the lamp. Its lower door shortcuts the street network."
+      },
+      "patterns": [
+        "through-house",
+        "latch"
+      ],
+      "sources": [
+        "ref.15qngnv",
+        "ref.1prmrha"
+      ]
+    },
+    {
+      "id": "bb.central.coffins",
+      "area": "bb.central",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "брешь в ограде",
+        "en": "fence gap"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "coffins-broken"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За гробами у ограды скрыт проём. Разрушение загромождения позволяет покинуть обычный уличный маршрут.",
+        "en": "Breakable coffins screen a gap in the railing, letting the player leave the normal street route."
+      },
+      "patterns": [
+        "breach"
+      ],
+      "sources": [
+        "ref.15qngnv",
+        "ref.1prmrha"
+      ]
+    },
+    {
+      "id": "bb.ward.emblem",
+      "area": "bb.ward",
+      "from": {
+        "ru": "часовня",
+        "en": "chapel"
+      },
+      "to": {
+        "ru": "главная площадь",
+        "en": "main square"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "hunter-emblem"
+        ],
+        [
+          "workshop-descent"
+        ]
+      ],
+      "changes": [
+        "gate-open"
+      ],
+      "observed": {
+        "ru": "Главные ворота можно открыть за купленную эмблему. Спуск через мастерскую даёт доступ к запору с другой стороны.",
+        "en": "A purchased emblem opens the main gate. A descent through the workshop reaches its other side."
+      },
+      "patterns": [
+        "price-bypass",
+        "latch"
+      ],
+      "sources": [
+        "ref.18ryn4p",
+        "ref.p2whcx"
+      ]
+    },
+    {
+      "id": "bb.ward.tomb",
+      "area": "bb.ward",
+      "from": {
+        "ru": "балкон",
+        "en": "balcony"
+      },
+      "to": {
+        "ru": "лестница в Старый Ярнам",
+        "en": "Old Yharnam stair"
+      },
+      "vertical": "down",
+      "role": "switch",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "mechanism-used"
+        ]
+      ],
+      "changes": [
+        "tomb-shifted"
+      ],
+      "observed": {
+        "ru": "С верхнего балкона видно знакомую часовню. Механизм сдвигает внизу надгробие и раскрывает лестницу.",
+        "en": "A balcony overlooks the familiar chapel. Its control moves the tomb below to expose stairs."
+      },
+      "patterns": [
+        "remote-release",
+        "preview"
+      ],
+      "sources": [
+        "ref.18ryn4p"
+      ]
+    },
+    {
+      "id": "bb.ward.phrase",
+      "area": "bb.ward",
+      "from": {
+        "ru": "площадь",
+        "en": "plaza"
+      },
+      "to": {
+        "ru": "врата леса",
+        "en": "woods gate"
+      },
+      "vertical": "down",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "password"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У двери в лес требуется сообщить пароль. Физически доступный порог зависит от услышанного ранее знания.",
+        "en": "The gate to the woods is physically approachable but passage depends on speaking a password."
+      },
+      "patterns": [
+        "spoken-gate"
+      ],
+      "sources": [
+        "ref.1vf664u"
+      ]
+    },
+    {
+      "id": "bb.church.tower",
+      "area": "bb.church",
+      "from": {
+        "ru": "мост мастерской",
+        "en": "workshop bridge"
+      },
+      "to": {
+        "ru": "верхний ярус или нижний проулок",
+        "en": "upper ward or lower alley"
+      },
+      "vertical": "stacked",
+      "role": "hub",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "beast-defeated"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Верх башни ведёт к запертому входу верхнего округа. Уход с моста вниз обслуживает другой городской маршрут.",
+        "en": "The tower top leads to the upper ward door while a descent beside the bridge serves a separate street route."
+      },
+      "patterns": [
+        "tiers",
+        "bypass"
+      ],
+      "sources": [
+        "ref.1sbhls5",
+        "ref.p2whcx"
+      ]
+    },
+    {
+      "id": "bb.old-workshop.ropes",
+      "area": "bb.old-workshop",
+      "from": {
+        "ru": "внутри башни",
+        "en": "inside tower"
+      },
+      "to": {
+        "ru": "средняя дверь",
+        "en": "middle door"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "С канатами соотносится промежуточный уступ. К нему можно спуститься рядом с канатами или прыгнуть с противоположной стороны.",
+        "en": "Hanging ropes mark an intermediate landing. Drop beside them or jump from a lower level across the shaft."
+      },
+      "patterns": [
+        "drop-cover",
+        "trace"
+      ],
+      "sources": [
+        "ref.p2whcx"
+      ]
+    },
+    {
+      "id": "bb.old.first",
+      "area": "bb.old",
+      "from": {
+        "ru": "балкон",
+        "en": "balcony"
+      },
+      "to": {
+        "ru": "прежняя площадка",
+        "en": "earlier landing"
+      },
+      "vertical": "up",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "ladder-reached"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Лестница со второго балкона возвращает на ранний участок. Это локальное сокращение внутри длинного спуска.",
+        "en": "A ladder from the second balcony leads back up to an earlier landing within the longer descent."
+      },
+      "patterns": [
+        "climb-line"
+      ],
+      "sources": [
+        "ref.195o35c"
+      ]
+    },
+    {
+      "id": "bb.old.second",
+      "area": "bb.old",
+      "from": {
+        "ru": "нижние улицы",
+        "en": "lower streets"
+      },
+      "to": {
+        "ru": "решётка у входа",
+        "en": "grille near entrance"
+      },
+      "vertical": "up",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "stair-climbed"
+        ]
+      ],
+      "changes": [
+        "grille-open"
+      ],
+      "observed": {
+        "ru": "От нижней части квартала по винтовой лестнице открывают решётку у входа. Этот возврат охватывает и предыдущую короткую петлю.",
+        "en": "A spiral stair from the lower streets reaches the starting grille. This return folds a larger stretch than the balcony ladder."
+      },
+      "patterns": [
+        "nested-loop",
+        "latch"
+      ],
+      "sources": [
+        "ref.195o35c"
+      ]
+    },
+    {
+      "id": "bb.old.cover",
+      "area": "bb.old",
+      "from": {
+        "ru": "открытая улица",
+        "en": "exposed street"
+      },
+      "to": {
+        "ru": "лестница",
+        "en": "stairs"
+      },
+      "vertical": "flat",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "На простреливаемой улице можно менять положение, используя статую и лестницу как промежуточные укрытия.",
+        "en": "A statue and a protected stair break a long exposed approach into short movements."
+      },
+      "patterns": [
+        "exposure"
+      ],
+      "sources": [
+        "ref.195o35c"
+      ]
+    },
+    {
+      "id": "bb.hemwick.lift",
+      "area": "bb.hemwick",
+      "from": {
+        "ru": "гребень",
+        "en": "ridge"
+      },
+      "to": {
+        "ru": "первый поворот",
+        "en": "first bend"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "far-side"
+        ]
+      ],
+      "changes": [
+        "lift-active"
+      ],
+      "observed": {
+        "ru": "В начале видны ещё неработающий подъёмник и запертые ворота. К подъёмнику подходят с высоты после обхода.",
+        "en": "A dormant lift and gate are encountered early. The lift is activated after climbing around to its far landing."
+      },
+      "patterns": [
+        "lift-loop",
+        "preview"
+      ],
+      "sources": [
+        "ref.1sb4klx",
+        "ref.1bjnrio"
+      ]
+    },
+    {
+      "id": "bb.hemwick.crossing",
+      "area": "bb.hemwick",
+      "from": {
+        "ru": "перекрёсток",
+        "en": "crossroads"
+      },
+      "to": {
+        "ru": "остановка экипажа",
+        "en": "carriage stop"
+      },
+      "vertical": "flat",
+      "role": "revisit",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "summons"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Знакомый перекрёсток становится местом посадки в экипаж при наличии приглашения. Положение дороги не меняется.",
+        "en": "A summons makes a previously visited crossing a carriage stop without changing the road."
+      },
+      "patterns": [
+        "invitation",
+        "rendezvous"
+      ],
+      "sources": [
+        "ref.1bjnrio",
+        "ref.1c4s7t4"
+      ]
+    },
+    {
+      "id": "bb.cainhurst.window",
+      "area": "bb.cainhurst",
+      "from": {
+        "ru": "верх библиотеки",
+        "en": "upper library"
+      },
+      "to": {
+        "ru": "внешний уступ",
+        "en": "exterior ledge"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Узкое открытое окно выводит с верхнего этажа библиотеки на внешнюю кромку замка.",
+        "en": "A small open window shifts the route from upper library to exterior ledge."
+      },
+      "patterns": [
+        "off-axis",
+        "window"
+      ],
+      "sources": [
+        "ref.1c4s7t4"
+      ]
+    },
+    {
+      "id": "bb.cainhurst.crown",
+      "area": "bb.cainhurst",
+      "from": {
+        "ru": "трон на крыше",
+        "en": "roof throne"
+      },
+      "to": {
+        "ru": "покои королевы",
+        "en": "queen's chamber"
+      },
+      "vertical": "flat",
+      "role": "reveal",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "crown-equipped"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "После боя у трона надетая корона проявляет путь к королеве. Одного наличия вещи недостаточно.",
+        "en": "Wearing the crown at the throne reveals the audience chamber. Carrying it alone is insufficient."
+      },
+      "patterns": [
+        "wearable",
+        "hidden-region"
+      ],
+      "sources": [
+        "ref.1c4s7t4"
+      ]
+    },
+    {
+      "id": "bb.upper.key",
+      "area": "bb.upper",
+      "from": {
+        "ru": "клетка в деревне",
+        "en": "village cage"
+      },
+      "to": {
+        "ru": "дверь башни",
+        "en": "tower door"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "upper-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За ключом к верхней двери спрыгивают в запертую клетку другого района. Видимая преграда обходится сверху.",
+        "en": "The tower key lies inside a cage in a distant district. A drop bypasses the cage door."
+      },
+      "patterns": [
+        "perimeter-key",
+        "drop-cover"
+      ],
+      "sources": [
+        "ref.vfe301",
+        "ref.4mmzjj"
+      ]
+    },
+    {
+      "id": "bb.altar.pane",
+      "area": "bb.altar",
+      "from": {
+        "ru": "лампа в саду",
+        "en": "garden lamp"
+      },
+      "to": {
+        "ru": "спуск к алтарю",
+        "en": "altar descent"
+      },
+      "vertical": "down",
+      "role": "reveal",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "emissary-defeated",
+          "glass-broken"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За лампой завершённого боя можно разбить окно и найти лифт к необязательному залу ниже.",
+        "en": "Breaking a window beside the post-fight lamp gives access to a lift down to an optional hall."
+      },
+      "patterns": [
+        "false-end",
+        "window"
+      ],
+      "sources": [
+        "ref.hfkcl8"
+      ]
+    },
+    {
+      "id": "bb.woods.branch",
+      "area": "bb.woods",
+      "from": {
+        "ru": "псарни в поселении",
+        "en": "settlement kennels"
+      },
+      "to": {
+        "ru": "пещера",
+        "en": "cave"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "За домами у клеток собак лесной маршрут уходит в пещеру. Через неё можно вернуться к лечебнице в обход городских ворот.",
+        "en": "A cave behind the kennels links the forest settlement to the clinic without using the main city entrance."
+      },
+      "patterns": [
+        "layer-loop",
+        "service"
+      ],
+      "sources": [
+        "ref.1vl8rfn",
+        "ref.hf7a5x"
+      ]
+    },
+    {
+      "id": "bb.woods.gate",
+      "area": "bb.woods",
+      "from": {
+        "ru": "лесной мост",
+        "en": "woodland bridge"
+      },
+      "to": {
+        "ru": "ворота у лампы",
+        "en": "gate near lamp"
+      },
+      "vertical": "up",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "far-side"
+        ]
+      ],
+      "changes": [
+        "gate-open"
+      ],
+      "observed": {
+        "ru": "После моста подъём к воротам возвращает к лампе. Отдельный подъёмник сокращает другой отрезок леса.",
+        "en": "An ascent past the bridge reopens the gate to the lamp. A separate lift folds another stretch of the woods."
+      },
+      "patterns": [
+        "nested-loop",
+        "latch"
+      ],
+      "sources": [
+        "ref.7vpcfy"
+      ]
+    },
+    {
+      "id": "bb.college.lunarium",
+      "area": "bb.college",
+      "from": {
+        "ru": "библиотека",
+        "en": "library"
+      },
+      "to": {
+        "ru": "балкон над озером",
+        "en": "lake balcony"
+      },
+      "vertical": "mixed",
+      "role": "lock",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "lunarium-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Ключ с верхнего этажа нужен у двери ниже. Поиск вновь приводит к стороне здания, обращённой к озеру.",
+        "en": "An upstairs key opens the lower door facing the lake, bringing the player back past the library."
+      },
+      "patterns": [
+        "reverse-goal"
+      ],
+      "sources": [
+        "ref.19uqjb5"
+      ]
+    },
+    {
+      "id": "bb.moon.leap",
+      "area": "bb.moon",
+      "from": {
+        "ru": "балкон",
+        "en": "balcony"
+      },
+      "to": {
+        "ru": "арена на озере",
+        "en": "lake arena"
+      },
+      "vertical": "down",
+      "role": "threshold",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "lunarium-open"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Прыжок с балкона в воду переносит в отдельное место боя. Это переход между областями, без обычной посадки на берег.",
+        "en": "Jumping into the water transfers the player from the balcony into a separate arena."
+      },
+      "patterns": [
+        "commit",
+        "portal-surface"
+      ],
+      "sources": [
+        "ref.19uqjb5",
+        "ref.1gzpayx"
+      ]
+    },
+    {
+      "id": "bb.village.cell",
+      "area": "bb.village",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "Подземная тюрьма",
+        "en": "Hypogean Gaol"
+      },
+      "vertical": "unknown",
+      "role": "alternate",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "snatcher-defeat"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Поражение от определённого похитителя даёт ранний доступ к тюремной части района.",
+        "en": "Defeat by a specific abductor provides early access to the prison sector."
+      },
+      "patterns": [
+        "capture"
+      ],
+      "sources": [
+        "ref.1qkmm81",
+        "ref.olrzu2",
+        "ref.1no9yas"
+      ]
+    },
+    {
+      "id": "bb.village.bowl",
+      "area": "bb.village",
+      "from": {
+        "ru": "движущийся лифт",
+        "en": "moving lift"
+      },
+      "to": {
+        "ru": "подход к арене",
+        "en": "arena approach"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "elevator-active"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Соскок с лифта на крышу открывает комнату со светящейся чашей. Перенос и короткий спуск обходят часть улицы.",
+        "en": "An intermediate roof exit leads to a glowing basin. Its transfer and a short descent bypass street sections."
+      },
+      "patterns": [
+        "mid-exit",
+        "relay"
+      ],
+      "sources": [
+        "ref.2q4blf"
+      ]
+    },
+    {
+      "id": "bb.lecture.lower",
+      "area": "bb.lecture",
+      "from": {
+        "ru": "захват в часовне",
+        "en": "chapel grip"
+      },
+      "to": {
+        "ru": "первый этаж",
+        "en": "first floor"
+      },
+      "vertical": "unknown",
+      "role": "lock",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "tonsil-stone",
+          "grip"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "С особым камнем захват в часовне приводит на первый этаж. Отсюда выходят к Границе Кошмара.",
+        "en": "With the stone, a chapel grab takes the player to the first floor serving the Nightmare Frontier."
+      },
+      "patterns": [
+        "capture",
+        "compound-key"
+      ],
+      "sources": [
+        "ref.1yf0mi",
+        "ref.tatkrq",
+        "ref.qq7smw"
+      ]
+    },
+    {
+      "id": "bb.lecture.upper",
+      "area": "bb.lecture",
+      "from": {
+        "ru": "зал после босса",
+        "en": "post-boss room"
+      },
+      "to": {
+        "ru": "второй этаж",
+        "en": "second floor"
+      },
+      "vertical": "unknown",
+      "role": "lock",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "body-touched"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Прикосновение к телу за ареной отправляет на другой этаж этого же здания, связанный с Менсисом.",
+        "en": "Contact with a body beyond a boss arena lands on a different floor of the same building, serving Mensis."
+      },
+      "patterns": [
+        "tiers"
+      ],
+      "sources": [
+        "ref.1yf0mi",
+        "ref.tatkrq"
+      ]
+    },
+    {
+      "id": "bb.frontier.swamp",
+      "area": "bb.frontier",
+      "from": {
+        "ru": "край болота",
+        "en": "swamp rim"
+      },
+      "to": {
+        "ru": "лифт в начале",
+        "en": "early lift"
+      },
+      "vertical": "up",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "far-side"
+        ]
+      ],
+      "changes": [
+        "lift-active"
+      ],
+      "observed": {
+        "ru": "Шахта у начала пути сперва недоступна. Запуск лифта с дальней стороны избавляет от повторного перехода через ядовитый участок.",
+        "en": "A dormant shaft near the start becomes a lift from the far landing, avoiding repeated exposure to the poisoned stretch."
+      },
+      "patterns": [
+        "lift-loop",
+        "exposure"
+      ],
+      "sources": [
+        "ref.1cs8amc"
+      ]
+    },
+    {
+      "id": "bb.mensis.loft",
+      "area": "bb.mensis",
+      "from": {
+        "ru": "площадка Мерго",
+        "en": "Mergo landing"
+      },
+      "to": {
+        "ru": "лампа у основания",
+        "en": "base lamp"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "far-side"
+        ]
+      ],
+      "changes": [
+        "lift-active"
+      ],
+      "observed": {
+        "ru": "От верхних коридоров лифт ведёт назад к лампе основания. Он нужен и при повторном походе.",
+        "en": "An upper elevator returns to the base lamp, shortening later trips."
+      },
+      "patterns": [
+        "lift-loop"
+      ],
+      "sources": [
+        "ref.u55jpm",
+        "ref.jywo3k"
+      ]
+    },
+    {
+      "id": "bb.mensis.brain",
+      "area": "bb.mensis",
+      "from": {
+        "ru": "окно лифта",
+        "en": "lift window"
+      },
+      "to": {
+        "ru": "рычаг у обрыва",
+        "en": "overlook lever"
+      },
+      "vertical": "stacked",
+      "role": "detour",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "moving-cage"
+        ]
+      ],
+      "changes": [
+        "brain-dropped"
+      ],
+      "observed": {
+        "ru": "Соскок из движущейся клетки через окно выводит к рычагу. Сброс источника опасности меняет условия на уже пройденном участке.",
+        "en": "A timed exit from a moving cage leads to a lever. Dropping the source of exposure changes conditions on an earlier route."
+      },
+      "patterns": [
+        "remove-hazard",
+        "mid-exit"
+      ],
+      "sources": [
+        "ref.u55jpm",
+        "ref.bhily5",
+        "ref.jywo3k"
+      ]
+    },
+    {
+      "id": "bb.chalice.layers",
+      "area": "bb.chalice",
+      "from": {
+        "ru": "вход на ярус",
+        "en": "layer entrance"
+      },
+      "to": {
+        "ru": "дверь босса",
+        "en": "boss door"
+      },
+      "vertical": "unknown",
+      "role": "lock",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "layer-lever"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В пределах яруса нужно найти рычаг двери босса. Та же связь повторяется на следующих ярусах при изменении их состава.",
+        "en": "A local lever governs a boss door within a layer. The relationship persists across different layer arrangements."
+      },
+      "patterns": [
+        "remote-release",
+        "repeat-cell"
+      ],
+      "sources": [
+        "ref.1152jn4"
+      ]
+    },
+    {
+      "id": "bb.hunters.eye",
+      "area": "bb.hunters",
+      "from": {
+        "ru": "могилы у часовни",
+        "en": "ward graves"
+      },
+      "to": {
+        "ru": "кошмар",
+        "en": "nightmare"
+      },
+      "vertical": "unknown",
+      "role": "lock",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "hunter-eye",
+          "grip"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "У могил рядом с часовней перенос зависит от предмета и попадания в захват. Похожий жест в другом месте ведёт в иную область.",
+        "en": "The transfer by the chapel graves needs both an item and a grab. A similar encounter elsewhere has a different destination."
+      },
+      "patterns": [
+        "capture",
+        "compound-key"
+      ],
+      "sources": [
+        "ref.1ehsx6l"
+      ]
+    },
+    {
+      "id": "bb.research.stairs",
+      "area": "bb.research",
+      "from": {
+        "ru": "стропила",
+        "en": "rafters"
+      },
+      "to": {
+        "ru": "верхние палаты",
+        "en": "upper wards"
+      },
+      "vertical": "up",
+      "role": "switch",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "rafters-control"
+        ]
+      ],
+      "changes": [
+        "stairs-raised"
+      ],
+      "observed": {
+        "ru": "Механизм у стропил поднимает лестничную конструкцию целиком. Для новых проходов меняется сразу группа высотных связей.",
+        "en": "A device by the rafters raises the stair assembly, changing access to several galleries in one action."
+      },
+      "patterns": [
+        "raise-network"
+      ],
+      "sources": [
+        "ref.1pc36s0"
+      ]
+    },
+    {
+      "id": "bb.research.altar",
+      "area": "bb.research",
+      "from": {
+        "ru": "рабочая платформа",
+        "en": "operating platform"
+      },
+      "to": {
+        "ru": "потайная комната",
+        "en": "hidden chamber"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [
+        [
+          "lift-raised"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Когда алтарь поднят, под ним оказывается другая площадка. Её можно использовать для спуска в тайную комнату.",
+        "en": "Raising the altar exposes another platform underneath, which serves a secret descent."
+      },
+      "patterns": [
+        "counterweight",
+        "under-lift"
+      ],
+      "sources": [
+        "ref.1pc36s0",
+        "ref.1iglqz5",
+        "ref.ikbbmt"
+      ]
+    },
+    {
+      "id": "bb.research.key",
+      "area": "bb.research",
+      "from": {
+        "ru": "палата пациента",
+        "en": "patient room"
+      },
+      "to": {
+        "ru": "первый балкон",
+        "en": "first balcony"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "balcony-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Награда за помощь пациентке открывает балкон первого этажа. Прежняя закрытая дверь получает новую функцию.",
+        "en": "A patient's reward unlocks the first-floor balcony, giving an earlier locked door a purpose."
+      },
+      "patterns": [
+        "favour"
+      ],
+      "sources": [
+        "ref.1pc36s0"
+      ]
+    },
+    {
+      "id": "bb.clock.dial",
+      "area": "bb.clock",
+      "from": {
+        "ru": "циферблат",
+        "en": "clock face"
+      },
+      "to": {
+        "ru": "тропа в деревню",
+        "en": "hamlet path"
+      },
+      "vertical": "down",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "celestial-dial"
+        ]
+      ],
+      "changes": [
+        "face-open"
+      ],
+      "observed": {
+        "ru": "Предмет применяют у циферблата. За декоративной плоскостью открывается выход к деревне на другой отметке.",
+        "en": "Using the dial at the clock face opens an exit through the architectural feature to a path below."
+      },
+      "patterns": [
+        "portal-surface",
+        "fitted-token"
+      ],
+      "sources": [
+        "ref.1tzfn9r",
+        "ref.1gzpayx"
+      ]
+    },
+    {
+      "id": "bb.hamlet.ladder",
+      "area": "bb.hamlet",
+      "from": {
+        "ru": "край хижины",
+        "en": "shack edge"
+      },
+      "to": {
+        "ru": "лампа в деревне",
+        "en": "village lamp"
+      },
+      "vertical": "down",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "far-side"
+        ]
+      ],
+      "changes": [
+        "ladder-down"
+      ],
+      "observed": {
+        "ru": "Лестницу сбрасывают со стороны домов к первой лампе. Из пролома рядом можно уйти внутрь здания.",
+        "en": "Kick a ladder down toward the first lamp from the shacks. A nearby breach also leads indoors."
+      },
+      "patterns": [
+        "latch",
+        "climb-line"
+      ],
+      "sources": [
+        "ref.sgstdb",
+        "ref.1tzfn9r"
+      ]
+    },
+    {
+      "id": "bb.hamlet.well",
+      "area": "bb.hamlet",
+      "from": {
+        "ru": "деревенский колодец",
+        "en": "village well"
+      },
+      "to": {
+        "ru": "зал с оружием",
+        "en": "weapon chamber"
+      },
+      "vertical": "down",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Колодец ведёт к отдельной опасной схватке и оружию. Это необязательное ответвление от деревни.",
+        "en": "The village well contains a dangerous optional weapon encounter below the main route."
+      },
+      "patterns": [
+        "vertical-pocket"
+      ],
+      "sources": [
+        "ref.sgstdb",
+        "ref.1tzfn9r"
+      ]
+    },
+    {
+      "id": "bb.hamlet.hut",
+      "area": "bb.hamlet",
+      "from": {
+        "ru": "глубокие пещеры",
+        "en": "deep caves"
+      },
+      "to": {
+        "ru": "хижина у маяка",
+        "en": "lighthouse hut"
+      },
+      "vertical": "up",
+      "role": "shortcut",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "gate-open"
+        ],
+        [
+          "lift-active"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Из пещер к хижине можно раскрыть решётку и позднее наладить лифт. Сокращения обслуживают разные глубины.",
+        "en": "A gate and later a lift return to the hut from different depths of the cave system."
+      },
+      "patterns": [
+        "nested-loop"
+      ],
+      "sources": [
+        "ref.sgstdb",
+        "ref.1tzfn9r"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref.cmchbx",
+      "title": "Bloodborne: Hunter's Dream - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/hunters-dream/z97666",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1gzpayx",
+      "title": "Locations - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/locations",
+      "publication": "bloodborne.wikidot.com",
+      "type": "area-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1u6yjg6",
+      "title": "Iosefka's Clinic - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/iosefka-s-clinic",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.hf7a5x",
+      "title": "Cainhurst Summons - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/cainhurst-summons",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.15qngnv",
+      "title": "Central Yharnam - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/central-yharnam",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1prmrha",
+      "title": "Bloodborne: Central Yharnam - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/central-yharnam/z2754b",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.xk8sbs",
+      "title": "Central Yharnam Map: How to Get There & Area Connections – Bloodborne | DS Map",
+      "url": "https://dsmap.link/bloodborne/central-yharnam/",
+      "publication": "dsmap.link",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.18ryn4p",
+      "title": "Bloodborne: Cathedral Ward - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/cathedral-ward/z275c3",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.p2whcx",
+      "title": "Abandoned Old Workshop - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/abandoned-old-workshop",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1vf664u",
+      "title": "Bloodborne: Cathedral Ward - after the fight with Vicar Amelia - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/cathedral-ward-after-the-fight-with-vicar-amelia/z475c5",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1sbhls5",
+      "title": "Healing Church Workshop - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/healing-church-workshop",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.195o35c",
+      "title": "Bloodborne: Old Yharnam - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/old-yharnam/z575c6",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1sb4klx",
+      "title": "Bloodborne: Hemwick Charnel Lane - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/hemwick-charnel-lane/z5764d",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1bjnrio",
+      "title": "Hemwick Charnel Lane - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/hemwick-charnel-lane",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1c4s7t4",
+      "title": "Bloodborne: Forsaken Castle Cainhurst - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/forsaken-castle-cainhurst/z3765a",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.vfe301",
+      "title": "Upper Cathedral Ward - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/upper-cathedral-ward",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.4mmzjj",
+      "title": "Bloodborne: Yahar'gul, Unseen Village - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/yahargul-unseen-village/z4765b",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.hfkcl8",
+      "title": "Altar Of Despair - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/altar-of-despair",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1vl8rfn",
+      "title": "Forbidden Woods - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/forbidden-woods",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.7vpcfy",
+      "title": "Bloodborne: Forbidden Woods - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/forbidden-woods/z6764e",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.19uqjb5",
+      "title": "Bloodborne: Byrgenwerth - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/byrgenwerth/z7764f",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1qkmm81",
+      "title": "Yahar'gul, Unseen Village - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/yahar-gul-unseen-village",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.2q4blf",
+      "title": "Bloodborne: Yahar'gul, Unseen Village - Yahar'gul Chapel - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/yahargul-unseen-village-yahargul-chapel/z5765c",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1uy2lg3",
+      "title": "Yahar'gul, Unseen Village Map: How to Get There & Area Connections – Bloodborne | DS Map",
+      "url": "https://dsmap.link/bloodborne/yahargul-unseen-village/",
+      "publication": "dsmap.link",
+      "type": "search-excerpt",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1no9yas",
+      "title": "Bloodborne Darkbeast Paarl Guide | Not Now Mom",
+      "url": "https://notnowmom.com/bloodborne/bloodborne-darkbeast-paarl-guide/",
+      "publication": "notnowmom.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.olrzu2",
+      "title": "Hypogean Gaol - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/hypogean-gaol",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1yf0mi",
+      "title": "Lecture Building - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/lecture-building",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.tatkrq",
+      "title": "Nightmare Frontier - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/nightmare-frontier",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.qq7smw",
+      "title": "Bloodborne: How to find Tonsil Stone Bloodborne? - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/how-to-find-tonsil-stone/z57662",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1cs8amc",
+      "title": "Bloodborne: Nightmare Frontier - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/nightmare-frontier/zb7659",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.u55jpm",
+      "title": "Bloodborne: Nightmare of Mensis - gamepressure.com",
+      "url": "https://www.gamepressure.com/bloodborne/nightmare-of-mensis/zb7668",
+      "publication": "gamepressure.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.jywo3k",
+      "title": "Nightmare Of Mensis - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/nightmare-of-mensis",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.bhily5",
+      "title": "Brain of Mensis - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/brain-of-mensis",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1152jn4",
+      "title": "Chalice Dungeons - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/dungeons",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ehsx6l",
+      "title": "Hunter's Nightmare - Bloodborne",
+      "url": "https://bloodborne.wikidot.com/hunter-s-nightmare",
+      "publication": "bloodborne.wikidot.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1pc36s0",
+      "title": "Research Hall | Bloodborne Wiki",
+      "url": "https://www.bloodborne-wiki.com/2015/11/research-hall.html",
+      "publication": "bloodborne-wiki.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1iglqz5",
+      "title": "Bloodborne The Old Hunters - Find the Underground Cell Key, Church Pick and Church Cannon - Prima Games",
+      "url": "https://primagames.com/news/bloodborne-old-hunters-find-underground-cell-key-church-pick-and-church-cannon",
+      "publication": "primagames.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.ikbbmt",
+      "title": "Bloodborne: The Old Hunters - How to Get the Church Cannon - Twinfinite",
+      "url": "https://twinfinite.net/ps4/bloodborne-old-hunters-how-to-find-church-cannon/",
+      "publication": "twinfinite.net",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1tzfn9r",
+      "title": "Bloodborne 100% Guide – Section 19 | Hundopath",
+      "url": "https://hundopath.com/games/bloodborne/guide/fishing-hamlet",
+      "publication": "hundopath.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.sgstdb",
+      "title": "Fishing Hamlet | Bloodborne Wiki",
+      "url": "https://www.bloodborne-wiki.com/2015/11/fishing-hamlet.html",
+      "publication": "bloodborne-wiki.com",
+      "type": "community-guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.18xxoeb",
+      "title": "Bloodborne Interactive 3D Map | DS Map",
+      "url": "https://dsmap.link/bloodborne/",
+      "publication": "dsmap.link",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.pqual9",
+      "title": "Central Yharnam Map and Walkthrough",
+      "url": "https://bloodborne.org/map/central-yharnam/",
+      "publication": "bloodborne.org",
+      "type": "map-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1h0570",
+      "title": "I asked Mr. Hidetaka Miyazaki \"deadline is invention mother\" to dig roots digging in new work \"Bloodborne\" and development secret story - GIGAZINE",
+      "url": "https://www.gigazine.net/gsc_news/en/20150402-bloodborne-miyazaki-hidetaka-interview",
+      "publication": "gigazine.net",
+      "type": "interview",
+      "checked": "2026-12-29"
+    }
+  ]
+}

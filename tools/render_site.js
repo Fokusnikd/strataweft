@@ -55,7 +55,7 @@ function png(width,height,data){
 }
 function world(src,id){return JSON.parse(fs.readFileSync(path.join(src,id,'world.json'),'utf8'))}
 if(require.main===module){
-  if(process.argv.length!==4)throw Error('node tools/render_site.js <worlds-2.2> <new directory>');
+  if(process.argv.length!==4)throw Error('node tools/render_site.js <worlds-DIRECTORY> <new directory>');
   const [src,dest]=process.argv.slice(2);
   const views={ford:[-.57,-.64],bell:[-.68,-.87,-1,true],cups:[.815,-.72]};
   fs.mkdirSync(dest,{recursive:true});

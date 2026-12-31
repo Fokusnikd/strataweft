@@ -1,0 +1,1383 @@
+{
+  "release": "v2.2.0",
+  "revision": "976fe3aa0e0e76a218baaad81647db870a308c56",
+  "repository": {
+    "legacyRules": 26,
+    "rulesFromGames": 14,
+    "archiveAreas": 70,
+    "wayfindingSources": 10,
+    "wayfinding": 8,
+    "context": 27,
+    "cardsAllTopics": 769,
+    "movementExamples": 6,
+    "buildingPatterns": [
+      "cluster",
+      "court",
+      "cross",
+      "gallery",
+      "hall",
+      "linear",
+      "nave",
+      "open",
+      "ring",
+      "terrace",
+      "tower",
+      "vault",
+      "workshop"
+    ]
+  },
+  "summary": {
+    "worlds": 18,
+    "snapshots": 40,
+    "currentNavigation": {
+      "count": 6,
+      "worldsByRule": {
+        "crossing.reveal": [
+          "cups"
+        ],
+        "depth.read": [
+          "cups"
+        ],
+        "route.gallery": [
+          "cups"
+        ],
+        "route.height": [
+          "cups",
+          "dry",
+          "embassy",
+          "orchards",
+          "permit",
+          "river"
+        ],
+        "route.latch": [
+          "cups"
+        ],
+        "route.lower": [
+          "cups"
+        ],
+        "route.pause": [
+          "cups",
+          "orchards"
+        ],
+        "secret.seam": [
+          "cups"
+        ]
+      }
+    },
+    "historicalNavigation": {
+      "count": 8,
+      "worldsByRule": {
+        "crossing.reveal": [
+          "cups"
+        ],
+        "depth.read": [
+          "cups"
+        ],
+        "route.gallery": [
+          "cups"
+        ],
+        "route.height": [
+          "cups",
+          "dry",
+          "embassy",
+          "orchards",
+          "permit",
+          "relic",
+          "river",
+          "voice"
+        ],
+        "route.latch": [
+          "cups"
+        ],
+        "route.lower": [
+          "cups"
+        ],
+        "route.pause": [
+          "cups",
+          "orchards"
+        ],
+        "secret.seam": [
+          "cups"
+        ]
+      }
+    },
+    "currentSites": 32,
+    "currentSingleSite": 5,
+    "currentLinks": 16,
+    "currentPatterns": [
+      "cluster",
+      "court",
+      "cross",
+      "gallery",
+      "hall",
+      "linear",
+      "open",
+      "ring",
+      "tower",
+      "vault",
+      "workshop"
+    ],
+    "currentWithRise": 14,
+    "currentWithLocalRise": 9,
+    "currentActionWorlds": {
+      "chest": 1,
+      "drain": 1,
+      "inlet": 1,
+      "key": 1,
+      "latch": 1,
+      "permit": 3,
+      "relic": 2,
+      "secret": 1,
+      "trace": 16
+    },
+    "profilesAllSnapshots": [
+      [
+        1,
+        0
+      ]
+    ],
+    "withWalks": 5,
+    "pairedClosuresAndSharedActions": {
+      "cups": [
+        "sluice"
+      ],
+      "orchards": []
+    }
+  },
+  "worlds": [
+    {
+      "id": "bell",
+      "title": "The bell that still rings",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "watch",
+            "year": 18,
+            "name": "The fitter’s winter",
+            "event": "The old drive can still be repaired.",
+            "horizon": "craft",
+            "culture": "keepers"
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "hall"
+          ]
+        },
+        {
+          "phase": {
+            "id": "loss",
+            "year": 29,
+            "name": "The empty bench",
+            "event": "The keeper remains. The repairer has gone.",
+            "horizon": "craft",
+            "culture": "keepers"
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "hall"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "court",
+      "title": "Долина двух общин",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "law",
+            "name": "Сезон малой воды",
+            "horizon": "craft",
+            "culture": "bank",
+            "event": "На спорном участке учреждён постоянный порядок очереди."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "court",
+            "gallery"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "cups",
+      "title": "Дорога двух чаш",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "forge",
+            "year": 45,
+            "name": "Век машин · литейная",
+            "horizon": "industry",
+            "culture": "guild",
+            "event": "Литейщики собирают клапаны. В стенку металла врезают клеймо меры."
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "cluster"
+          ]
+        },
+        {
+          "phase": {
+            "id": "closure",
+            "year": 88,
+            "name": "Век машин · последняя плавка",
+            "horizon": "industry",
+            "culture": "guild",
+            "event": "Вода остудила печь. Цех закрыт. Уцелевшие шкафы переносят на верхний склад."
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "gallery"
+          ]
+        },
+        {
+          "phase": {
+            "id": "vow",
+            "year": 148,
+            "name": "Век двух чаш · первое шествие",
+            "horizon": "craft",
+            "culture": "order",
+            "event": "Обет объединил общины. Две статуи посвятили сёстрам."
+          },
+          "sites": 2,
+          "links": 2,
+          "rules": [
+            "crossing.reveal",
+            "route.lower",
+            "route.pause"
+          ],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 3,
+          "localRiseAtLeastOne": 1,
+          "buildingPatterns": [
+            "gallery",
+            "linear"
+          ]
+        },
+        {
+          "phase": {
+            "id": "shrine",
+            "year": 151,
+            "name": "Век двух чаш · освящение",
+            "horizon": "craft",
+            "culture": "order",
+            "event": "На старом основании поставлен храм. Шкафы перенесли со склада, повреждённую дверцу заменили."
+          },
+          "sites": 2,
+          "links": 2,
+          "rules": [
+            "crossing.reveal",
+            "route.gallery",
+            "route.height",
+            "route.latch",
+            "route.lower",
+            "route.pause",
+            "secret.seam"
+          ],
+          "actions": [
+            "chest",
+            "latch",
+            "secret",
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 8,
+          "localRiseAtLeastOne": 6,
+          "buildingPatterns": [
+            "cross",
+            "linear"
+          ]
+        },
+        {
+          "phase": {
+            "id": "court",
+            "year": 157,
+            "name": "Век двух чаш · погребальный двор",
+            "horizon": "craft",
+            "culture": "order",
+            "event": "У нижнего выхода устроили усыпальницу и сухой ход к маховику."
+          },
+          "sites": 2,
+          "links": 2,
+          "rules": [
+            "crossing.reveal",
+            "route.gallery",
+            "route.height",
+            "route.latch",
+            "route.lower",
+            "route.pause",
+            "secret.seam"
+          ],
+          "actions": [
+            "chest",
+            "latch",
+            "secret",
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 8,
+          "localRiseAtLeastOne": 6,
+          "buildingPatterns": [
+            "cross",
+            "vault"
+          ]
+        },
+        {
+          "phase": {
+            "id": "breach",
+            "year": 229,
+            "name": "После прорыва",
+            "horizon": "craft",
+            "culture": "order",
+            "event": "Глиняная пробка вымыта. Нижняя галерея затоплена, водосбор опустел."
+          },
+          "sites": 2,
+          "links": 2,
+          "rules": [
+            "crossing.reveal",
+            "depth.read",
+            "route.gallery",
+            "route.height",
+            "route.latch",
+            "route.lower",
+            "route.pause",
+            "secret.seam"
+          ],
+          "actions": [
+            "chest",
+            "drain",
+            "inlet",
+            "latch",
+            "secret",
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 9,
+          "localRiseAtLeastOne": 7,
+          "buildingPatterns": [
+            "cross",
+            "vault"
+          ]
+        }
+      ],
+      "walks": [
+        {
+          "goal": "valve",
+          "touched": [
+            "bridge"
+          ],
+          "closed": "channel",
+          "actions": [
+            "city_trace",
+            "unbar",
+            "seam",
+            "chest",
+            "sluice",
+            "yard_trace",
+            "valve"
+          ]
+        },
+        {
+          "goal": "valve",
+          "touched": [
+            "channel"
+          ],
+          "closed": "bridge",
+          "actions": [
+            "sluice",
+            "valve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dry",
+      "title": "Горло реки",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "grid",
+            "name": "Работает старая сеть",
+            "horizon": "network",
+            "culture": "builders",
+            "event": "Смонтирован тяжёлый корпус под скалой."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "cluster",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "ruin",
+            "name": "Разрыв сети",
+            "horizon": "craft",
+            "culture": "ferrymen",
+            "event": "Война отрезала заводы и стёрла архив. Исток уцелел."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "cluster",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "now",
+            "name": "Княжество у переправы",
+            "horizon": "craft",
+            "culture": "ferrymen",
+            "event": "Вокруг крана выросла мастерская. Появился порядок ремонта."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [
+            "route.height"
+          ],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 2,
+          "localRiseAtLeastOne": 1,
+          "buildingPatterns": [
+            "tower",
+            "workshop"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "embassy",
+      "title": "Палаты для гостя",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "court",
+            "name": "Палаты для гостя",
+            "event": "Владелец ждёт послов с моря. Публичное восхождение важно для торжественного приёма. Припасы несут с другой стороны.",
+            "culture": "wardens",
+            "horizon": "craft"
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [
+            "route.height"
+          ],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 1,
+          "buildingPatterns": [
+            "tower"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "enclosure",
+      "title": "Замок в старой ограде",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "first",
+            "name": "Римский периметр",
+            "event": "Построена ограда форта.",
+            "culture": "wardens",
+            "horizon": "works"
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "cluster"
+          ]
+        },
+        {
+          "phase": {
+            "id": "court",
+            "name": "Замок в старой ограде",
+            "event": "Комендант получил старый римский периметр. Гарнизону хватает одного угла, но люди всё ещё ходят через древние ворота.",
+            "culture": "wardens",
+            "horizon": "craft"
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "cluster"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "ford",
+      "title": "Архив Соляной излучины",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "court",
+            "year": 408,
+            "name": "Двор переписчиков",
+            "event": "В архиве собирают списки утраченных хроник.",
+            "horizon": "craft",
+            "culture": "brothers"
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 1,
+          "buildingPatterns": [
+            "hall",
+            "linear"
+          ]
+        },
+        {
+          "phase": {
+            "id": "oath",
+            "year": 461,
+            "name": "Присяга писцов",
+            "event": "Канцелярия ввела пропуска. Переправа продолжает работать.",
+            "horizon": "craft",
+            "culture": "scribes"
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [
+            "permit",
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 1,
+          "buildingPatterns": [
+            "hall",
+            "linear"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "gardens",
+      "title": "Долина двух общин",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "law",
+            "name": "Сезон малой воды",
+            "horizon": "craft",
+            "culture": "bank",
+            "event": "На спорном участке учреждён постоянный порядок очереди."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 3,
+          "localRiseAtLeastOne": 2,
+          "buildingPatterns": [
+            "court",
+            "gallery"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "marsh",
+      "title": "Прерванное кольцо",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "first",
+            "name": "Первый замысел",
+            "event": "Снабжение идёт по воде. Начали с пристани.",
+            "culture": "wardens",
+            "horizon": "craft"
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "ring"
+          ]
+        },
+        {
+          "phase": {
+            "id": "court",
+            "name": "Прерванное кольцо",
+            "event": "Два рубежа у низкой пристани должны замкнуться. Средства перевели на войну. У второй башни осталась разметка, кладка остановилась.",
+            "culture": "wardens",
+            "horizon": "craft"
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "ring"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "orchards",
+      "title": "Граница трёх садов",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "gather",
+            "name": "Год высокой воды",
+            "horizon": "craft",
+            "culture": "families",
+            "event": "Роды собрались у старой черты."
+          },
+          "sites": 3,
+          "links": 3,
+          "rules": [
+            "route.height",
+            "route.pause"
+          ],
+          "actions": [
+            "relic"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 7,
+          "localRiseAtLeastOne": 4,
+          "buildingPatterns": [
+            "gallery",
+            "hall",
+            "open"
+          ]
+        }
+      ],
+      "walks": [
+        {
+          "goal": "goal",
+          "touched": [
+            "route.1",
+            "route.2"
+          ],
+          "closed": "bypass",
+          "actions": [
+            "goal"
+          ]
+        },
+        {
+          "goal": "goal",
+          "touched": [
+            "bypass"
+          ],
+          "closed": "route.1",
+          "actions": [
+            "goal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "permit",
+      "title": "Горло реки",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "grid",
+            "name": "Работает старая сеть",
+            "horizon": "network",
+            "culture": "builders",
+            "event": "Смонтирован тяжёлый корпус под скалой."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "cluster",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "ruin",
+            "name": "Разрыв сети",
+            "horizon": "craft",
+            "culture": "ferrymen",
+            "event": "Война отрезала заводы и стёрла архив. Исток уцелел."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "cluster",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "now",
+            "name": "Княжество у переправы",
+            "horizon": "craft",
+            "culture": "ferrymen",
+            "event": "Вокруг крана выросла мастерская. Появился порядок ремонта."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [
+            "route.height"
+          ],
+          "actions": [
+            "permit",
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 2,
+          "localRiseAtLeastOne": 1,
+          "buildingPatterns": [
+            "tower",
+            "workshop"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "quarry",
+      "title": "The Weights of Glass",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "sheds",
+            "name": "The weighing shed",
+            "horizon": "industry",
+            "culture": "cutters",
+            "event": "The guild stamps a standard for each load."
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "gallery"
+          ]
+        },
+        {
+          "phase": {
+            "id": "charter",
+            "name": "The ferry charter",
+            "horizon": "craft",
+            "culture": "crews",
+            "event": "The road opens for the spring meeting."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "court",
+            "gallery"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "relic",
+      "title": "Голос плавильни",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "network",
+            "name": "Связанные цеха",
+            "horizon": "network",
+            "culture": "founders",
+            "event": "В мастерской собирают блок управления."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [
+            "route.height"
+          ],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 3,
+          "localRiseAtLeastOne": 2,
+          "buildingPatterns": [
+            "gallery",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "break",
+            "name": "День тишины",
+            "horizon": "craft",
+            "culture": "carers",
+            "event": "После войны выгорела линия связи. Прежний цех закрыт."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "gallery",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "oath",
+            "name": "Новая присяга",
+            "horizon": "craft",
+            "culture": "carers",
+            "event": "На уцелевшем основании собрались хранители пресса."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [
+            "permit",
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "gallery"
+          ]
+        }
+      ],
+      "walks": [
+        {
+          "goal": "goal",
+          "touched": [
+            "route.1"
+          ],
+          "closed": null,
+          "actions": [
+            "base.credential",
+            "witness.base",
+            "goal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ridge",
+      "title": "Двор над переправой",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "first",
+            "name": "Первый замысел",
+            "event": "Над переправой построен дворец.",
+            "culture": "wardens",
+            "horizon": "craft"
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "ring"
+          ]
+        },
+        {
+          "phase": {
+            "id": "court",
+            "name": "Двор над переправой",
+            "event": "За водой длинный гребень с округлой верхушкой. Дворец повторяет её границу. Позднее хозяин пристроил выступ для уединения.",
+            "culture": "wardens",
+            "horizon": "craft"
+          },
+          "sites": 1,
+          "links": 0,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 0,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "ring"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "river",
+      "title": "Горло реки",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "grid",
+            "name": "Работает старая сеть",
+            "horizon": "network",
+            "culture": "builders",
+            "event": "Смонтирован тяжёлый корпус под скалой."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "cluster",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "ruin",
+            "name": "Разрыв сети",
+            "horizon": "craft",
+            "culture": "ferrymen",
+            "event": "Война отрезала заводы и стёрла архив. Исток уцелел."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "cluster",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "now",
+            "name": "Княжество у переправы",
+            "horizon": "craft",
+            "culture": "ferrymen",
+            "event": "Вокруг крана выросла мастерская. Появился порядок ремонта."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [
+            "route.height"
+          ],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 2,
+          "localRiseAtLeastOne": 1,
+          "buildingPatterns": [
+            "tower",
+            "workshop"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "salt",
+      "title": "Соль на кровле",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "gift",
+            "name": "Первое подношение",
+            "horizon": "craft",
+            "culture": "brotherhood",
+            "event": "Певчие следуют за сосудом. На кровле видны оба берега."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 3,
+          "localRiseAtLeastOne": 2,
+          "buildingPatterns": [
+            "cross",
+            "open"
+          ]
+        },
+        {
+          "phase": {
+            "id": "ration",
+            "name": "Сезон выдачи",
+            "horizon": "craft",
+            "culture": "storekeepers",
+            "event": "Начался голод. Под святилищем хранят местный запас соли, дверцу у лестницы закрывают."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [
+            "key",
+            "relic"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 3,
+          "localRiseAtLeastOne": 2,
+          "buildingPatterns": [
+            "gallery",
+            "open"
+          ]
+        }
+      ],
+      "walks": [
+        {
+          "goal": "goal",
+          "touched": [
+            "route.1"
+          ],
+          "closed": null,
+          "actions": [
+            "vault.credential",
+            "goal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valley",
+      "title": "Долина двух общин",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "law",
+            "name": "Сезон малой воды",
+            "horizon": "craft",
+            "culture": "bank",
+            "event": "На спорном участке учреждён постоянный порядок очереди."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "court",
+            "gallery"
+          ]
+        }
+      ],
+      "walks": []
+    },
+    {
+      "id": "voice",
+      "title": "Голос плавильни",
+      "snapshots": [
+        {
+          "phase": {
+            "id": "network",
+            "name": "Связанные цеха",
+            "horizon": "network",
+            "culture": "founders",
+            "event": "В мастерской собирают блок управления."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [
+            "route.height"
+          ],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 3,
+          "localRiseAtLeastOne": 2,
+          "buildingPatterns": [
+            "gallery",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "break",
+            "name": "День тишины",
+            "horizon": "craft",
+            "culture": "carers",
+            "event": "После войны выгорела линия связи. Прежний цех закрыт."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "gallery",
+            "workshop"
+          ]
+        },
+        {
+          "phase": {
+            "id": "oath",
+            "name": "Новая присяга",
+            "horizon": "craft",
+            "culture": "carers",
+            "event": "На уцелевшем основании собрались хранители пресса."
+          },
+          "sites": 2,
+          "links": 1,
+          "rules": [],
+          "actions": [
+            "trace"
+          ],
+          "jumpDash": [
+            1,
+            0
+          ],
+          "riseAtLeastOne": 1,
+          "localRiseAtLeastOne": 0,
+          "buildingPatterns": [
+            "gallery",
+            "workshop"
+          ]
+        }
+      ],
+      "walks": [
+        {
+          "goal": "goal",
+          "touched": [
+            "route.1"
+          ],
+          "closed": null,
+          "actions": [
+            "witness.base",
+            "goal"
+          ]
+        }
+      ]
+    }
+  ]
+}

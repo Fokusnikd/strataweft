@@ -34,6 +34,6 @@
 
 ## Задания для мест · Site decisions
 
-Follow [the 2.2 planning guide](planning.md) for detailed field meanings. Distinguish a required entry from a preferred way to reach it. Ask about actual work performed here when several candidates receive the same score. An author who delegates that choice can accept a seeded alternative. Explain a material compromise before approval.
+Follow [the 2.3 planning guide](planning.md) for detailed field meanings. Distinguish a required entry from a preferred way to reach it. Ask about actual work performed here when several candidates receive the same score. An author who delegates that choice can accept a seeded alternative. Explain a material compromise before approval.
 
-Применяйте [правила 2.2](planning.md). Сначала уточните занятия и последствия для пути. Если важен вход сверху, закрепите его через `needs`. Оставьте способ подъёма свободным, если автор не выбрал конкретный марш. Отдельно покажите, какие возможности потеряны при замене. Те же сведения доступны в `review.json`, в карточке сооружения и в отчёте о применении библиотеки.
+Применяйте [правила 2.3](planning.md). Сначала уточните занятия и последствия для пути. Если важен вход сверху, закрепите его через `needs`. Оставьте способ подъёма свободным, если автор не выбрал конкретный марш. Отдельно покажите, какие возможности потеряны при замене. Те же сведения доступны в `review.json`, в карточке сооружения и в отчёте о применении библиотеки.

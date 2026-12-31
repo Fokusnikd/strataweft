@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cups",
+    "story": "cups",
+    "label": "Дорога двух чаш"
+  },
+  {
+    "id": "tidal",
+    "story": "routes/tidal",
+    "label": "Письма на отливе"
+  },
+  {
+    "id": "heights",
+    "story": "routes/heights",
+    "label": "Кран над пропастью"
+  },
+  {
+    "id": "charter",
+    "story": "routes/charter",
+    "label": "The weighers’ compact"
+  },
+  {
+    "id": "breach",
+    "story": "routes/breach",
+    "label": "Часы на изломе"
+  }
+]

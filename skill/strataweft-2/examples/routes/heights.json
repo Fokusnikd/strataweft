@@ -1,0 +1,134 @@
+{
+  "schema": "strataweft.story/2",
+  "seed": 959,
+  "title": "Кран над пропастью",
+  "story": "Башенные мастера поселились на кромке обрыва. Грузы возят по подвесной рельсовой колее. После обвала ремонтники с крыльями пытаются вернуть тормозную скобу из старой мастерской.",
+  "language": "ru",
+  "cultures": [
+    {
+      "id": "local",
+      "name": "Дежурные высоты",
+      "motive": "Вывести из шахт оставшихся там людей."
+    }
+  ],
+  "phases": [
+    {
+      "id": "present",
+      "name": "Последняя вахта",
+      "year": 398,
+      "horizon": "industry",
+      "culture": "local",
+      "event": "Обвал сломал главный подъём."
+    }
+  ],
+  "sites": [
+    {
+      "id": "crane",
+      "name": "Подвесная станция",
+      "region": "Верховье",
+      "terrain": "ridge",
+      "height": 6,
+      "purpose": "Две площадки уцелели благодаря наружным путям доставки.",
+      "history": [
+        {
+          "from": "present",
+          "name": "Подвесная станция",
+          "purpose": "store",
+          "change": "found",
+          "reason": "Две площадки уцелели благодаря наружным путям доставки.",
+          "type": "arch.roadstore"
+        }
+      ]
+    },
+    {
+      "id": "bay",
+      "name": "Крылатая смена",
+      "region": "Верховье",
+      "terrain": "cliff",
+      "height": 2,
+      "purpose": "Раньше здесь испытывали планеры и готовили спасателей.",
+      "history": [
+        {
+          "from": "present",
+          "name": "Крылатая смена",
+          "purpose": "work",
+          "change": "found",
+          "reason": "Раньше здесь испытывали планеры и готовили спасателей.",
+          "type": "form.guild"
+        }
+      ]
+    }
+  ],
+  "player": {
+    "start": "crane",
+    "jumps": 1,
+    "dashes": 0
+  },
+  "journey": {
+    "objective": "relic",
+    "destination": "bay",
+    "approaches": 2,
+    "return": true,
+    "name": "Доставить скобу на станцию",
+    "reason": "Скоба удержит опоры над ущельем."
+  },
+  "exploration": {
+    "facts": [
+      {
+        "site": "crane",
+        "from": "present",
+        "traits": [
+          "rail",
+          "crossing",
+          "cargo",
+          "depot"
+        ],
+        "reason": "Тележка переносит и груз, и человека по рельсовому пролёту, раз в оборот проходя склад."
+      },
+      {
+        "site": "crane",
+        "from": "present",
+        "traits": [
+          "well",
+          "gears",
+          "hoist"
+        ],
+        "reason": "В колодце работают сцепленные клети с противовесом."
+      },
+      {
+        "site": "bay",
+        "from": "present",
+        "traits": [
+          "airspace",
+          "wind",
+          "ravine"
+        ],
+        "reason": "На испытательном дворе под крылом свободен воздушный коридор."
+      },
+      {
+        "site": "bay",
+        "from": "present",
+        "traits": [
+          "refuge",
+          "evacuation"
+        ],
+        "reason": "Дальняя смена выводит беженцев через приёмный двор."
+      }
+    ],
+    "abilities": [
+      {
+        "id": "jump2",
+        "at": "crane",
+        "required": true
+      },
+      {
+        "id": "flight",
+        "at": "bay",
+        "after": [
+          "jump2"
+        ],
+        "required": true
+      }
+    ]
+  }
+}

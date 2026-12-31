@@ -1,5 +1,7 @@
 # From a story to a walkable scene
 
+**Local version 2.3.** See the [route guide](../skill/strataweft-2/references/routes.md) for new interview fields, examples, status definitions and limits of the verifier. The linked public package is 2.2.
+
 [Русский](guide.ru.md) · [Overview](../README.md) · [Release files and checksums](https://github.com/Fokusnikd/strataweft/releases/tag/v2.2.0)
 
 ## Choose a starting point

@@ -1,0 +1,1887 @@
+{
+  "game": "thief",
+  "indexSources": [
+    "ref.1a97wws",
+    "ref.akqbpo",
+    "ref.1nu7qgh"
+  ],
+  "areas": [
+    {
+      "id": "thief.training",
+      "name": {
+        "en": "A Keeper’s Training",
+        "ru": "Обучение у Хранителей"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.eihx7"
+      ]
+    },
+    {
+      "id": "thief.bafford",
+      "name": {
+        "en": "Lord Bafford’s Manor",
+        "ru": "Поместье лорда Баффорда"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1b33kwq",
+        "ref.1ygyibu"
+      ]
+    },
+    {
+      "id": "thief.crag",
+      "name": {
+        "en": "Break from Cragscleft Prison",
+        "ru": "Тюрьма Крегсклефт"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.9ros6h"
+      ]
+    },
+    {
+      "id": "thief.bone",
+      "name": {
+        "en": "Down in the Bonehoard",
+        "ru": "Гробницы"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1u6zdy0"
+      ]
+    },
+    {
+      "id": "thief.ramirez",
+      "name": {
+        "en": "Assassins! · streets and mansion",
+        "ru": "Улицы и усадьба Рамиреса"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1tga9a7"
+      ]
+    },
+    {
+      "id": "thief.thieves",
+      "name": {
+        "en": "Thieves’ Guild",
+        "ru": "Гильдия воров"
+      },
+      "edition": "gold",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1mzoavi"
+      ]
+    },
+    {
+      "id": "thief.constantine",
+      "name": {
+        "en": "Constantine’s mansion · The Sword and Escape!",
+        "ru": "Особняк Константина · меч и побег"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1mjz1cg",
+        "ref.1g6184k",
+        "ref.1517cix"
+      ]
+    },
+    {
+      "id": "thief.cathedral",
+      "name": {
+        "en": "Haunted Cathedral · ruins and Return to the Cathedral",
+        "ru": "Старый квартал и возвращение в собор"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.fd6e0g",
+        "ref.1iczofe",
+        "ref.7bi3a2",
+        "ref.1mvwpjc"
+      ]
+    },
+    {
+      "id": "thief.towers",
+      "name": {
+        "en": "The Mage Towers",
+        "ru": "Башни магов"
+      },
+      "edition": "gold",
+      "coverage": "sampled",
+      "sources": [
+        "ref.15xsaxb",
+        "ref.1ec7169"
+      ]
+    },
+    {
+      "id": "thief.lost",
+      "name": {
+        "en": "The Lost City",
+        "ru": "Затерянный город"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1jopsab"
+      ]
+    },
+    {
+      "id": "thief.opera",
+      "name": {
+        "en": "Song of the Caverns · caves and opera",
+        "ru": "Пещеры и опера"
+      },
+      "edition": "gold",
+      "coverage": "sampled",
+      "sources": [
+        "ref.16s038o"
+      ]
+    },
+    {
+      "id": "thief.hammer",
+      "name": {
+        "en": "Hammer Temple · Undercover and Strange Bedfellows",
+        "ru": "Храм Молота · два посещения"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.14ba3uh",
+        "ref.2kmi4k",
+        "ref.vo129n"
+      ]
+    },
+    {
+      "id": "thief.maw",
+      "name": {
+        "en": "Into the Maw of Chaos",
+        "ru": "Пасть Хаоса"
+      },
+      "edition": "base",
+      "coverage": "sampled",
+      "sources": [
+        "ref.1falknc",
+        "ref.poornj",
+        "ref.1pav1sw"
+      ]
+    },
+    {
+      "id": "thief.bonus",
+      "name": {
+        "en": "Blooper Reel · bonus",
+        "ru": "Бонусная подборка курьёзов"
+      },
+      "edition": "bonus",
+      "coverage": "index",
+      "sources": [
+        "ref.1a97wws",
+        "ref.14d7k9d",
+        "ref.1cmrilb"
+      ],
+      "limit": "Внесценарная демонстрация на знакомой основе. Из доступных фрагментов нельзя подтвердить отдельный игровой маршрут. / Out-of-campaign demonstration using familiar space. No separate route is established by the accessible extracts."
+    }
+  ],
+  "observations": [
+    {
+      "id": "thief.training.court",
+      "area": "thief.training",
+      "from": {
+        "ru": "учебный зал",
+        "en": "training hall"
+      },
+      "to": {
+        "ru": "баскетбольная площадка",
+        "en": "basketball court"
+      },
+      "vertical": "flat",
+      "role": "reward",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "expert"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "В учебном комплексе доступ к шуточной баскетбольной площадке зависит от уровня сложности. Там нет дальнейшей цели задания.",
+        "en": "The training building contains an expert-only detour to a playful court. No further mission objective lies there."
+      },
+      "patterns": [
+        "state-bypass",
+        "terminus"
+      ],
+      "sources": [
+        "ref.eihx7"
+      ]
+    },
+    {
+      "id": "thief.training.pool",
+      "area": "thief.training",
+      "from": {
+        "ru": "полоса препятствий",
+        "en": "course"
+      },
+      "to": {
+        "ru": "вода",
+        "en": "water"
+      },
+      "vertical": "down",
+      "role": "detour",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Участок с водой можно опробовать заранее и увидеть ограничение по дыханию до начала дальнейшего упражнения.",
+        "en": "Water lets the player observe the breath limit before tackling the next part of the exercise."
+      },
+      "patterns": [
+        "tool-hint"
+      ],
+      "sources": [
+        "ref.eihx7"
+      ]
+    },
+    {
+      "id": "thief.bafford.covers",
+      "area": "thief.bafford",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "за домом у колодца",
+        "en": "well house rear"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "sewer-gate-open"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Несколько люков связаны канализацией. Открытая изнутри решётка даёт подземный подход с тыла к домику колодца.",
+        "en": "A sewer links several street covers. Opening an internal grille enables a rear approach to the well house."
+      },
+      "patterns": [
+        "service",
+        "layer-loop"
+      ],
+      "sources": [
+        "ref.1b33kwq",
+        "ref.1ygyibu"
+      ]
+    },
+    {
+      "id": "thief.bafford.sound",
+      "area": "thief.bafford",
+      "from": {
+        "ru": "бассейн канализации",
+        "en": "sewer pool"
+      },
+      "to": {
+        "ru": "металлическая решётка",
+        "en": "metal grille"
+      },
+      "vertical": "flat",
+      "role": "switch",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "lever-used"
+        ]
+      ],
+      "changes": [
+        "sewer-gate-open"
+      ],
+      "observed": {
+        "ru": "Рычаг виден над водой. Звук сдвига металла сообщает о результате до осмотра решётки.",
+        "en": "A lever above the water produces a metallic response before the moved gate is inspected."
+      },
+      "patterns": [
+        "feedback",
+        "sound"
+      ],
+      "sources": [
+        "ref.1b33kwq"
+      ]
+    },
+    {
+      "id": "thief.bafford.well",
+      "area": "thief.bafford",
+      "from": {
+        "ru": "дом у колодца",
+        "en": "well house"
+      },
+      "to": {
+        "ru": "подземная река",
+        "en": "underground river"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "well-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "За задней дверью спускаются через шахту колодца в воду. Всплытие предшествует поиску продолжения подземной реки.",
+        "en": "The back entrance includes a descent through a well into water. Resurfacing precedes finding the way downriver."
+      },
+      "patterns": [
+        "submerge",
+        "commit"
+      ],
+      "sources": [
+        "ref.1b33kwq"
+      ]
+    },
+    {
+      "id": "thief.crag.hill",
+      "area": "thief.crag",
+      "from": {
+        "ru": "озеро",
+        "en": "lake"
+      },
+      "to": {
+        "ru": "рудник",
+        "en": "mine"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "dive"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "С воды видны затопленный вход в шахты и отверстие выше по склону, через которое можно позднее выйти.",
+        "en": "At water level the flooded mine approach and a higher opening for a later exit are both visible."
+      },
+      "patterns": [
+        "preview",
+        "submerge"
+      ],
+      "sources": [
+        "ref.9ros6h"
+      ]
+    },
+    {
+      "id": "thief.crag.freight",
+      "area": "thief.crag",
+      "from": {
+        "ru": "рудник",
+        "en": "mine"
+      },
+      "to": {
+        "ru": "верхние выработки",
+        "en": "upper works"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Путь по лестнице и стремянке достигает грузового подъёмника у рабочего входа.",
+        "en": "A stair and ladder reach a freight lift by the working entrance."
+      },
+      "patterns": [
+        "lift-loop",
+        "service"
+      ],
+      "sources": [
+        "ref.9ros6h"
+      ]
+    },
+    {
+      "id": "thief.crag.basso",
+      "area": "thief.crag",
+      "from": {
+        "ru": "тюремный блок",
+        "en": "cell block"
+      },
+      "to": {
+        "ru": "путь побега",
+        "en": "escape route"
+      },
+      "vertical": "mixed",
+      "role": "revisit",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "expert",
+          "cell-open"
+        ]
+      ],
+      "changes": [
+        "carry-required"
+      ],
+      "observed": {
+        "ru": "В экспертном задании один заключённый не может выйти сам. На обратном пути учитывается перенос человека.",
+        "en": "On Expert one prisoner cannot leave unaided. The return has to accommodate carrying someone."
+      },
+      "patterns": [
+        "carry",
+        "escort"
+      ],
+      "sources": [
+        "ref.9ros6h"
+      ]
+    },
+    {
+      "id": "thief.bone.trap",
+      "area": "thief.bone",
+      "from": {
+        "ru": "лестница у бассейна",
+        "en": "pool ladder"
+      },
+      "to": {
+        "ru": "нижний этаж",
+        "en": "lower floor"
+      },
+      "vertical": "down",
+      "role": "threshold",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Внизу лестницы есть плита с ловушкой. Видимая площадка приземления требует осмотра до последнего шага.",
+        "en": "A trapped plate lies at the ladder foot. The landing warrants inspection before stepping off."
+      },
+      "patterns": [
+        "preview",
+        "hazard-code"
+      ],
+      "sources": [
+        "ref.1u6zdy0"
+      ]
+    },
+    {
+      "id": "thief.bone.torches",
+      "area": "thief.bone",
+      "from": {
+        "ru": "склеп",
+        "en": "crypt"
+      },
+      "to": {
+        "ru": "дополнительная реликвия",
+        "en": "optional relic"
+      },
+      "vertical": "mixed",
+      "role": "reward",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "hard",
+          "torches-lit"
+        ],
+        [
+          "expert",
+          "torches-lit"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Для необязательной реликвии зажигают факелы. На обычной сложности такой награды нет.",
+        "en": "Lighting torches serves an optional relic absent on Normal."
+      },
+      "patterns": [
+        "distributed-signal",
+        "state-bypass"
+      ],
+      "sources": [
+        "ref.1u6zdy0"
+      ]
+    },
+    {
+      "id": "thief.bone.horn",
+      "area": "thief.bone",
+      "from": {
+        "ru": "погребальные камеры",
+        "en": "burial chambers"
+      },
+      "to": {
+        "ru": "рог",
+        "en": "horn"
+      },
+      "vertical": "unknown",
+      "role": "reveal",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Звучание рога слышно ещё до находки. Звук присутствует в соседних пространствах гробницы.",
+        "en": "A horn can be heard in surrounding burial spaces before reaching the item."
+      },
+      "patterns": [
+        "sound"
+      ],
+      "sources": [
+        "ref.1u6zdy0"
+      ]
+    },
+    {
+      "id": "thief.ramirez.square",
+      "area": "thief.ramirez",
+      "from": {
+        "ru": "площадь",
+        "en": "plaza"
+      },
+      "to": {
+        "ru": "возврат на площадь",
+        "en": "plaza"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "loop",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "От площади можно уйти по одной улице и вернуться другой. Соседний пандус ведёт к точке обзора площади.",
+        "en": "A district circuit leaves a plaza by one street and returns by another. A nearby ramp reaches an overlook."
+      },
+      "patterns": [
+        "layer-loop"
+      ],
+      "sources": [
+        "ref.1tga9a7"
+      ]
+    },
+    {
+      "id": "thief.ramirez.balcony",
+      "area": "thief.ramirez",
+      "from": {
+        "ru": "пост охраны",
+        "en": "guard post"
+      },
+      "to": {
+        "ru": "особняк",
+        "en": "mansion"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "roof-crossing"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "От поста на красную крышу и балкон ведёт второй подход к усадьбе, наряду с обычными лестницами.",
+        "en": "A guard post, red roof and balcony provide another approach to rooms reached by ordinary stairs."
+      },
+      "patterns": [
+        "roof-chain",
+        "window"
+      ],
+      "sources": [
+        "ref.1tga9a7"
+      ]
+    },
+    {
+      "id": "thief.thieves.layers",
+      "area": "thief.thieves",
+      "from": {
+        "ru": "ресторан",
+        "en": "restaurant"
+      },
+      "to": {
+        "ru": "гильдия",
+        "en": "guild"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Под рестораном находится игорный зал. Из него начинается скрытый вход в гильдию.",
+        "en": "A casino beneath a restaurant houses a hidden approach to the guild."
+      },
+      "patterns": [
+        "service",
+        "serial-boundary"
+      ],
+      "sources": [
+        "ref.1mzoavi"
+      ]
+    },
+    {
+      "id": "thief.thieves.roulette",
+      "area": "thief.thieves",
+      "from": {
+        "ru": "казино",
+        "en": "casino"
+      },
+      "to": {
+        "ru": "потайная дверь",
+        "en": "secret door"
+      },
+      "vertical": "flat",
+      "role": "switch",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "roulette-used"
+        ]
+      ],
+      "changes": [
+        "passage-temporary"
+      ],
+      "observed": {
+        "ru": "Рулетка ненадолго открывает скрытую дверь. Если проход закрылся, механизм можно задействовать повторно.",
+        "en": "The roulette wheel briefly opens a secret door. It can be operated again after closure."
+      },
+      "patterns": [
+        "disguised-control",
+        "temporary"
+      ],
+      "sources": [
+        "ref.1mzoavi"
+      ]
+    },
+    {
+      "id": "thief.thieves.inside",
+      "area": "thief.thieves",
+      "from": {
+        "ru": "пандус гильдии",
+        "en": "guild ramp"
+      },
+      "to": {
+        "ru": "казино",
+        "en": "casino"
+      },
+      "vertical": "up",
+      "role": "revisit",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "inner-switch"
+        ]
+      ],
+      "changes": [
+        "passage-temporary"
+      ],
+      "observed": {
+        "ru": "Сразу за самозакрывающейся дверью есть выключатель для выхода в казино.",
+        "en": "An inner control beside the self-closing door allows a return to the casino."
+      },
+      "patterns": [
+        "inside-control"
+      ],
+      "sources": [
+        "ref.1mzoavi"
+      ]
+    },
+    {
+      "id": "thief.constantine.balcony",
+      "area": "thief.constantine",
+      "from": {
+        "ru": "улица",
+        "en": "street"
+      },
+      "to": {
+        "ru": "северный балкон",
+        "en": "north balcony"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "rope",
+          "eave"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Кромка крыши над балконом позволяет закрепить верёвку и спуститься на балкон с неё.",
+        "en": "An eave above the balcony accepts a rope. The approach ends by dropping onto the balcony."
+      },
+      "patterns": [
+        "deploy-anchor",
+        "window"
+      ],
+      "sources": [
+        "ref.1mjz1cg"
+      ]
+    },
+    {
+      "id": "thief.constantine.sword",
+      "area": "thief.constantine",
+      "from": {
+        "ru": "земляные тоннели",
+        "en": "earthen tunnels"
+      },
+      "to": {
+        "ru": "подвешенная цель",
+        "en": "suspended objective"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "rope",
+          "anchor"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Через верхние тоннели и опоры можно добраться до меча и снять его с верёвки, без приземления в зале.",
+        "en": "High tunnels and supports let the player take the sword from a rope without standing in the hall."
+      },
+      "patterns": [
+        "deploy-anchor",
+        "remote-hit"
+      ],
+      "sources": [
+        "ref.1mjz1cg"
+      ]
+    },
+    {
+      "id": "thief.constantine.sealed",
+      "area": "thief.constantine",
+      "from": {
+        "ru": "подвал",
+        "en": "basement"
+      },
+      "to": {
+        "ru": "знакомый зал",
+        "en": "familiar hall"
+      },
+      "vertical": "up",
+      "role": "revisit",
+      "returnPath": "exit",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Во время побега узнаваемый холл ведёт к выходу. Сады и часть верхних помещений к этому времени отсечены.",
+        "en": "During escape a familiar hall leads to the way out. Gardens and parts of the upper house are sealed."
+      },
+      "patterns": [
+        "changed-floor",
+        "reverse-goal"
+      ],
+      "sources": [
+        "ref.1g6184k"
+      ]
+    },
+    {
+      "id": "thief.constantine.caves",
+      "area": "thief.constantine",
+      "from": {
+        "ru": "развилка пещер",
+        "en": "cave junction"
+      },
+      "to": {
+        "ru": "особняк",
+        "en": "mansion"
+      },
+      "vertical": "mixed",
+      "role": "detour",
+      "returnPath": "exit",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Цветовой ориентир у пересечения связывает короткий выход и поиски в домах на деревьях. Длинный сборный путь возвращается к знакомому выходу.",
+        "en": "A coloured intersection distinguishes the quick escape from tree-house searches. The longer collection run still returns to a familiar exit."
+      },
+      "patterns": [
+        "landmark",
+        "off-axis"
+      ],
+      "sources": [
+        "ref.1g6184k"
+      ]
+    },
+    {
+      "id": "thief.cathedral.grid",
+      "area": "thief.cathedral",
+      "from": {
+        "ru": "тёмная улица",
+        "en": "dark street"
+      },
+      "to": {
+        "ru": "щит питания",
+        "en": "power box"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "local-switch"
+        ]
+      ],
+      "changes": [
+        "light-on"
+      ],
+      "observed": {
+        "ru": "Местная сеть меняет видимость квартала. Её пульт можно найти по обозначению и использовать при возвращении.",
+        "en": "A marked local grid box changes the legibility of the district. The controls can be revisited."
+      },
+      "patterns": [
+        "feedback",
+        "changed-view"
+      ],
+      "sources": [
+        "ref.fd6e0g"
+      ]
+    },
+    {
+      "id": "thief.cathedral.beam",
+      "area": "thief.cathedral",
+      "from": {
+        "ru": "руины",
+        "en": "ruin"
+      },
+      "to": {
+        "ru": "крыша",
+        "en": "rooftop"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Поваленная балка образует пандус к крыше с видом на квартал.",
+        "en": "A fallen beam provides a ramp to a rooftop overlooking the district."
+      },
+      "patterns": [
+        "perch",
+        "preview"
+      ],
+      "sources": [
+        "ref.fd6e0g"
+      ]
+    },
+    {
+      "id": "thief.cathedral.seal",
+      "area": "thief.cathedral",
+      "from": {
+        "ru": "площадь у входа",
+        "en": "forecourt"
+      },
+      "to": {
+        "ru": "неф",
+        "en": "nave"
+      },
+      "vertical": "flat",
+      "role": "revisit",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "four-talismans"
+        ]
+      ],
+      "changes": [
+        "wards-open"
+      ],
+      "observed": {
+        "ru": "При возвращении прежний проём исчез. Для главных дверей нужны четыре талисмана, размещаемые по соответствующим печатям.",
+        "en": "On return the earlier viewing hole is gone. Four matched talismans release the front entrance."
+      },
+      "patterns": [
+        "compound-key"
+      ],
+      "sources": [
+        "ref.1iczofe"
+      ]
+    },
+    {
+      "id": "thief.cathedral.levels",
+      "area": "thief.cathedral",
+      "from": {
+        "ru": "неф",
+        "en": "nave"
+      },
+      "to": {
+        "ru": "балки",
+        "en": "beams"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Над проходами и уступами в поперечной части собора есть проходимые балки. Совпадение в плане не создаёт лестницы.",
+        "en": "Traversable beams cross above transept ledges and ground aisles. A projected crossing alone supplies no stair."
+      },
+      "patterns": [
+        "tiers",
+        "over-under"
+      ],
+      "sources": [
+        "ref.1iczofe"
+      ]
+    },
+    {
+      "id": "thief.cathedral.armory",
+      "area": "thief.cathedral",
+      "from": {
+        "ru": "Мурус",
+        "en": "Murus"
+      },
+      "to": {
+        "ru": "оружейная",
+        "en": "armory"
+      },
+      "vertical": "up",
+      "role": "detour",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "murus-tasks-done"
+        ]
+      ],
+      "changes": [
+        "armory-key"
+      ],
+      "observed": {
+        "ru": "После выполнения поручений Муруса возвращаются с ключом к ранее закрытой оружейной на верхнем этаже. Набор поручений зависит от сложности.",
+        "en": "Completing Murus’s requests supplies a key for a previously sealed armoury upstairs. Requirements vary by difficulty."
+      },
+      "patterns": [
+        "favour",
+        "deferred-door"
+      ],
+      "sources": [
+        "ref.1iczofe",
+        "ref.7bi3a2"
+      ]
+    },
+    {
+      "id": "thief.towers.small",
+      "area": "thief.towers",
+      "from": {
+        "ru": "лестница библиотеки",
+        "en": "library stair"
+      },
+      "to": {
+        "ru": "потайная комната",
+        "en": "hidden library room"
+      },
+      "vertical": "up",
+      "role": "reveal",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "book-used"
+        ]
+      ],
+      "changes": [
+        "door-open"
+      ],
+      "observed": {
+        "ru": "Верхний зал неожиданно мал по сравнению с нижним. Книга рядом с пустой стеной открывает недостающее помещение.",
+        "en": "A smaller upper room hints at hidden volume above a larger one. A book beside a blank wall opens the missing space."
+      },
+      "patterns": [
+        "void-clue",
+        "disguised-control"
+      ],
+      "sources": [
+        "ref.15xsaxb"
+      ]
+    },
+    {
+      "id": "thief.towers.lever",
+      "area": "thief.towers",
+      "from": {
+        "ru": "потайная комната",
+        "en": "hidden library room"
+      },
+      "to": {
+        "ru": "библиотека",
+        "en": "library"
+      },
+      "vertical": "flat",
+      "role": "revisit",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "inner-lever"
+        ]
+      ],
+      "changes": [
+        "door-controlled"
+      ],
+      "observed": {
+        "ru": "Скрытая дверь закроется сама. Внутренний рычаг даёт возможность управлять ею со стороны тайника.",
+        "en": "The door closes on its own. An inside lever lets the visitor operate it from the hidden side."
+      },
+      "patterns": [
+        "inside-control"
+      ],
+      "sources": [
+        "ref.15xsaxb"
+      ]
+    },
+    {
+      "id": "thief.towers.shelf",
+      "area": "thief.towers",
+      "from": {
+        "ru": "верх подвала",
+        "en": "upper basement"
+      },
+      "to": {
+        "ru": "нижние стеллажи",
+        "en": "lower stacks"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "С верхнего подвального этажа можно срезать спуск, приземлившись на книжный шкаф нижнего.",
+        "en": "A tall bookcase below gives a landing for a drop from the upper basement."
+      },
+      "patterns": [
+        "drop-cover"
+      ],
+      "sources": [
+        "ref.15xsaxb"
+      ]
+    },
+    {
+      "id": "thief.towers.walkway",
+      "area": "thief.towers",
+      "from": {
+        "ru": "верх Башни Воздуха",
+        "en": "Air Tower top"
+      },
+      "to": {
+        "ru": "другие башни",
+        "en": "other towers"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Получив наверху ключ, можно уйти по переходу на промежуточном уровне или спуститься к входу башни.",
+        "en": "After taking a key at the top, leave by a mid-height walkway or descend to the tower entrance."
+      },
+      "patterns": [
+        "mid-exit"
+      ],
+      "sources": [
+        "ref.15xsaxb"
+      ]
+    },
+    {
+      "id": "thief.lost.river",
+      "area": "thief.lost",
+      "from": {
+        "ru": "верхний город",
+        "en": "upper city"
+      },
+      "to": {
+        "ru": "тайный вход",
+        "en": "hidden entrance"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "dive"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Скрытый подход начинается под рекой. Три опоры указывают место дальнейшего погружения.",
+        "en": "A hidden approach begins beneath the river. Three pillars signal where the dive continues."
+      },
+      "patterns": [
+        "submerge",
+        "landmark"
+      ],
+      "sources": [
+        "ref.1jopsab"
+      ]
+    },
+    {
+      "id": "thief.lost.tower",
+      "area": "thief.lost",
+      "from": {
+        "ru": "дозорная площадка",
+        "en": "lookout"
+      },
+      "to": {
+        "ru": "проём рынка",
+        "en": "market opening"
+      },
+      "vertical": "stacked",
+      "role": "reveal",
+      "returnPath": "unknown",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "С обзора башни различим проём ниже, связанный с рыночной частью города. Его посещают позже.",
+        "en": "Looking towards the tower reveals a lower opening connected to the market. The route reaches it later."
+      },
+      "patterns": [
+        "preview",
+        "landmark"
+      ],
+      "sources": [
+        "ref.1jopsab"
+      ]
+    },
+    {
+      "id": "thief.lost.leap",
+      "area": "thief.lost",
+      "from": {
+        "ru": "вход в тоннель",
+        "en": "tunnel mouth"
+      },
+      "to": {
+        "ru": "окно башни",
+        "en": "tower window"
+      },
+      "vertical": "stacked",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "speed-aid",
+          "precise-leap"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Автор руководства описывает ускоренный прыжок из тоннеля в окно как сложное сокращение именно для Gold. Он пропускает часть поиска.",
+        "en": "The guide reports a difficult boosted leap from the tunnel into a window as a Gold-specific shortcut. It skips part of the search."
+      },
+      "patterns": [
+        "early-entry",
+        "reach-chain"
+      ],
+      "sources": [
+        "ref.1jopsab"
+      ]
+    },
+    {
+      "id": "thief.opera.watch",
+      "area": "thief.opera",
+      "from": {
+        "ru": "переулок",
+        "en": "alley"
+      },
+      "to": {
+        "ru": "сторожевая башня",
+        "en": "watchtower"
+      },
+      "vertical": "up",
+      "role": "lock",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "normal"
+        ],
+        [
+          "hard",
+          "lockpick"
+        ],
+        [
+          "expert",
+          "silver-key"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Одна дверь башни на обычной сложности открыта, на высокой требует инструмента, на экспертной — особого ключа.",
+        "en": "The same tower door is open on Normal, pickable on Hard and keyed on Expert."
+      },
+      "patterns": [
+        "state-bypass",
+        "typed-lock"
+      ],
+      "sources": [
+        "ref.16s038o"
+      ]
+    },
+    {
+      "id": "thief.opera.air",
+      "area": "thief.opera",
+      "from": {
+        "ru": "основной водный тоннель",
+        "en": "main water tunnel"
+      },
+      "to": {
+        "ru": "воздушный карман",
+        "en": "air pocket"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "both",
+      "requiresAnyOf": [
+        [
+          "dive"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Два подводных хода из пещеры сходятся в основном тоннеле. Вдоль пути есть места для вдоха.",
+        "en": "Two submerged cave exits join the same trunk. Air pockets break up the dive."
+      },
+      "patterns": [
+        "refuge",
+        "converge"
+      ],
+      "sources": [
+        "ref.16s038o"
+      ]
+    },
+    {
+      "id": "thief.opera.stage",
+      "area": "thief.opera",
+      "from": {
+        "ru": "канализация",
+        "en": "sewer"
+      },
+      "to": {
+        "ru": "склад декораций",
+        "en": "scenery store"
+      },
+      "vertical": "mixed",
+      "role": "alternate",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "У оперы служебный ход из канализации выходит в склад декораций. Уличные двери обслуживают другую сторону здания.",
+        "en": "The opera’s service passage from the sewer reaches scenery storage. Street entrances serve a different face of the building."
+      },
+      "patterns": [
+        "service"
+      ],
+      "sources": [
+        "ref.16s038o"
+      ]
+    },
+    {
+      "id": "thief.hammer.scroll",
+      "area": "thief.hammer",
+      "from": {
+        "ru": "главная улица",
+        "en": "high street"
+      },
+      "to": {
+        "ru": "верх храма",
+        "en": "upper temple"
+      },
+      "vertical": "flat",
+      "role": "lock",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "credential-scroll"
+        ]
+      ],
+      "changes": [
+        "admission"
+      ],
+      "observed": {
+        "ru": "Перед входом со стороны верхнего города проверяют грамоту. За дверью оказываешься сразу на верхнем уровне храма.",
+        "en": "A credential scroll is checked on the high street. The door enters the temple directly on its upper level."
+      },
+      "patterns": [
+        "invitation"
+      ],
+      "sources": [
+        "ref.14ba3uh",
+        "ref.vo129n"
+      ]
+    },
+    {
+      "id": "thief.hammer.platform",
+      "area": "thief.hammer",
+      "from": {
+        "ru": "зал талисмана",
+        "en": "talisman hall"
+      },
+      "to": {
+        "ru": "уступ у клетки",
+        "en": "cage ledge"
+      },
+      "vertical": "up",
+      "role": "alternate",
+      "returnPath": "unknown",
+      "requiresAnyOf": [
+        [
+          "high-priest-hammer",
+          "floor-mark"
+        ],
+        [
+          "stacked-crates"
+        ],
+        [
+          "normal",
+          "rope-arrow"
+        ],
+        [
+          "running-jump",
+          "mantle"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Описаны выдвижной мост со знаком молота, подъём по ящикам и верёвочная стрела на обычной сложности. В отдельном прохождении игрок прыгает с разбега и цепляется за край. Подъём сам по себе клетку не открывает.",
+        "en": "Accounts describe a hammer-triggered bridge, crates and a rope arrow on Normal. A separate run uses an angled running jump and mantle. Reaching the ledge alone never releases the cage."
+      },
+      "patterns": [
+        "substitute",
+        "deploy-anchor",
+        "serial-boundary",
+        "reach-chain"
+      ],
+      "sources": [
+        "ref.14ba3uh",
+        "ref.vo129n"
+      ]
+    },
+    {
+      "id": "thief.hammer.locks",
+      "area": "thief.hammer",
+      "from": {
+        "ru": "библиотека",
+        "en": "library"
+      },
+      "to": {
+        "ru": "управление левой клеткой",
+        "en": "left cage control"
+      },
+      "vertical": "mixed",
+      "role": "switch",
+      "returnPath": "return",
+      "requiresAnyOf": [
+        [
+          "five-switches",
+          "within-window"
+        ]
+      ],
+      "changes": [
+        "inner-control"
+      ],
+      "observed": {
+        "ru": "В библиотеке сообщают об ограничении времени. Пять переключателей в разных частях храма открывают левую клетку. После успеха отсчёт больше не сбрасывает результат. Внутри нужен ещё один выключатель для правой клетки.",
+        "en": "The library reveals a time limit. Five controls around the temple release the left cage. After success the timer no longer resets the result. A further switch inside is needed for the right cage."
+      },
+      "patterns": [
+        "timed-network",
+        "distributed-signal"
+      ],
+      "sources": [
+        "ref.14ba3uh",
+        "ref.vo129n"
+      ]
+    },
+    {
+      "id": "thief.hammer.ruin",
+      "area": "thief.hammer",
+      "from": {
+        "ru": "прежний коридор",
+        "en": "former corridor"
+      },
+      "to": {
+        "ru": "восточная часовня",
+        "en": "east chapel"
+      },
+      "vertical": "flat",
+      "role": "revisit",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "При возвращении одна дверь исчезла, другая не открывается даже при работе с замком. Уцелевшая рама обманчива.",
+        "en": "On return one door is missing and another cannot open even when its lock yields. A surviving frame is misleading."
+      },
+      "patterns": [
+        "changed-floor"
+      ],
+      "sources": [
+        "ref.2kmi4k"
+      ]
+    },
+    {
+      "id": "thief.hammer.secret",
+      "area": "thief.hammer",
+      "from": {
+        "ru": "главная часовня",
+        "en": "main chapel"
+      },
+      "to": {
+        "ru": "нижний комплекс",
+        "en": "lower complex"
+      },
+      "vertical": "down",
+      "role": "revisit",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Оставленный открытым тайный ход в главной часовне теперь ведёт вниз без прежнего поиска.",
+        "en": "A previously secret way in the chapel stands open, giving a direct descent."
+      },
+      "patterns": [
+        "changed-floor",
+        "service"
+      ],
+      "sources": [
+        "ref.2kmi4k"
+      ]
+    },
+    {
+      "id": "thief.hammer.bridge",
+      "area": "thief.hammer",
+      "from": {
+        "ru": "край святилища",
+        "en": "shrine rim"
+      },
+      "to": {
+        "ru": "центр святилища",
+        "en": "shrine centre"
+      },
+      "vertical": "stacked",
+      "role": "first",
+      "returnPath": "both",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "У верхнего яруса святилища четыре края соединены перекрёстными мостами. Нижний пол виден отдельно.",
+        "en": "Crossing bridges connect four sides at the upper shrine level. A lower floor remains separately visible."
+      },
+      "patterns": [
+        "over-under",
+        "hub"
+      ],
+      "sources": [
+        "ref.2kmi4k"
+      ]
+    },
+    {
+      "id": "thief.hammer.raft",
+      "area": "thief.hammer",
+      "from": {
+        "ru": "причал спасения",
+        "en": "rescue dock"
+      },
+      "to": {
+        "ru": "убежище",
+        "en": "refuge"
+      },
+      "vertical": "down",
+      "role": "alternate",
+      "returnPath": "exit",
+      "requiresAnyOf": [
+        [
+          "normal",
+          "raft",
+          "priest"
+        ],
+        [
+          "hard",
+          "raft",
+          "priest"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "На двух сложностях плот позволяет вывезти человека. В Gold на экспертной исчезает даже рукоять. Плыть с ношей опасно для спасаемого.",
+        "en": "Two difficulties offer a raft evacuation. Gold on Expert even removes its handle. Swimming with the passenger endangers the rescue."
+      },
+      "patterns": [
+        "escort",
+        "state-bypass"
+      ],
+      "sources": [
+        "ref.2kmi4k"
+      ]
+    },
+    {
+      "id": "thief.maw.slide",
+      "area": "thief.maw",
+      "from": {
+        "ru": "ледяная кромка",
+        "en": "ice lip"
+      },
+      "to": {
+        "ru": "нижняя пещера",
+        "en": "lower cave"
+      },
+      "vertical": "down",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "После смены камня на лёд наклон превращает ходьбу в скольжение с управлением скоростью до нижней площадки.",
+        "en": "A change from rock to ice turns descent into a slide requiring speed control before the landing."
+      },
+      "patterns": [
+        "split-slide",
+        "hazard-code"
+      ],
+      "sources": [
+        "ref.1falknc",
+        "ref.1pav1sw"
+      ]
+    },
+    {
+      "id": "thief.maw.overlook",
+      "area": "thief.maw",
+      "from": {
+        "ru": "каменный мост",
+        "en": "stone bridge"
+      },
+      "to": {
+        "ru": "вид на лёд",
+        "en": "view of ice"
+      },
+      "vertical": "stacked",
+      "role": "reveal",
+      "returnPath": "retrace",
+      "requiresAnyOf": [],
+      "changes": [],
+      "observed": {
+        "ru": "Мост несколько раз пересекает проекцию склона. Отсюда можно осмотреть будущий спуск. Автор прохождения не нашёл безопасного соскока. Связь со склоном в этой точке не подтверждена.",
+        "en": "A bridge crosses the projected slope more than once and affords a preview. The guide author found no safe direct drop. A connection here remains unproven."
+      },
+      "patterns": [
+        "over-under",
+        "false-route",
+        "perch"
+      ],
+      "sources": [
+        "ref.1pav1sw"
+      ]
+    },
+    {
+      "id": "thief.maw.fall",
+      "area": "thief.maw",
+      "from": {
+        "ru": "обратный водопад",
+        "en": "reverse falls"
+      },
+      "to": {
+        "ru": "верхний поток",
+        "en": "upper stream"
+      },
+      "vertical": "up",
+      "role": "first",
+      "returnPath": "forward",
+      "requiresAnyOf": [
+        [
+          "swim"
+        ]
+      ],
+      "changes": [],
+      "observed": {
+        "ru": "Поток уносит вверх через чередование открытых участков и тесных подводных поворотов.",
+        "en": "The current lifts the player through open reaches and tight submerged bends."
+      },
+      "patterns": [
+        "submerge",
+        "split-slide"
+      ],
+      "sources": [
+        "ref.1falknc",
+        "ref.1pav1sw"
+      ]
+    },
+    {
+      "id": "thief.maw.exchange",
+      "area": "thief.maw",
+      "from": {
+        "ru": "край площадки ритуала",
+        "en": "ritual edge"
+      },
+      "to": {
+        "ru": "центр",
+        "en": "centre"
+      },
+      "vertical": "flat",
+      "role": "switch",
+      "returnPath": "retrace",
+      "requiresAnyOf": [
+        [
+          "replica",
+          "ritual-active"
+        ]
+      ],
+      "changes": [
+        "item-replaced"
+      ],
+      "observed": {
+        "ru": "Пока идёт обряд, нужно добраться от края к центру, подменить предмет и отойти. Это конечная задача, не ещё один выход.",
+        "en": "An ongoing ritual creates a window to reach the centre, exchange an object and withdraw. This is a final task, with no onward exit claimed."
+      },
+      "patterns": [
+        "temporary",
+        "terminus"
+      ],
+      "sources": [
+        "ref.1falknc",
+        "ref.poornj",
+        "ref.1pav1sw"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ref.eihx7",
+      "title": "Complete-loot Walkthrough for Thief - Mission 1 (TDP and TG)",
+      "url": "https://alexfung.info/favorite/game/thief01.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1b33kwq",
+      "title": "Complete-loot Walkthrough for Thief - Mission 2 (TDP and TG)",
+      "url": "https://alexfung.info/favorite/game/thief02.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ygyibu",
+      "title": "Lord Bafford's Manor",
+      "url": "https://www.klatremus.org/Mission1.htm",
+      "publication": "klatremus.org",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.9ros6h",
+      "title": "Complete-loot Walkthrough for Thief - Mission 3 (TDP and TG)",
+      "url": "https://alexfung.info/favorite/game/thief03.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1u6zdy0",
+      "title": "Complete-loot Walkthrough for Thief - Mission 4 (TDP and TG)",
+      "url": "https://alexfung.info/favorite/game/thief04.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1tga9a7",
+      "title": "Complete-loot Walkthrough for Thief - Mission 5 (TDP and TG)",
+      "url": "https://alexfung.info/favorite/game/thief05.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1mzoavi",
+      "title": "Complete-loot Walkthrough for Thief Gold - Mission 15",
+      "url": "https://alexfung.info/favorite/game/thief15.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1mjz1cg",
+      "title": "The Sword Walkthrough: Constantine's Mansion | Thief Dark Project Guide",
+      "url": "https://thief-dark-project.wiki/guides/the-sword-walkthrough",
+      "publication": "thief-dark-project.wiki",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1g6184k",
+      "title": "Escape! Walkthrough: Getting Out Alive | Thief Dark Project Guide",
+      "url": "https://thief-dark-project.wiki/guides/escape-walkthrough",
+      "publication": "thief-dark-project.wiki",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1517cix",
+      "title": "ESCAPE!",
+      "url": "https://www.klatremus.org/Mission13.htm",
+      "publication": "klatremus.org",
+      "type": "search-excerpt",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.fd6e0g",
+      "title": "Complete-loot Walkthrough for Thief - Mission 7 (TDP and TG)",
+      "url": "https://cdn.nivoli.com/the-spoiler/ACTION/Looking.glass/thief.3/thief07.htm",
+      "publication": "cdn.nivoli.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1iczofe",
+      "title": "Complete-loot Walkthrough for Thief - Mission 11 (TDP and TG)",
+      "url": "https://alexfung.info/favorite/game/thief11.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.7bi3a2",
+      "title": "RETURN TO THE CATHEDRAL",
+      "url": "https://www.klatremus.org/Mission12.htm",
+      "publication": "klatremus.org",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1mvwpjc",
+      "title": "THE HAUNTED CATHEDRAL",
+      "url": "https://www.klatremus.org/Mission7.htm",
+      "publication": "klatremus.org",
+      "type": "search-excerpt",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.15xsaxb",
+      "title": "Complete-loot Walkthrough for Thief Gold - Mission 16",
+      "url": "https://alexfung.info/favorite/game/thief16.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1ec7169",
+      "title": "THE MAGE TOWERS",
+      "url": "https://www.klatremus.org/Mission8.htm",
+      "publication": "klatremus.org",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1jopsab",
+      "title": "Complete-loot Walkthrough for Thief - Mission 9 (TDP and TG)",
+      "url": "https://alexfung.info/favorite/game/thief09.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.16s038o",
+      "title": "Complete-loot Walkthrough for Thief Gold - Mission 17",
+      "url": "https://alexfung.info/favorite/game/thief17.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.14ba3uh",
+      "title": "Complete-loot Walkthrough for Thief - Mission 10 (TDP and TG)",
+      "url": "https://alexfung.info/favorite/game/thief10.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.2kmi4k",
+      "title": "Complete-loot Walkthrough for Thief - Mission 13 (TDP and TG)",
+      "url": "https://alexfung.info/favorite/game/thief13.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.vo129n",
+      "title": "UNDERCOVER",
+      "url": "https://www.klatremus.org/Mission11.htm",
+      "publication": "klatremus.org",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1falknc",
+      "title": "Thief: The Dark Project - Game Boomers Walkthrough",
+      "url": "https://www.gameboomers.com/wtcheats/pcTt/ThiefWT.htm",
+      "publication": "gameboomers.com",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.poornj",
+      "title": "INTO THE MAW OF CHAOS",
+      "url": "https://www.klatremus.org/Mission15.htm",
+      "publication": "klatremus.org",
+      "type": "search-excerpt",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1pav1sw",
+      "title": "Complete-loot Walkthrough for Thief - Mission 14 (TDP and TG)",
+      "url": "https://cdn.nivoli.com/the-spoiler/ACTION/Looking.glass/thief.3/thief14.htm",
+      "publication": "alexfung.info",
+      "type": "guide",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1a97wws",
+      "title": "Complete-loot Walkthrough for Thief: Dark Project (TDP) and Thief Gold (TG)",
+      "url": "https://alexfung.info/favorite/game/thief.htm",
+      "publication": "alexfung.info",
+      "type": "area-index",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.14d7k9d",
+      "title": "Complete-loot Walkthrough for Thief Gold - Mission 18",
+      "url": "https://alexfung.info/favorite/game/thief18.htm",
+      "publication": "alexfung.info",
+      "type": "search-excerpt",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1cmrilb",
+      "title": "Thief GOLD - Mission 17 (BONUS MISSION) - Blooper Reel Briefing - YouTube",
+      "url": "https://www.youtube.com/watch?v=xirRnpJcCPk",
+      "publication": "youtube.com",
+      "type": "search-excerpt",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.akqbpo",
+      "title": "Thief: The Dark Project – 20th Anniversary Oral History – The History of How We Play",
+      "url": "https://thehistoryofhowweplay.wordpress.com/2018/11/30/thief-the-dark-project-20th-anniversary-oral-history/",
+      "publication": "thehistoryofhowweplay.wordpress.com",
+      "type": "interview",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ref.1nu7qgh",
+      "title": "Thief: tense narrative through level design and mechanics",
+      "url": "https://www.gamedeveloper.com/design/thief-tense-narrative-through-level-design-and-mechanics",
+      "publication": "gamedeveloper.com",
+      "type": "analysis",
+      "checked": "2026-12-29"
+    }
+  ]
+}

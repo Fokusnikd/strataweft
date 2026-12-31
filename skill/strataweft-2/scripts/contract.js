@@ -13,7 +13,7 @@ const text=(v,k)=>check(isText(v),k,'Нужен текст / Expected text');
 const allowed=(o,keys,k)=>lintKeys(o,keys.split(' '),k);
 function checkStory(s,L=library()){
   schema(s,'story');require('./intent').validate(s);
-  allowed(s,'schema title language seed story accounts cultures phases sites links machine samples items actions player rejected overrides extensions notes decisions mission bindings journey knowledge charters spacing meaning','world');
+  allowed(s,'schema title language seed story accounts cultures phases sites links machine samples items actions player rejected overrides extensions notes decisions mission bindings journey knowledge charters spacing meaning exploration','world');
   require('./evidence').validate(s,L);
   text(s.story,'story');text(s.title,'title');
   includes(s.language,['ru','en'],'language');
@@ -188,6 +188,7 @@ function checkStory(s,L=library()){
 
   exists(sites,s.player?.start,'player.start');
   includes(s.player.jumps,[1,2,3],'jumps'); includes(s.player.dashes,[0,1,2],'dashes');
+  require('./route-planner').validate(s,L,{sites,accounts,order});
   index(s.extensions||[],'extensions');
   for(const r of s.extensions||[]){
     check(plain(r.when)&&Object.keys(r.when).length&&plain(r.set)&&Object.keys(r.set).length&&isText(r.reason)&&isText(r.except),r.id,'Нужны условие, результат, обоснование и исключение');

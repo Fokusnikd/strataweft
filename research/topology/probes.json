@@ -1,0 +1,813 @@
+[
+  {
+    "id": "ds.londo.test.gate",
+    "title": {
+      "ru": "Раздельные пороги руин",
+      "en": "Independent thresholds in the ruins"
+    },
+    "reading": {
+      "ru": "Отмычка даёт верхнюю дверь. Рычаг с ключом от печати меняет доступ внизу. Нижние ворота проверяются после действия.",
+      "en": "The master key admits the upper door. Operating the control with the seal key changes lower access. Check the floodgate after that action."
+    },
+    "observations": [
+      "ds.londo.gate",
+      "ds.londo.drain",
+      "ds.londo.outlet"
+    ],
+    "tests": [
+      {
+        "given": [],
+        "matches": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "master-key"
+        ],
+        "matches": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "valley-key"
+        ],
+        "matches": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "seal-key"
+        ],
+        "matches": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "given": [
+          "master-key",
+          "seal-key"
+        ],
+        "matches": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bb.ward.test.emblem",
+    "title": {
+      "ru": "Главная площадь",
+      "en": "Main square"
+    },
+    "reading": {
+      "ru": "Эмблема и спуск через мастерскую по отдельности дают один результат. При наличии обоих способов в мире по-прежнему одни ворота.",
+      "en": "Emblem and workshop descent independently yield one result. Having both methods still leaves one gate."
+    },
+    "observations": [
+      "bb.ward.emblem"
+    ],
+    "tests": [
+      {
+        "given": [],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "hunter-emblem"
+        ],
+        "matches": [
+          1
+        ]
+      },
+      {
+        "given": [
+          "workshop-descent"
+        ],
+        "matches": [
+          1
+        ]
+      },
+      {
+        "given": [
+          "hunter-emblem",
+          "workshop-descent"
+        ],
+        "matches": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sk.senpou.test.kite",
+    "title": {
+      "ru": "Удалённая подготовка прыжка",
+      "en": "Preparing a distant jump"
+    },
+    "reading": {
+      "ru": "Локальный захват нуждается в опоре, подготовленной в другом месте. Проверка заканчивается на условии захвата.",
+      "en": "Local grappling needs an anchor prepared elsewhere. This probe stops at the grapple condition."
+    },
+    "observations": [
+      "sk.senpou.kite"
+    ],
+    "tests": [
+      {
+        "given": [],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "grapple"
+        ],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "kite-raised"
+        ],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "kite-raised",
+          "grapple"
+        ],
+        "matches": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qd.tower.test.align",
+    "title": {
+      "ru": "Лестница у рыцаря",
+      "en": "Stair at the knight"
+    },
+    "reading": {
+      "ru": "Для рассматриваемого подъёма нужны и рывок к управлению, и переключение. Следующая высадка проверяется отдельно.",
+      "en": "The recorded climb needs both the dash to the control and the switch operation. A later landing needs its own check."
+    },
+    "observations": [
+      "qd.tower.align"
+    ],
+    "tests": [
+      {
+        "given": [],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "dash"
+        ],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "remote-switch"
+        ],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "dash",
+          "remote-switch"
+        ],
+        "matches": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dh.boyle.test.invite",
+    "title": {
+      "ru": "Ограда и приглашение",
+      "en": "Fence and invitation"
+    },
+    "reading": {
+      "ru": "Проверяем рубежи отдельно. Ключ охраны заменим балконом, но в обоих вариантах с соседнего здания нужен перенос. Отсутствие переноса оставляет гостевой допуск.",
+      "en": "Evaluate thresholds separately. The balcony can replace a guard key. Both options from the neighbouring building require Blink. Guest admission survives loss of Blink."
+    },
+    "observations": [
+      "dh.boyle.invite",
+      "dh.boyle.fence",
+      "dh.boyle.guard"
+    ],
+    "tests": [
+      {
+        "given": [],
+        "matches": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "invitation"
+        ],
+        "matches": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "blink"
+        ],
+        "matches": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "given": [
+          "guard-window",
+          "guard-key",
+          "upper-balcony"
+        ],
+        "matches": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "blink",
+          "guard-window",
+          "guard-key"
+        ],
+        "matches": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "given": [
+          "blink",
+          "upper-balcony"
+        ],
+        "matches": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "given": [
+          "blink",
+          "guard-window",
+          "guard-key",
+          "upper-balcony"
+        ],
+        "matches": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "given": [
+          "invitation",
+          "blink",
+          "upper-balcony"
+        ],
+        "matches": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dh2.palace.test.garden",
+    "title": {
+      "ru": "Общий ключ герцога",
+      "en": "Shared vault key"
+    },
+    "reading": {
+      "ru": "Здесь проверяется внутренний порог трёх описанных подходов. Допуск к кладовой без ключа внутреннюю дверь не открывает. Остальные условия подхода считаются выполненными.",
+      "en": "Check the inner threshold on three documented approaches. A pantry passage alone cannot open that door. Unrecorded approach conditions are assumed satisfied."
+    },
+    "observations": [
+      "dh2.palace.garden",
+      "dh2.palace.kitchen",
+      "dh2.palace.flood"
+    ],
+    "tests": [
+      {
+        "given": [],
+        "matches": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "pantry-passage"
+        ],
+        "matches": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "vault-key"
+        ],
+        "matches": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "given": [
+          "vault-key",
+          "pantry-passage"
+        ],
+        "matches": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dh2.dust.test.neutral",
+    "title": {
+      "ru": "Три способа узнать ответ",
+      "en": "Three ways to know the answer"
+    },
+    "reading": {
+      "ru": "У всех способов один результат у двери. Ветви знаний не прибавляют физических входов.",
+      "en": "All methods set the same door outcome. Knowledge choices add no physical entrances."
+    },
+    "observations": [
+      "dh2.dust.neutral"
+    ],
+    "tests": [
+      {
+        "given": [],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "riddle-solved"
+        ],
+        "matches": [
+          1
+        ]
+      },
+      {
+        "given": [
+          "faction-answer"
+        ],
+        "matches": [
+          1
+        ]
+      },
+      {
+        "given": [
+          "note-read"
+        ],
+        "matches": [
+          1
+        ]
+      },
+      {
+        "given": [
+          "riddle-solved",
+          "note-read"
+        ],
+        "matches": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dh2.clockwork.test.glass",
+    "title": {
+      "ru": "Условие для движущегося пространства",
+      "en": "Moving space conditions"
+    },
+    "reading": {
+      "ru": "Сравниваются отдельные эпизоды. Рывок через разбитое стекло и проход в движущуюся нишу требуют разных условий. Нажатие одного рычага их не заменяет.",
+      "en": "Check separate moments. Crossing broken glass and entering a moving recess have distinct requirements. A lever alone satisfies neither."
+    },
+    "observations": [
+      "dh2.clockwork.glass",
+      "dh2.clockwork.in-motion",
+      "dh2.clockwork.recess"
+    ],
+    "tests": [
+      {
+        "given": [
+          "lever"
+        ],
+        "matches": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "blink"
+        ],
+        "matches": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "blink",
+          "glass-broken"
+        ],
+        "matches": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "far-reach",
+          "glass-broken"
+        ],
+        "matches": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "lever",
+          "walls-moving",
+          "reach"
+        ],
+        "matches": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "given": [
+          "lever",
+          "enter-in-motion"
+        ],
+        "matches": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "lever",
+          "enter-in-motion",
+          "inner-button"
+        ],
+        "matches": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prey.power.test.repair",
+    "title": {
+      "ru": "Два источника детали",
+      "en": "Two spare locations"
+    },
+    "reading": {
+      "ru": "Ремонт, деталь со склада и деталь у лифта по отдельности позволяют подготовить перезапуск. Без команды с пульта сеть остаётся закрытой.",
+      "en": "Repair, a stored spare and a spare by the lift can each prepare a restart. A console command is still necessary."
+    },
+    "observations": [
+      "prey.power.repair",
+      "prey.power.reboot"
+    ],
+    "tests": [
+      {
+        "given": [
+          "restart"
+        ],
+        "matches": [
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "repair-skill"
+        ],
+        "matches": [
+          1,
+          0
+        ]
+      },
+      {
+        "given": [
+          "stored-spare"
+        ],
+        "matches": [
+          1,
+          0
+        ]
+      },
+      {
+        "given": [
+          "lift-spare"
+        ],
+        "matches": [
+          1,
+          0
+        ]
+      },
+      {
+        "given": [
+          "stored-spare",
+          "restart"
+        ],
+        "matches": [
+          1,
+          1
+        ]
+      },
+      {
+        "given": [
+          "repair-skill",
+          "restart"
+        ],
+        "matches": [
+          1,
+          1
+        ]
+      },
+      {
+        "given": [
+          "lift-spare",
+          "restart"
+        ],
+        "matches": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prey.guts.test.cycle",
+    "title": {
+      "ru": "Одно окно можно создать",
+      "en": "Creating a quiet window"
+    },
+    "reading": {
+      "ru": "Периодическая пауза и подавление поля дают возможность взять карту. Сама карта по-прежнему нужна.",
+      "en": "Waiting out the pulses and suspending the field both allow retrieval. The card is still needed."
+    },
+    "observations": [
+      "prey.guts.cycle"
+    ],
+    "tests": [
+      {
+        "given": [
+          "safe-cycle"
+        ],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "field-paused"
+        ],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "card-taken"
+        ],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "safe-cycle",
+          "card-taken"
+        ],
+        "matches": [
+          1
+        ]
+      },
+      {
+        "given": [
+          "field-paused",
+          "card-taken"
+        ],
+        "matches": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dx.paris.test.entry",
+    "title": {
+      "ru": "Оплата или служебный лаз",
+      "en": "Payment or service duct"
+    },
+    "reading": {
+      "ru": "Плата и вентиляция разделяют стоимость и геометрию. Получение ключа по ходу того же лаза не образует третий вход.",
+      "en": "Payment and a duct separate price from geometry. Picking up a key along that same duct does not establish a third entry."
+    },
+    "observations": [
+      "dx.paris.entry"
+    ],
+    "tests": [
+      {
+        "given": [],
+        "matches": [
+          0
+        ]
+      },
+      {
+        "given": [
+          "fee"
+        ],
+        "matches": [
+          1
+        ]
+      },
+      {
+        "given": [
+          "vent-open"
+        ],
+        "matches": [
+          1
+        ]
+      },
+      {
+        "given": [
+          "fee",
+          "vent-open"
+        ],
+        "matches": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thief.hammer.test.platform",
+    "title": {
+      "ru": "Достичь площадки и открыть клетку",
+      "en": "Reach the ledge and unlock the cage"
+    },
+    "reading": {
+      "ru": "Ни прыжок, ни ящики не выполняют последовательность переключений. И наоборот, открытая клетка сама не переносит игрока к уступу.",
+      "en": "Neither jumping nor crates complete the timed sequence. Opening the cage alone does not move the player onto its ledge."
+    },
+    "observations": [
+      "thief.hammer.platform",
+      "thief.hammer.locks"
+    ],
+    "tests": [
+      {
+        "given": [],
+        "matches": [
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "stacked-crates"
+        ],
+        "matches": [
+          1,
+          0
+        ]
+      },
+      {
+        "given": [
+          "running-jump"
+        ],
+        "matches": [
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "running-jump",
+          "mantle"
+        ],
+        "matches": [
+          1,
+          0
+        ]
+      },
+      {
+        "given": [
+          "normal",
+          "rope-arrow"
+        ],
+        "matches": [
+          1,
+          0
+        ]
+      },
+      {
+        "given": [
+          "high-priest-hammer",
+          "floor-mark"
+        ],
+        "matches": [
+          1,
+          0
+        ]
+      },
+      {
+        "given": [
+          "five-switches"
+        ],
+        "matches": [
+          0,
+          0
+        ]
+      },
+      {
+        "given": [
+          "five-switches",
+          "within-window"
+        ],
+        "matches": [
+          0,
+          1
+        ]
+      },
+      {
+        "given": [
+          "stacked-crates",
+          "five-switches",
+          "within-window"
+        ],
+        "matches": [
+          1,
+          1
+        ]
+      }
+    ]
+  }
+]

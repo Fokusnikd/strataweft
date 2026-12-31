@@ -1,0 +1,941 @@
+{
+  "categories": {
+    "secrets": "Secret Walls",
+    "hints": "Wall Hints",
+    "chests": "Chests",
+    "eggs": "Eggs",
+    "skulls": "Skulls",
+    "monuments": "Crystal Monuments",
+    "teleports": "Teleporters"
+  },
+  "regions": [
+    {
+      "area": "qd.isle",
+      "source": "ref.3vv28q",
+      "sheets": 2,
+      "table": "split",
+      "secrets": {
+        "total": 15,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "hints": {
+        "total": 5,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "chests": {
+        "total": 10,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "eggs": {
+        "total": 6,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "skulls": {
+        "total": 8,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "monuments": {
+        "total": 2,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "teleports": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 2,
+        "secrets+chests": 2,
+        "secrets+monuments": 1,
+        "chests+monuments": 1,
+        "eggs+skulls": 1,
+        "monuments+teleports": 1
+      }
+    },
+    {
+      "area": "qd.temple",
+      "source": "ref.6e0y8l",
+      "sheets": 3,
+      "table": "split",
+      "secrets": {
+        "total": 7,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hints": {
+        "total": 4,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          1,
+          2
+        ]
+      },
+      "chests": {
+        "total": 10,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          1,
+          2
+        ]
+      },
+      "eggs": {
+        "total": 5,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "skulls": {
+        "total": 5,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          1,
+          2
+        ]
+      },
+      "monuments": {
+        "total": 5,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          1,
+          2
+        ]
+      },
+      "teleports": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 3,
+        "secrets+chests": 3,
+        "secrets+monuments": 3,
+        "chests+monuments": 3,
+        "eggs+skulls": 2,
+        "monuments+teleports": 1
+      }
+    },
+    {
+      "area": "qd.tower",
+      "source": "ref.1c3fjwz",
+      "sheets": 13,
+      "table": "split",
+      "secrets": {
+        "total": 7,
+        "markedSheets": 5,
+        "sheets": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "hints": {
+        "total": 2,
+        "markedSheets": 2,
+        "sheets": [
+          1,
+          3
+        ]
+      },
+      "chests": {
+        "total": 10,
+        "markedSheets": 7,
+        "sheets": [
+          0,
+          2,
+          3,
+          4,
+          7,
+          10,
+          12
+        ]
+      },
+      "eggs": {
+        "total": 6,
+        "markedSheets": 4,
+        "sheets": [
+          1,
+          3,
+          9,
+          10
+        ]
+      },
+      "skulls": {
+        "total": 5,
+        "markedSheets": 4,
+        "sheets": [
+          0,
+          5,
+          6,
+          12
+        ]
+      },
+      "monuments": {
+        "total": 3,
+        "markedSheets": 3,
+        "sheets": [
+          1,
+          4,
+          9
+        ]
+      },
+      "teleports": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          7
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 2,
+        "secrets+chests": 2,
+        "secrets+monuments": 1,
+        "chests+monuments": 1,
+        "eggs+skulls": 0,
+        "monuments+teleports": 0
+      }
+    },
+    {
+      "area": "qd.deimpo",
+      "source": "ref.1wp0rby",
+      "sheets": 4,
+      "table": "split",
+      "secrets": {
+        "total": 12,
+        "markedSheets": 4,
+        "sheets": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "hints": {
+        "total": 4,
+        "markedSheets": 4,
+        "sheets": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "chests": {
+        "total": 8,
+        "markedSheets": 3,
+        "sheets": [
+          1,
+          2,
+          3
+        ]
+      },
+      "eggs": {
+        "total": 6,
+        "markedSheets": 4,
+        "sheets": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "skulls": {
+        "total": 5,
+        "markedSheets": 3,
+        "sheets": [
+          1,
+          2,
+          3
+        ]
+      },
+      "monuments": {
+        "total": 3,
+        "markedSheets": 2,
+        "sheets": [
+          1,
+          3
+        ]
+      },
+      "teleports": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          1
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 4,
+        "secrets+chests": 3,
+        "secrets+monuments": 2,
+        "chests+monuments": 2,
+        "eggs+skulls": 3,
+        "monuments+teleports": 1
+      }
+    },
+    {
+      "area": "qd.ancient",
+      "source": "ref.ijvwxg",
+      "sheets": 1,
+      "table": "whole",
+      "secrets": {
+        "total": 19,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "hints": {
+        "total": 11,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "chests": {
+        "total": 20,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "eggs": {
+        "total": 5,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "skulls": {
+        "total": 15,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "monuments": {
+        "total": 4,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "teleports": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 1,
+        "secrets+chests": 1,
+        "secrets+monuments": 1,
+        "chests+monuments": 1,
+        "eggs+skulls": 1,
+        "monuments+teleports": 1
+      }
+    },
+    {
+      "area": "qd.castle",
+      "source": "ref.flki4m",
+      "sheets": 4,
+      "table": "split",
+      "secrets": {
+        "total": 5,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          2,
+          3
+        ]
+      },
+      "hints": {
+        "total": 3,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          2,
+          3
+        ]
+      },
+      "chests": null,
+      "eggs": {
+        "total": 4,
+        "markedSheets": 3,
+        "sheets": [
+          1,
+          2,
+          3
+        ]
+      },
+      "skulls": {
+        "total": 6,
+        "markedSheets": 4,
+        "sheets": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "monuments": {
+        "total": 3,
+        "markedSheets": 2,
+        "sheets": [
+          1,
+          2
+        ]
+      },
+      "teleports": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          1
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 3,
+        "secrets+chests": null,
+        "secrets+monuments": 1,
+        "chests+monuments": null,
+        "eggs+skulls": 3,
+        "monuments+teleports": 1
+      }
+    },
+    {
+      "area": "qd.underworld",
+      "source": "ref.12r9k49",
+      "sheets": 3,
+      "table": "split",
+      "secrets": {
+        "total": 7,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "hints": {
+        "total": 5,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "chests": {
+        "total": 4,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          2
+        ]
+      },
+      "eggs": {
+        "total": 3,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "skulls": {
+        "total": 5,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          1,
+          2
+        ]
+      },
+      "monuments": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "teleports": null,
+      "intersections": {
+        "secrets+hints": 2,
+        "secrets+chests": 1,
+        "secrets+monuments": 1,
+        "chests+monuments": 1,
+        "eggs+skulls": 2,
+        "monuments+teleports": null
+      }
+    },
+    {
+      "area": "qd.prison",
+      "source": "ref.mwjvrk",
+      "sheets": 3,
+      "table": "split",
+      "secrets": {
+        "total": 5,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "hints": {
+        "total": 4,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "chests": {
+        "total": 3,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "eggs": {
+        "total": 3,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "skulls": {
+        "total": 4,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "monuments": {
+        "total": 2,
+        "markedSheets": 1,
+        "sheets": [
+          1
+        ]
+      },
+      "teleports": null,
+      "intersections": {
+        "secrets+hints": 2,
+        "secrets+chests": 2,
+        "secrets+monuments": 1,
+        "chests+monuments": 1,
+        "eggs+skulls": 2,
+        "monuments+teleports": null
+      }
+    },
+    {
+      "area": "qd.record",
+      "source": "ref.nb26n9",
+      "sheets": 4,
+      "table": "split",
+      "secrets": {
+        "total": 6,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          1,
+          2
+        ]
+      },
+      "hints": {
+        "total": 4,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          1,
+          2
+        ]
+      },
+      "chests": {
+        "total": 2,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          2
+        ]
+      },
+      "eggs": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "skulls": {
+        "total": 3,
+        "markedSheets": 3,
+        "sheets": [
+          0,
+          2,
+          3
+        ]
+      },
+      "monuments": {
+        "total": 2,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          3
+        ]
+      },
+      "teleports": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 3,
+        "secrets+chests": 2,
+        "secrets+monuments": 1,
+        "chests+monuments": 1,
+        "eggs+skulls": 1,
+        "monuments+teleports": 1
+      }
+    },
+    {
+      "area": "qd.hollow",
+      "source": "ref.wt3ppv",
+      "sheets": 1,
+      "table": "whole",
+      "secrets": {
+        "total": 10,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "hints": {
+        "total": 4,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "chests": {
+        "total": 10,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "eggs": {
+        "total": 5,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "skulls": {
+        "total": 6,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "monuments": {
+        "total": 2,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "teleports": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 1,
+        "secrets+chests": 1,
+        "secrets+monuments": 1,
+        "chests+monuments": 1,
+        "eggs+skulls": 1,
+        "monuments+teleports": 1
+      }
+    },
+    {
+      "area": "qd.rot",
+      "source": "ref.3o8pmw",
+      "sheets": 1,
+      "table": "whole",
+      "secrets": {
+        "total": 8,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "hints": {
+        "total": 4,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "chests": {
+        "total": 5,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "eggs": {
+        "total": 5,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "skulls": {
+        "total": 5,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "monuments": {
+        "total": 3,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "teleports": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 1,
+        "secrets+chests": 1,
+        "secrets+monuments": 1,
+        "chests+monuments": 1,
+        "eggs+skulls": 1,
+        "monuments+teleports": 1
+      }
+    },
+    {
+      "area": "qd.garden",
+      "source": "ref.vw5lwh",
+      "sheets": 2,
+      "table": "split",
+      "secrets": {
+        "total": 4,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "hints": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "chests": null,
+      "eggs": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "skulls": {
+        "total": 2,
+        "markedSheets": 2,
+        "sheets": [
+          0,
+          1
+        ]
+      },
+      "monuments": {
+        "total": 1,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "teleports": {
+        "total": 2,
+        "markedSheets": 1,
+        "sheets": [
+          0
+        ]
+      },
+      "intersections": {
+        "secrets+hints": 1,
+        "secrets+chests": null,
+        "secrets+monuments": 1,
+        "chests+monuments": null,
+        "eggs+skulls": 1,
+        "monuments+teleports": 1
+      }
+    }
+  ],
+  "summary": {
+    "sheets": 41,
+    "secrets": {
+      "reports": 12,
+      "markers": 105,
+      "sheets": 29
+    },
+    "hints": {
+      "reports": 12,
+      "markers": 51,
+      "sheets": 25
+    },
+    "chests": {
+      "reports": 10,
+      "markers": 82,
+      "sheets": 24
+    },
+    "eggs": {
+      "reports": 12,
+      "markers": 50,
+      "sheets": 23
+    },
+    "skulls": {
+      "reports": 12,
+      "markers": 69,
+      "sheets": 28
+    },
+    "monuments": {
+      "reports": 12,
+      "markers": 31,
+      "sheets": 19
+    },
+    "teleports": {
+      "reports": 10,
+      "markers": 11,
+      "sheets": 10
+    }
+  },
+  "intersections": [
+    {
+      "pair": "secrets+hints",
+      "eligible": 41,
+      "first": 29,
+      "second": 25,
+      "both": 25
+    },
+    {
+      "pair": "secrets+chests",
+      "eligible": 35,
+      "first": 24,
+      "second": 24,
+      "both": 18
+    },
+    {
+      "pair": "secrets+monuments",
+      "eligible": 41,
+      "first": 29,
+      "second": 19,
+      "both": 15
+    },
+    {
+      "pair": "chests+monuments",
+      "eligible": 35,
+      "first": 24,
+      "second": 16,
+      "both": 13
+    },
+    {
+      "pair": "eggs+skulls",
+      "eligible": 41,
+      "first": 23,
+      "second": 28,
+      "both": 18
+    },
+    {
+      "pair": "monuments+teleports",
+      "eligible": 35,
+      "first": 17,
+      "second": 10,
+      "both": 9
+    }
+  ],
+  "independentCounts": [
+    {
+      "source": "ref.ok0xyt",
+      "regions": 11,
+      "secrets": 105,
+      "chests": 141,
+      "eggs": 49,
+      "skulls": 69,
+      "monuments": 30,
+      "grouping": {
+        "ru": "Подземелье включено в подземный мир. Вентиляционная шахта входит в древний мир. Для башни названы 4 части и 21 сундук.",
+        "en": "The dungeon is included with the Underworld and the shaft with the Ancient World. Four parts and 21 chests are listed for the tower."
+      }
+    },
+    {
+      "source": "ref.5plwta",
+      "monuments": 31,
+      "grouping": {
+        "ru": "Общая карта монументов. Сверка числа, без предположения об общей точности других категорий.",
+        "en": "World monument map. Count comparison only, with no assumption about accuracy of other categories."
+      }
+    }
+  ],
+  "scope": {
+    "ru": "Листом считаем столбец раздельной таблицы или всю единую карту. Пустое значение означает отсутствие строки. Совместная встречаемость на листе не устанавливает расстояния, видимости, связи или совпадения объектов. Отдельные публикации могут использовать общее происхождение данных. Нумерация в списках sheets начинается с нуля и повторяет порядок столбцов после Total. Для единой карты используется [0].",
+    "en": "One sheet is a split-table column or an unsplit map. Null means an unlisted row. Co-occurrence on one sheet establishes neither distance, visibility, connection nor object identity. Separate publications may share data origins. Sheet arrays use zero-based indexes in source column order after Total. Unsplit maps use [0]."
+  },
+  "towerNote": {
+    "ru": "В башне ноль обозначает подвал. Для листа 8 у указателя нет меток. Отсутствие меток не устанавливает пустоту этажа. Сводка не содержит игровых координат.",
+    "en": "For the tower, zero denotes the basement. Sheet 8 has no reported markers. Its geometry is undetermined. No game coordinates are reproduced."
+  },
+  "references": [
+    "ref.nn3mre",
+    "ref.ok0xyt",
+    "ref.5plwta"
+  ]
+}

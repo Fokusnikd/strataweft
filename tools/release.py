@@ -14,9 +14,10 @@ import tempfile
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "2.2.0"
+VERSION = "2.3.0"
 NAME = f"strataweft-{VERSION}"
-HTML = "strataweft-3d-2.2.html"
+EDITION = VERSION.rsplit(".", 1)[0]
+HTML = f"strataweft-3d-{EDITION}.html"
 REPORT = NAME + "-audit.json"
 SKILL = "skill/strataweft-2"
 
@@ -67,6 +68,7 @@ def prepare(folder):
         raise RuntimeError("Missing MIT notice")
     source = index(folder)
     run(folder, sys.executable, "-B", "tools/pack_research.py")
+    run(folder, "node", "tools/pack_topology.js")
     if source != index(folder):
         raise RuntimeError("The evidence import changed the package")
     for f in [*(folder / SKILL).rglob("*.md"), *(folder / "research").glob("*.md"),
@@ -95,7 +97,7 @@ def install_both(folder, temp):
             raise RuntimeError("Installed skill mismatch")
         examples = {}
         for label in ("cups", "ford", "bell"):
-            project = folder / "offline/worlds-2.2" / label
+            project = folder / f"offline/worlds-{EDITION}" / label
             p = temp / (app + "." + label + ".world.json")
             view = temp / (app + "." + label + ".html")
             run(root, "node", "scripts/world.js", "build", project / "design.json",
@@ -125,7 +127,7 @@ def install_both(folder, temp):
 def release(out, previous=None):
     out = out.resolve()
     out.mkdir(exist_ok=True, parents=True)
-    if any((out / p).exists() for p in (NAME + ".zip", NAME + "-offline.zip", HTML, REPORT, "worlds-2.2")):
+    if any((out / p).exists() for p in (NAME + ".zip", NAME + "-offline.zip", HTML, REPORT, f"worlds-{EDITION}", f"routes-{EDITION}", f"strataweft-routes-{EDITION}.html", NAME + "-routes.html")):
         raise ValueError("Preserving the old distribution. Select an empty output folder.")
     with tempfile.TemporaryDirectory(prefix="strataweft-build-") as tmp:
         work = Path(tmp)
@@ -163,6 +165,7 @@ def release(out, previous=None):
         data["proof"] = "Fresh source ZIP -> checks -> offline HTML -> two temporary installs -> same world bytes"
         write(output / REPORT, data)
         run(clean, "node", "tools/coverage-report.js", output / REPORT, output / (NAME + "-coverage.html"))
+        run(clean, "node", "tools/route-report.js", output / REPORT, output / (NAME + "-routes.html"))
         write(output / (NAME + "-checksums.json"), index(output))
         offline = staging / (NAME + "-offline.zip")
         archive(offline, clean)
@@ -189,6 +192,6 @@ def release(out, previous=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True, help="Unused directory for a new distribution")
-    parser.add_argument("--previous-dir", type=Path, help="Optional directory with the 2.0 and 2.1 ZIPs")
+    parser.add_argument("--previous-dir", type=Path, help="Directory with 2.0 and 2.1 ZIPs, plus 2.2 if available")
     args = parser.parse_args()
     release(args.out, args.previous_dir)

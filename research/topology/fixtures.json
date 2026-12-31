@@ -1,0 +1,3458 @@
+[
+  {
+    "id": "network",
+    "title": {
+      "ru": "Архив на мельнице",
+      "en": "Mill archive"
+    },
+    "reason": {
+      "ru": "Осушённый канал и грузовой балкон требуют исправной рамы. При поднятом настиле открыт канал. Опущенный настил перекрывает низ и соединяет балкон. Приёмная подчинена городскому пропуску.",
+      "en": "The dry channel and loading balcony require an intact frame. A raised deck clears the channel. Lowering it blocks the low level and connects the balcony. Reception accepts a civic pass."
+    },
+    "patterns": [
+      "multi-entry",
+      "common-control",
+      "serial-boundary",
+      "invitation"
+    ],
+    "flags": {
+      "frame": "input",
+      "pass": "input",
+      "down": "switch"
+    },
+    "nodes": [
+      "yard",
+      "archive"
+    ],
+    "views": [],
+    "arcs": [
+      {
+        "id": "channel",
+        "from": "yard",
+        "to": "archive",
+        "need": [
+          "frame"
+        ],
+        "forbid": [
+          "down"
+        ],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "channel-back",
+        "from": "archive",
+        "to": "yard",
+        "need": [
+          "frame"
+        ],
+        "forbid": [
+          "down"
+        ],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "balcony",
+        "from": "yard",
+        "to": "archive",
+        "need": [
+          "frame",
+          "down"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "balcony-back",
+        "from": "archive",
+        "to": "yard",
+        "need": [
+          "frame",
+          "down"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "desk",
+        "from": "yard",
+        "to": "archive",
+        "need": [
+          "pass"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "desk-back",
+        "from": "archive",
+        "to": "yard",
+        "need": [
+          "pass"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "lower",
+        "from": "yard",
+        "to": "yard",
+        "need": [
+          "frame"
+        ],
+        "forbid": [
+          "down"
+        ],
+        "set": [
+          "down"
+        ],
+        "clear": []
+      },
+      {
+        "id": "raise",
+        "from": "yard",
+        "to": "yard",
+        "need": [
+          "frame",
+          "down"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": [
+          "down"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "id": "network.1",
+        "label": {
+          "ru": "Сейчас доступен один прямой вход",
+          "en": "One direct entry now"
+        },
+        "start": "yard",
+        "given": [
+          "frame"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "archive",
+        "measure": "immediate",
+        "expect": 1
+      },
+      {
+        "id": "network.2",
+        "label": {
+          "ru": "После опускания тоже один, уже другой",
+          "en": "One different entry after lowering"
+        },
+        "start": "yard",
+        "given": [
+          "frame"
+        ],
+        "steps": [
+          "lower"
+        ],
+        "without": [],
+        "target": "archive",
+        "measure": "immediate",
+        "expect": 1
+      },
+      {
+        "id": "network.3",
+        "label": {
+          "ru": "Без нижнего хода опустить настил и пройти",
+          "en": "Without the low approach lower the deck and cross"
+        },
+        "start": "yard",
+        "given": [
+          "frame"
+        ],
+        "steps": [],
+        "without": [
+          "channel"
+        ],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "network.4",
+        "label": {
+          "ru": "Заклинил привод, рама цела, низ открыт",
+          "en": "Stuck control but sound frame keeps the channel open"
+        },
+        "start": "yard",
+        "given": [
+          "frame"
+        ],
+        "steps": [],
+        "without": [
+          "lower"
+        ],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "network.5",
+        "label": {
+          "ru": "При потере всей рамы оба технических входа закрыты",
+          "en": "Frame failure loses both utility doors"
+        },
+        "start": "yard",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "network.6",
+        "label": {
+          "ru": "Пропуск сохраняет вход при отказе рамы",
+          "en": "Pass survives frame failure"
+        },
+        "start": "yard",
+        "given": [
+          "pass"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "network.7",
+        "label": {
+          "ru": "После опускания с пропуском доступны две двери",
+          "en": "Two doors once lowered with pass"
+        },
+        "start": "yard",
+        "given": [
+          "frame",
+          "pass"
+        ],
+        "steps": [
+          "lower"
+        ],
+        "without": [],
+        "target": "archive",
+        "measure": "immediate",
+        "expect": 2
+      },
+      {
+        "id": "network.8",
+        "label": {
+          "ru": "Возврат с тем же положением настила",
+          "en": "Return with deck unchanged"
+        },
+        "start": "yard",
+        "given": [
+          "frame"
+        ],
+        "steps": [
+          "lower",
+          "balcony"
+        ],
+        "without": [],
+        "target": "yard",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "network.9",
+        "label": {
+          "ru": "Цикл возвращает первый подход",
+          "en": "Cycle restores the first approach"
+        },
+        "start": "yard",
+        "given": [
+          "frame"
+        ],
+        "steps": [
+          "lower",
+          "balcony",
+          "balcony-back",
+          "raise"
+        ],
+        "without": [],
+        "target": "archive",
+        "measure": "immediate",
+        "expect": 1
+      },
+      {
+        "id": "network.10",
+        "label": {
+          "ru": "Из всех достижимых состояний можно во двор",
+          "en": "Every reachable state permits courtyard return"
+        },
+        "start": "yard",
+        "given": [
+          "frame"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "yard",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "return",
+    "title": {
+      "ru": "Запор на дворе писцов",
+      "en": "Scribes’ court latch"
+    },
+    "reason": {
+      "ru": "Калитка выдачи рукописей открывается изнутри. Сперва обходят старую стену.",
+      "en": "The dispatch gate unlatches from inside. A detour follows the old wall."
+    },
+    "patterns": [
+      "latch",
+      "deferred-door"
+    ],
+    "flags": {
+      "open": "permanent"
+    },
+    "nodes": [
+      "porch",
+      "wall",
+      "hall",
+      "desk"
+    ],
+    "views": [
+      {
+        "from": "porch",
+        "to": "desk",
+        "cue": {
+          "ru": "Из прорези заметна скоба с дальней стороны.",
+          "en": "A slot frames the far latch."
+        }
+      }
+    ],
+    "arcs": [
+      {
+        "id": "steps",
+        "from": "porch",
+        "to": "wall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "steps-back",
+        "from": "wall",
+        "to": "porch",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "arch",
+        "from": "wall",
+        "to": "hall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "arch-back",
+        "from": "hall",
+        "to": "wall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "aisle",
+        "from": "hall",
+        "to": "desk",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "aisle-back",
+        "from": "desk",
+        "to": "hall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "unlock",
+        "from": "desk",
+        "to": "desk",
+        "need": [],
+        "forbid": [
+          "open"
+        ],
+        "set": [
+          "open"
+        ],
+        "clear": []
+      },
+      {
+        "id": "gate",
+        "from": "porch",
+        "to": "desk",
+        "need": [
+          "open"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "gate-back",
+        "from": "desk",
+        "to": "porch",
+        "need": [
+          "open"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "return.1",
+        "label": {
+          "ru": "Первый путь",
+          "en": "First visit"
+        },
+        "start": "porch",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "desk",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "return.2",
+        "label": {
+          "ru": "Запор себя не открывает",
+          "en": "The latch cannot open itself"
+        },
+        "start": "porch",
+        "given": [],
+        "steps": [],
+        "without": [
+          "steps"
+        ],
+        "target": "desk",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "return.3",
+        "label": {
+          "ru": "Активировать запор и выйти",
+          "en": "Release and leave"
+        },
+        "start": "porch",
+        "given": [],
+        "steps": [
+          "steps",
+          "arch",
+          "aisle"
+        ],
+        "without": [],
+        "target": "porch",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "return.4",
+        "label": {
+          "ru": "Повторный вход короче",
+          "en": "Re-entry is shorter"
+        },
+        "start": "porch",
+        "given": [],
+        "steps": [
+          "steps",
+          "arch",
+          "aisle",
+          "unlock",
+          "gate-back"
+        ],
+        "without": [],
+        "target": "desk",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "return.5",
+        "label": {
+          "ru": "Отказ запора сохраняет длинный маршрут",
+          "en": "Jammed release leaves the long route"
+        },
+        "start": "porch",
+        "given": [],
+        "steps": [],
+        "without": [
+          "unlock"
+        ],
+        "target": "desk",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "return.6",
+        "label": {
+          "ru": "Возврат при любом ходе",
+          "en": "Return after every step"
+        },
+        "start": "porch",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "porch",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "fabric",
+    "title": {
+      "ru": "Дом весовщиков",
+      "en": "Weighers’ house"
+    },
+    "reason": {
+      "ru": "У горожан есть приёмная, у грузчиков сквозной двор. Техник входит по настилу через окно. Все пути заканчиваются в одной весовой.",
+      "en": "Residents have a desk, porters a through-yard and technicians an elevated window. All paths end in the same weigh room."
+    },
+    "patterns": [
+      "through-house",
+      "service",
+      "window",
+      "multi-entry"
+    ],
+    "flags": {
+      "permit": "input",
+      "reach": "input"
+    },
+    "nodes": [
+      "street",
+      "lobby",
+      "scale",
+      "rear",
+      "scaffold"
+    ],
+    "views": [],
+    "arcs": [
+      {
+        "id": "front",
+        "from": "street",
+        "to": "lobby",
+        "need": [
+          "permit"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "front-back",
+        "from": "lobby",
+        "to": "street",
+        "need": [
+          "permit"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "inner",
+        "from": "lobby",
+        "to": "scale",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "inner-back",
+        "from": "scale",
+        "to": "lobby",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "court",
+        "from": "street",
+        "to": "rear",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "court-back",
+        "from": "rear",
+        "to": "street",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "stores",
+        "from": "rear",
+        "to": "scale",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "stores-back",
+        "from": "scale",
+        "to": "rear",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "climb",
+        "from": "street",
+        "to": "scaffold",
+        "need": [
+          "reach"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "climb-back",
+        "from": "scaffold",
+        "to": "street",
+        "need": [
+          "reach"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "window",
+        "from": "scaffold",
+        "to": "scale",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "window-back",
+        "from": "scale",
+        "to": "scaffold",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "fabric.1",
+        "label": {
+          "ru": "Проверить длину подхода",
+          "en": "Check approach length"
+        },
+        "start": "street",
+        "given": [
+          "permit",
+          "reach"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "scale",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "fabric.2",
+        "label": {
+          "ru": "Посетитель через приёмную",
+          "en": "Visitor through reception"
+        },
+        "start": "street",
+        "given": [
+          "permit",
+          "reach"
+        ],
+        "steps": [],
+        "without": [
+          "court",
+          "climb"
+        ],
+        "target": "scale",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "fabric.3",
+        "label": {
+          "ru": "Обычная доставка без особых прав",
+          "en": "Ordinary delivery without credentials"
+        },
+        "start": "street",
+        "given": [],
+        "steps": [],
+        "without": [
+          "front",
+          "climb"
+        ],
+        "target": "scale",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "fabric.4",
+        "label": {
+          "ru": "Окно доступно с настила",
+          "en": "Window from scaffold"
+        },
+        "start": "street",
+        "given": [
+          "reach"
+        ],
+        "steps": [],
+        "without": [
+          "court"
+        ],
+        "target": "scale",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "fabric.5",
+        "label": {
+          "ru": "Нет ни допуска, ни движения, ни двора",
+          "en": "No permit, reach or yard"
+        },
+        "start": "street",
+        "given": [],
+        "steps": [],
+        "without": [
+          "court"
+        ],
+        "target": "scale",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "fabric.6",
+        "label": {
+          "ru": "От каждого порога можно уйти",
+          "en": "All approaches allow egress"
+        },
+        "start": "street",
+        "given": [
+          "permit",
+          "reach"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "street",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "vertical",
+    "title": {
+      "ru": "Акведук над дубильней",
+      "en": "Aqueduct over a tannery"
+    },
+    "reason": {
+      "ru": "Под лотком идёт сток. Между ними можно перейти по лестнице у смотрового колодца. В проекции линии совпадают раньше.",
+      "en": "A drain runs under the flume. An inspection stair connects them away from the projected crossing."
+    },
+    "patterns": [
+      "over-under",
+      "tiers",
+      "parallel-height"
+    ],
+    "flags": {
+      "hatch": "input"
+    },
+    "nodes": [
+      "drain",
+      "outlet",
+      "rim",
+      "flume"
+    ],
+    "views": [
+      {
+        "from": "drain",
+        "to": "flume",
+        "cue": {
+          "ru": "Лоток виден в решётке над головой.",
+          "en": "The flume is visible through an overhead grille."
+        }
+      },
+      {
+        "from": "flume",
+        "to": "drain",
+        "cue": {
+          "ru": "В стоке виден свет.",
+          "en": "Light is visible in the drain."
+        }
+      }
+    ],
+    "arcs": [
+      {
+        "id": "low",
+        "from": "drain",
+        "to": "outlet",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "low-back",
+        "from": "outlet",
+        "to": "drain",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "shaft",
+        "from": "outlet",
+        "to": "rim",
+        "need": [
+          "hatch"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "shaft-back",
+        "from": "rim",
+        "to": "outlet",
+        "need": [
+          "hatch"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "high",
+        "from": "rim",
+        "to": "flume",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "high-back",
+        "from": "flume",
+        "to": "rim",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "vertical.1",
+        "label": {
+          "ru": "Без лестницы связи нет",
+          "en": "No stair, no connection"
+        },
+        "start": "drain",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "flume",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "vertical.2",
+        "label": {
+          "ru": "Прямого перехода снизу нет",
+          "en": "No direct step from below"
+        },
+        "start": "drain",
+        "given": [
+          "hatch"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "flume",
+        "measure": "immediate",
+        "expect": 0
+      },
+      {
+        "id": "vertical.3",
+        "label": {
+          "ru": "Подход через шахту",
+          "en": "Connect through the shaft"
+        },
+        "start": "drain",
+        "given": [
+          "hatch"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "flume",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "vertical.4",
+        "label": {
+          "ru": "Без спуска верх остаётся отделённым",
+          "en": "Without descent the top stays separate"
+        },
+        "start": "flume",
+        "given": [
+          "hatch"
+        ],
+        "steps": [],
+        "without": [
+          "shaft-back"
+        ],
+        "target": "drain",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "vertical.5",
+        "label": {
+          "ru": "Рабочая лестница обеспечивает возврат",
+          "en": "A working stair permits return"
+        },
+        "start": "drain",
+        "given": [
+          "hatch"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "drain",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "descent",
+    "title": {
+      "ru": "Провал в погребальную галерею",
+      "en": "Collapsed funerary gallery"
+    },
+    "reason": {
+      "ru": "В старой кладке остался лаз для каменщиков. Двойной прыжок даёт ещё один выход. Его нельзя требовать от героя, впервые спустившегося без способности.",
+      "en": "An old masons’ crawl survives. A double jump permits another exit, but an early visitor need not have it."
+    },
+    "patterns": [
+      "commit",
+      "drop-cover",
+      "safe-fall"
+    ],
+    "flags": {
+      "double": "input"
+    },
+    "nodes": [
+      "lip",
+      "shelf",
+      "crypt",
+      "yard"
+    ],
+    "views": [
+      {
+        "from": "lip",
+        "to": "shelf",
+        "cue": {
+          "ru": "Сверху видна промежуточная площадка.",
+          "en": "The intermediate ledge is visible from above."
+        }
+      }
+    ],
+    "arcs": [
+      {
+        "id": "drop",
+        "from": "lip",
+        "to": "shelf",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "land",
+        "from": "shelf",
+        "to": "crypt",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "crawl",
+        "from": "crypt",
+        "to": "yard",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "road",
+        "from": "yard",
+        "to": "lip",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "road-back",
+        "from": "lip",
+        "to": "yard",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "spring",
+        "from": "crypt",
+        "to": "lip",
+        "need": [
+          "double"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "descent.1",
+        "label": {
+          "ru": "Ранний выход без новой способности",
+          "en": "Early escape without new abilities"
+        },
+        "start": "lip",
+        "given": [],
+        "steps": [
+          "drop",
+          "land"
+        ],
+        "without": [],
+        "target": "lip",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "descent.2",
+        "label": {
+          "ru": "Удаление лаза запирает раннего героя",
+          "en": "Removing the crawl traps an early arrival"
+        },
+        "start": "lip",
+        "given": [],
+        "steps": [
+          "drop",
+          "land"
+        ],
+        "without": [
+          "crawl"
+        ],
+        "target": "lip",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "descent.3",
+        "label": {
+          "ru": "Тупик существует даже при доступной верхней дороге",
+          "en": "A trap exists even with an upper road"
+        },
+        "start": "lip",
+        "given": [],
+        "steps": [],
+        "without": [
+          "crawl"
+        ],
+        "target": "lip",
+        "measure": "trap-exists",
+        "expect": true
+      },
+      {
+        "id": "descent.4",
+        "label": {
+          "ru": "Поздняя способность скрывает ошибку",
+          "en": "A later ability masks the error"
+        },
+        "start": "lip",
+        "given": [
+          "double"
+        ],
+        "steps": [
+          "drop",
+          "land"
+        ],
+        "without": [
+          "crawl"
+        ],
+        "target": "lip",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "descent.5",
+        "label": {
+          "ru": "С лазом из любого состояния есть возврат",
+          "en": "Crawl restores return from every state"
+        },
+        "start": "lip",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "lip",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "traversal",
+    "title": {
+      "ru": "Каменный берег и верхний срез",
+      "en": "Stone shore and high cut"
+    },
+    "reason": {
+      "ru": "Обычный путь идёт по волнолому. Верхняя полка даёт выигрыш при владении двумя движениями. В этой задаче важен порядок, не предельная дистанция.",
+      "en": "A breakwater affords normal access. A high shelf rewards two abilities. The question here concerns order rather than maximum range."
+    },
+    "patterns": [
+      "reach-chain",
+      "support-gate",
+      "perch"
+    ],
+    "flags": {
+      "jump2": "input",
+      "dash": "input"
+    },
+    "nodes": [
+      "pier",
+      "bend",
+      "rocks",
+      "beacon",
+      "shelf"
+    ],
+    "views": [],
+    "arcs": [
+      {
+        "id": "walk",
+        "from": "pier",
+        "to": "bend",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "walk-back",
+        "from": "bend",
+        "to": "pier",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "curve",
+        "from": "bend",
+        "to": "rocks",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "curve-back",
+        "from": "rocks",
+        "to": "bend",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "end",
+        "from": "rocks",
+        "to": "beacon",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "end-back",
+        "from": "beacon",
+        "to": "rocks",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "jump",
+        "from": "pier",
+        "to": "shelf",
+        "need": [
+          "jump2"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "dash",
+        "from": "shelf",
+        "to": "beacon",
+        "need": [
+          "dash"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "leave",
+        "from": "shelf",
+        "to": "pier",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "traversal.1",
+        "label": {
+          "ru": "Базовая возможность сохраняется",
+          "en": "Normal movement suffices"
+        },
+        "start": "pier",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "beacon",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "traversal.2",
+        "label": {
+          "ru": "Одного второго прыжка мало",
+          "en": "A second jump alone is insufficient"
+        },
+        "start": "pier",
+        "given": [
+          "jump2"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "beacon",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "traversal.3",
+        "label": {
+          "ru": "Один рывок не даёт верх",
+          "en": "Dash alone cannot reach the shelf"
+        },
+        "start": "pier",
+        "given": [
+          "dash"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "beacon",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "traversal.4",
+        "label": {
+          "ru": "Быстрый подход и обычный возврат",
+          "en": "Fast outward route and ordinary return"
+        },
+        "start": "pier",
+        "given": [
+          "jump2",
+          "dash"
+        ],
+        "steps": [
+          "jump",
+          "dash"
+        ],
+        "without": [],
+        "target": "pier",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "traversal.5",
+        "label": {
+          "ru": "Комбинация сокращает путь",
+          "en": "The combo saves a step"
+        },
+        "start": "pier",
+        "given": [
+          "jump2",
+          "dash"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "beacon",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "traversal.6",
+        "label": {
+          "ru": "Срез сохраняется при закрытой набережной",
+          "en": "High cut survives a closed seafront"
+        },
+        "start": "pier",
+        "given": [
+          "jump2",
+          "dash"
+        ],
+        "steps": [],
+        "without": [
+          "walk"
+        ],
+        "target": "beacon",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "traversal.7",
+        "label": {
+          "ru": "При закрытом выходе с полки можно отступить",
+          "en": "Retreat survives loss of the high exit"
+        },
+        "start": "pier",
+        "given": [
+          "jump2",
+          "dash"
+        ],
+        "steps": [],
+        "without": [
+          "dash"
+        ],
+        "target": "pier",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "sight",
+    "title": {
+      "ru": "Блуждающий колокол",
+      "en": "The wandering bell"
+    },
+    "reason": {
+      "ru": "Путник слышит колокол из сада. Разрыв кладки даёт вторую подсказку. Окно во двор звонницы не является дверью.",
+      "en": "A bell can be heard from the garden. A masonry break provides another cue. A view into the belfry court is not a door."
+    },
+    "patterns": [
+      "landmark",
+      "preview",
+      "sound",
+      "false-route"
+    ],
+    "flags": {
+      "sound": "input",
+      "trace": "input",
+      "known": "permanent"
+    },
+    "nodes": [
+      "garden",
+      "arch",
+      "court"
+    ],
+    "views": [
+      {
+        "from": "garden",
+        "to": "court",
+        "cue": {
+          "ru": "Окно даёт обзор двора без доступа.",
+          "en": "The window gives sight of the court without access."
+        }
+      }
+    ],
+    "arcs": [
+      {
+        "id": "listen",
+        "from": "garden",
+        "to": "garden",
+        "need": [
+          "sound"
+        ],
+        "forbid": [
+          "known"
+        ],
+        "set": [
+          "known"
+        ],
+        "clear": []
+      },
+      {
+        "id": "look",
+        "from": "garden",
+        "to": "garden",
+        "need": [
+          "trace"
+        ],
+        "forbid": [
+          "known"
+        ],
+        "set": [
+          "known"
+        ],
+        "clear": []
+      },
+      {
+        "id": "turn",
+        "from": "garden",
+        "to": "arch",
+        "need": [
+          "known"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "turn-back",
+        "from": "arch",
+        "to": "garden",
+        "need": [
+          "known"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "walk",
+        "from": "arch",
+        "to": "court",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "walk-back",
+        "from": "court",
+        "to": "arch",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "sight.1",
+        "label": {
+          "ru": "Зрительная связь не даёт шага",
+          "en": "A view gives no movement edge"
+        },
+        "start": "garden",
+        "given": [
+          "sound",
+          "trace"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "court",
+        "measure": "immediate",
+        "expect": 0
+      },
+      {
+        "id": "sight.2",
+        "label": {
+          "ru": "Прийти по звуку",
+          "en": "Use sound"
+        },
+        "start": "garden",
+        "given": [
+          "sound"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "court",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "sight.3",
+        "label": {
+          "ru": "Независимая зрительная подсказка",
+          "en": "Independent visual cue"
+        },
+        "start": "garden",
+        "given": [
+          "trace"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "court",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "sight.4",
+        "label": {
+          "ru": "Без подсказок нет доказанного маршрута по заданному правилу",
+          "en": "No guided route without either cue"
+        },
+        "start": "garden",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "court",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "sight.5",
+        "label": {
+          "ru": "Подсказка не заменяет физический проход",
+          "en": "A cue cannot replace the physical passage"
+        },
+        "start": "garden",
+        "given": [
+          "sound",
+          "trace"
+        ],
+        "steps": [
+          "listen"
+        ],
+        "without": [
+          "turn"
+        ],
+        "target": "court",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "sight.6",
+        "label": {
+          "ru": "Указанный путь проходим обратно",
+          "en": "The signposted path permits return"
+        },
+        "start": "garden",
+        "given": [
+          "sound"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "garden",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "hidden",
+    "title": {
+      "ru": "Ниша писца",
+      "en": "Scribe’s recess"
+    },
+    "reason": {
+      "ru": "Ниша хранит последнюю страницу описи. Вынимать её нужно изнутри. Тупик оправдан находкой, путь из зала наружу работает независимо.",
+      "en": "The last inventory page must be recovered inside the recess. It rewards a dead end. The main hall exit works independently."
+    },
+    "patterns": [
+      "void-clue",
+      "terminus",
+      "threshold-cache",
+      "inside-control"
+    ],
+    "flags": {
+      "clue": "input",
+      "page": "permanent"
+    },
+    "nodes": [
+      "hall",
+      "street",
+      "niche"
+    ],
+    "views": [
+      {
+        "from": "hall",
+        "to": "niche",
+        "cue": {
+          "ru": "Два окна снаружи, только одно окно из зала.",
+          "en": "Two windows outside, only one visible inside."
+        }
+      }
+    ],
+    "arcs": [
+      {
+        "id": "door",
+        "from": "hall",
+        "to": "street",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "door-back",
+        "from": "street",
+        "to": "hall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "panel",
+        "from": "hall",
+        "to": "niche",
+        "need": [
+          "clue"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "read",
+        "from": "niche",
+        "to": "niche",
+        "need": [],
+        "forbid": [
+          "page"
+        ],
+        "set": [
+          "page"
+        ],
+        "clear": []
+      },
+      {
+        "id": "handle",
+        "from": "niche",
+        "to": "hall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "hidden.1",
+        "label": {
+          "ru": "Без секрета сохраняется выход",
+          "en": "Exit without the secret"
+        },
+        "start": "hall",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "street",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "hidden.2",
+        "label": {
+          "ru": "Без улики боковой ход скрыт",
+          "en": "Side path hidden without cue"
+        },
+        "start": "hall",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "niche",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "hidden.3",
+        "label": {
+          "ru": "С находкой выйти изнутри",
+          "en": "Leave with the find"
+        },
+        "start": "hall",
+        "given": [
+          "clue"
+        ],
+        "steps": [
+          "panel",
+          "read"
+        ],
+        "without": [],
+        "target": "street",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "hidden.4",
+        "label": {
+          "ru": "Без внутренней ручки возникает ловушка",
+          "en": "Missing inner handle creates a trap"
+        },
+        "start": "hall",
+        "given": [
+          "clue"
+        ],
+        "steps": [],
+        "without": [
+          "handle"
+        ],
+        "target": "hall",
+        "measure": "trap-exists",
+        "expect": true
+      },
+      {
+        "id": "hidden.5",
+        "label": {
+          "ru": "Улика необязательна, награда не запирает",
+          "en": "Optional cue and safe collection"
+        },
+        "start": "hall",
+        "given": [
+          "clue"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "street",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "works",
+    "title": {
+      "ru": "Поворотный стеллаж",
+      "en": "Rotating shelf"
+    },
+    "reason": {
+      "ru": "У архивиста есть верхний рычаг, у переплётчика нижняя кнопка. Кабина совмещается только с одним стыком в каждый момент.",
+      "en": "An archivist has an upper lever, a binder a lower button. The car aligns with one dock at a time."
+    },
+    "patterns": [
+      "indexer",
+      "inside-control",
+      "mid-exit"
+    ],
+    "flags": {
+      "low": "switch"
+    },
+    "nodes": [
+      "top",
+      "cage",
+      "bottom"
+    ],
+    "views": [],
+    "arcs": [
+      {
+        "id": "board",
+        "from": "top",
+        "to": "cage",
+        "need": [],
+        "forbid": [
+          "low"
+        ],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "board-back",
+        "from": "cage",
+        "to": "top",
+        "need": [],
+        "forbid": [
+          "low"
+        ],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "down",
+        "from": "cage",
+        "to": "cage",
+        "need": [],
+        "forbid": [
+          "low"
+        ],
+        "set": [
+          "low"
+        ],
+        "clear": []
+      },
+      {
+        "id": "unload",
+        "from": "cage",
+        "to": "bottom",
+        "need": [
+          "low"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "unload-back",
+        "from": "bottom",
+        "to": "cage",
+        "need": [
+          "low"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "up",
+        "from": "bottom",
+        "to": "bottom",
+        "need": [
+          "low"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": [
+          "low"
+        ]
+      },
+      {
+        "id": "call",
+        "from": "bottom",
+        "to": "bottom",
+        "need": [],
+        "forbid": [
+          "low"
+        ],
+        "set": [
+          "low"
+        ],
+        "clear": []
+      },
+      {
+        "id": "back",
+        "from": "cage",
+        "to": "cage",
+        "need": [
+          "low"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": [
+          "low"
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "id": "works.1",
+        "label": {
+          "ru": "Посадка снизу и обратный ход",
+          "en": "Board below and ride back"
+        },
+        "start": "top",
+        "given": [],
+        "steps": [
+          "board",
+          "down",
+          "unload"
+        ],
+        "without": [],
+        "target": "top",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "works.2",
+        "label": {
+          "ru": "Пустую кабину вызвать обратно",
+          "en": "Recall the empty car"
+        },
+        "start": "top",
+        "given": [],
+        "steps": [
+          "board",
+          "down",
+          "unload",
+          "up"
+        ],
+        "without": [],
+        "target": "top",
+        "measure": "shortest",
+        "expect": 4
+      },
+      {
+        "id": "works.3",
+        "label": {
+          "ru": "Внизу нет верхнего стыка",
+          "en": "Lower position lacks the upper dock"
+        },
+        "start": "top",
+        "given": [],
+        "steps": [
+          "board",
+          "down"
+        ],
+        "without": [],
+        "target": "top",
+        "measure": "immediate",
+        "expect": 0
+      },
+      {
+        "id": "works.4",
+        "label": {
+          "ru": "Отправленная пустая кабина недоступна без вызова",
+          "en": "Empty dispatch strands the caller without recall"
+        },
+        "start": "top",
+        "given": [],
+        "steps": [
+          "board",
+          "down",
+          "unload",
+          "up"
+        ],
+        "without": [
+          "call"
+        ],
+        "target": "top",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "works.5",
+        "label": {
+          "ru": "Обратная команда необходима",
+          "en": "Reverse command needed"
+        },
+        "start": "top",
+        "given": [],
+        "steps": [],
+        "without": [
+          "back"
+        ],
+        "target": "top",
+        "measure": "trap-exists",
+        "expect": true
+      },
+      {
+        "id": "works.6",
+        "label": {
+          "ru": "Оба положения безопасны",
+          "en": "Both alignments allow return"
+        },
+        "start": "top",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "top",
+        "measure": "all-can-return",
+        "expect": true
+      },
+      {
+        "id": "works.7",
+        "label": {
+          "ru": "Полный цикл восстановил исходное положение",
+          "en": "Full cycle restored initial alignment"
+        },
+        "start": "top",
+        "given": [],
+        "steps": [
+          "board",
+          "down",
+          "unload",
+          "unload-back",
+          "back",
+          "board-back"
+        ],
+        "without": [],
+        "target": "bottom",
+        "measure": "shortest",
+        "expect": 3
+      }
+    ]
+  },
+  {
+    "id": "alteration",
+    "title": {
+      "ru": "Ров под арсеналом",
+      "en": "Moat beneath the arsenal"
+    },
+    "reason": {
+      "ru": "Сухой пульт осушает ров. Паром перестаёт работать, но дно соединяет лестницы у обоих берегов. Старый след уровня остаётся виден.",
+      "en": "A dry control drains the moat. The ferry stops, but the bed links stairs on both banks. The old waterline remains visible."
+    },
+    "patterns": [
+      "drain",
+      "feedback",
+      "raise-network"
+    ],
+    "flags": {
+      "dry": "permanent"
+    },
+    "nodes": [
+      "bank",
+      "gate",
+      "bed"
+    ],
+    "views": [
+      {
+        "from": "gate",
+        "to": "bank",
+        "cue": {
+          "ru": "След прежнего уровня виден с обоих берегов.",
+          "en": "The previous waterline is visible from both banks."
+        }
+      }
+    ],
+    "arcs": [
+      {
+        "id": "ferry",
+        "from": "bank",
+        "to": "gate",
+        "need": [],
+        "forbid": [
+          "dry"
+        ],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "ferry-back",
+        "from": "gate",
+        "to": "bank",
+        "need": [],
+        "forbid": [
+          "dry"
+        ],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "drain",
+        "from": "bank",
+        "to": "bank",
+        "need": [],
+        "forbid": [
+          "dry"
+        ],
+        "set": [
+          "dry"
+        ],
+        "clear": []
+      },
+      {
+        "id": "west",
+        "from": "bank",
+        "to": "bed",
+        "need": [
+          "dry"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "west-back",
+        "from": "bed",
+        "to": "bank",
+        "need": [
+          "dry"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "east",
+        "from": "bed",
+        "to": "gate",
+        "need": [
+          "dry"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "east-back",
+        "from": "gate",
+        "to": "bed",
+        "need": [
+          "dry"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "alteration.1",
+        "label": {
+          "ru": "До сброса действует паром",
+          "en": "Ferry before drainage"
+        },
+        "start": "bank",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "gate",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "alteration.2",
+        "label": {
+          "ru": "После сброса путь изменился",
+          "en": "Crossing after drainage"
+        },
+        "start": "bank",
+        "given": [],
+        "steps": [
+          "drain"
+        ],
+        "without": [],
+        "target": "gate",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "alteration.3",
+        "label": {
+          "ru": "Старое ребро отключено",
+          "en": "Old edge disabled"
+        },
+        "start": "bank",
+        "given": [],
+        "steps": [
+          "drain"
+        ],
+        "without": [],
+        "target": "gate",
+        "measure": "immediate",
+        "expect": 0
+      },
+      {
+        "id": "alteration.4",
+        "label": {
+          "ru": "Возврат по дну",
+          "en": "Return via the bed"
+        },
+        "start": "bank",
+        "given": [],
+        "steps": [
+          "drain",
+          "west",
+          "east"
+        ],
+        "without": [],
+        "target": "bank",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "alteration.5",
+        "label": {
+          "ru": "Удаление одной лестницы разрушает переход",
+          "en": "One missing stair breaks the crossing"
+        },
+        "start": "bank",
+        "given": [],
+        "steps": [
+          "drain",
+          "west"
+        ],
+        "without": [
+          "east"
+        ],
+        "target": "gate",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "alteration.6",
+        "label": {
+          "ru": "Проверить оба берега в достижимых состояниях",
+          "en": "Check both banks in reachable states"
+        },
+        "start": "bank",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "bank",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "timing",
+    "title": {
+      "ru": "Шлюз по звонку",
+      "en": "The bell gate"
+    },
+    "reason": {
+      "ru": "Кнопка снаружи открывает шлюз на один переход. Изнутри есть ручка. Пропуск окна оставляет возможность повторить.",
+      "en": "An outer button releases a gate for one step. A handle inside allows exit. A missed window permits retry."
+    },
+    "patterns": [
+      "timed-gate",
+      "temporary",
+      "inside-control"
+    ],
+    "flags": {
+      "open": "switch"
+    },
+    "nodes": [
+      "yard",
+      "room"
+    ],
+    "views": [],
+    "arcs": [
+      {
+        "id": "press",
+        "from": "yard",
+        "to": "yard",
+        "need": [],
+        "forbid": [
+          "open"
+        ],
+        "set": [
+          "open"
+        ],
+        "clear": []
+      },
+      {
+        "id": "expire",
+        "from": "yard",
+        "to": "yard",
+        "need": [
+          "open"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": [
+          "open"
+        ]
+      },
+      {
+        "id": "pass",
+        "from": "yard",
+        "to": "room",
+        "need": [
+          "open"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": [
+          "open"
+        ]
+      },
+      {
+        "id": "handle",
+        "from": "room",
+        "to": "yard",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "timing.1",
+        "label": {
+          "ru": "В начале закрыто",
+          "en": "Initially shut"
+        },
+        "start": "yard",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "room",
+        "measure": "immediate",
+        "expect": 0
+      },
+      {
+        "id": "timing.2",
+        "label": {
+          "ru": "Окно открыто",
+          "en": "Window open"
+        },
+        "start": "yard",
+        "given": [],
+        "steps": [
+          "press"
+        ],
+        "without": [],
+        "target": "room",
+        "measure": "immediate",
+        "expect": 1
+      },
+      {
+        "id": "timing.3",
+        "label": {
+          "ru": "Пропуск и повтор",
+          "en": "Miss and retry"
+        },
+        "start": "yard",
+        "given": [],
+        "steps": [
+          "press",
+          "expire"
+        ],
+        "without": [],
+        "target": "room",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "timing.4",
+        "label": {
+          "ru": "Независимый внутренний выход",
+          "en": "Independent inner exit"
+        },
+        "start": "yard",
+        "given": [],
+        "steps": [
+          "press",
+          "pass"
+        ],
+        "without": [],
+        "target": "yard",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "timing.5",
+        "label": {
+          "ru": "Без ручки выход теряется",
+          "en": "Loss of handle blocks exit"
+        },
+        "start": "yard",
+        "given": [],
+        "steps": [
+          "press",
+          "pass"
+        ],
+        "without": [
+          "handle"
+        ],
+        "target": "yard",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "timing.6",
+        "label": {
+          "ru": "Срок не запирает за дверью",
+          "en": "Expiry cannot trap a visitor"
+        },
+        "start": "yard",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "yard",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "social",
+    "title": {
+      "ru": "Приёмная и архив ордена",
+      "en": "Order reception and archive"
+    },
+    "reason": {
+      "ru": "Грамота или принадлежность дают вход во двор. В архив допускают после поручения и разрешения. Работники знают боковой проход. Права не определяют поведение персонажей.",
+      "en": "A pass or membership admits to the yard. An errand and permission grant archive access. Workers know a side entrance. No NPC behaviour is modelled."
+    },
+    "patterns": [
+      "invitation",
+      "affiliation",
+      "favour",
+      "knowledge",
+      "serial-boundary"
+    ],
+    "flags": {
+      "pass": "input",
+      "member": "input",
+      "knows": "input",
+      "quest": "permanent",
+      "permit": "permanent"
+    },
+    "nodes": [
+      "street",
+      "court",
+      "archive"
+    ],
+    "views": [],
+    "arcs": [
+      {
+        "id": "document",
+        "from": "street",
+        "to": "court",
+        "need": [
+          "pass"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "document-back",
+        "from": "court",
+        "to": "street",
+        "need": [
+          "pass"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "rank",
+        "from": "street",
+        "to": "court",
+        "need": [
+          "member"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "rank-back",
+        "from": "court",
+        "to": "street",
+        "need": [
+          "member"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "errand",
+        "from": "court",
+        "to": "court",
+        "need": [],
+        "forbid": [
+          "quest"
+        ],
+        "set": [
+          "quest"
+        ],
+        "clear": []
+      },
+      {
+        "id": "grant",
+        "from": "court",
+        "to": "court",
+        "need": [
+          "quest"
+        ],
+        "forbid": [
+          "permit"
+        ],
+        "set": [
+          "permit"
+        ],
+        "clear": []
+      },
+      {
+        "id": "office",
+        "from": "court",
+        "to": "archive",
+        "need": [
+          "permit"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "office-back",
+        "from": "archive",
+        "to": "court",
+        "need": [
+          "permit"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "side",
+        "from": "court",
+        "to": "archive",
+        "need": [
+          "knows"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "side-back",
+        "from": "archive",
+        "to": "court",
+        "need": [
+          "knows"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "social.1",
+        "label": {
+          "ru": "Нет входа во двор",
+          "en": "No yard entry"
+        },
+        "start": "street",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "social.2",
+        "label": {
+          "ru": "Грамота не даёт внутреннего допуска",
+          "en": "A pass gives no inner permit"
+        },
+        "start": "street",
+        "given": [
+          "pass"
+        ],
+        "steps": [
+          "document"
+        ],
+        "without": [],
+        "target": "archive",
+        "measure": "immediate",
+        "expect": 0
+      },
+      {
+        "id": "social.3",
+        "label": {
+          "ru": "Поручение и разрешение различаются",
+          "en": "An errand differs from permission"
+        },
+        "start": "street",
+        "given": [
+          "member"
+        ],
+        "steps": [
+          "rank",
+          "errand"
+        ],
+        "without": [],
+        "target": "archive",
+        "measure": "immediate",
+        "expect": 0
+      },
+      {
+        "id": "social.4",
+        "label": {
+          "ru": "Грамота и поручение",
+          "en": "Pass and errand"
+        },
+        "start": "street",
+        "given": [
+          "pass"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": 4
+      },
+      {
+        "id": "social.5",
+        "label": {
+          "ru": "Принадлежность и разрешение",
+          "en": "Membership and permission"
+        },
+        "start": "street",
+        "given": [
+          "member"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": 4
+      },
+      {
+        "id": "social.6",
+        "label": {
+          "ru": "Знание работает без выдачи разрешения",
+          "en": "Knowledge works without the grant"
+        },
+        "start": "street",
+        "given": [
+          "pass",
+          "knows"
+        ],
+        "steps": [],
+        "without": [
+          "grant"
+        ],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "social.7",
+        "label": {
+          "ru": "Знание не заменяет допуск во двор",
+          "en": "Knowledge cannot replace yard admission"
+        },
+        "start": "street",
+        "given": [
+          "knows"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "social.8",
+        "label": {
+          "ru": "Без решения и без знания вход закрыт",
+          "en": "No grant and no knowledge closes access"
+        },
+        "start": "street",
+        "given": [
+          "pass"
+        ],
+        "steps": [],
+        "without": [
+          "grant"
+        ],
+        "target": "archive",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "social.9",
+        "label": {
+          "ru": "Любое разрешённое посещение обратимо",
+          "en": "Every permitted visit permits egress"
+        },
+        "start": "street",
+        "given": [
+          "member",
+          "knows"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "street",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "proof",
+    "title": {
+      "ru": "Печати и запись",
+      "en": "Seals and a record"
+    },
+    "reason": {
+      "ru": "В трёх отделениях читают ведомость и выдают две разные печати. Нужны все три условия. Получить их можно в разном порядке.",
+      "en": "Three departments provide a record and two different seals. All are required. Order may vary."
+    },
+    "patterns": [
+      "typed-lock",
+      "compound-key",
+      "distributed-clue",
+      "registry"
+    ],
+    "flags": {
+      "red": "permanent",
+      "blue": "permanent",
+      "answer": "permanent"
+    },
+    "nodes": [
+      "hall",
+      "mint",
+      "bureau",
+      "library",
+      "vault"
+    ],
+    "views": [],
+    "arcs": [
+      {
+        "id": "west",
+        "from": "hall",
+        "to": "mint",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "west-back",
+        "from": "mint",
+        "to": "hall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "east",
+        "from": "hall",
+        "to": "bureau",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "east-back",
+        "from": "bureau",
+        "to": "hall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "north",
+        "from": "hall",
+        "to": "library",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "north-back",
+        "from": "library",
+        "to": "hall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "stamp",
+        "from": "mint",
+        "to": "mint",
+        "need": [],
+        "forbid": [
+          "red"
+        ],
+        "set": [
+          "red"
+        ],
+        "clear": []
+      },
+      {
+        "id": "counter",
+        "from": "bureau",
+        "to": "bureau",
+        "need": [],
+        "forbid": [
+          "blue"
+        ],
+        "set": [
+          "blue"
+        ],
+        "clear": []
+      },
+      {
+        "id": "read",
+        "from": "library",
+        "to": "library",
+        "need": [],
+        "forbid": [
+          "answer"
+        ],
+        "set": [
+          "answer"
+        ],
+        "clear": []
+      },
+      {
+        "id": "enter",
+        "from": "hall",
+        "to": "vault",
+        "need": [
+          "red",
+          "blue",
+          "answer"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "enter-back",
+        "from": "vault",
+        "to": "hall",
+        "need": [
+          "red",
+          "blue",
+          "answer"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "proof.1",
+        "label": {
+          "ru": "Полный путь за двумя печатями и ответом",
+          "en": "Two seals and the answer"
+        },
+        "start": "hall",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "vault",
+        "measure": "shortest",
+        "expect": 10
+      },
+      {
+        "id": "proof.2",
+        "label": {
+          "ru": "Не хватает красной печати",
+          "en": "Red seal missing"
+        },
+        "start": "hall",
+        "given": [],
+        "steps": [],
+        "without": [
+          "stamp"
+        ],
+        "target": "vault",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "proof.3",
+        "label": {
+          "ru": "Не хватает синей печати",
+          "en": "Blue seal missing"
+        },
+        "start": "hall",
+        "given": [],
+        "steps": [],
+        "without": [
+          "counter"
+        ],
+        "target": "vault",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "proof.4",
+        "label": {
+          "ru": "Не хватает сведений",
+          "en": "Answer missing"
+        },
+        "start": "hall",
+        "given": [],
+        "steps": [],
+        "without": [
+          "read"
+        ],
+        "target": "vault",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "proof.5",
+        "label": {
+          "ru": "Обратный порядок даёт тот же итог",
+          "en": "Reverse order, same gate"
+        },
+        "start": "hall",
+        "given": [],
+        "steps": [
+          "north",
+          "read",
+          "north-back",
+          "east",
+          "counter",
+          "east-back",
+          "west",
+          "stamp",
+          "west-back"
+        ],
+        "without": [],
+        "target": "vault",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "proof.6",
+        "label": {
+          "ru": "Все выдающие места доступны до рубежа",
+          "en": "All issuing offices precede the gate"
+        },
+        "start": "hall",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "hall",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "tasks",
+    "title": {
+      "ru": "Чаша у затвора",
+      "en": "Vessel at the sluice"
+    },
+    "reason": {
+      "ru": "Для переноски нужна свободная лестница. Узкий лаз подходит на пути туда. После установки переноска заканчивается, а сосуд остаётся на месте.",
+      "en": "A load needs a wide stair. A crawl works on the way in. Installation ends carrying and leaves the vessel behind."
+    },
+    "patterns": [
+      "carry",
+      "local-set",
+      "remote-release"
+    ],
+    "flags": {
+      "load": "switch",
+      "fitted": "permanent"
+    },
+    "nodes": [
+      "lock",
+      "source",
+      "landing",
+      "supply"
+    ],
+    "views": [],
+    "arcs": [
+      {
+        "id": "slot",
+        "from": "lock",
+        "to": "source",
+        "need": [],
+        "forbid": [
+          "load"
+        ],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "slot-back",
+        "from": "source",
+        "to": "lock",
+        "need": [],
+        "forbid": [
+          "load"
+        ],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "stairs",
+        "from": "lock",
+        "to": "landing",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "stairs-back",
+        "from": "landing",
+        "to": "lock",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "gallery",
+        "from": "landing",
+        "to": "source",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "gallery-back",
+        "from": "source",
+        "to": "landing",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "take",
+        "from": "source",
+        "to": "source",
+        "need": [],
+        "forbid": [
+          "load",
+          "fitted"
+        ],
+        "set": [
+          "load"
+        ],
+        "clear": []
+      },
+      {
+        "id": "fit",
+        "from": "lock",
+        "to": "lock",
+        "need": [
+          "load"
+        ],
+        "forbid": [
+          "fitted"
+        ],
+        "set": [
+          "fitted"
+        ],
+        "clear": [
+          "load"
+        ]
+      },
+      {
+        "id": "door",
+        "from": "lock",
+        "to": "supply",
+        "need": [
+          "fitted"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "door-back",
+        "from": "supply",
+        "to": "lock",
+        "need": [
+          "fitted"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "tasks.1",
+        "label": {
+          "ru": "Принести чашу обходом и установить",
+          "en": "Bring the vessel around and fit it"
+        },
+        "start": "lock",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "supply",
+        "measure": "shortest",
+        "expect": 6
+      },
+      {
+        "id": "tasks.2",
+        "label": {
+          "ru": "С ношей нужен широкий путь",
+          "en": "Wide return with a load"
+        },
+        "start": "lock",
+        "given": [],
+        "steps": [
+          "slot",
+          "take"
+        ],
+        "without": [],
+        "target": "lock",
+        "measure": "shortest",
+        "expect": 2
+      },
+      {
+        "id": "tasks.3",
+        "label": {
+          "ru": "Взять легко, выйти нельзя",
+          "en": "Easy pickup, impossible egress"
+        },
+        "start": "lock",
+        "given": [],
+        "steps": [
+          "slot",
+          "take"
+        ],
+        "without": [
+          "gallery-back"
+        ],
+        "target": "lock",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "tasks.4",
+        "label": {
+          "ru": "После установки руки снова свободны",
+          "en": "Hands free after fitting"
+        },
+        "start": "lock",
+        "given": [],
+        "steps": [
+          "slot",
+          "take",
+          "gallery-back",
+          "stairs-back",
+          "fit"
+        ],
+        "without": [],
+        "target": "source",
+        "measure": "shortest",
+        "expect": 1
+      },
+      {
+        "id": "tasks.5",
+        "label": {
+          "ru": "Установка остаётся в силе",
+          "en": "Installation persists"
+        },
+        "start": "lock",
+        "given": [],
+        "steps": [
+          "slot",
+          "take",
+          "gallery-back",
+          "stairs-back",
+          "fit"
+        ],
+        "without": [],
+        "target": "supply",
+        "measure": "immediate",
+        "expect": 1
+      },
+      {
+        "id": "tasks.6",
+        "label": {
+          "ru": "Лаз необязателен для обратного пути",
+          "en": "Crawl optional on return"
+        },
+        "start": "lock",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "lock",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  },
+  {
+    "id": "worlds",
+    "title": {
+      "ru": "Два состояния литейного двора",
+      "en": "Two foundry-yard states"
+    },
+    "reason": {
+      "ru": "Старую арку заложили в поздний период. В одном месте вчера стояла печь. Переключаться можно только между свободными парами точек.",
+      "en": "The old arch is walled up later. A furnace used to occupy one position. Switching requires two clear counterpart positions."
+    },
+    "patterns": [
+      "time-shift",
+      "changed-floor",
+      "state-bypass"
+    ],
+    "flags": {
+      "device": "input"
+    },
+    "nodes": [
+      "now",
+      "past",
+      "oldhall",
+      "newhall",
+      "booth",
+      "goal"
+    ],
+    "views": [
+      {
+        "from": "booth",
+        "to": "past",
+        "cue": {
+          "ru": "В образе прошлого на месте будки стоит печь.",
+          "en": "The old view shows a furnace at the booth."
+        }
+      }
+    ],
+    "arcs": [
+      {
+        "id": "near",
+        "from": "now",
+        "to": "past",
+        "need": [
+          "device"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "near-back",
+        "from": "past",
+        "to": "now",
+        "need": [
+          "device"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "arch",
+        "from": "past",
+        "to": "oldhall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "arch-back",
+        "from": "oldhall",
+        "to": "past",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "far",
+        "from": "oldhall",
+        "to": "newhall",
+        "need": [
+          "device"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "far-back",
+        "from": "newhall",
+        "to": "oldhall",
+        "need": [
+          "device"
+        ],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "shop",
+        "from": "now",
+        "to": "booth",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "shop-back",
+        "from": "booth",
+        "to": "now",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "entry",
+        "from": "newhall",
+        "to": "goal",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      },
+      {
+        "id": "entry-back",
+        "from": "goal",
+        "to": "newhall",
+        "need": [],
+        "forbid": [],
+        "set": [],
+        "clear": []
+      }
+    ],
+    "checks": [
+      {
+        "id": "worlds.1",
+        "label": {
+          "ru": "Без прибора прохода нет",
+          "en": "No route without the device"
+        },
+        "start": "now",
+        "given": [],
+        "steps": [],
+        "without": [],
+        "target": "goal",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "worlds.2",
+        "label": {
+          "ru": "Два переключения и арка",
+          "en": "Two switches and an arch"
+        },
+        "start": "now",
+        "given": [
+          "device"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "goal",
+        "measure": "shortest",
+        "expect": 4
+      },
+      {
+        "id": "worlds.3",
+        "label": {
+          "ru": "Из будки нельзя перейти в печь",
+          "en": "Booth cannot switch into a furnace"
+        },
+        "start": "now",
+        "given": [
+          "device"
+        ],
+        "steps": [
+          "shop"
+        ],
+        "without": [],
+        "target": "past",
+        "measure": "immediate",
+        "expect": 0
+      },
+      {
+        "id": "worlds.4",
+        "label": {
+          "ru": "Вернуться через тот же старый слой",
+          "en": "Return through the same older layer"
+        },
+        "start": "now",
+        "given": [
+          "device"
+        ],
+        "steps": [
+          "near",
+          "arch",
+          "far"
+        ],
+        "without": [],
+        "target": "now",
+        "measure": "shortest",
+        "expect": 3
+      },
+      {
+        "id": "worlds.5",
+        "label": {
+          "ru": "Потеря дальней пары разрывает линию",
+          "en": "Lost far counterpart breaks passage"
+        },
+        "start": "now",
+        "given": [
+          "device"
+        ],
+        "steps": [],
+        "without": [
+          "far"
+        ],
+        "target": "goal",
+        "measure": "shortest",
+        "expect": null
+      },
+      {
+        "id": "worlds.6",
+        "label": {
+          "ru": "Из каждого периода достижим выход",
+          "en": "Egress from each period"
+        },
+        "start": "now",
+        "given": [
+          "device"
+        ],
+        "steps": [],
+        "without": [],
+        "target": "now",
+        "measure": "all-can-return",
+        "expect": true
+      }
+    ]
+  }
+]

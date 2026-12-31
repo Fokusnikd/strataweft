@@ -163,6 +163,6 @@ class Walker{
   }
   reset(){this.p=this.safe.slice();this.flying=false;this.v=this.jumps=this.dashes=0;this.falls++}
 }
-return {H,R,STEP,DROP,SPEED,JUMP,DASH,Field,Walker,ground,active,pass,xy,range};
+return {H,R,STEP,DROP,SPEED,JUMP,DASH,GRAVITY,Field,Walker,ground,active,pass,xy,range};
 })();
 if(typeof module!=='undefined')module.exports=Motion;

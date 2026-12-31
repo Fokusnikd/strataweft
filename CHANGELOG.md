@@ -1,5 +1,11 @@
 # What changed in Strataweft
 
+## 2.3.0 · Unreleased
+
+- The [route planner](skill/strataweft-2/references/routes.md) connects 132 techniques in 15 families to history, survey data, terrain and abilities. Review unlock order and corrections before approval.
+- A present-day layer stores passages, actions, shared conditions, shortcuts and replay commands. Search detects traps and verifies movement including jumps, timed gates, platforms, swimming, flight, cargo and escorts.
+- Compare approaches and change a condition in **Analysis**. Four new stories accompany the Road of Two Bowls. A bilingual report distinguishes original, independent and new stories from targeted tests.
+
 [Русский](CHANGELOG.ru.md) · [Guide](docs/guide.md) · [2.2.0 downloads](https://github.com/Fokusnikd/strataweft/releases/tag/v2.2.0)
 
 ## 2.2.0

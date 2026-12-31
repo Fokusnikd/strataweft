@@ -1,0 +1,632 @@
+{
+  "releaseCompared": "v2.2.0",
+  "status": "research-only",
+  "totals": {
+    "places": 189,
+    "coverage": {
+      "index": 1,
+      "partial": 10,
+      "sampled": 178
+    },
+    "observations": 482,
+    "distinctPatterns": 132,
+    "multiplePublications": 94,
+    "returnUnknown": 134,
+    "mechanisms": 100,
+    "groups": 9,
+    "editions": 17,
+    "placesWithAnyMultiPublicationObservation": 65,
+    "families": 15,
+    "patternLinks": 796,
+    "sourceURLs": 371,
+    "publications": 66,
+    "comparisons": 21,
+    "developerAccounts": 15,
+    "decisions": 189,
+    "fixtures": 15,
+    "checks": 96
+  },
+  "groups": {
+    "ds": {
+      "places": 32,
+      "coverage": {
+        "sampled": 32
+      },
+      "observations": 63,
+      "distinctPatterns": 58,
+      "multiplePublications": 12,
+      "returnUnknown": 13,
+      "mechanisms": 19,
+      "decisions": {
+        "approaches": 7,
+        "branches": 5,
+        "methods": 3,
+        "segment": 5,
+        "state": 9,
+        "terminus": 3
+      },
+      "editions": {
+        "base": {
+          "places": 26,
+          "coverage": {
+            "sampled": 26
+          },
+          "observations": 56,
+          "distinctPatterns": 57,
+          "multiplePublications": 12,
+          "returnUnknown": 12,
+          "mechanisms": 16,
+          "visitsToOtherEditionPlaces": []
+        },
+        "aota": {
+          "places": 6,
+          "coverage": {
+            "sampled": 6
+          },
+          "observations": 7,
+          "distinctPatterns": 9,
+          "multiplePublications": 0,
+          "returnUnknown": 1,
+          "mechanisms": 3,
+          "visitsToOtherEditionPlaces": []
+        }
+      }
+    },
+    "bb": {
+      "places": 23,
+      "coverage": {
+        "partial": 1,
+        "sampled": 22
+      },
+      "observations": 40,
+      "distinctPatterns": 43,
+      "multiplePublications": 18,
+      "returnUnknown": 4,
+      "mechanisms": 13,
+      "decisions": {
+        "approaches": 2,
+        "branches": 6,
+        "segment": 5,
+        "state": 7,
+        "terminus": 3
+      },
+      "editions": {
+        "base": {
+          "places": 19,
+          "coverage": {
+            "partial": 1,
+            "sampled": 18
+          },
+          "observations": 32,
+          "distinctPatterns": 37,
+          "multiplePublications": 13,
+          "returnUnknown": 3,
+          "mechanisms": 10,
+          "visitsToOtherEditionPlaces": []
+        },
+        "old-hunters": {
+          "places": 4,
+          "coverage": {
+            "sampled": 4
+          },
+          "observations": 8,
+          "distinctPatterns": 12,
+          "multiplePublications": 5,
+          "returnUnknown": 1,
+          "mechanisms": 3,
+          "visitsToOtherEditionPlaces": []
+        }
+      }
+    },
+    "sk": {
+      "places": 12,
+      "coverage": {
+        "sampled": 12
+      },
+      "observations": 34,
+      "distinctPatterns": 37,
+      "multiplePublications": 6,
+      "returnUnknown": 9,
+      "mechanisms": 7,
+      "decisions": {
+        "approaches": 2,
+        "branches": 3,
+        "segment": 3,
+        "state": 4
+      },
+      "editions": {
+        "base": {
+          "places": 12,
+          "coverage": {
+            "sampled": 12
+          },
+          "observations": 34,
+          "distinctPatterns": 37,
+          "multiplePublications": 6,
+          "returnUnknown": 9,
+          "mechanisms": 7,
+          "visitsToOtherEditionPlaces": []
+        }
+      }
+    },
+    "qd": {
+      "places": 15,
+      "coverage": {
+        "partial": 1,
+        "sampled": 14
+      },
+      "observations": 41,
+      "distinctPatterns": 39,
+      "multiplePublications": 19,
+      "returnUnknown": 13,
+      "mechanisms": 6,
+      "decisions": {
+        "approaches": 2,
+        "branches": 4,
+        "methods": 1,
+        "segment": 2,
+        "state": 4,
+        "terminus": 2
+      },
+      "editions": {
+        "base": {
+          "places": 15,
+          "coverage": {
+            "partial": 1,
+            "sampled": 14
+          },
+          "observations": 41,
+          "distinctPatterns": 39,
+          "multiplePublications": 19,
+          "returnUnknown": 13,
+          "mechanisms": 6,
+          "visitsToOtherEditionPlaces": []
+        }
+      }
+    },
+    "dh": {
+      "places": 31,
+      "coverage": {
+        "partial": 6,
+        "sampled": 25
+      },
+      "observations": 80,
+      "distinctPatterns": 66,
+      "multiplePublications": 9,
+      "returnUnknown": 37,
+      "mechanisms": 9,
+      "decisions": {
+        "approaches": 17,
+        "branches": 3,
+        "segment": 5,
+        "state": 2,
+        "terminus": 4
+      },
+      "editions": {
+        "base": {
+          "places": 17,
+          "coverage": {
+            "sampled": 17
+          },
+          "observations": 51,
+          "distinctPatterns": 47,
+          "multiplePublications": 2,
+          "returnUnknown": 26,
+          "mechanisms": 3,
+          "visitsToOtherEditionPlaces": []
+        },
+        "knife": {
+          "places": 2,
+          "coverage": {
+            "sampled": 2
+          },
+          "observations": 8,
+          "distinctPatterns": 12,
+          "multiplePublications": 1,
+          "returnUnknown": 1,
+          "mechanisms": 1,
+          "visitsToOtherEditionPlaces": [
+            "dh.hideout"
+          ]
+        },
+        "brigmore": {
+          "places": 2,
+          "coverage": {
+            "sampled": 2
+          },
+          "observations": 8,
+          "distinctPatterns": 14,
+          "multiplePublications": 2,
+          "returnUnknown": 4,
+          "mechanisms": 2,
+          "visitsToOtherEditionPlaces": [
+            "dh.coldridge"
+          ]
+        },
+        "trials": {
+          "places": 10,
+          "coverage": {
+            "partial": 6,
+            "sampled": 4
+          },
+          "observations": 13,
+          "distinctPatterns": 15,
+          "multiplePublications": 4,
+          "returnUnknown": 6,
+          "mechanisms": 3,
+          "visitsToOtherEditionPlaces": []
+        }
+      }
+    },
+    "dh2": {
+      "places": 20,
+      "coverage": {
+        "partial": 1,
+        "sampled": 19
+      },
+      "observations": 65,
+      "distinctPatterns": 58,
+      "multiplePublications": 8,
+      "returnUnknown": 22,
+      "mechanisms": 18,
+      "decisions": {
+        "approaches": 12,
+        "branches": 2,
+        "methods": 1,
+        "segment": 2,
+        "state": 3
+      },
+      "editions": {
+        "base": {
+          "places": 14,
+          "coverage": {
+            "sampled": 14
+          },
+          "observations": 43,
+          "distinctPatterns": 45,
+          "multiplePublications": 7,
+          "returnUnknown": 12,
+          "mechanisms": 13,
+          "visitsToOtherEditionPlaces": []
+        },
+        "outsider": {
+          "places": 6,
+          "coverage": {
+            "partial": 1,
+            "sampled": 5
+          },
+          "observations": 22,
+          "distinctPatterns": 22,
+          "multiplePublications": 1,
+          "returnUnknown": 10,
+          "mechanisms": 5,
+          "visitsToOtherEditionPlaces": [
+            "dh2.conservatory"
+          ]
+        }
+      }
+    },
+    "prey": {
+      "places": 14,
+      "coverage": {
+        "sampled": 14
+      },
+      "observations": 43,
+      "distinctPatterns": 47,
+      "multiplePublications": 10,
+      "returnUnknown": 13,
+      "mechanisms": 13,
+      "decisions": {
+        "approaches": 6,
+        "branches": 2,
+        "methods": 2,
+        "state": 4
+      },
+      "editions": {
+        "base": {
+          "places": 14,
+          "coverage": {
+            "sampled": 14
+          },
+          "observations": 43,
+          "distinctPatterns": 47,
+          "multiplePublications": 10,
+          "returnUnknown": 13,
+          "mechanisms": 13,
+          "visitsToOtherEditionPlaces": []
+        }
+      }
+    },
+    "dx": {
+      "places": 28,
+      "coverage": {
+        "partial": 1,
+        "sampled": 27
+      },
+      "observations": 70,
+      "distinctPatterns": 51,
+      "multiplePublications": 4,
+      "returnUnknown": 12,
+      "mechanisms": 7,
+      "decisions": {
+        "approaches": 8,
+        "branches": 10,
+        "methods": 1,
+        "segment": 2,
+        "state": 6,
+        "terminus": 1
+      },
+      "editions": {
+        "base": {
+          "places": 28,
+          "coverage": {
+            "partial": 1,
+            "sampled": 27
+          },
+          "observations": 70,
+          "distinctPatterns": 51,
+          "multiplePublications": 4,
+          "returnUnknown": 12,
+          "mechanisms": 7,
+          "visitsToOtherEditionPlaces": []
+        }
+      }
+    },
+    "thief": {
+      "places": 14,
+      "coverage": {
+        "index": 1,
+        "sampled": 13
+      },
+      "observations": 46,
+      "distinctPatterns": 48,
+      "multiplePublications": 8,
+      "returnUnknown": 11,
+      "mechanisms": 8,
+      "decisions": {
+        "approaches": 5,
+        "index": 1,
+        "state": 5,
+        "terminus": 3
+      },
+      "editions": {
+        "base": {
+          "places": 10,
+          "coverage": {
+            "sampled": 10
+          },
+          "observations": 36,
+          "distinctPatterns": 40,
+          "multiplePublications": 8,
+          "returnUnknown": 10,
+          "mechanisms": 5,
+          "visitsToOtherEditionPlaces": []
+        },
+        "gold": {
+          "places": 3,
+          "coverage": {
+            "sampled": 3
+          },
+          "observations": 10,
+          "distinctPatterns": 12,
+          "multiplePublications": 0,
+          "returnUnknown": 1,
+          "mechanisms": 3,
+          "visitsToOtherEditionPlaces": []
+        },
+        "bonus": {
+          "places": 1,
+          "coverage": {
+            "index": 1
+          },
+          "observations": 0,
+          "distinctPatterns": 0,
+          "multiplePublications": 0,
+          "returnUnknown": 0,
+          "mechanisms": 0,
+          "visitsToOtherEditionPlaces": []
+        }
+      }
+    }
+  },
+  "sourceTypes": {
+    "analysis": 4,
+    "area-index": 7,
+    "community-guide": 51,
+    "developer": 3,
+    "guide": 250,
+    "interview": 10,
+    "map-index": 32,
+    "publisher": 6,
+    "search-excerpt": 8
+  },
+  "sourceCountPerObservation": {
+    "1": 368,
+    "2": 90,
+    "3": 21,
+    "4": 3
+  },
+  "comparisonStatus": {
+    "disputed": 3,
+    "limited": 1,
+    "supported": 17
+  },
+  "placeReadings": {
+    "approaches": 61,
+    "branches": 35,
+    "index": 1,
+    "methods": 8,
+    "segment": 24,
+    "state": 44,
+    "terminus": 16
+  },
+  "observationRoles": {
+    "alternate": 129,
+    "detour": 67,
+    "first": 50,
+    "hub": 4,
+    "lock": 53,
+    "reveal": 29,
+    "revisit": 36,
+    "reward": 28,
+    "shortcut": 28,
+    "switch": 48,
+    "threshold": 10
+  },
+  "vertical": {
+    "down": 110,
+    "flat": 100,
+    "mixed": 106,
+    "stacked": 23,
+    "unknown": 30,
+    "up": 113
+  },
+  "returnPath": {
+    "both": 59,
+    "exit": 32,
+    "forward": 161,
+    "loop": 25,
+    "retrace": 44,
+    "return": 27,
+    "unknown": 134
+  },
+  "mechanismModes": {
+    "episode": 19,
+    "lasting": 40,
+    "mixed": 3,
+    "reversible": 12,
+    "temporary": 9,
+    "unresolved": 17
+  },
+  "checksByMeasure": {
+    "all-can-return": 15,
+    "immediate": 14,
+    "shortest": 64,
+    "trap-exists": 3
+  },
+  "expectedUnreachable": 21,
+  "designExamples": {
+    "layered": 40,
+    "preindustrial": 48,
+    "technical": 44
+  },
+  "designPairings": 136,
+  "patternsByFamily": {
+    "alteration": 9,
+    "descent": 9,
+    "fabric": 9,
+    "hidden": 10,
+    "network": 8,
+    "proof": 9,
+    "return": 9,
+    "sight": 10,
+    "social": 9,
+    "tasks": 6,
+    "timing": 8,
+    "traversal": 10,
+    "vertical": 10,
+    "works": 9,
+    "worlds": 7
+  },
+  "spread": {
+    "across-groups": 111,
+    "single": 13,
+    "within-group": 8
+  },
+  "singleObservation": [
+    "break-link",
+    "catch-fall",
+    "counterweight",
+    "double-secret",
+    "grown-link",
+    "invert-deck",
+    "lost-network",
+    "power-budget",
+    "redirect",
+    "supply-key",
+    "support-gate",
+    "time-shift",
+    "void-clue"
+  ],
+  "onePublication": [
+    "void-clue"
+  ],
+  "alignment": {
+    "wayfinding": {
+      "match": 2,
+      "none": 109,
+      "partial": 8,
+      "related": 13
+    },
+    "legacy": {
+      "match": 3,
+      "none": 99,
+      "partial": 22,
+      "related": 8
+    }
+  },
+  "noDirectComparison": 87,
+  "archive": {
+    "rows": 70,
+    "scope": {
+      "area description": 10,
+      "index only": 19,
+      "selected route/state": 41
+    },
+    "distinctPlaces": 69,
+    "observations": 160,
+    "ruleModes": {
+      "author": 2,
+      "display": 1,
+      "logic": 6,
+      "space": 5
+    }
+  },
+  "markers": {
+    "sheets": 41,
+    "secrets": {
+      "reports": 12,
+      "markers": 105,
+      "sheets": 29
+    },
+    "hints": {
+      "reports": 12,
+      "markers": 51,
+      "sheets": 25
+    },
+    "chests": {
+      "reports": 10,
+      "markers": 82,
+      "sheets": 24
+    },
+    "eggs": {
+      "reports": 12,
+      "markers": 50,
+      "sheets": 23
+    },
+    "skulls": {
+      "reports": 12,
+      "markers": 69,
+      "sheets": 28
+    },
+    "monuments": {
+      "reports": 12,
+      "markers": 31,
+      "sheets": 19
+    },
+    "teleports": {
+      "reports": 10,
+      "markers": 11,
+      "sheets": 10
+    }
+  },
+  "conditionChecks": {
+    "cases": 12,
+    "tests": 66
+  },
+  "vocabulary": {
+    "context": 245,
+    "local": 522,
+    "example": 26
+  }
+}

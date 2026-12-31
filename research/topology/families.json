@@ -1,0 +1,557 @@
+[
+  {
+    "id": "network",
+    "title": {
+      "ru": "Входы и общие препятствия",
+      "en": "Entrances and shared barriers"
+    },
+    "decision": {
+      "ru": "Где расходятся подходы и какая часть пути останется общей?",
+      "en": "Where do approaches split and which dependencies remain shared?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "У городской заставы купцы идут к весам, жители к воротам, лодочники к пристани. Склад может держать единственную печать на товар.",
+          "en": "Merchants use the weigh house, residents the gate and boatmen the quay. One seal may still guard the goods."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "На станции есть вестибюль и грузовой шлюз. Один источник воздуха может отключить оба входа.",
+          "en": "A station has a lobby and freight lock. Losing a common air supply can disable both."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Если обход кончается у той же закрытой двери, он меняет подход, но не устраняет зависимость.",
+      "en": "An approach ending at the same locked door cannot be credited with defeating that lock."
+    },
+    "combine": [
+      "social",
+      "fabric",
+      "vertical"
+    ],
+    "fixture": "network"
+  },
+  {
+    "id": "return",
+    "title": {
+      "ru": "Возвращение и повторный визит",
+      "en": "Return and revisits"
+    },
+    "decision": {
+      "ru": "Что игрок освоил при первом прохождении и что сможет пропустить при следующем?",
+      "en": "What did a first visit teach and what can the next one skip?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Укрепляя монастырь, заложили боковую калитку. Смотритель отпирает её со двора для служб.",
+          "en": "An enclosed abbey keeps a wicket barred from the cloister for its staff."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Грузовая клеть доступна ремонтникам с верхнего поста. После ввода в строй ей пользуются с обеих площадок.",
+          "en": "A service hoist is commissioned from the upper post and then serves both landings."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Нельзя включать дальний засов в число вариантов первого входа. Нет смысла в сокращении, если оно дольше исходной тропы при тех же условиях.",
+      "en": "A far-side bar cannot count towards first entry. A longer route of equal cost and risk is a poor shortcut."
+    },
+    "combine": [
+      "network",
+      "works",
+      "tasks"
+    ],
+    "fixture": "return"
+  },
+  {
+    "id": "fabric",
+    "title": {
+      "ru": "Как устроено здание",
+      "en": "Building circulation"
+    },
+    "decision": {
+      "ru": "Кто пользовался каждым подходом и куда он должен был вести при обычной работе?",
+      "en": "Who used each approach and where did it lead in ordinary use?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "В доме цеха заказчиков принимают у улицы, сырьё заносят со двора, сажа уходит через верхний лаз.",
+          "en": "A guild house receives customers from the street and raw goods from the yard. An upper hatch serves chimney maintenance."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Архив занял машинный зал. Сохранились обходы к агрегатам, мостки и служебная галерея за экспозицией.",
+          "en": "An archive occupies a machine hall. Inspection aisles, catwalks and a rear service gallery survive."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "У каждого хода нужны принимающее помещение, работавший здесь человек или процесс и физический объём для прохода.",
+      "en": "Reject a passage with no receiving space, former user or process, or room to fit it."
+    },
+    "combine": [
+      "network",
+      "vertical",
+      "hidden"
+    ],
+    "fixture": "fabric"
+  },
+  {
+    "id": "vertical",
+    "title": {
+      "ru": "Связи между ярусами",
+      "en": "Vertical connections"
+    },
+    "decision": {
+      "ru": "В какой точке можно сменить высоту и какую возможность это даёт?",
+      "en": "Where is a height change possible and what does it enable?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Город растёт над старыми стенами. Прежний дозорный ход выходит на уровень нового двора, ниже осталась дорога.",
+          "en": "A city grows around older walls. A parapet reaches a new courtyard level above an older road."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Трубопровод ведёт к дозорному настилу мимо нижнего пропускного пункта. На другой стороне нужен настоящий спуск.",
+          "en": "An overhead pipeline reaches an inspection deck beyond a checkpoint. The far side needs a real descent."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Одинаковые координаты в плане не соединяют ярусы. Высота без опоры или выхода годится только для обзора.",
+      "en": "A plan overlap does not connect levels. Without support and an exit, height can at most serve a view."
+    },
+    "combine": [
+      "fabric",
+      "descent",
+      "sight"
+    ],
+    "fixture": "vertical"
+  },
+  {
+    "id": "descent",
+    "title": {
+      "ru": "Спуск и обязательство продолжить",
+      "en": "Drops and commitment"
+    },
+    "decision": {
+      "ru": "До прыжка понятно, куда попадёшь, как выбраться и чего лишишься?",
+      "en": "Are landing, escape and losses legible before committing?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Провал в крипту открылся после просадки могильного холма. Каменщики оставили лестницу обслуживания ниже обвала.",
+          "en": "A subsiding burial hill opens a shaft to a crypt. A maintenance stair survives below the collapse."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Шахта разгрузки отделена от людского лифта. Под ней есть приёмный настил и обратный технический выход.",
+          "en": "A discharge shaft is separate from the passenger lift. Below it are a receiving deck and a service exit."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Проверять выход с точки приземления. Сохранение до падения и перезагрузка не являются дорогой назад.",
+      "en": "Check escape from the landing. Reloading a save is not a return path."
+    },
+    "combine": [
+      "vertical",
+      "traversal",
+      "return"
+    ],
+    "fixture": "descent"
+  },
+  {
+    "id": "traversal",
+    "title": {
+      "ru": "Движение и запас на ошибку",
+      "en": "Movement and margin"
+    },
+    "decision": {
+      "ru": "Есть ли достижимые опоры, места передышки и мягкая цена ошибки?",
+      "en": "Are there usable supports, recovery points and tolerable mistakes?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Прибрежный путь опирается на волноломы, причальные столбы и верхние мостки рыбаков.",
+          "en": "A coastal route borrows breakwaters, mooring posts and elevated work platforms."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Ремонтная пена и внешние поручни превращают повреждённую стену во временный путь к шлюзу.",
+          "en": "Repair foam and handholds turn a damaged skin into a temporary path to an airlock."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Не выводить дальность из картинки. Обязательная связка проверяется с запасом в единицах героя и с выходом после промаха.",
+      "en": "Do not infer range from pictures. Check required moves with avatar-relative margin and an escape after a miss."
+    },
+    "combine": [
+      "descent",
+      "sight",
+      "timing"
+    ],
+    "fixture": "traversal"
+  },
+  {
+    "id": "sight",
+    "title": {
+      "ru": "Ориентиры и обратная связь",
+      "en": "Orientation and feedback"
+    },
+    "decision": {
+      "ru": "Что можно узнать до действия и как понять, что изменилось на расстоянии?",
+      "en": "What can be learned in advance and how is a distant effect confirmed?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Колокол слышен в переулках, старая линия кладки видна на новом фасаде, зарубки лодочника отмечают воду.",
+          "en": "A bell reaches alleys, old masonry shows through a new facade and boatmen’s cuts mark water level."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Неподвижная шкала показывает положение платформы, а ламповый ряд на воротах отражает состояние дальних постов.",
+          "en": "A fixed scale shows platform alignment and gate lamps reflect remote stations."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Декорация не должна обещать недоступный выход. Для важного сигнала дать независимый второй способ заметить его.",
+      "en": "Reject cues promising an unreachable exit. Give essential signals a second readable channel."
+    },
+    "combine": [
+      "vertical",
+      "hidden",
+      "works"
+    ],
+    "fixture": "sight"
+  },
+  {
+    "id": "hidden",
+    "title": {
+      "ru": "Секреты и осмысленные тупики",
+      "en": "Secrets and purposeful dead ends"
+    },
+    "decision": {
+      "ru": "Почему тайное место сохранилось, чем выдаёт себя и зачем туда идти?",
+      "en": "Why did a secret survive, what betrays it and what makes the detour useful?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "За замурованным престолом остался придел. Несовпадение внешних окон и длины нефа выдаёт свободное место.",
+          "en": "A blocked altar conceals a chapel. Exterior windows and nave length disagree enough to suggest a void."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Площадка эвакуации закрыта новой отделкой. Пропавшая секция крепежа и старый указатель намекают на нишу.",
+          "en": "New cladding conceals an evacuation bay. Missing fasteners and a surviving sign suggest an opening."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Одновходное ответвление требует причины, находки или вида и выхода. Обязательный сюжетный путь нельзя скрывать за единственной случайной уликой.",
+      "en": "A single-entry branch needs a purpose, payoff or view and a way out. An essential route cannot rely on one accidental clue."
+    },
+    "combine": [
+      "sight",
+      "return",
+      "proof"
+    ],
+    "fixture": "hidden"
+  },
+  {
+    "id": "works",
+    "title": {
+      "ru": "Подвижная архитектура",
+      "en": "Reconfigurable architecture"
+    },
+    "decision": {
+      "ru": "Кто и с какой стороны управляет системой до и после смены положения?",
+      "en": "Who can operate the mechanism, from which side and in each position?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Поворотный настил разводит гружёные телеги и баржи. У пристани остаётся место смотрителя.",
+          "en": "A swing deck shares a crossing between carts and barges. A keeper’s platform stays at the quay."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Подвижный зал примыкает к двум стационарным коридорам. За облицовкой нужен обслуживаемый зазор.",
+          "en": "A moving hall docks against two fixed passages. Its shell needs maintenance clearance."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Обратимая связь требует достижимого управления после хода. Отдельно учитывать время перестройки и место, где останется пассажир.",
+      "en": "Reversibility requires a reachable control after a move. Inspect the moving phase and rider’s landing separately."
+    },
+    "combine": [
+      "sight",
+      "network",
+      "timing"
+    ],
+    "fixture": "works"
+  },
+  {
+    "id": "alteration",
+    "title": {
+      "ru": "Изменение среды",
+      "en": "Environmental change"
+    },
+    "decision": {
+      "ru": "Как событие меняет доступ у соседей и что останется после ухода игрока?",
+      "en": "Which adjacent paths change, and what persists after leaving?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Сброс воды из старого рва возвращает на поверхность кладку прежней улицы. Мост ещё служит сухим обходом.",
+          "en": "Draining a former moat exposes an older street. Its bridge still provides a dry bypass."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Защитная сеть запитана с верхней подстанции. При отключении доступны двери внизу, часть подъёмников теряет питание.",
+          "en": "Upper substations supply a barrier. Power loss opens lower gates but may disable lifts."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Изменение должно иметь границу и причину. Пересчитать закрывшиеся связи, а также новые, и не переносить предметы без события.",
+      "en": "Changes need a cause and a boundary. Recheck lost links as well as gained links. Objects stay put without a cause."
+    },
+    "combine": [
+      "works",
+      "timing",
+      "return"
+    ],
+    "fixture": "alteration"
+  },
+  {
+    "id": "timing",
+    "title": {
+      "ru": "Окна времени и смена состояния",
+      "en": "Time windows and changed visits"
+    },
+    "decision": {
+      "ru": "Окно создаёт игрок, внешний цикл или необратимое событие?",
+      "en": "Does a player action, a repeating cycle or a committed event create the window?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Распорядок колокольни определяет выпуск телег. Во время осады закрываются только посты вдоль потерянной стены.",
+          "en": "A bell schedule governs carts. During siege only the posts along the lost wall close."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Транспорт проходит по циклу. При аварии часть сети отключается до запуска резервного контура.",
+          "en": "Transport follows a cycle. An accident disables part of the network until a reserve line comes online."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Должны быть понятны начало, срыв и повтор. Смена сюжета не считается обычным циклом, если прежнего состояния больше нет.",
+      "en": "Specify start, miss and retry. A story change that discards the earlier state is not a cycle."
+    },
+    "combine": [
+      "works",
+      "alteration",
+      "traversal"
+    ],
+    "fixture": "timing"
+  },
+  {
+    "id": "social",
+    "title": {
+      "ru": "Кто вправе пройти",
+      "en": "Social access"
+    },
+    "decision": {
+      "ru": "Кто выдаёт право на какой участок, что его отменяет и есть ли иной подход?",
+      "en": "Who grants what right over which boundary, when does it lapse and is there another approach?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Монастырь допускает паломников во двор по грамоте. Для ризницы нужен служитель, припасы приносят с пристани.",
+          "en": "A letter admits pilgrims to a cloister. A sacristan controls the treasury and supplies arrive from a quay."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Пропуск смены годится на заводской проходной. Архив требует отдельного допуска или восстановления старой сети доставки.",
+          "en": "A shift badge opens a factory gate. The archive requires separate authority or a revived delivery route."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Различать физическую проходимость, признанное право и фактическое использование. Здесь нет модели обнаружения и поведения охраны.",
+      "en": "Separate physical reach, recognised rights and actual use. Detection and guard behaviour are outside this model."
+    },
+    "combine": [
+      "network",
+      "proof",
+      "fabric"
+    ],
+    "fixture": "social"
+  },
+  {
+    "id": "proof",
+    "title": {
+      "ru": "Ключи и сведения",
+      "en": "Keys and information"
+    },
+    "decision": {
+      "ru": "Где добывают условие, можно ли его заменить и что оно доказывает?",
+      "en": "Where is a condition obtained, what can substitute and what does it establish?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Печати трёх цехов открывают общий архив. В старой башне хранится ведомость того, кому их выдали.",
+          "en": "Seals from three guilds open a common archive. The old tower holds the register of their recipients."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Сломанный архив требует нескольких фрагментов считывания. Доступ к резервной копии выдаёт отдельный терминал.",
+          "en": "A broken archive needs multiple readings. A separate terminal grants access to a backup."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Знание кода отличается от события его получения. У обязательного ключа должен быть путь приобретения вне собственного запора.",
+      "en": "Knowing a code differs from logging its discovery. A required key needs a source outside its own lock."
+    },
+    "combine": [
+      "social",
+      "tasks",
+      "hidden"
+    ],
+    "fixture": "proof"
+  },
+  {
+    "id": "tasks",
+    "title": {
+      "ru": "Связанные задачи и переноска",
+      "en": "Linked actions and carrying"
+    },
+    "decision": {
+      "ru": "Достаточно ли добраться до места или нужно доставить предмет и выполнить несколько действий?",
+      "en": "Is reaching a place enough, or must something be carried and multiple actions completed?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "Привратник ждёт знаки от боковых часовен. Нести чашу обратно можно по рампе, но неудобно по лестнице из скоб.",
+          "en": "A gatekeeper waits for tokens from side chapels. A ramp carries a vessel more readily than a rung ladder."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Каждая насосная выдаёт подтверждение на центральный пульт. Для установки тяжёлой детали нужен грузовой ход.",
+          "en": "Pumps report to a central console. A heavy replacement needs a freight path."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Проверить ресурс после расхода и проходимость в нагруженном состоянии. Короткий путь налегке может оборвать доставку.",
+      "en": "Check resources after consumption and reach while loaded. An unladen shortcut may interrupt delivery."
+    },
+    "combine": [
+      "proof",
+      "works",
+      "return"
+    ],
+    "fixture": "tasks"
+  },
+  {
+    "id": "worlds",
+    "title": {
+      "ru": "Переходы и слои одного места",
+      "en": "Transfers and layers of one place"
+    },
+    "decision": {
+      "ru": "Какие точки реально связаны, что меняется во времени и что остаётся на месте?",
+      "en": "Which points are really connected, what changes through time and what stays put?"
+    },
+    "contexts": [
+      {
+        "setting": "preindustrial",
+        "why": {
+          "ru": "За старой гробницей появился новый храм. Ритуал может менять допуск, давать воспоминание или открывать материальный проход.",
+          "en": "A new temple wraps a tomb. A rite may grant entry, invoke a memory or open a physical connection."
+        }
+      },
+      {
+        "setting": "technical",
+        "why": {
+          "ru": "Транспортный узел обслуживает разные секции базы. Старая копия здания доступна только через архивный режим.",
+          "en": "A transit node serves several sectors. An older copy of the building is available only through an archival mode."
+        }
+      }
+    ],
+    "reject": {
+      "ru": "Возраст сооружения сам по себе не даёт перемещения во времени. Для перехода нужны носитель, точка прибытия и явно описанный выход.",
+      "en": "Age alone grants no time travel. Specify the carrier, arrival and means of leaving for any actual transfer."
+    },
+    "combine": [
+      "timing",
+      "social",
+      "return"
+    ],
+    "fixture": "worlds"
+  }
+]

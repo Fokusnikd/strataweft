@@ -1,0 +1,275 @@
+[
+  {
+    "id": "ds.intent.fire",
+    "speaker": "Hidetaka Miyazaki",
+    "source": "ref.vcj1or",
+    "locator": "Firelink Shrine, gathering around the fire",
+    "account": {
+      "ru": "Автор хотел собрать в маленьком тихом месте множество связей с другими областями.",
+      "en": "The designer wanted a compact, restorative gathering place connected to many areas."
+    },
+    "inference": {
+      "ru": "Размер узла можно измерять числом различимых направлений при малой площади. Нужен обратный подход к тому же ориентиру.",
+      "en": "Measure distinct bearings within a small footprint. Verify approaches back to the same landmark."
+    },
+    "examples": [
+      "ds.firelink.spokes"
+    ]
+  },
+  {
+    "id": "ds.intent.buttress",
+    "speaker": "Hidetaka Miyazaki",
+    "source": "ref.vcj1or",
+    "locator": "Anor Londo, buttresses and sunset",
+    "account": {
+      "ru": "После крепости город должен был восприниматься как награда. Автор специально искал маршрут по непривычным элементам конструкции и видовой акцент на подъёмнике.",
+      "en": "The city was meant as a reward after the fortress. The designer sought travel along unusual structural elements and a view drawing attention to the elevator."
+    },
+    "inference": {
+      "ru": "Проверять читаемость бокового пути отдельно от видимости главной цели.",
+      "en": "Test the side route’s legibility separately from the main objective’s visibility."
+    },
+    "examples": [
+      "ds.anor.rafters",
+      "ds.anor.rotor"
+    ]
+  },
+  {
+    "id": "bb.intent.city",
+    "speaker": "Hidetaka Miyazaki",
+    "source": "ref.1h0570",
+    "locator": "Map connections and loading, Yharnam",
+    "account": {
+      "ru": "В разговоре о трудностях разработки Миядзаки выделяет соединение плотного города и по высоте, и в плане.",
+      "en": "Discussing development difficulties, Miyazaki singles out connecting the dense city horizontally and vertically."
+    },
+    "inference": {
+      "ru": "При разборе каждого сквозного дома записывать, какие улицы и какие отметки он связывает.",
+      "en": "For each walk-through building record the streets and elevations it joins."
+    },
+    "examples": [
+      "bb.central.house",
+      "bb.central.coffins"
+    ]
+  },
+  {
+    "id": "sk.intent.freedom",
+    "speaker": "Hidetaka Miyazaki",
+    "source": "ref.zappuy",
+    "locator": "Environmental danger, movement and boss variety",
+    "account": {
+      "ru": "Свобода передвижения была отправной точкой. Сильно ограничивающие места и обязательность отдельных приёмов предполагались избирательно.",
+      "en": "Movement freedom was a starting point. Heavy restrictions and use of particular techniques were to be selective."
+    },
+    "inference": {
+      "ru": "При выборе препятствия назвать сохранённое движение, а для суженного маршрута объяснить его локальную задачу.",
+      "en": "Name a retained move for each obstacle and the local purpose of any constriction."
+    },
+    "examples": [
+      "sk.outskirts.valley",
+      "sk.castle.roofs"
+    ]
+  },
+  {
+    "id": "qd.intent.stack",
+    "speaker": "Eric Berger, Bradley Boothe",
+    "source": "ref.t05nrg",
+    "locator": "Neasied well and the area below",
+    "account": {
+      "ru": "В рассказе о колодце из демоверсии ранний участок оказался прямо над поздним. Разработчики воспользовались соседством.",
+      "en": "In the story of the demo well the early section lay directly over a later one. The team used that adjacency."
+    },
+    "inference": {
+      "ru": "Искать под ранним двором зрелую часть мира и проверять выход для героя с ранним набором средств. Английские названия нижней области в источниках разнятся.",
+      "en": "Look below an early yard for a later destination and test egress with early equipment. English names for the lower area vary by source."
+    },
+    "examples": [
+      "qd.isle.well",
+      "qd.hollow.grotto"
+    ]
+  },
+  {
+    "id": "qd.intent.gesture",
+    "speaker": "Eric Berger, Bradley Boothe",
+    "source": "ref.t05nrg",
+    "locator": "Skeletons pointing the way",
+    "account": {
+      "ru": "Подсказки позой появились, когда команде понадобилось помочь игрокам обнаруживать первые секреты.",
+      "en": "Posed figures became clues when the team needed to help players find their first secrets."
+    },
+    "inference": {
+      "ru": "Отделять направленный жест от просто выразительной позы и проверять линию указываемого взгляда.",
+      "en": "Distinguish a directional gesture from a merely expressive pose and check the indicated bearing."
+    },
+    "examples": [
+      "qd.castle.watch",
+      "qd.rot.egg"
+    ]
+  },
+  {
+    "id": "qd.intent.escape",
+    "speaker": "Eric Berger",
+    "source": "ref.t05nrg",
+    "locator": "Creating your own path, Cestus",
+    "account": {
+      "ru": "Разработчик допускает ранний доступ за счёт необычного применения снаряжения. Он упоминает исправление случая, когда игрок попал раньше срока и застрял.",
+      "en": "The developer welcomes early access through unusual equipment use and describes fixing a case of a player getting stuck after arriving early."
+    },
+    "inference": {
+      "ru": "Тестировать выход после опережения с тем же инвентарём. Место исправления не отождествляем с выбранным островом или колодцем.",
+      "en": "Test egress after early entry with the same inventory. The patch location is not attributed to the selected island or well."
+    },
+    "examples": [
+      "qd.islet.cross",
+      "qd.isle.well"
+    ]
+  },
+  {
+    "id": "dh.intent.party",
+    "speaker": "Harvey Smith",
+    "source": "ref.1oxnpw4",
+    "locator": "Lady Boyle, question about scrapped ideas",
+    "account": {
+      "ru": "Смит перечисляет внешнюю часть приёма и получение приглашения среди задуманных с самого начала элементов миссии.",
+      "en": "Smith includes the exterior and obtaining the invitation among the mission elements conceived from the outset."
+    },
+    "inference": {
+      "ru": "Право входа во двор, вход в здание и доступ наверх оформить разными рубежами.",
+      "en": "Model admission to the grounds, building and upper floor separately."
+    },
+    "examples": [
+      "dh.boyle.invite",
+      "dh.boyle.guard",
+      "dh.boyle.second"
+    ]
+  },
+  {
+    "id": "dh2.intent.backstage",
+    "speaker": "Christophe Carrier",
+    "source": "ref.83wuzw",
+    "locator": "Orientation, backstage and moving rooms",
+    "account": {
+      "ru": "Каррье описывает визуальную связь технических объёмов с большими залами, которую старались сохранить при движении стен.",
+      "en": "Carrier describes keeping backstage spaces visually connected to the major rooms as walls move."
+    },
+    "inference": {
+      "ru": "Для каждого положения проверять ориентир из служебной щели и путь к нему раздельно. Видимость не даёт ребра движения.",
+      "en": "For each configuration check orientation from the service gap and travel to the reference separately. Sight confers no movement edge."
+    },
+    "examples": [
+      "dh2.clockwork.walls",
+      "dh2.clockwork.in-motion"
+    ]
+  },
+  {
+    "id": "dh2.intent.drafts",
+    "speaker": "Dana Nightingale",
+    "source": "ref.14j2cm9",
+    "locator": "Clockwork Mansion thread, prototypes through post 15 of 19",
+    "account": {
+      "ru": "Автор показывает отброшенные идеи, проверку движения на макетах и упрощение схемы к началу объёмной проработки.",
+      "en": "The designer shows discarded ideas, prototype tests of movement and the simpler diagram chosen before blockout."
+    },
+    "inference": {
+      "ru": "Не переносить из эскиза маршруты в описания выпущенной игры без сверки с прохождением.",
+      "en": "Exclude routes seen only in concepts from shipped-game observations until corroborated by a walkthrough."
+    },
+    "examples": [
+      "dh2.clockwork.glass",
+      "dh2.clockwork.plates"
+    ]
+  },
+  {
+    "id": "dh2.intent.approach",
+    "speaker": "Yoann Saquet, Dana Nightingale",
+    "source": "ref.17snjvk",
+    "locator": "Aventa District and ordinary moments",
+    "account": {
+      "ru": "В статье о работе Arkane отдельно рассматриваются доработка улиц Авенты, квартир и небольших промежуточных эпизодов.",
+      "en": "The team account covers revisions to Aventa streets, apartments and small intervening moments."
+    },
+    "inference": {
+      "ru": "Проверять небольшие места при подходе к цели наравне с главным зданием. Отмечать осмысленный конец одиночной ветви.",
+      "en": "Check small spaces on the approach alongside the major destination. Give each single branch a reason to end."
+    },
+    "examples": [
+      "dh2.aventa.station",
+      "dh2.aventa.car",
+      "dh2.aventa.cellar"
+    ]
+  },
+  {
+    "id": "prey.intent.station",
+    "speaker": "Ricardo Bare",
+    "source": "ref.59yqa6",
+    "locator": "Arx Fatalis and space station premise",
+    "account": {
+      "ru": "Баре описывает станцию как общее большое подземелье со связанными системами и ссылается на Arx Fatalis.",
+      "en": "Bare frames the station as one large dungeon with interacting systems, citing Arx Fatalis."
+    },
+    "inference": {
+      "ru": "У каждой локальной двери записать, меняет ли она также путь между секторами.",
+      "en": "For each local door record whether it also changes inter-sector travel."
+    },
+    "examples": [
+      "prey.lobby.cross",
+      "prey.arboretum.lift"
+    ]
+  },
+  {
+    "id": "prey.intent.hull",
+    "speaker": "Ricardo Bare",
+    "source": "ref.1cfvnql",
+    "locator": "GamesBeat, station exterior and re-entry",
+    "account": {
+      "ru": "Баре прямо говорит о навигации снаружи станции и о возвращении внутрь.",
+      "en": "Bare explicitly describes navigating the station exterior and re-entering."
+    },
+    "inference": {
+      "ru": "Сопоставить наружный подход с регистрацией конкретного шлюза. Проём в стене ещё не доказывает двустороннего прохода.",
+      "en": "Match the exterior route to a particular unlocked airlock. A hull opening alone cannot establish two-way access."
+    },
+    "examples": [
+      "prey.labs.breach",
+      "prey.labs.outside",
+      "prey.exterior.hull"
+    ]
+  },
+  {
+    "id": "dx.intent.authored",
+    "speaker": "Warren Spector",
+    "source": "ref.an3s2a",
+    "locator": "Original design goals and retrospective on multiple solutions",
+    "account": {
+      "ru": "Команда хотела несколько решений для задач и подходов к местам. В ретроспективе Спектор подчёркивает, что многие варианты приходилось задавать вручную.",
+      "en": "The team aimed for multiple solutions and approaches. Spector later stresses how many had to be explicitly built."
+    },
+    "inference": {
+      "ru": "Доказывать выбор двумя воспроизводимыми последовательностями при заданных условиях, проверяя общий отказ.",
+      "en": "Demonstrate choice with two repeatable sequences from declared conditions and test for common failure."
+    },
+    "examples": [
+      "dx.liberty.front",
+      "dx.liberty.back",
+      "dx.warehouse.around"
+    ]
+  },
+  {
+    "id": "thief.intent.read",
+    "speaker": "Greg LoPiccolo",
+    "source": "ref.akqbpo",
+    "locator": "Oral history, LoPiccolo on space, perception and safety",
+    "account": {
+      "ru": "По воспоминанию ЛоПикколо при разделении пространства было важно, чтобы игрок различал безопасное место и подход к нему.",
+      "en": "LoPiccolo recalls the importance of making a place of safety and the path to it perceptible."
+    },
+    "inference": {
+      "ru": "Развести распознаваемость укрытия и доступ к нему. Интервью об оригинале даёт принцип. Детали конкретной миссии проверять по прохождению соответствующего издания.",
+      "en": "Separate recognition of a refuge from access to it. Use the original interview for the principle and edition-specific guides for mission details."
+    },
+    "examples": [
+      "thief.bafford.covers",
+      "thief.bafford.sound"
+    ]
+  }
+]
